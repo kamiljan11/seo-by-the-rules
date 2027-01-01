@@ -790,7 +790,8 @@ class Answers(unittest.TestCase):
             self.assertEqual(code.count(start), 1)
             (copy / "render.mjs").write_text(code.replace(start, start + "throw new Error('broken on purpose');"), encoding="utf-8")
             (dist / "index.html").write_text(HEAD + f"<h1>Bread</h1><p>{'We bake bread every day. ' * 20}</p><a href=/>home</a>", encoding="utf-8")
-            with mock.patch.object(site_audit, "HERE", copy), contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            runtime = os.environ.get("SEO_PLAYWRIGHT_RUNTIME") or str(HERE.parent / "package.json")
+            with mock.patch.dict(os.environ, SEO_PLAYWRIGHT_RUNTIME=runtime), mock.patch.object(site_audit, "HERE", copy), contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
                 site_audit.main(["--dist", str(dist), "--base", "https://a.test", "--out", str(Path(tmp) / "out")])
             report = json.loads((Path(tmp) / "out" / "report.json").read_text())
         self.assertIn("this program could not measure", str(report["unmeasured"]["ux.interstitial"]))
