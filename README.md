@@ -59,7 +59,7 @@ The audit only reads. It obeys `robots.txt` on a running site unless you say tha
 ## Tests
 
 ```bash
-cd skill/scripts && python3 -m unittest
+cd skill/scripts && python3 -m unittest        # needs the browser from "Install"; run_tests.py 1/6 runs a sixth of them
 cd .. && python3 -m unittest discover -s work/q -p test_merge.py
 ```
 
