@@ -21,6 +21,9 @@ jobs:
       - name: browser for the tests
         working-directory: skill
         run: npm install --ignore-scripts && npx playwright install --with-deps chromium
+      # Ubuntu forbids the namespaces Chromium builds its sandbox from. The audit never starts a browser without the sandbox.
+      - name: let Chromium use its sandbox
+        run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
       - name: tests, part ${{ matrix.part }} of 6
         working-directory: skill/scripts
         run: python run_tests.py ${{ matrix.part }}/6

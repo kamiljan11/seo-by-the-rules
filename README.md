@@ -63,7 +63,9 @@ cd skill/scripts && python3 -m unittest        # needs the browser from "Install
 cd .. && python3 -m unittest discover -s work/q -p test_merge.py
 ```
 
-Tests that need a browser are skipped when Playwright is not installed.
+The audit opens strange pages, so it never starts Chromium without its sandbox. If it says "No usable sandbox" on Ubuntu 23.10 or newer, install Google Chrome: the audit then uses Chrome's sandbox helper.
+
+Without Playwright some tests are skipped and the ones in `test_hostile_site.py` fail: install the browser first.
 
 ## Licence
 
