@@ -1,0 +1,50 @@
+[
+ {
+  "id": "G-CRAWLING-INDEX-FAQ-05",
+  "kind": "should",
+  "text": "Make sure the design of the website doesn't make crawling and indexing difficult and that the site isn't explicitly blocking crawling or indexing.",
+  "anchor": "#reasons-site-isnt-indexed",
+  "check": "auto:robots.googlebot_blocked",
+  "severity": "high"
+ },
+ {
+  "id": "G-CRAWLING-INDEX-FAQ-06",
+  "kind": "should",
+  "text": "Verify that the website complies with Search Essentials and hasn't been hacked or otherwise modified by a third party.",
+  "anchor": "#reasons-site-isnt-indexed",
+  "check": "manual",
+  "severity": "high"
+ },
+ {
+  "id": "G-CRAWLING-INDEX-FAQ-10",
+  "kind": "should",
+  "text": "If the same content is available on two domains, use a 301 redirect from the alternative domain to your preferred domain.",
+  "anchor": "#same-content-two-domains",
+  "check": "manual",
+  "severity": "high"
+ },
+ {
+  "id": "G-CRAWLING-INDEX-FAQ-15",
+  "kind": "should",
+  "text": "Always host your content directly using your domain name; a forwarding service that uses frames (\"masked redirects\", \"masked forwarding\") generally makes crawling, indexing, and ranking of your content under your domain name impossible.",
+  "anchor": "#hosting-service-frames",
+  "check": "manual",
+  "severity": "high"
+ },
+ {
+  "id": "G-CRAWLING-INDEX-FAQ-16",
+  "kind": "should",
+  "text": "If you are using a sitemap file, update the last modification date when you change a page.",
+  "anchor": "#not-updated-in-search",
+  "check": "manual",
+  "severity": "medium"
+ },
+ {
+  "id": "G-CRAWLING-INDEX-FAQ-17",
+  "kind": "should",
+  "text": "If your site's content is indexed with multiple URLs, resolve the duplicate content issue; this generally allows crawlers to find updated content quicker.",
+  "anchor": "#not-updated-in-search",
+  "check": "manual",
+  "severity": "medium"
+ }
+]

@@ -1,0 +1,899 @@
+{
+ "packet": "G",
+ "questions": [
+  {
+   "id": "Q-G-TECH-01",
+   "topic": "tech",
+   "scope": "site",
+   "when": "always",
+   "ask": "Fetch every page meant for Search logged out / incognito, also with a Googlebot user agent. Pass: each returns HTTP 200 and full content, no login or password, no meta or X-Robots-Tag noindex, not disallowed in robots.txt, no firewall/bot block. Fail example: 'Disallow: /' left from staging, a noindex on a service page, 403 for Googlebot.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-ESSENTIALS-03",
+    "G-TECHNICAL-02",
+    "G-TECHNICAL-03",
+    "G-TECHNICAL-05",
+    "G-GET-ON-GOOGLE-09",
+    "G-SEO-STARTER-GUIDE-06",
+    "G-GET-STARTED-DEVELOPERS-32",
+    "G-GET-STARTED-DEVELOPERS-33"
+   ],
+   "hint": "Check robots.txt, <meta name=robots>, X-Robots-Tag headers, status codes"
+  },
+  {
+   "id": "Q-G-TECH-02",
+   "topic": "tech",
+   "scope": "page",
+   "when": "always",
+   "ask": "Is the page's main content real text in a file type Google indexes (HTML, or e.g. PDF, not only inside an image, canvas, audio or a proprietary/unsupported format), and is that content free of spam (not gibberish, cloaked, keyword-stuffed or scraped)? Fail example: a page that is one JPG flyer, or a menu available only in an unsupported app file.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-TECHNICAL-04",
+    "G-TECHNICAL-09",
+    "G-GET-STARTED-26"
+   ]
+  },
+  {
+   "id": "Q-G-TECH-03",
+   "topic": "tech",
+   "scope": "site",
+   "when": "always",
+   "ask": "Does Google get the page as a visitor does? Open robots.txt and the CSS, JS and image URLs the pages load. Pass: none needed for rendering or content is disallowed or behind login, and Googlebot is not served a different or stripped version. Fail example: 'Disallow: /assets/' blocking the stylesheet and scripts.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-GET-STARTED-03",
+    "G-SEO-STARTER-GUIDE-10",
+    "G-SEO-STARTER-GUIDE-11"
+   ]
+  },
+  {
+   "id": "Q-G-TECH-04",
+   "topic": "tech",
+   "scope": "page",
+   "when": "always",
+   "ask": "Is the key information written as visible HTML text, and is visual content also expressed in words? Pass: name, offer, prices, address, hours etc. are text; product/gallery/category pages describe each item. Fail examples: opening hours only inside a banner image; a shirt category of photos with no text per shirt; a page that is only a video.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-GET-ON-GOOGLE-07",
+    "G-GET-STARTED-29",
+    "G-GET-STARTED-DEVELOPERS-15"
+   ]
+  },
+  {
+   "id": "Q-G-TECH-05",
+   "topic": "tech",
+   "scope": "page",
+   "when": "always",
+   "ask": "Is all text content in the DOM as semantic HTML? Fail: text shown only through the CSS 'content' property (::before/::after), drawn on canvas, or rendered by a plugin or embedded object (Flash, Java, image-based or applet menu) where ordinary HTML elements would do. Decorative icons or quote marks via CSS are fine.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-GET-STARTED-DEVELOPERS-20",
+    "G-GET-STARTED-DEVELOPERS-21"
+   ],
+   "hint": "CSS: content\\s*:\\s*[\"'][^\"']{8,} ; <canvas>, <object>, <embed>"
+  },
+  {
+   "id": "Q-G-JS-01",
+   "topic": "js",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "Compare raw HTML with the DOM after JavaScript, without clicks, scrolling, cookies or permissions. Pass: main text, links, title, canonical and robots tags are there once rendered (preferably already in raw HTML) and no required script errors out. Fail example: services load only after clicking a tab that fetches them; blank page if storage is denied.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CRAWLING-INDEXING-03",
+    "G-GET-STARTED-DEVELOPERS-10",
+    "G-GET-STARTED-22"
+   ],
+   "hint": "Snapshot of rendered DOM vs server HTML"
+  },
+  {
+   "id": "Q-G-JS-02",
+   "topic": "js",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "For a JavaScript app built on one HTML page: does every screen or individual piece of content (each service, product, article) have its own URL that opens that content directly on a fresh load? Fail example: clicking menu items swaps the content while the address stays '/', or only '#/services' fragment routes exist.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-GET-STARTED-DEVELOPERS-09"
+   ],
+   "hint": "href=\"#... ; history.pushState; router config"
+  },
+  {
+   "id": "Q-G-GEO-01",
+   "topic": "geo",
+   "scope": "site",
+   "when": "feature:geo-variants",
+   "ask": "The site changes content by visitor location or locale (IP, Accept-Language). Fetch as a US-based crawler with no Accept-Language. Pass: what that returns is acceptable to have as the indexed version, and other locale versions are still reachable by their own URLs. Fail example: US visitors get only a 'not available in your country' page.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-12",
+    "G-GET-STARTED-13"
+   ]
+  },
+  {
+   "id": "Q-G-LANG-01",
+   "topic": "lang",
+   "scope": "site",
+   "when": "feature:multilingual",
+   "ask": "Does each language or regional version have its own URL, linked with hreflang annotations (HTML, HTTP header or sitemap) that use valid codes, include itself and are returned by every alternate? Fail example: /pl/ and /en/ exist with no hreflang, or only one points to the other. Language switching by cookie on one URL also fails.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GET-STARTED-11",
+    "G-GET-STARTED-12"
+   ],
+   "hint": "<link rel=\"alternate\" hreflang="
+  },
+  {
+   "id": "Q-G-INDEX-01",
+   "topic": "index",
+   "scope": "site",
+   "when": "always",
+   "ask": "Read robots.txt and all robots meta/headers. Pass: pages that must stay out of Search use noindex (and stay crawlable) or login, never robots.txt alone; robots.txt is used only to stop crawling; rules do not cancel each other. Fail examples: thank-you or private page only in Disallow; noindex on a disallowed URL; 'index' and 'noindex' both present. Also fail: private content openly indexable.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-TECHNICAL-11",
+    "G-GET-STARTED-06",
+    "G-GET-STARTED-08",
+    "G-GET-STARTED-DEVELOPERS-29",
+    "G-GET-STARTED-DEVELOPERS-31",
+    "G-ESSENTIALS-11"
+   ],
+   "hint": "robots.txt Disallow lines vs meta robots"
+  },
+  {
+   "id": "Q-G-INDEX-02",
+   "topic": "index",
+   "scope": "site",
+   "when": "always",
+   "ask": "Do URLs that change state (add to cart, post a comment, create an account, vote) exist as crawlable links? If so they must be disallowed in robots.txt. Pass also if none exist or actions are only POST forms or buttons. Fail example: <a href=\"/cart?add=12\"> with no matching Disallow.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GET-STARTED-25"
+   ],
+   "hint": "href containing add, cart, register, signup, reply, vote, action="
+  },
+  {
+   "id": "Q-G-INDEX-03",
+   "topic": "index",
+   "scope": "site",
+   "when": "feature:large-site",
+   "ask": "On a large or load-sensitive site: does robots.txt block crawling of duplicate content (sort/filter/session copies) and of unimportant resources that could overload the server (e.g. many small, frequently used icons or logos)? Resources needed to render the page must stay allowed. Fail example: endless ?sort= copies open to crawling.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GET-STARTED-07"
+   ]
+  },
+  {
+   "id": "Q-G-INDEX-04",
+   "topic": "index",
+   "scope": "site",
+   "when": "feature:large-site",
+   "ask": "For a very large site (hundreds of millions of periodically changing pages, or about tens of millions changing often): do sitemaps list the recently updated or most important pages, and does robots.txt hide the less important ones? Smaller sites pass.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GET-STARTED-21"
+   ]
+  },
+  {
+   "id": "Q-G-SITEMAP-01",
+   "topic": "sitemap",
+   "scope": "site",
+   "when": "always",
+   "ask": "Is there an XML sitemap, referenced by a Sitemap: line in robots.txt (or submitted in Search Console), listing the important, new and updated indexable pages, including ones links alone might miss and, where used, image/video entries, with truthful lastmod? Fail: no sitemap, or key pages missing from it, or it lists dead URLs.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CRAWLING-INDEXING-06",
+    "G-GET-STARTED-09",
+    "G-GET-STARTED-DEVELOPERS-08",
+    "G-GET-STARTED-DEVELOPERS-11"
+   ],
+   "hint": "/robots.txt, /sitemap.xml"
+  },
+  {
+   "id": "Q-G-DUP-01",
+   "topic": "dup",
+   "scope": "site",
+   "when": "always",
+   "ask": "Is each piece of content reachable at one URL only? Try http/https, www/non-www, with/without slash, /index.html, and parameter or category copies. Pass: extra versions redirect to the preferred URL or, if they cannot, carry rel=canonical to it. Fail example: the same service page answers 200 at /x, /x/ and /services/x with no canonical.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CRAWLING-INDEXING-04",
+    "G-GET-STARTED-02",
+    "G-SEO-STARTER-GUIDE-21",
+    "G-SEO-STARTER-GUIDE-22",
+    "G-SEO-STARTER-GUIDE-23"
+   ],
+   "hint": "<link rel=\"canonical\"; curl -I on URL variants"
+  },
+  {
+   "id": "Q-G-REDIRECT-01",
+   "topic": "redirect",
+   "scope": "site",
+   "when": "feature:redirects",
+   "ask": "Check each redirect's status code. Pass: permanently moved pages use a permanent server-side redirect (301 or 308); temporary moves use 302/307 so Google keeps crawling the original. Fail examples: a replaced page redirected with 302; a short seasonal redirect set as 301; meta refresh or JS used for a permanent move.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GET-STARTED-14",
+    "G-GET-STARTED-15"
+   ]
+  },
+  {
+   "id": "Q-G-REDIRECT-02",
+   "topic": "redirect",
+   "scope": "owner",
+   "when": "feature:site-move",
+   "ask": "Whole-site move: was every old URL given a 301 to its new equivalent (not all to the home page), were sitemaps updated to the new URLs, and was Google told about the move (Change of Address in Search Console when the domain changes)?",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-GET-STARTED-18"
+   ]
+  },
+  {
+   "id": "Q-G-ERROR-01",
+   "topic": "error",
+   "scope": "site",
+   "when": "always",
+   "ask": "Request a made-up URL and any removed page. Pass: the server returns a real 404 (or 410) status with a not-found page. Fail: status 200 with 'page not found' or empty content, or a redirect to the home page (soft 404).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-GET-STARTED-17"
+   ],
+   "hint": "e.g. /this-page-does-not-exist-123"
+  },
+  {
+   "id": "Q-G-URL-01",
+   "topic": "url",
+   "scope": "site",
+   "when": "always",
+   "ask": "Look at the site structure and URL list. Pass: content is organized logically (related pages grouped, hierarchy clear to a person) and URLs contain readable words about the page, e.g. /pets/cats.html. Fail: URLs made only of IDs or random strings (/p?id=83741, /node/77) or a jumble where unrelated pages share a folder.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-CRAWLING-INDEXING-01",
+    "G-SEO-STARTER-GUIDE-15",
+    "G-SEO-STARTER-GUIDE-16"
+   ]
+  },
+  {
+   "id": "Q-G-URL-02",
+   "topic": "url",
+   "scope": "site",
+   "when": "feature:large-site",
+   "ask": "With more than a few thousand URLs: are topically similar pages grouped in directories (e.g. /policies/ for rarely changing, /offers/ for often changing), so Google can learn how often each directory changes? Fail: thousands of pages flat in the root.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-18"
+   ]
+  },
+  {
+   "id": "Q-G-LINK-01",
+   "topic": "link",
+   "scope": "site",
+   "when": "always",
+   "ask": "Is every navigation and in-content link an <a> element with a real href URL that works without JavaScript events? Click through menus, cards, buttons, pagination. Fail examples: <div onclick=\"go('/offer')\">, <a href=\"#\"> or href=\"javascript:...\" leading to another page, routerLink without href.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-ESSENTIALS-07",
+    "G-GET-STARTED-19",
+    "G-GET-STARTED-DEVELOPERS-05"
+   ],
+   "hint": "onclick=|href=\"#\"|href=\"javascript:"
+  },
+  {
+   "id": "Q-G-LINK-02",
+   "topic": "link",
+   "scope": "page",
+   "when": "always",
+   "ask": "Does the page link to relevant resources: related pages of the same site where a reader would want them, and useful outside sources where it refers to them? Fail example: an article that names the company's service and a public regulation but links to neither. A dead-end page with only the logo link fails.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-33"
+   ]
+  },
+  {
+   "id": "Q-G-LINK-03",
+   "topic": "link",
+   "scope": "page",
+   "when": "always",
+   "ask": "Read the anchor text of links (alt text for image links). Pass: it tells what the target page holds. Fail examples: 'click here', 'read more', 'here', a bare URL, an image link with empty or irrelevant alt, or anchor text unrelated to the target.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-34",
+    "G-GET-STARTED-DEVELOPERS-07"
+   ],
+   "hint": ">(click here|read more|more|here|tutaj|więcej|czytaj więcej)<"
+  },
+  {
+   "id": "Q-G-LINK-04",
+   "topic": "link",
+   "scope": "page",
+   "when": "always",
+   "ask": "Check outbound links. Pass: followed links go only to sources the site trusts; paid/sponsored links, links that require login and untrusted content carry rel=nofollow (or sponsored/ugc). Fail examples: a followed partner link that was paid for; a link to a spammy or unknown site given only as a reference to criticise it, without nofollow.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-35",
+    "G-SEO-STARTER-GUIDE-36",
+    "G-GET-STARTED-20"
+   ],
+   "hint": "<a href=\"http... without rel="
+  },
+  {
+   "id": "Q-G-LINK-05",
+   "topic": "link",
+   "scope": "site",
+   "when": "feature:ugc",
+   "ask": "Can visitors post content (comments, forum, reviews, profiles)? Inspect user-posted links. Pass: the CMS adds rel=nofollow or rel=ugc to every one automatically. Fail: any user-submitted link is followed, or it depends on a moderator adding it by hand.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-37"
+   ]
+  },
+  {
+   "id": "Q-G-TITLE-01",
+   "topic": "title",
+   "scope": "page",
+   "when": "always",
+   "ask": "Compare <title> and meta description across pages. Pass: title is unique, clear, concise and describes this page; description is unique, short (usually one or two sentences) and gives this page's main points. Fail examples: 'Home', the same title or description on several pages, a keyword list, text about something else.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-40",
+    "G-SEO-STARTER-GUIDE-43",
+    "G-GET-STARTED-DEVELOPERS-16",
+    "G-GET-STARTED-DEVELOPERS-18",
+    "G-GET-STARTED-55"
+   ],
+   "hint": "<title>, <meta name=\"description\">"
+  },
+  {
+   "id": "Q-G-WORDS-01",
+   "topic": "words",
+   "scope": "page",
+   "when": "always",
+   "ask": "Does the page use the words its audience would actually search, including plain newcomer terms besides expert ones, in the title, main heading, alt text and link text? Fail example: a dentist page headed only 'Smile journey' or using only 'endodontics' and never 'root canal'.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-ESSENTIALS-06",
+    "G-SEO-STARTER-GUIDE-30"
+   ]
+  },
+  {
+   "id": "Q-G-WORDS-02",
+   "topic": "words",
+   "scope": "page",
+   "when": "always",
+   "ask": "Is the text free of keyword stuffing: the same words or close variants repeated unnaturally in body, title, headings, alt or footer? Fail example: 'Best plumber Berlin, plumber cheap Berlin, Berlin plumber 24h' or long blocks listing towns and services only to rank.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-53"
+   ]
+  },
+  {
+   "id": "Q-G-CONTENT-01",
+   "topic": "content",
+   "scope": "page",
+   "when": "always",
+   "ask": "Is this helpful, reliable, people-first content: written for the visitor, with something unique or valuable (own facts, experience, examples), answering the need fully, and showing where the expertise comes from (author, experienced or expert sources) where it matters? Fail: generic filler written to rank, vague claims with no basis, nothing a competitor page lacks.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-ESSENTIALS-05",
+    "G-SEO-STARTER-GUIDE-29",
+    "G-GET-ON-GOOGLE-12"
+   ]
+  },
+  {
+   "id": "Q-G-CONTENT-02",
+   "topic": "content",
+   "scope": "page",
+   "when": "always",
+   "ask": "Is the text easy to read and well organized: natural writing, no spelling or grammar mistakes, logical flow, long content split into paragraphs and sections with headings that help navigation? Fail examples: a typo in a heading, a wall of text with no subheadings, machine-like or broken sentences.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-24",
+    "G-SEO-STARTER-GUIDE-25"
+   ]
+  },
+  {
+   "id": "Q-G-CONTENT-03",
+   "topic": "content",
+   "scope": "page",
+   "when": "always",
+   "ask": "Is the content the site's own, neither copied from others wholly or partly nor a mere rehash of what is already published? Search two or three distinctive sentences. Fail examples: manufacturer's or competitor's description pasted in, a reworded Wikipedia article adding nothing from own knowledge.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-26",
+    "G-SEO-STARTER-GUIDE-27"
+   ]
+  },
+  {
+   "id": "Q-G-CONTENT-04",
+   "topic": "content",
+   "scope": "site",
+   "when": "always",
+   "ask": "Look for outdated content: past events or offers shown as current, old prices, discontinued services, stale 'coming soon', an old copyright-year claim in the text. Pass: previously published content is still accurate and relevant, or was updated or removed. Fail example: a 2023 Christmas promotion still advertised.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-28"
+   ]
+  },
+  {
+   "id": "Q-G-DATE-01",
+   "topic": "date",
+   "scope": "site",
+   "when": "feature:dates-shown",
+   "ask": "Are page dates honest? Pass: visible dates, markup dates and sitemap lastmod change only when content changes substantially. Fail: trivial edits with a new 'Updated' date, all pages stamped with today's date or build time, to look fresh.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MYTHS-ABOUT-CRAWLING-02"
+   ],
+   "hint": "dateModified, <lastmod>, 'Updated'"
+  },
+  {
+   "id": "Q-G-URL-03",
+   "topic": "url",
+   "scope": "owner",
+   "when": "feature:url-parameters",
+   "ask": "If versioned URLs (?v=, hashed or numbered paths) signal new content: does the version change only when the content changed meaningfully, not on every deploy or request?",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-MYTHS-ABOUT-CRAWLING-08"
+   ]
+  },
+  {
+   "id": "Q-G-IMG-01",
+   "topic": "img",
+   "scope": "site",
+   "when": "always",
+   "ask": "Does the site have relevant images that people and search engines can find and understand: loaded through <img> (or <picture>) with crawlable URLs, not only CSS backgrounds? Fail: a text-only site where photos would obviously help (offer, place, products, team), or photos present only as CSS backgrounds.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-44"
+   ],
+   "hint": "<img , background-image:"
+  },
+  {
+   "id": "Q-G-IMG-02",
+   "topic": "img",
+   "scope": "page",
+   "when": "feature:images",
+   "ask": "For each content image: sharp, clear, high quality, placed next to text it relates to, in an <img> with short descriptive alt text explaining how it relates to the content (empty alt only for pure decoration). Fail examples: blurry or stretched photo; alt='image' or 'IMG_2041' or missing; a gallery far from any related text.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-45",
+    "G-SEO-STARTER-GUIDE-46",
+    "G-GET-STARTED-34",
+    "G-VISUAL-ELEMENTS-GALLERY-06",
+    "G-VISUAL-ELEMENTS-GALLERY-08"
+   ],
+   "hint": "<img[^>]*alt="
+  },
+  {
+   "id": "Q-G-VIDEO-01",
+   "topic": "video",
+   "scope": "page",
+   "when": "feature:video",
+   "ask": "For each video: good quality, embedded on its own standalone watch page where it is the main subject, next to relevant text, with a descriptive title and description; Google can find and fetch it (a <video>/<iframe> in the HTML, crawlable, with a thumbnail). Fail: video only in a popup or background, titled 'video1', no surrounding text.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-47",
+    "G-SEO-STARTER-GUIDE-48",
+    "G-GET-STARTED-33",
+    "G-VISUAL-ELEMENTS-GALLERY-09"
+   ],
+   "hint": "<video|<iframe[^>]*(youtube|vimeo)"
+  },
+  {
+   "id": "Q-G-FEATURE-01",
+   "topic": "feature",
+   "scope": "site",
+   "when": "always",
+   "ask": "Which Google search features fit this content (e.g. local business, breadcrumbs, product/review stars, event, recipe, job)? Pass: fitting ones are implemented with structured data, especially for non-text content, and any images, video, markup and JavaScript follow their own best practices. Fail: recipes, events or jobs published with no matching markup.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-ESSENTIALS-09",
+    "G-ESSENTIALS-10",
+    "G-GET-STARTED-30",
+    "G-GET-STARTED-47",
+    "G-GET-STARTED-52"
+   ],
+   "hint": "application/ld+json"
+  },
+  {
+   "id": "Q-G-FEATURE-02",
+   "topic": "feature",
+   "scope": "owner",
+   "when": "feature:structured-data",
+   "ask": "Was the structured data tested with Google's Rich Results Test (after the latest change to the markup or templates) and the reported errors fixed?",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-ESTABLISH-BUSINESS-DETAILS-10"
+   ]
+  },
+  {
+   "id": "Q-G-FEATURE-03",
+   "topic": "feature",
+   "scope": "site",
+   "when": "feature:amp",
+   "ask": "The site uses AMP or Web Stories: do those pages actually load fast and work (valid AMP, reachable, same information as intended), so they serve as the fast-loading version? Fail: broken or slow AMP/Web Story pages.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-GET-STARTED-45",
+    "G-GET-STARTED-58"
+   ],
+   "hint": "<html amp|<html ⚡|amp-story"
+  },
+  {
+   "id": "Q-G-UX-01",
+   "topic": "ux",
+   "scope": "site",
+   "when": "always",
+   "ask": "Check Core Web Vitals (PageSpeed Insights field data, else a mobile lab run) on main page types. Pass: LCP <= 2.5 s, INP <= 200 ms, CLS <= 0.1. Fail example: a huge hero image giving 5 s LCP, layout jumping as fonts or banners load. Speed for users matters more than crawl coverage.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PAGE-EXPERIENCE-02",
+    "G-PAGE-EXPERIENCE-03",
+    "G-PAGE-EXPERIENCE-04",
+    "G-MYTHS-ABOUT-CRAWLING-16"
+   ]
+  },
+  {
+   "id": "Q-G-UX-02",
+   "topic": "ux",
+   "scope": "page",
+   "when": "always",
+   "ask": "View at 360-400 px width and on tablet and desktop. Pass: loads quickly, content fits without horizontal scrolling or zooming, text readable, controls tappable, same main content as desktop. Fail examples: missing viewport meta, table or image overflowing, menu unusable by touch, content hidden on mobile.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PAGE-EXPERIENCE-06",
+    "G-GET-STARTED-51",
+    "G-GET-ON-GOOGLE-14"
+   ],
+   "hint": "<meta name=\"viewport\""
+  },
+  {
+   "id": "Q-G-UX-03",
+   "topic": "ux",
+   "scope": "site",
+   "when": "always",
+   "ask": "Judge the whole experience, not one aspect: secure, fast, accessible to all (contrast, keyboard use, labels, alt, readable size) and working on all devices, with nothing obstructing the visitor's task. Fail examples: fast page but unreadable grey text, form unusable by keyboard, broken on phones, certificate warning.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PAGE-EXPERIENCE-01",
+    "G-GET-STARTED-48",
+    "G-GET-STARTED-DEVELOPERS-01"
+   ]
+  },
+  {
+   "id": "Q-G-UX-04",
+   "topic": "ux",
+   "scope": "page",
+   "when": "always",
+   "ask": "Can a visitor tell at a glance what is the main content and what is navigation, ads, related items or promos? Fail examples: article text interleaved with identical-looking ad or promo blocks; a page where the offered thing is lost among equal-weight widgets.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PAGE-EXPERIENCE-09"
+   ]
+  },
+  {
+   "id": "Q-G-ADS-01",
+   "topic": "ads",
+   "scope": "page",
+   "when": "feature:ads",
+   "ask": "Do ads stay out of the way? Fail: so many ads that they distract from or push away the main content, ads covering text, ad or interstitial pages that must be passed to read, auto-playing ads that make the site hard to use.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PAGE-EXPERIENCE-07",
+    "G-SEO-STARTER-GUIDE-32"
+   ]
+  },
+  {
+   "id": "Q-G-UX-05",
+   "topic": "ux",
+   "scope": "page",
+   "when": "feature:interstitials",
+   "ask": "Load the page on a phone as a first visit. Pass: no intrusive interstitial or popup covering the content; legally required notices (cookie consent, age gate, login for private data) and small dismissible banners are fine. Fail example: full-screen newsletter or app-install popup on entry.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PAGE-EXPERIENCE-08"
+   ]
+  },
+  {
+   "id": "Q-G-SPAM-01",
+   "topic": "spam",
+   "scope": "site",
+   "when": "always",
+   "ask": "Is the site free of every spam-policy tactic meant to manipulate ranking: cloaking, doorway pages, hidden text/links, keyword stuffing, link schemes, scraped or mass-produced pages, sneaky redirects, hacked or misleading content? Any one fails, e.g. 40 near-identical 'service + town' pages. Fail too if Search Essentials are otherwise breached.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-ESSENTIALS-04",
+    "G-REPORT-QUALITY-ISSUES-02",
+    "G-GET-STARTED-32",
+    "G-GET-ON-GOOGLE-11"
+   ],
+   "hint": "Hidden CSS text, near-duplicate pages, footer link blocks"
+  },
+  {
+   "id": "Q-G-SPAM-02",
+   "topic": "spam",
+   "scope": "owner",
+   "when": "always",
+   "ask": "Do you pay (money, goods, swaps arranged for money) any other site, directory, blogger or agency to link to you in a way that passes ranking? Pass: none, or every paid link is marked rel=sponsored/nofollow. Buying ranking links fails.",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-GET-ON-GOOGLE-04"
+   ]
+  },
+  {
+   "id": "Q-G-PROMO-01",
+   "topic": "promo",
+   "scope": "owner",
+   "when": "always",
+   "ask": "Do other sites link to yours? Pass: yes, or you are actively trying to earn links (partners, associations, directories, press). If Google has not yet shown the site, especially a small one, did you wait and work on getting linked rather than resort to tricks?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-GET-ON-GOOGLE-03",
+    "G-GET-ON-GOOGLE-19"
+   ]
+  },
+  {
+   "id": "Q-G-PROMO-02",
+   "topic": "promo",
+   "scope": "owner",
+   "when": "always",
+   "ask": "Is promotion restrained? Fail: repetitive mass posting, unsolicited bulk messages, link drops in forums and comments, or other pushing that tires people or could look like manipulating search results.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-51"
+   ]
+  },
+  {
+   "id": "Q-G-PROMO-03",
+   "topic": "promo",
+   "scope": "owner",
+   "when": "always",
+   "ask": "If this is a business: is the website address printed on business cards, letterhead, posters, signs and other materials? Non-businesses pass.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-SEO-STARTER-GUIDE-50"
+   ]
+  },
+  {
+   "id": "Q-G-AGENCY-01",
+   "topic": "agency",
+   "scope": "site",
+   "when": "always",
+   "ask": "Look for links to an SEO provider (footer credits, 'SEO by ...', partner badges, hidden links). Pass: none that the SEO requires as part of their service. You should never have to link to an SEO. A voluntary, nofollowed designer credit is fine.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-DO-I-NEED-SEO-15"
+   ],
+   "hint": "(seo|pozycjonowanie)[^<]{0,40}</a>"
+  },
+  {
+   "id": "Q-G-AGENCY-02",
+   "topic": "agency",
+   "scope": "owner",
+   "when": "always",
+   "ask": "If you hired or are assessing an SEO: at the audit stage did they get no write access to Search Console (read-only at most), and do they avoid link popularity schemes and 'submission to thousands of search engines'? No SEO involved = pass.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-DO-I-NEED-SEO-20",
+    "G-DO-I-NEED-SEO-21"
+   ]
+  },
+  {
+   "id": "Q-G-GSC-01",
+   "topic": "gsc",
+   "scope": "owner",
+   "when": "always",
+   "ask": "Is ownership of the website verified in Search Console (the first step to establish it as an official presence)?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-ESTABLISH-BUSINESS-DETAILS-02"
+   ]
+  },
+  {
+   "id": "Q-G-LOCAL-01",
+   "topic": "local",
+   "scope": "owner",
+   "when": "feature:local-business",
+   "ask": "Is the Google Business Profile claimed and ownership verified, with correct address, contact details, business type and photos, so it can show in Maps and knowledge panels?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-ESTABLISH-BUSINESS-DETAILS-01",
+    "G-GET-ON-GOOGLE-13"
+   ]
+  },
+  {
+   "id": "Q-G-SERVER-01",
+   "topic": "server",
+   "scope": "owner",
+   "when": "always",
+   "ask": "Do you monitor Search Console's Crawl Stats report (or equivalent server monitoring) and keep 5xx errors and connection timeouts low and responses fast?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-MYTHS-ABOUT-CRAWLING-09"
+   ]
+  },
+  {
+   "id": "Q-G-SERVER-02",
+   "topic": "server",
+   "scope": "owner",
+   "when": "feature:troubleshooting",
+   "ask": "For a page that still does not get indexed: were the server logs checked for errors on Googlebot requests?",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-GET-STARTED-DEVELOPERS-13"
+   ]
+  },
+  {
+   "id": "Q-G-RECON-01",
+   "topic": "recon",
+   "scope": "owner",
+   "when": "feature:troubleshooting",
+   "ask": "If there is a manual action: were the issues fixed on all affected pages (not just the examples given) before requesting reconsideration? No manual action = pass.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-SUBMIT-FEEDBACK-06"
+   ]
+  },
+  {
+   "id": "Q-G-KIDS-01",
+   "topic": "kids",
+   "scope": "site",
+   "when": "always",
+   "ask": "Is the site or any page aimed specifically at children under 13 (games, lessons, characters for kids)? If so it must be tagged as child-directed to comply with COPPA. Pass if the content is not specifically for children.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-GET-STARTED-37"
+   ]
+  },
+  {
+   "id": "Q-G-ADULT-01",
+   "topic": "adult",
+   "scope": "site",
+   "when": "feature:explicit",
+   "ask": "Are adult-only pages tagged as adult content (<meta name=\"rating\" content=\"adult\">, or grouped on a separate subdomain/directory so tagged) so SafeSearch can filter them?",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-GET-STARTED-38"
+   ],
+   "hint": "name=\"rating\""
+  },
+  {
+   "id": "Q-G-NEWS-01",
+   "topic": "news",
+   "scope": "site",
+   "when": "feature:news",
+   "ask": "News site: is there a News sitemap (news: namespace) listing recent articles so Google discovers them quickly?",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GET-STARTED-40"
+   ],
+   "hint": "xmlns:news="
+  },
+  {
+   "id": "Q-G-NEWS-02",
+   "topic": "news",
+   "scope": "site",
+   "when": "feature:news",
+   "ask": "News site: is abuse prevented on the site, e.g. comments and other user input moderated, spam filtered, outgoing user links nofollowed, no open areas where third parties can publish junk?",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-GET-STARTED-41"
+   ]
+  },
+  {
+   "id": "Q-G-PAYWALL-01",
+   "topic": "paywall",
+   "scope": "site",
+   "when": "feature:paywall",
+   "ask": "Paywalled or subscription content: is Googlebot able to crawl it, and is it marked with structured data (isAccessibleForFree: false with hasPart/cssSelector)? Fail: blocked for crawlers, or full text given to Googlebot with no marking.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GET-STARTED-43"
+   ],
+   "hint": "isAccessibleForFree"
+  },
+  {
+   "id": "Q-G-PAGING-01",
+   "topic": "paging",
+   "scope": "site",
+   "when": "feature:pagination",
+   "ask": "Articles split over several pages: are there prominent next and previous <a href> links? Infinite scroll or 'load more': is there also a paginated version with its own URLs so Google can crawl everything? Fail: further items appear only on scroll or click.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GET-STARTED-23",
+    "G-GET-STARTED-24"
+   ],
+   "hint": "rel=next, ?page=, /page/2"
+  }
+ ],
+ "scripted": {
+  "G-PAGE-EXPERIENCE-05": [
+   "http.no_https",
+   "http.mixed_content"
+  ],
+  "G-GET-ON-GOOGLE-16": [
+   "http.no_https"
+  ],
+  "G-GET-STARTED-28": [
+   "http.no_https"
+  ],
+  "G-GET-STARTED-49": [
+   "http.no_https"
+  ],
+  "G-SEO-STARTER-GUIDE-20": [
+   "canonical.missing"
+  ],
+  "G-GET-STARTED-DEVELOPERS-06": [
+   "site.orphan"
+  ],
+  "G-GET-STARTED-DEVELOPERS-17": [
+   "meta.description_missing"
+  ]
+ },
+ "na": {}
+}

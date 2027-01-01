@@ -1,0 +1,1132 @@
+{
+ "packet": "C",
+ "questions": [
+  {
+   "id": "Q-C-POPUP-01",
+   "topic": "popup",
+   "scope": "page",
+   "when": "feature:interstitials",
+   "ask": "Load on a phone viewport. Fail: a popup, newsletter/promo/app-install overlay or dialog blocks or covers the whole page on arrival or interrupts reading. Pass: only small banners taking a small fraction of the screen (Smart App Banner, small HTML banner). Full-page cover is acceptable only where legally mandatory.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-AVOID-INTRUSIVE-INTERSTITIALS-01",
+    "G-AVOID-INTRUSIVE-INTERSTITIALS-02",
+    "G-AVOID-INTRUSIVE-INTERSTITIALS-03",
+    "G-AVOID-INTRUSIVE-INTERSTITIALS-05"
+   ]
+  },
+  {
+   "id": "Q-C-POPUP-02",
+   "topic": "popup",
+   "scope": "site",
+   "when": "feature:interstitials",
+   "ask": "Open a deep URL fresh (no cookies). Fail: it redirects to a separate consent, age or data-collection page (e.g. every URL to /consent); a redirect is allowed only if legally mandatory and never for all incoming requests to one page. Pass: any mandatory gate is an overlay above the real content, which stays in the HTML.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-AVOID-INTRUSIVE-INTERSTITIALS-06",
+    "G-AVOID-INTRUSIVE-INTERSTITIALS-08",
+    "G-AVOID-INTRUSIVE-INTERSTITIALS-09"
+   ]
+  },
+  {
+   "id": "Q-C-POPUP-03",
+   "topic": "popup",
+   "scope": "site",
+   "when": "feature:interstitials",
+   "ask": "If a mandatory adult age gate exists, check server/edge code: verified Googlebot requests (verified by DNS/IP, not just the user agent) must receive the content without the gate. Fail: the crawler gets only the age question. Pass also if there is no age gate.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-AVOID-INTRUSIVE-INTERSTITIALS-10"
+   ]
+  },
+  {
+   "id": "Q-C-SD-01",
+   "topic": "sd",
+   "scope": "site",
+   "when": "feature:structured-data",
+   "ask": "Compare each JSON-LD/microdata type with the page. Pass: type fits the content (not a sports stream as Event, woodworking steps as Recipe), general structured data rules and that type's content policy are met, no spam (keyword stuffing, hidden or fake content/reviews) on the marked pages or large parts of the site.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-ENRICHED-SEARCH-RESULTS-03",
+    "G-ENRICHED-SEARCH-RESULTS-06",
+    "G-ENRICHED-SEARCH-RESULTS-09",
+    "G-ENRICHED-SEARCH-RESULTS-11",
+    "G-GOOGLE-IMAGES-21"
+   ]
+  },
+  {
+   "id": "Q-C-FAVICON-01",
+   "topic": "favicon",
+   "scope": "site",
+   "when": "always",
+   "ask": "Open the home page favicon file. Pass: it shows this brand (not a CMS/framework default), no pornography or hate symbols; format is BMP, GIF, ICO, PNG, JPEG, PPM or TIFF; its URL is stable (not changing per build or often); robots.txt or login blocks neither the home page (Googlebot) nor the file (Googlebot-Image).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-FAVICON-IN-SEARCH-02",
+    "G-FAVICON-IN-SEARCH-07",
+    "G-FAVICON-IN-SEARCH-10",
+    "G-FAVICON-IN-SEARCH-11",
+    "G-FAVICON-IN-SEARCH-14",
+    "G-FAVICON-IN-SEARCH-15",
+    "G-FAVICON-IN-SEARCH-16"
+   ]
+  },
+  {
+   "id": "Q-C-REMOVE-01",
+   "topic": "remove",
+   "scope": "owner",
+   "when": "feature:remove-content",
+   "ask": "Ask: is there a featured snippet or sitelink the owner wants gone? Pass: none unwanted, or for a snippet the nosnippet rule is used (the only guaranteed way), and for a sitelink the target page was removed or set to noindex.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-FEATURED-SNIPPETS-11",
+    "G-SITELINKS-06"
+   ]
+  },
+  {
+   "id": "Q-C-IMG-01",
+   "topic": "img",
+   "scope": "site",
+   "when": "feature:images",
+   "ask": "Inspect rendered HTML. Pass: content images are <img src=...> (not only CSS background-image, data-src or canvas); every srcset image and <picture> has an <img src> fallback; image URLs return 200 to anonymous visitors and are not blocked by robots.txt, noindex or login. Fail example: hero/product photo only as CSS background.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-GOOGLE-IMAGES-01",
+    "G-GOOGLE-IMAGES-02",
+    "G-GOOGLE-IMAGES-07",
+    "G-GOOGLE-IMAGES-08"
+   ]
+  },
+  {
+   "id": "Q-C-IMG-02",
+   "topic": "img",
+   "scope": "page",
+   "when": "feature:images",
+   "ask": "Look at the content images at real size. Pass: sharp, good-quality images, placed next to text or a caption about the same subject, on a page relevant to them. Fail: blurry, pixelated or stretched photos, or images unrelated to the surrounding text (random stock photo beside a price list).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GOOGLE-IMAGES-12",
+    "G-GOOGLE-IMAGES-23"
+   ]
+  },
+  {
+   "id": "Q-C-IMG-03",
+   "topic": "img",
+   "scope": "site",
+   "when": "feature:images",
+   "ask": "Check image delivery. Pass: modern optimisation and responsive techniques are used: files sized close to displayed size, compressed/modern formats, srcset/sizes or picture, lazy loading below the fold. Fail example: a 4000 px, several-MB photo shown as a 300 px thumbnail.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GOOGLE-IMAGES-13"
+   ]
+  },
+  {
+   "id": "Q-C-IMG-04",
+   "topic": "img",
+   "scope": "page",
+   "when": "feature:images",
+   "ask": "Open og:image, schema image/primaryImageOfPage of the page. Pass: relevant and representative of this page, high resolution, normal aspect ratio. Fail: site logo or other generic image, image made of text, very narrow or very wide strip, tiny image.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GOOGLE-IMAGES-16",
+    "G-GOOGLE-IMAGES-17",
+    "G-GOOGLE-IMAGES-18",
+    "G-GOOGLE-IMAGES-19"
+   ]
+  },
+  {
+   "id": "Q-C-IMG-05",
+   "topic": "img",
+   "scope": "site",
+   "when": "feature:images",
+   "ask": "List image file names. Pass: short and descriptive (my-new-black-kitten.jpg), not IMG00023.JPG or random hashes where a name could be set; where images are localized per language, file names are translated too, with non-Latin or special characters properly URL-encoded.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-GOOGLE-IMAGES-24",
+    "G-GOOGLE-IMAGES-26"
+   ]
+  },
+  {
+   "id": "Q-C-IMG-06",
+   "topic": "img",
+   "scope": "page",
+   "when": "feature:images",
+   "ask": "Read alt texts (and <title> of inline <svg>). Pass: informative images have useful alt describing them in the page's context, keywords only where natural; meaningful inline SVGs have <title>; decorative ones have empty alt (W3C). Fail: 'photo', or keyword lists like 'dog puppy buy dog cheap puppies'.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-GOOGLE-IMAGES-28",
+    "G-GOOGLE-IMAGES-29",
+    "G-GOOGLE-IMAGES-30"
+   ]
+  },
+  {
+   "id": "Q-C-IMG-07",
+   "topic": "img",
+   "scope": "site",
+   "when": "feature:images",
+   "ask": "Compare the src of images repeated on several pages (logo, product photo, team photo). Pass: each image is referenced by one identical URL everywhere. Fail example: the same file under different query strings, paths or hosts on different pages.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-GOOGLE-IMAGES-32"
+   ]
+  },
+  {
+   "id": "Q-C-IMG-08",
+   "topic": "img",
+   "scope": "site",
+   "when": "feature:images",
+   "ask": "If there is an image sitemap: namespace http://www.google.com/schemas/sitemap-image/1.1, each entry <image:image> with <image:loc>, at most 1,000 images per <url>; listed URLs absolute, live, indexable page content (normal sitemap and image publishing practices). Pass also if there is no image sitemap.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-IMAGE-SITEMAPS-02",
+    "G-IMAGE-SITEMAPS-03",
+    "G-IMAGE-SITEMAPS-04",
+    "G-IMAGE-SITEMAPS-05"
+   ]
+  },
+  {
+   "id": "Q-C-TEST-01",
+   "topic": "test",
+   "scope": "owner",
+   "when": "always",
+   "ask": "Ask the owner: are Core Web Vitals measured and watched (Search Console Core Web Vitals report or similar), has page speed been analysed with PageSpeed Insights, and has the site been tested with an accessibility audit and a slow-network emulation? Pass only if all three are done.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-CORE-WEB-VITALS-06",
+    "G-GOOGLE-IMAGES-14",
+    "G-GOOGLE-IMAGES-31"
+   ]
+  },
+  {
+   "id": "Q-C-EXPLICIT-01",
+   "topic": "explicit",
+   "scope": "site",
+   "when": "feature:explicit",
+   "ask": "For adult/explicit sites or sections: pass if explicit pages are labelled for SafeSearch (rating meta tag 'adult' or the RTA label, or explicit material kept in a separate folder/subdomain) so Google can tell the nature of the site. Fail: explicit images or videos mixed with general pages without any labelling.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GOOGLE-IMAGES-35",
+    "G-APPEARANCE-VIDEO-73"
+   ]
+  },
+  {
+   "id": "Q-C-NAME-01",
+   "topic": "name",
+   "scope": "site",
+   "when": "always",
+   "ask": "Find the site name (WebSite name, og:site_name, home <title>, headings, header/footer). Pass: unique, accurate, not misleading, concise and commonly used ('Google', not 'Google, Inc'), the same in all these places, within Search content policies. Fail: generic keyword name like 'Best Dentists In Iowa' (unless a very well-known brand).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SITE-NAMES-04",
+    "G-SITE-NAMES-05",
+    "G-SITE-NAMES-06",
+    "G-SITE-NAMES-07",
+    "G-SITE-NAMES-09"
+   ]
+  },
+  {
+   "id": "Q-C-NAME-02",
+   "topic": "name",
+   "scope": "site",
+   "when": "always",
+   "ask": "Home page at the domain/subdomain root must have exactly one WebSite block (JSON-LD, RDFa or microdata) holding name and url = canonical home URL (https://example.com/), all name properties in that one node. A site living in a subdirectory gets no site name: it must not set one up there.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SITE-NAMES-03",
+    "G-SITE-NAMES-11",
+    "G-SITE-NAMES-15",
+    "G-SITE-NAMES-16",
+    "G-SITE-NAMES-17",
+    "G-SITE-NAMES-29"
+   ]
+  },
+  {
+   "id": "Q-C-NAME-03",
+   "topic": "name",
+   "scope": "site",
+   "when": "always",
+   "ask": "In the home WebSite markup: pass if alternateName gives an acronym/shorter name or, as backup, the domain (several allowed, most preferred first). Any domain used as name or alternateName must be all lowercase (example.com, not Example.com). The domain as the main name is only a last resort.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-SITE-NAMES-08",
+    "G-SITE-NAMES-18",
+    "G-SITE-NAMES-25",
+    "G-SITE-NAMES-26",
+    "G-SITE-NAMES-28"
+   ]
+  },
+  {
+   "id": "Q-C-NAME-04",
+   "topic": "name",
+   "scope": "site",
+   "when": "always",
+   "ask": "Request http/https and www/non-www variants of the home page. Pass: redirects go where intended and Googlebot can reach the target, and every duplicate that still serves a page carries the same WebSite markup and the same site name. Fail: a variant shows another name, other markup, or a broken redirect.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SITE-NAMES-14",
+    "G-SITE-NAMES-23",
+    "G-SITE-NAMES-24"
+   ]
+  },
+  {
+   "id": "Q-C-STRUCT-01",
+   "topic": "struct",
+   "scope": "site",
+   "when": "always",
+   "ask": "Walk the menu, footer and in-text links. Pass: a logical, easy-to-navigate hierarchy; important pages linked from other relevant pages; page text links in context to related resources that help the reader. Fail: key services reachable only by search or one hidden link, or pages that are dead ends.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SITELINKS-03",
+    "G-LINKS-CRAWLABLE-16"
+   ]
+  },
+  {
+   "id": "Q-C-REPEAT-01",
+   "topic": "repeat",
+   "scope": "page",
+   "when": "always",
+   "ask": "Read the page. Pass: no needless repetition in the content. Fail example: the same paragraph, slogan block or list of services pasted two or three times on one page, or headings repeating the same phrase section after section (ignore normal header, menu and footer).",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-SITELINKS-05"
+   ]
+  },
+  {
+   "id": "Q-C-DESC-01",
+   "topic": "desc",
+   "scope": "page",
+   "when": "always",
+   "ask": "Read the meta description against the page. Pass: a short, readable, accurate summary of this particular page that would make a user click. Fail: a keyword string ('plumber, Berlin, cheap plumber'), text not summarising the page, a few words only, or text that could sit on any page.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SNIPPET-05",
+    "G-SNIPPET-07",
+    "G-SNIPPET-12",
+    "G-SNIPPET-13",
+    "G-SNIPPET-14"
+   ]
+  },
+  {
+   "id": "Q-C-DESC-02",
+   "topic": "desc",
+   "scope": "site",
+   "when": "always",
+   "ask": "Compare meta descriptions across pages. Pass: site-wide descriptions are used only on the home page and other aggregation pages; every other page has its own page-level description, not the company blurb or a near copy.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SNIPPET-08"
+   ]
+  },
+  {
+   "id": "Q-C-DESC-03",
+   "topic": "desc",
+   "scope": "site",
+   "when": "feature:large-site",
+   "ask": "For large database-driven sites: sample item pages' meta descriptions. Pass: hand-written, or generated from page-specific data (e.g. author, price, specs of that item) and still readable. Fail: a fixed template sentence with nothing from the item, or missing on most items.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-SNIPPET-11"
+   ]
+  },
+  {
+   "id": "Q-C-DEEP-01",
+   "topic": "deep",
+   "scope": "page",
+   "when": "always",
+   "ask": "Check where the main answers and section text sit. Pass: the content a 'Read more' deep link would target is visible immediately on load. Fail: important text only inside closed accordions, tabs or 'show more' blocks.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-SNIPPET-15"
+   ]
+  },
+  {
+   "id": "Q-C-DEEP-02",
+   "topic": "deep",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "Read on-load scripts and open a URL with #section. Pass: the browser stays at that section and the hash stays in the address bar. Fail: script forces scroll position (e.g. scrollTo(0,0)) on page load, or history.replaceState/pushState or location.hash on load drops the fragment.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-SNIPPET-16",
+    "G-SNIPPET-17"
+   ],
+   "hint": "search scripts for scrollTo|scrollRestoration|replaceState|pushState|location.hash"
+  },
+  {
+   "id": "Q-C-TITLE-01",
+   "topic": "title",
+   "scope": "page",
+   "when": "always",
+   "ask": "Read <title> (and snippet) against the page. Pass: descriptive, concise, accurate. Fail: vague 'Home'/'Profile', long wordy text, title about something else than the page (also after JS changes it), outdated year/date on a recurring page, flight prices in a flight page title. Applies to image landing pages too.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-TITLE-LINK-03",
+    "G-TITLE-LINK-04",
+    "G-TITLE-LINK-05",
+    "G-TITLE-LINK-18",
+    "G-TITLE-LINK-24",
+    "G-TITLE-LINK-25",
+    "G-GOOGLE-IMAGES-20"
+   ]
+  },
+  {
+   "id": "Q-C-TITLE-02",
+   "topic": "title",
+   "scope": "site",
+   "when": "always",
+   "ask": "List all <title>s. Pass: each describes its own page. Fail: same title on many pages, long boilerplate differing by one word, or a group missing the distinguishing part (e.g. season or city number). Templated titles should be filled from the page's real content.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-TITLE-LINK-08",
+    "G-TITLE-LINK-09",
+    "G-TITLE-LINK-26"
+   ]
+  },
+  {
+   "id": "Q-C-TITLE-03",
+   "topic": "title",
+   "scope": "site",
+   "when": "always",
+   "ask": "Look at how titles carry the brand. Pass: just the short site name at start or end, separated by -, : or |; only the home page title may add extra information about the site. Fail: a long company description or slogan repeated in every page's <title>.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-TITLE-LINK-10",
+    "G-TITLE-LINK-11"
+   ]
+  },
+  {
+   "id": "Q-C-TITLE-04",
+   "topic": "title",
+   "scope": "page",
+   "when": "always",
+   "ask": "View the page. Pass: one clearly main headline, the most prominent text (e.g. large first visible <h1>), and headings that are informative, relevant and compact. Fail: several headings of the same level/size competing as the title, main title styled like body text, or vague/very long headings.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-TITLE-LINK-12",
+    "G-TITLE-LINK-27",
+    "G-SITELINKS-02"
+   ]
+  },
+  {
+   "id": "Q-C-TITLE-05",
+   "topic": "title",
+   "scope": "page",
+   "when": "always",
+   "ask": "Compare <title> with the most prominent text of the page. Pass: same language and same script/alphabet. Fail: English or transliterated title on a Hindi, Greek or Polish-language page, or a title in another language than the content.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-TITLE-LINK-16",
+    "G-TITLE-LINK-28"
+   ]
+  },
+  {
+   "id": "Q-C-TITLE-06",
+   "topic": "title",
+   "scope": "owner",
+   "when": "feature:monitoring",
+   "ask": "Ask the owner to search for key pages: does Google show title links differing from <title>? Pass: no, or each case was checked against the known causes (vague, stuffed, boilerplate, outdated, inaccurate, wrong language) and either fixed or the shown title accepted as fitting the query better.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-TITLE-LINK-30"
+   ]
+  },
+  {
+   "id": "Q-C-VIDEO-01",
+   "topic": "video",
+   "scope": "page",
+   "when": "feature:video",
+   "ask": "Load a video page without clicking. Pass: rendered HTML has <video>, <embed>, <iframe> or <object> for the video (kept even if a media API call fails), visible, not hidden behind other elements. Fail: video loads only after click/swipe/typing, via a #fragment URL, or is injected nowhere in the rendered DOM.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-APPEARANCE-VIDEO-03",
+    "G-APPEARANCE-VIDEO-04",
+    "G-APPEARANCE-VIDEO-05",
+    "G-APPEARANCE-VIDEO-06",
+    "G-APPEARANCE-VIDEO-07",
+    "G-APPEARANCE-VIDEO-12"
+   ]
+  },
+  {
+   "id": "Q-C-VIDEO-02",
+   "topic": "video",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "For each video important to the business: pass if it is embedded on its own dedicated watch page (where that makes sense for the business), the page is indexable and meets Search technical requirements (200, crawlable, no noindex), and has a title and description unique to that video.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-APPEARANCE-VIDEO-02",
+    "G-APPEARANCE-VIDEO-09",
+    "G-APPEARANCE-VIDEO-11",
+    "G-APPEARANCE-VIDEO-20",
+    "G-APPEARANCE-VIDEO-23"
+   ]
+  },
+  {
+   "id": "Q-C-VIDEO-03",
+   "topic": "video",
+   "scope": "site",
+   "when": "feature:paywall",
+   "ask": "If a video is visible only after sign-in or subscription: pass if the watch page carries paywall structured data (isAccessibleForFree: false with the hasPart/cssSelector marking) so Google can still find and index it. Pass also if no video is behind a paywall.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-APPEARANCE-VIDEO-13"
+   ]
+  },
+  {
+   "id": "Q-C-VIDEO-04",
+   "topic": "video",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "Check self-hosted or referenced video files/streams. Pass: type is 3GP, 3G2, ASF, AVI, DivX, M2V, M3U, M3U8, M4V, MKV, MOV, MP4, MPEG, OGV, QVT, RAM, RM, VOB, WebM, WMV or XAP; URL stable; Google can fetch the actual bytes (no robots.txt, noindex, login or expiring link). Pass for third-party player only.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-APPEARANCE-VIDEO-15",
+    "G-APPEARANCE-VIDEO-18",
+    "G-APPEARANCE-VIDEO-44",
+    "G-APPEARANCE-VIDEO-53",
+    "G-APPEARANCE-VIDEO-55",
+    "G-APPEARANCE-VIDEO-56"
+   ]
+  },
+  {
+   "id": "Q-C-VIDEO-05",
+   "topic": "video",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "No video may be delivered as a data: URL in video, source, contentUrl or sitemap entries.",
+   "evidence": "absence",
+   "severity": "high",
+   "rules": [
+    "G-APPEARANCE-VIDEO-16"
+   ],
+   "hint": "<(video|source|embed)\\b[^>]*\\bsrc\\s*=\\s*[\\\"']data:video|[\\\"']contentUrl[\\\"']\\s*:\\s*[\\\"']data:"
+  },
+  {
+   "id": "Q-C-VIDEO-06",
+   "topic": "video",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "Open each video thumbnail (poster, thumbnailUrl, sitemap). Pass: exists; one stable URL per video (no expiring token); BMP, GIF, JPEG, PNG, WebP, SVG or AVIF; at least 60x30 px; at least 80% of pixels with alpha above 250; not blocked for Googlebot or Googlebot Images by robots.txt or login.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-APPEARANCE-VIDEO-14",
+    "G-APPEARANCE-VIDEO-17",
+    "G-APPEARANCE-VIDEO-32",
+    "G-APPEARANCE-VIDEO-36",
+    "G-APPEARANCE-VIDEO-37",
+    "G-APPEARANCE-VIDEO-38",
+    "G-APPEARANCE-VIDEO-39",
+    "G-APPEARANCE-VIDEO-40"
+   ]
+  },
+  {
+   "id": "Q-C-VIDEO-07",
+   "topic": "video",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "Compare video markup, video sitemap and page. Pass: embedUrl/player_loc and, for own files, contentUrl/content_loc (supported type) given; facts match the real video; same thumbnail URL in every source; thumbnailUrl, name and description unique per video.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-APPEARANCE-VIDEO-30",
+    "G-APPEARANCE-VIDEO-31",
+    "G-APPEARANCE-VIDEO-35",
+    "G-APPEARANCE-VIDEO-41",
+    "G-APPEARANCE-VIDEO-42",
+    "G-APPEARANCE-VIDEO-57"
+   ]
+  },
+  {
+   "id": "Q-C-VIDEO-08",
+   "topic": "video",
+   "scope": "owner",
+   "when": "feature:video",
+   "ask": "Ask the owner: does the video host allow Google to fetch the video files, and do both the watch-page host and the streaming server meet Search technical requirements with enough capacity for crawling (no blocking, rate limits or overload)? Pass only if both are confirmed.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-APPEARANCE-VIDEO-28",
+    "G-APPEARANCE-VIDEO-58"
+   ]
+  },
+  {
+   "id": "Q-C-VIDEO-09",
+   "topic": "video",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "Check expiry and country data in markup/sitemap. Pass: non-expiring videos carry no expiry date; expiry dates are correct (no past date on an available video), in W3C format, and updated for recurring videos at the same URL; no country-restriction tag where the video has no restriction.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-APPEARANCE-VIDEO-65",
+    "G-APPEARANCE-VIDEO-66",
+    "G-APPEARANCE-VIDEO-67",
+    "G-VIDEO-SITEMAPS-25",
+    "G-VIDEO-SITEMAPS-26"
+   ]
+  },
+  {
+   "id": "Q-C-VIDEO-10",
+   "topic": "video",
+   "scope": "site",
+   "when": "feature:remove-content",
+   "ask": "For videos meant to be removed for good: pass if the watch page returns 404, has a noindex robots meta tag, or requires server-side authentication. Fail: page or video only hidden by CSS/JavaScript or unlinked while still reachable. Pass also if nothing was removed.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-APPEARANCE-VIDEO-61"
+   ]
+  },
+  {
+   "id": "Q-C-VSITEMAP-01",
+   "topic": "vsitemap",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "Pass: videos are listed in a video sitemap (or an mRSS feed) that also follows general sitemap rules: submitted or named in robots.txt, absolute URLs of canonical indexable pages, within size limits. Fail: no video sitemap or feed, or a broken one.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-VIDEO-SITEMAPS-01",
+    "G-VIDEO-SITEMAPS-03"
+   ]
+  },
+  {
+   "id": "Q-C-VSITEMAP-02",
+   "topic": "vsitemap",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "For each video sitemap/feed entry open its page. Pass: the video is clearly related to the page's main content (not a small add-on), video title matches the title shown on the page, and the description matches the shown description (need not be word for word). Pass also if no video sitemap/feed.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-VIDEO-SITEMAPS-04",
+    "G-VIDEO-SITEMAPS-16",
+    "G-VIDEO-SITEMAPS-18"
+   ]
+  },
+  {
+   "id": "Q-C-VSITEMAP-03",
+   "topic": "vsitemap",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "Fetch every URL in the video sitemap as an anonymous bot. Pass: allowed by robots.txt, no login or metafile needed, no firewall/WAF block, HTTP(S) or FTP only (no streaming protocols); restricted content still served to verified Googlebot. Pass also if no video sitemap.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-VIDEO-SITEMAPS-05",
+    "G-VIDEO-SITEMAPS-06",
+    "G-VIDEO-SITEMAPS-07",
+    "G-VIDEO-SITEMAPS-08",
+    "G-VIDEO-SITEMAPS-21"
+   ]
+  },
+  {
+   "id": "Q-C-VSITEMAP-04",
+   "topic": "vsitemap",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "Video sitemap: each entry has one <video:video> per video with thumbnail_loc (meeting thumbnail rules), title, description (namespace .../sitemap-video/1.1) and content_loc (preferred; real media file, not HTML/Flash) or player_loc, neither equal to <loc>; no tag repeated unless allowed. Pass if no video sitemap.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-VIDEO-SITEMAPS-10",
+    "G-VIDEO-SITEMAPS-11",
+    "G-VIDEO-SITEMAPS-12",
+    "G-VIDEO-SITEMAPS-13",
+    "G-VIDEO-SITEMAPS-14",
+    "G-VIDEO-SITEMAPS-19",
+    "G-VIDEO-SITEMAPS-20",
+    "G-VIDEO-SITEMAPS-22"
+   ]
+  },
+  {
+   "id": "Q-C-VSITEMAP-05",
+   "topic": "vsitemap",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "Optional video sitemap fields: description <=2048 chars; duration 1-28800 s; rating 0.0-5.0; one restriction per video with space-delimited ISO 3166-1 codes and relationship allow|deny; platform has relationship; uploader <=255 chars, its info URL on the <loc> domain; at most 32 tags, one element each. Pass if unused.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-VIDEO-SITEMAPS-17",
+    "G-VIDEO-SITEMAPS-24",
+    "G-VIDEO-SITEMAPS-27",
+    "G-VIDEO-SITEMAPS-32",
+    "G-VIDEO-SITEMAPS-34",
+    "G-VIDEO-SITEMAPS-36",
+    "G-VIDEO-SITEMAPS-37",
+    "G-VIDEO-SITEMAPS-39",
+    "G-APPEARANCE-VIDEO-70",
+    "G-APPEARANCE-VIDEO-71"
+   ]
+  },
+  {
+   "id": "Q-C-VSITEMAP-06",
+   "topic": "vsitemap",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "mRSS only (else pass): media:content medium=video with url and/or media:player (not equal to <loc> or <link>), duration advised; title <=100, description <=2048 chars, entities escaped/CDATA; thumbnail valid; restriction type=country + relationship; price never on free videos, else currency (ISO 4217) and type.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-VIDEO-SITEMAPS-42",
+    "G-VIDEO-SITEMAPS-43",
+    "G-VIDEO-SITEMAPS-44",
+    "G-VIDEO-SITEMAPS-45",
+    "G-VIDEO-SITEMAPS-46",
+    "G-VIDEO-SITEMAPS-47",
+    "G-VIDEO-SITEMAPS-48",
+    "G-VIDEO-SITEMAPS-49",
+    "G-VIDEO-SITEMAPS-52",
+    "G-VIDEO-SITEMAPS-53",
+    "G-VIDEO-SITEMAPS-55"
+   ]
+  },
+  {
+   "id": "Q-C-STORY-01",
+   "topic": "story",
+   "scope": "site",
+   "when": "feature:web-stories",
+   "ask": "Run each Web Story through the AMP validator (or the Web Stories test tool / AMP Linter). Pass: valid AMP with zero errors. Fail: any validation error, or a 'story' built as a non-AMP page that is meant to appear as a Web Story.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-ENABLE-WEB-STORIES-07",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-34"
+   ]
+  },
+  {
+   "id": "Q-C-STORY-02",
+   "topic": "story",
+   "scope": "site",
+   "when": "feature:web-stories",
+   "ask": "Check <amp-story> metadata per AMP story guidelines: publisher-logo-src, poster-portrait-src, title, publisher all present; poster >=640x853 px, 3:4, no burned-in text; logo >=96x96 px, 1:1; a high-resolution brand logo also on the cover page.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-ENABLE-WEB-STORIES-08",
+    "G-ENABLE-WEB-STORIES-10",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-11",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-24",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-35",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-36",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-37"
+   ]
+  },
+  {
+   "id": "Q-C-STORY-03",
+   "topic": "story",
+   "scope": "site",
+   "when": "feature:web-stories",
+   "ask": "Check each story's head. Pass: descriptive <title> shorter than 90 characters (best under 70), meta description, structured data, Open Graph including og:image, and a Twitter card, as on a normal web page.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-17",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-38",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-40"
+   ]
+  },
+  {
+   "id": "Q-C-STORY-04",
+   "topic": "story",
+   "scope": "site",
+   "when": "feature:web-stories",
+   "ask": "Pass: stories are in the sitemap and linked from the site (home/category pages or a stories landing page linked from key pages), with URLs like other articles (no format marker needed); if a story exists in several languages, the versions are declared with hreflang.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-ENABLE-WEB-STORIES-12",
+    "G-ENABLE-WEB-STORIES-14",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-20",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-23",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-27",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-28"
+   ]
+  },
+  {
+   "id": "Q-C-STORY-05",
+   "topic": "story",
+   "scope": "site",
+   "when": "feature:web-stories",
+   "ask": "View stories at several phone sizes and on desktop (Chrome DevTools). Pass: all text visible inside the frame and not covered by other elements (no burned-in text), full-bleed images/video, correct rendering everywhere, and landscape support for desktop Search.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-ENABLE-WEB-STORIES-05",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-05",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-06",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-09",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-33"
+   ]
+  },
+  {
+   "id": "Q-C-STORY-06",
+   "topic": "story",
+   "scope": "page",
+   "when": "feature:web-stories",
+   "ask": "Judge each story's content. Pass: meets Search Essentials, Search and Discover policies, Web Story content policies and normal page guidelines; nobody's copyrighted work without permission; not made solely to advertise a product or service (especially one the publisher profits from).",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-ENABLE-WEB-STORIES-04",
+    "G-ENABLE-WEB-STORIES-17",
+    "G-WEB-STORIES-CONTENT-POLICY-01",
+    "G-WEB-STORIES-CONTENT-POLICY-02",
+    "G-WEB-STORIES-CONTENT-POLICY-04",
+    "G-WEB-STORIES-CONTENT-POLICY-11"
+   ]
+  },
+  {
+   "id": "Q-C-STORY-07",
+   "topic": "story",
+   "scope": "page",
+   "when": "feature:web-stories",
+   "ask": "Read the story start to end. Pass: useful, interesting, one complete narrative with a theme, arc, payoff and the author's own perspective; no essential information requiring a click to another site/app; no leftover Instagram/Snapchat/YouTube calls to action that cannot be followed.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-WEB-STORIES-CONTENT-POLICY-09",
+    "G-WEB-STORIES-CONTENT-POLICY-10",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-02",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-03",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-08",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-16"
+   ]
+  },
+  {
+   "id": "Q-C-STORY-08",
+   "topic": "story",
+   "scope": "page",
+   "when": "feature:web-stories",
+   "ask": "Count text per story page. Pass: most pages <=180 characters (over that risks ineligibility), no walls of text (about 280 max); semantic HTML; images have alt; video has captions not burned in; only if semantic text is impossible, amp-video title holds the exact on-video text.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-WEB-STORIES-CONTENT-POLICY-06",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-04",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-26",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-30",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-31",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-32"
+   ]
+  },
+  {
+   "id": "Q-C-STORY-09",
+   "topic": "story",
+   "scope": "page",
+   "when": "feature:web-stories",
+   "ask": "Play the story. Pass: mostly video, clips under 60 s per page (ideally under 15), no stretched, pixelated or distorted media, no distracting repetitive animation, audio clips >=5 s with balanced volume and audible speech; video-only stories consider auto-advance.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-WEB-STORIES-CONTENT-POLICY-07",
+    "G-WEB-STORIES-CONTENT-POLICY-08",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-01",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-07",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-10",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-12",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-13",
+    "G-WEB-STORIES-CREATION-BEST-PRACTICES-14"
+   ]
+  },
+  {
+   "id": "Q-C-LINK-01",
+   "topic": "link",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "Compare rendered DOM with behaviour. Pass: every navigation item that leads to a page (menu, cards, buttons, pagination) is an <a href=\"/url\">, with its anchor text present in rendered HTML. Fail: span/div/button with onclick or routerLink, or <a> without href, used as the only link.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LINKS-CRAWLABLE-02",
+    "G-LINKS-CRAWLABLE-08"
+   ]
+  },
+  {
+   "id": "Q-C-LINK-02",
+   "topic": "link",
+   "scope": "page",
+   "when": "always",
+   "ask": "Read link texts, and alt of image links. Pass: descriptive, concise, relevant to both this and the target page; understandable out of context; image links have descriptive alt. Fail: 'click here', 'read more', 'website', 'article', a whole sentence or paragraph as one link.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-LINKS-CRAWLABLE-07",
+    "G-LINKS-CRAWLABLE-09",
+    "G-LINKS-CRAWLABLE-10",
+    "G-LINKS-CRAWLABLE-11",
+    "G-SITELINKS-04"
+   ]
+  },
+  {
+   "id": "Q-C-LINK-03",
+   "topic": "link",
+   "scope": "page",
+   "when": "always",
+   "ask": "Read anchor texts, mainly in footers and SEO blocks. Pass: natural wording a reader needs to understand the target. Fail: keywords crammed or forced into anchors, e.g. 'cheap plumber Berlin best plumber Berlin' or a footer list of city+service links with stuffed text.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LINKS-CRAWLABLE-12",
+    "G-LINKS-CRAWLABLE-22"
+   ]
+  },
+  {
+   "id": "Q-C-LINK-04",
+   "topic": "link",
+   "scope": "page",
+   "when": "always",
+   "ask": "Look at links in the body text. Pass: the words before and after give context, and links are not chained next to each other. Fail example: 'See here here and here' with several adjacent links, or a bare row of links with no explanation (menus and footers excluded).",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-LINKS-CRAWLABLE-13",
+    "G-LINKS-CRAWLABLE-14"
+   ]
+  },
+  {
+   "id": "Q-C-LINK-05",
+   "topic": "link",
+   "scope": "page",
+   "when": "feature:article",
+   "ask": "On articles and advice pages: pass if claims that rest on others' work cite sources with outbound links whose surrounding text says what the reader will find. Fail: statistics, studies or quotes with no source link where one clearly makes sense.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-LINKS-CRAWLABLE-18"
+   ]
+  },
+  {
+   "id": "Q-C-LINK-06",
+   "topic": "link",
+   "scope": "site",
+   "when": "always",
+   "ask": "Check rel on external links. Pass: ordinary trusted links have no rel; nofollow only where the source is not trusted or the site does not want association and no other value fits; rel values sponsored/ugc/nofollow used where a relationship should be declared. Fail: blanket nofollow on every external link.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-LINKS-CRAWLABLE-19",
+    "G-QUALIFY-OUTBOUND-LINKS-01",
+    "G-QUALIFY-OUTBOUND-LINKS-05"
+   ]
+  },
+  {
+   "id": "Q-C-LINK-07",
+   "topic": "link",
+   "scope": "site",
+   "when": "feature:paid-links",
+   "ask": "Find advertisements, sponsored mentions, paid placements and affiliate links (partner/referral parameters, 'sponsored by'). Pass: each has rel=\"sponsored\" (preferred) or nofollow. Fail: any paid link that passes ranking credit without it.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-LINKS-CRAWLABLE-20",
+    "G-QUALIFY-OUTBOUND-LINKS-02"
+   ]
+  },
+  {
+   "id": "Q-C-LINK-08",
+   "topic": "link",
+   "scope": "site",
+   "when": "feature:ugc",
+   "ask": "Look at links users can add (comments, forum, Q&A, profiles, reviews), or the code rendering them. Pass: they carry rel=\"ugc\" or nofollow automatically. Fail: user-submitted links rendered as plain followed links.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LINKS-CRAWLABLE-21",
+    "G-QUALIFY-OUTBOUND-LINKS-03"
+   ]
+  },
+  {
+   "id": "Q-C-REMOVE-02",
+   "topic": "remove",
+   "scope": "site",
+   "when": "feature:remove-content",
+   "ask": "For images removed from Search: pass if they are deleted or durably blocked (else they return when the removal request expires) by ONE method: robots.txt at the root of the host serving the images, or noindex X-Robots-Tag with those URLs left crawlable. Fail: both at once, so the header is never read.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PREVENT-IMAGES-ON-YOUR-PAGE-02",
+    "G-PREVENT-IMAGES-ON-YOUR-PAGE-04",
+    "G-PREVENT-IMAGES-ON-YOUR-PAGE-06",
+    "G-PREVENT-IMAGES-ON-YOUR-PAGE-10"
+   ]
+  }
+ ],
+ "scripted": {
+  "G-CORE-WEB-VITALS-02": [
+   "cwv.lcp",
+   "cwv.inp",
+   "cwv.cls"
+  ],
+  "G-CORE-WEB-VITALS-03": [
+   "cwv.lcp"
+  ],
+  "G-CORE-WEB-VITALS-04": [
+   "cwv.inp"
+  ],
+  "G-CORE-WEB-VITALS-05": [
+   "cwv.cls"
+  ],
+  "G-ENABLE-WEB-STORIES-13": [
+   "canonical.missing",
+   "canonical.other"
+  ],
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-22": [
+   "canonical.missing",
+   "canonical.other"
+  ],
+  "G-ENABLE-WEB-STORIES-15": [
+   "meta.noindex",
+   "http.x_robots_noindex",
+   "robots.blocks_page"
+  ],
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-19": [
+   "meta.noindex",
+   "http.x_robots_noindex",
+   "robots.blocks_page"
+  ],
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-18": [
+   "title.long"
+  ],
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-25": [
+   "schema.none"
+  ],
+  "G-ENRICHED-SEARCH-RESULTS-07": [
+   "schema.required"
+  ],
+  "G-ENRICHED-SEARCH-RESULTS-08": [
+   "schema.recommended"
+  ],
+  "G-ENRICHED-SEARCH-RESULTS-10": [
+   "schema.wrong_page"
+  ],
+  "G-GOOGLE-IMAGES-22": [
+   "schema.required"
+  ],
+  "G-FAVICON-IN-SEARCH-03": [
+   "html.no_favicon"
+  ],
+  "G-FAVICON-IN-SEARCH-04": [
+   "html.no_favicon"
+  ],
+  "G-FAVICON-IN-SEARCH-12": [
+   "favicon.bad"
+  ],
+  "G-FAVICON-IN-SEARCH-13": [
+   "favicon.bad"
+  ],
+  "G-GOOGLE-IMAGES-10": [
+   "img.type_mismatch"
+  ],
+  "G-GOOGLE-IMAGES-25": [
+   "img.generic_filename"
+  ],
+  "G-GOOGLE-IMAGES-27": [
+   "img.no_alt"
+  ],
+  "G-SITE-NAMES-13": [
+   "robots.googlebot_blocked"
+  ],
+  "G-SITE-NAMES-19": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-SITE-NAMES-20": [
+   "meta.noindex",
+   "http.x_robots_noindex",
+   "robots.googlebot_blocked",
+   "http.status"
+  ],
+  "G-SNIPPET-09": [
+   "meta.description_missing"
+  ],
+  "G-TITLE-LINK-02": [
+   "title.missing"
+  ],
+  "G-TITLE-LINK-07": [
+   "title.stuffed"
+  ],
+  "G-TITLE-LINK-14": [
+   "robots.blocks_page",
+   "robots.googlebot_blocked"
+  ],
+  "G-TITLE-LINK-23": [
+   "title.generic"
+  ],
+  "G-APPEARANCE-VIDEO-08": [
+   "video.no_markup"
+  ],
+  "G-APPEARANCE-VIDEO-26": [
+   "video.no_markup"
+  ],
+  "G-APPEARANCE-VIDEO-76": [
+   "video.no_markup"
+  ],
+  "G-LINKS-CRAWLABLE-04": [
+   "links.not_crawlable",
+   "links.malformed_url"
+  ],
+  "G-LINKS-CRAWLABLE-05": [
+   "links.empty_text"
+  ],
+  "G-LINKS-CRAWLABLE-15": [
+   "site.orphan"
+  ],
+  "G-QUALIFY-OUTBOUND-LINKS-06": [
+   "links.internal_nofollow"
+  ],
+  "G-QUALIFY-OUTBOUND-LINKS-10": [
+   "robots.noindex_blocked"
+  ],
+  "G-IMAGE-SITEMAPS-07": [
+   "robots.blocks_page",
+   "robots.blocks_assets"
+  ],
+  "G-VIDEO-SITEMAPS-15": [
+   "sitemap.xml_invalid"
+  ]
+ },
+ "na": {
+  "G-ENABLE-WEB-STORIES-01": "Only says that a Web Story must be created to have one on Google; no requirement a site can break."
+ }
+}

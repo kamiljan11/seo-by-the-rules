@@ -1,0 +1,2322 @@
+[
+{
+"id": "G-AVOID-INTRUSIVE-INTERSTITIALS-01",
+"kind": "avoid",
+"text": "Avoid intrusive interstitials and dialogs: they make it hard for Google and other search engines to understand your content, which may lead to poor search performance, and frustrate users.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/avoid-intrusive-interstitials"
+},
+{
+"id": "G-AVOID-INTRUSIVE-INTERSTITIALS-02",
+"kind": "should",
+"text": "Create unintrusive dialogs so users can access your content without being interrupted; this applies to all promotional dialogs, including app install prompts.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/avoid-intrusive-interstitials"
+},
+{
+"id": "G-AVOID-INTRUSIVE-INTERSTITIALS-03",
+"kind": "should",
+"text": "Instead of full page interstitials, use banners that take up only a small fraction of the screen (for example Smart App Banners, Chrome in-app install, or an HTML banner).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/avoid-intrusive-interstitials"
+},
+{
+"id": "G-AVOID-INTRUSIVE-INTERSTITIALS-05",
+"kind": "should_not",
+"text": "Unless legally mandatory, don't obscure the entire page with interstitials.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/avoid-intrusive-interstitials"
+},
+{
+"id": "G-AVOID-INTRUSIVE-INTERSTITIALS-06",
+"kind": "should_not",
+"text": "Unless legally mandatory, don't redirect the user to a separate page for their consent or input.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/avoid-intrusive-interstitials"
+},
+{
+"id": "G-AVOID-INTRUSIVE-INTERSTITIALS-08",
+"kind": "should",
+"text": "For mandatory interstitials, overlay the content with the interstitial so Google can still index at least some of the content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/avoid-intrusive-interstitials"
+},
+{
+"id": "G-AVOID-INTRUSIVE-INTERSTITIALS-09",
+"kind": "should_not",
+"text": "Don't redirect incoming HTTP requests to a different page for collecting consent or providing data: redirecting all URLs to a single page removes all but that page from search results.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/avoid-intrusive-interstitials"
+},
+{
+"id": "G-AVOID-INTRUSIVE-INTERSTITIALS-10",
+"kind": "should",
+"text": "For content behind a mandatory age gate for adult users, allow Googlebot to crawl content without triggering the age gate (verify Googlebot requests and serve content without the gate).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/avoid-intrusive-interstitials"
+},
+{
+"id": "G-CORE-WEB-VITALS-02",
+"kind": "should",
+"text": "Achieve good Core Web Vitals for success with Search and a great user experience.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/core-web-vitals"
+},
+{
+"id": "G-CORE-WEB-VITALS-03",
+"kind": "should",
+"text": "Strive to have Largest Contentful Paint (LCP) occur within the first 2.5 seconds of the page starting to load.",
+"check": "auto:cwv.lcp",
+"severity": "high",
+"page": "search/docs/appearance/core-web-vitals"
+},
+{
+"id": "G-CORE-WEB-VITALS-04",
+"kind": "should",
+"text": "Strive to have an Interaction to Next Paint (INP) of less than 200 milliseconds.",
+"check": "auto:cwv.inp",
+"severity": "high",
+"page": "search/docs/appearance/core-web-vitals"
+},
+{
+"id": "G-CORE-WEB-VITALS-05",
+"kind": "should",
+"text": "Strive to have a Cumulative Layout Shift (CLS) score of less than 0.1.",
+"check": "auto:cwv.cls",
+"severity": "high",
+"page": "search/docs/appearance/core-web-vitals"
+},
+{
+"id": "G-CORE-WEB-VITALS-06",
+"kind": "should",
+"text": "Measure, monitor and optimize Core Web Vitals, for example with the Core Web Vitals report in Search Console.",
+"check": "auto:cwv.lcp",
+"severity": "low",
+"page": "search/docs/appearance/core-web-vitals"
+},
+{
+"id": "G-ENABLE-WEB-STORIES-01",
+"kind": "should",
+"text": "To enable Web Stories on Google (including Discover), create the Web Story.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/enable-web-stories"
+},
+{
+"id": "G-ENABLE-WEB-STORIES-04",
+"kind": "must",
+"text": "Web Stories are web pages and must follow the same guidelines and best practices that apply to publishing regular web pages.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/enable-web-stories"
+},
+{
+"id": "G-ENABLE-WEB-STORIES-05",
+"kind": "should",
+"text": "If building with AMP, simulate different device sizes and formats with Chrome Developer Tools to ensure the story renders appropriately.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/enable-web-stories"
+},
+{
+"id": "G-ENABLE-WEB-STORIES-07",
+"kind": "must",
+"text": "Make sure the Web Story is valid AMP (adheres to AMP specifications); check with the Web Stories Google Test Tool, URL Inspection Tool or AMP Linter.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/enable-web-stories"
+},
+{
+"id": "G-ENABLE-WEB-STORIES-08",
+"kind": "must",
+"text": "To be eligible on Google Search or Discover, supply the necessary metadata so the Web Story preview appears correctly.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/enable-web-stories"
+},
+{
+"id": "G-ENABLE-WEB-STORIES-10",
+"kind": "must",
+"text": "Required on every Web Story: publisher-logo-src, poster-portrait-src, title, and publisher.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/enable-web-stories"
+},
+{
+"id": "G-ENABLE-WEB-STORIES-12",
+"kind": "should",
+"text": "If a Web Story isn't indexed, link to your Web Stories from your site or add the Web Story URL to your sitemap.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/enable-web-stories"
+},
+{
+"id": "G-ENABLE-WEB-STORIES-13",
+"kind": "must",
+"text": "All Web Stories must be canonical: each must have a link rel=\"canonical\" to itself.",
+"check": "auto:canonical.missing",
+"severity": "high",
+"page": "search/docs/appearance/enable-web-stories"
+},
+{
+"id": "G-ENABLE-WEB-STORIES-14",
+"kind": "should",
+"text": "If there are multiple language versions of the same story, tell Google about localized versions.",
+"check": "auto:hreflang.invalid",
+"severity": "medium",
+"page": "search/docs/appearance/enable-web-stories"
+},
+{
+"id": "G-ENABLE-WEB-STORIES-15",
+"kind": "should_not",
+"text": "Make sure the Web Story URL isn't blocked from Googlebot by robots.txt or a noindex tag.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/enable-web-stories"
+},
+{
+"id": "G-ENABLE-WEB-STORIES-17",
+"kind": "must",
+"text": "Follow the Web Story Content Policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/enable-web-stories"
+},
+{
+"id": "G-ENRICHED-SEARCH-RESULTS-03",
+"kind": "must",
+"text": "In addition to correct structured data, you must follow the Structured data quality guidelines, the Search Essentials and the enriched search quality guidelines.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/enriched-search-results"
+},
+{
+"id": "G-ENRICHED-SEARCH-RESULTS-06",
+"kind": "must",
+"text": "You must follow these spam policies to be eligible for enriched search; if a large part of a site doesn't meet the quality bar, the entire site can be excluded from enriched search results.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/enriched-search-results"
+},
+{
+"id": "G-ENRICHED-SEARCH-RESULTS-07",
+"kind": "must",
+"text": "Required properties: each enriched search type defines a required set; items missing required properties are ineligible.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/enriched-search-results"
+},
+{
+"id": "G-ENRICHED-SEARCH-RESULTS-08",
+"kind": "should",
+"text": "Completeness: provide as many recommended properties as possible (e.g. explicit job salaries, actual user reviews and genuine star ratings); completeness is one of the most important ranking signals for enriched search.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/enriched-search-results"
+},
+{
+"id": "G-ENRICHED-SEARCH-RESULTS-09",
+"kind": "must",
+"text": "Relevance: marked up data must be relevant to the enriched search (e.g. don't label sports streams as local events or woodworking instructions as recipes).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/enriched-search-results"
+},
+{
+"id": "G-ENRICHED-SEARCH-RESULTS-10",
+"kind": "must",
+"text": "Leaf content only: enriched search is available for leaf pages (detailed properties of one item), not for listing pages that link to multiple leaf pages.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/enriched-search-results"
+},
+{
+"id": "G-ENRICHED-SEARCH-RESULTS-11",
+"kind": "must",
+"text": "Comply with the content-type-specific content policies of each enriched search type; violating documents or sites may be ranked less favorably or be ineligible.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/enriched-search-results"
+},
+{
+"id": "G-FAVICON-IN-SEARCH-02",
+"kind": "must",
+"text": "Create a favicon that follows the guidelines.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/favicon-in-search"
+},
+{
+"id": "G-FAVICON-IN-SEARCH-03",
+"kind": "must",
+"text": "Add a <link rel=\"icon\" href=\"/path/to/favicon.ico\"> tag to the header of your home page.",
+"check": "auto:html.no_favicon",
+"severity": "high",
+"page": "search/docs/appearance/favicon-in-search"
+},
+{
+"id": "G-FAVICON-IN-SEARCH-04",
+"kind": "must",
+"text": "Supported rel values: icon (shortcut icon also supported), apple-touch-icon, apple-touch-icon-precomposed.",
+"check": "auto:html.no_favicon",
+"severity": "high",
+"page": "search/docs/appearance/favicon-in-search"
+},
+{
+"id": "G-FAVICON-IN-SEARCH-07",
+"kind": "must",
+"text": "You must follow these guidelines to be eligible for a favicon in Search results.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/favicon-in-search"
+},
+{
+"id": "G-FAVICON-IN-SEARCH-10",
+"kind": "must",
+"text": "Googlebot must be able to crawl the home page (and follow redirects to the page where the favicon is specified) and Googlebot-Image must be able to crawl the favicon file; neither may be blocked by robots.txt or other means.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/favicon-in-search"
+},
+{
+"id": "G-FAVICON-IN-SEARCH-11",
+"kind": "must",
+"text": "Make sure the favicon is visually representative of your website's brand.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/favicon-in-search"
+},
+{
+"id": "G-FAVICON-IN-SEARCH-12",
+"kind": "must",
+"text": "The favicon must be a square (1:1 aspect ratio) at least 8x8px.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/favicon-in-search"
+},
+{
+"id": "G-FAVICON-IN-SEARCH-13",
+"kind": "should",
+"text": "Use a favicon larger than 48x48px so that it looks good on various surfaces.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/favicon-in-search"
+},
+{
+"id": "G-FAVICON-IN-SEARCH-14",
+"kind": "must",
+"text": "Supported favicon file formats: BMP, GIF, ICO, PNG, JPEG, PPM, and TIFF.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/favicon-in-search"
+},
+{
+"id": "G-FAVICON-IN-SEARCH-15",
+"kind": "must",
+"text": "The favicon URL must be stable (don't change the URL frequently).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/favicon-in-search"
+},
+{
+"id": "G-FAVICON-IN-SEARCH-16",
+"kind": "must_not",
+"text": "Don't use inappropriate favicon imagery (pornography, hate symbols such as swastikas): Google won't show it and replaces it with a default icon.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/favicon-in-search"
+},
+{
+"id": "G-FEATURED-SNIPPETS-11",
+"kind": "should",
+"text": "If you need a guaranteed way to stop featured snippets, use the nosnippet rule.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/featured-snippets"
+},
+{
+"id": "G-GOOGLE-IMAGES-01",
+"kind": "must",
+"text": "The technical requirements for getting content in Google's search results apply to images too.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-02",
+"kind": "should",
+"text": "Use standard HTML image elements to embed images; Google finds images in the src attribute of <img> (even inside elements such as <picture>).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-07",
+"kind": "should",
+"text": "Always specify a fallback URL using the src attribute (some browsers and crawlers don't understand srcset or <picture>).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-08",
+"kind": "should",
+"text": "When using the <picture> element, provide an img element with a src attribute as a fallback.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-10",
+"kind": "should",
+"text": "Have the extension of the filename match the file type.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-12",
+"kind": "should",
+"text": "Use high-quality, sharp images; they appeal more than blurry, unclear images and can increase traffic.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-13",
+"kind": "should",
+"text": "Apply the latest image optimization and responsive image techniques to provide a high quality and fast user experience.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-14",
+"kind": "should",
+"text": "Analyze your site speed with PageSpeed Insights.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-16",
+"kind": "should",
+"text": "Choose a preferred image that's relevant and representative of the page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-17",
+"kind": "avoid",
+"text": "Avoid using a generic image (for example, your site logo) or an image with text in the schema.org markup or og:image meta tag.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-18",
+"kind": "avoid",
+"text": "Avoid a preferred image with an extreme aspect ratio (too narrow or overly wide).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-19",
+"kind": "should",
+"text": "Use a high-resolution preferred image, if possible.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-20",
+"kind": "should",
+"text": "Follow Google's title link and snippet guidelines to improve the title link and snippet shown for your pages.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-21",
+"kind": "must",
+"text": "Follow the general structured data guidelines and the guidelines for your structured data type; otherwise markup might be ineligible for rich result display in Google Images.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-22",
+"kind": "must",
+"text": "In structured data types that support Google Images badges and rich results, the image attribute is a required field for eligibility.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-23",
+"kind": "should",
+"text": "Make sure images are placed near relevant text and on pages relevant to the image subject matter (Google uses page content, captions and image titles).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-24",
+"kind": "should",
+"text": "Use short, descriptive filenames (e.g. my-new-black-kitten.jpg rather than IMG00023.JPG).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-25",
+"kind": "avoid",
+"text": "Avoid generic filenames like image1.jpg, pic.gif, 1.jpg when possible.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-26",
+"kind": "should",
+"text": "If you localize your images, translate the filenames too, keeping the URL encoding guidelines in mind for non-Latin or special characters.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-27",
+"kind": "should",
+"text": "Provide alt text: it is the most important attribute for image metadata, improves accessibility, and serves as anchor text if the image is a link.",
+"check": "auto:img.no_alt",
+"severity": "high",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-28",
+"kind": "should",
+"text": "Write useful, information-rich alt text that uses keywords appropriately and is in context of the page content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-29",
+"kind": "avoid",
+"text": "Avoid filling alt attributes with keywords (keyword stuffing); it results in a negative user experience and may cause your site to be seen as spam.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-30",
+"kind": "should",
+"text": "Consider the accessibility of alt text per W3 guidelines; use the alt attribute for <img> and the <title> element for inline <svg>.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-31",
+"kind": "should",
+"text": "Test your content by auditing for accessibility and using a slow network connection emulator.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-32",
+"kind": "should",
+"text": "If an image is referenced on multiple pages, consistently reference it with the same URL so Google can cache and reuse it (crawl budget).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-GOOGLE-IMAGES-35",
+"kind": "should",
+"text": "Make sure Google understands the nature of your site so SafeSearch filters can be applied if appropriate (label pages for SafeSearch).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-images"
+},
+{
+"id": "G-SITE-NAMES-03",
+"kind": "should",
+"text": "To indicate your site name preference, add WebSite structured data to your home page (it is the most important source; og:site_name, <title>, headings and other home page text are also considered).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-04",
+"kind": "must",
+"text": "Choose a unique name that accurately reflects the identity of your site and isn't misleading; it must follow Search content policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-05",
+"kind": "should",
+"text": "Use a concise, commonly-recognized name (e.g. 'Google' instead of 'Google, Inc'); there's no length limit but long names may be truncated on some devices.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-06",
+"kind": "avoid",
+"text": "Avoid a generic name (e.g. 'Best Dentists In Iowa'); it is unlikely to be selected unless it's an extremely well-recognized brand.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-07",
+"kind": "should",
+"text": "Use your site name consistently across your home page: the structured data name should match how you refer to the site in other home page sources.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-08",
+"kind": "should",
+"text": "Provide an alternative name using alternateName so Google can consider other options if your preferred choice isn't selected.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-09",
+"kind": "must",
+"text": "Follow Search Essentials, General structured data guidelines, site name choosing guidelines and the technical guidelines.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-11",
+"kind": "must",
+"text": "WebSite structured data must be on the home page of the site (the domain or subdomain level root URI).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-13",
+"kind": "must",
+"text": "The home page must be crawlable by Google; if blocked, a site name may not be generated.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-14",
+"kind": "must",
+"text": "For duplicate home pages (HTTP/HTTPS, www/non-www), use the same structured data on all duplicates, not just the canonical page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-15",
+"kind": "must",
+"text": "If you already have WebSite structured data on your site, make sure you nest the site name properties in the same node; avoid creating an additional WebSite structured data block on your home page if you can help it.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-16",
+"kind": "must",
+"text": "Required WebSite properties on the home page (JSON-LD, RDFa or microdata; not needed on every page): name (Text, meeting the site name guidelines).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-17",
+"kind": "must",
+"text": "Required WebSite property: url (URL of the home page, set to the canonical home page of the domain or subdomain, e.g. https://example.com/).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-18",
+"kind": "should",
+"text": "Recommended property alternateName (optional, if applicable): acronym or shorter name, meeting the site name guidelines; several may be listed in order of preference, most important first.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-19",
+"kind": "should",
+"text": "Validate markup with a schema testing tool such as Schema Markup Validator; site names aren't supported in the Rich Results Test.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-20",
+"kind": "should",
+"text": "Use the URL Inspection tool to check the home page is accessible to Google and not blocked by robots.txt, noindex, or login requirements.",
+"check": "auto:meta.noindex",
+"severity": "high",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-23",
+"kind": "should",
+"text": "Make sure redirects work as intended and Googlebot can access the redirect target; the site name reflects the redirect target.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-24",
+"kind": "should",
+"text": "If you have multiple versions of your site (e.g. HTTP and HTTPS), use the same site name consistently.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-25",
+"kind": "should",
+"text": "As a backup, add your domain or subdomain name as an alternativeName; it must be all lowercase (example.com, not Example.com) to be detected as a site name preference.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-26",
+"kind": "should",
+"text": "As a last-resort workaround only, provide your domain or subdomain name (all lowercase) as the preferred name; the system will generally select it.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-28",
+"kind": "must",
+"text": "If you provide your domain or subdomain name as a site name preference, it needs to be in all lowercase (example.com, not Example.com) to be detected.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITE-NAMES-29",
+"kind": "must_not",
+"text": "Don't set up a site name for a subdirectory: Google Search does not support site names at the subdirectory level (only domain or subdomain).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/site-names"
+},
+{
+"id": "G-SITELINKS-02",
+"kind": "should",
+"text": "Make sure page titles and headings are informative, relevant, and compact.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/sitelinks"
+},
+{
+"id": "G-SITELINKS-03",
+"kind": "should",
+"text": "Create a logical site structure that is easy to navigate, and link to your important pages from other relevant pages.",
+"check": "auto:links.no_internal",
+"severity": "medium",
+"page": "search/docs/appearance/sitelinks"
+},
+{
+"id": "G-SITELINKS-04",
+"kind": "should",
+"text": "Ensure internal links' anchor text is concise and relevant to the page they point to.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/sitelinks"
+},
+{
+"id": "G-SITELINKS-05",
+"kind": "avoid",
+"text": "Avoid repetitions in your content.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/sitelinks"
+},
+{
+"id": "G-SITELINKS-06",
+"kind": "should",
+"text": "If you need to remove a sitelink, consider removing the page from your site or using noindex.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/sitelinks"
+},
+{
+"id": "G-SNIPPET-05",
+"kind": "should",
+"text": "Provide a meta description: a short, relevant summary of the particular page, like a pitch that convinces the user the page is what they're looking for.",
+"check": "auto:meta.description_missing",
+"severity": "medium",
+"page": "search/docs/appearance/snippet"
+},
+{
+"id": "G-SNIPPET-07",
+"kind": "should",
+"text": "Create descriptions that accurately describe the specific page; identical or similar descriptions on every page aren't helpful.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/snippet"
+},
+{
+"id": "G-SNIPPET-08",
+"kind": "should",
+"text": "Use site-level descriptions on the main home page or other aggregation pages, and page-level descriptions everywhere else.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/snippet"
+},
+{
+"id": "G-SNIPPET-09",
+"kind": "should",
+"text": "If you can't describe every page, prioritize: at the very least create a description for critical URLs like the home page and popular pages.",
+"check": "auto:meta.description_missing",
+"severity": "medium",
+"page": "search/docs/appearance/snippet"
+},
+{
+"id": "G-SNIPPET-11",
+"kind": "should",
+"text": "For large database-driven sites, programmatic generation of descriptions can be appropriate and is encouraged, using page-specific data.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/snippet"
+},
+{
+"id": "G-SNIPPET-12",
+"kind": "should",
+"text": "Make descriptions human-readable and diverse.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/snippet"
+},
+{
+"id": "G-SNIPPET-13",
+"kind": "should_not",
+"text": "Avoid meta descriptions made of long strings of keywords; they don't describe the page and are less likely to be displayed as a snippet.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/snippet"
+},
+{
+"id": "G-SNIPPET-14",
+"kind": "should",
+"text": "Make sure descriptions are truly descriptive (e.g. not the same description for every article, not a non-summary, not too short).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/snippet"
+},
+{
+"id": "G-SNIPPET-15",
+"kind": "should",
+"text": "For 'Read more' deep links, make sure content is immediately visible on the page (not hidden behind an expandable section or tabbed interface).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/snippet"
+},
+{
+"id": "G-SNIPPET-16",
+"kind": "avoid",
+"text": "Avoid using JavaScript to control the user's scroll position on page load (e.g. forcing scroll to the top).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/snippet"
+},
+{
+"id": "G-SNIPPET-17",
+"kind": "must_not",
+"text": "If you make history API calls or window.location.hash modifications on page load, don't remove the hash fragment from the URL; this breaks deep linking.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/snippet"
+},
+{
+"id": "G-TITLE-LINK-02",
+"kind": "should",
+"text": "Make sure every page on your site has a title specified in the <title> element.",
+"check": "auto:title.missing",
+"severity": "high",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-03",
+"kind": "should",
+"text": "Write descriptive and concise text for your <title> elements.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-04",
+"kind": "avoid",
+"text": "Avoid vague descriptors like \"Home\" for your home page, or \"Profile\" for a specific person's profile.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-05",
+"kind": "avoid",
+"text": "Avoid unnecessarily long or verbose text in <title> elements.",
+"check": "auto:title.long",
+"severity": "medium",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-07",
+"kind": "avoid",
+"text": "Avoid keyword stuffing: no reason to have the same words or phrases appear multiple times in <title>; it can make results look spammy to Google and users.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-08",
+"kind": "avoid",
+"text": "Avoid repeated or boilerplate text in <title> elements: each page needs distinct text describing its content (not the same title on every page, nor long text that varies by a single piece of information).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-09",
+"kind": "should",
+"text": "One solution to boilerplate titles is to dynamically update the <title> element to better reflect the actual page content.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-10",
+"kind": "should",
+"text": "Brand your titles concisely; the home page <title> is a reasonable place for some additional information about your site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-11",
+"kind": "should_not",
+"text": "Avoid repeating the long site description in the <title> of every page; consider just the site name at the beginning or end, separated by a delimiter such as a hyphen, colon, or pipe.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-12",
+"kind": "should",
+"text": "Make it clear which text is the main title for the page: ensure it is distinctive and the most prominent on the page (e.g. larger font, in the first visible <h1> element).",
+"check": "auto:headings.no_h1",
+"severity": "medium",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-14",
+"kind": "should_not",
+"text": "Be careful about disallowing crawling with robots.txt: it may not prevent indexing, and Google will then rely on off-page content (such as anchor text) to generate the title link.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "high",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-16",
+"kind": "should",
+"text": "Use the same language and writing system (script or alphabet) in <title> as the primary content on the page (no English or transliteration for e.g. a Hindi page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-18",
+"kind": "avoid",
+"text": "Avoid including flight price information in <title> elements; Google will likely not show price information in title links for flight pages.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-23",
+"kind": "avoid",
+"text": "Avoid half-empty <title> elements (e.g. \"| Site Name\"); Google then uses header elements or other prominent text to produce the title link.",
+"check": "auto:title.short",
+"severity": "medium",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-24",
+"kind": "avoid",
+"text": "Avoid obsolete <title> elements: update dates on recurring pages; Google may use the date from the visible title instead.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-25",
+"kind": "avoid",
+"text": "Avoid inaccurate <title> elements that don't reflect what the page is about (e.g. with dynamic content); Google might modify the title link.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-26",
+"kind": "avoid",
+"text": "Avoid micro-boilerplate: repeated <title> text for a subset of pages (e.g. omitting season numbers); Google may insert the distinguishing text from large title text.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-27",
+"kind": "avoid",
+"text": "Avoid multiple headings with the same styling or heading level; Google may use the first heading as the title link text.",
+"check": "auto:headings.multi_h1",
+"severity": "medium",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-28",
+"kind": "should",
+"text": "Ensure the script and language of <title> match what is most prominent on the page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-TITLE-LINK-30",
+"kind": "should",
+"text": "If your pages appear with modified title links, check whether the page has one of the issues Google adjusts for; if not, consider whether the title link in search results is a better fit for the query.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/title-link"
+},
+{
+"id": "G-APPEARANCE-VIDEO-02",
+"kind": "must",
+"text": "The technical requirements for getting content into Google's search results apply to videos too.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-03",
+"kind": "must",
+"text": "Use HTML elements commonly used for embedding videos: Google can find videos referenced by a <video>, <embed>, <iframe>, or <object> element.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-04",
+"kind": "must_not",
+"text": "Don't use fragment identifiers to load the video, as Google Search doesn't generally support URL fragments.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-05",
+"kind": "must",
+"text": "If you're using JavaScript to inject the video, make sure it appears in the rendered HTML in the URL inspection tool.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-06",
+"kind": "must",
+"text": "If you're using a media API (e.g. Media Source API), make sure the HTML video container element is still injected even if the media API call fails (in addition to providing metadata about the video).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-07",
+"kind": "must_not",
+"text": "Don't rely on user actions (such as swiping, clicking, or typing) to load the video.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-08",
+"kind": "should",
+"text": "We recommend providing metadata about the video; Google supports structured data, video sitemaps, and the Open Graph protocol (OGP).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-09",
+"kind": "must",
+"text": "To be eligible for video features, the watch page must be indexed.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-11",
+"kind": "must",
+"text": "The video must be embedded on a watch page.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-12",
+"kind": "must_not",
+"text": "The video can't be hidden behind other elements.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-13",
+"kind": "must",
+"text": "If you use a paywall (users need to sign in or subscribe before seeing the video), add paywall structured data so that Google can still find and index the video.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-14",
+"kind": "must",
+"text": "The video must have a valid thumbnail available at a stable URL.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-15",
+"kind": "must",
+"text": "Use a supported video file type: 3GP, 3G2, ASF, AVI, DivX, M2V, M3U, M3U8, M4V, MKV, MOV, MP4, MPEG, OGV, QVT, RAM, RM, VOB, WebM, WMV, and XAP.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-16",
+"kind": "must_not",
+"text": "Data URLs aren't supported for video files.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-17",
+"kind": "must",
+"text": "Use a single unique and stable thumbnail URL for each video; if the thumbnail URL changes too often (e.g. quickly expiring CDN URLs), Google may not be able to index your videos.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-18",
+"kind": "must",
+"text": "To be eligible for features like key moments and video previews, make sure your video files are available at stable URLs too.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-20",
+"kind": "must",
+"text": "To be eligible for video features (video results, Video mode, Key Moments, Live Badge and other rich formats), create a dedicated watch page for each video, if it makes sense for your business.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-23",
+"kind": "should",
+"text": "Make sure each watch page has a page title and description that are unique to that video.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-26",
+"kind": "should",
+"text": "For your own watch page with an embedded third-party player, we still recommend providing structured data.",
+"check": "auto:schema.none",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-28",
+"kind": "should",
+"text": "To be eligible for more video features, check with your video host to ensure they allow Google to fetch your video file.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-30",
+"kind": "should",
+"text": "Provide the video player URL as VideoObject.embedUrl in structured data, or as <video:player_loc> in a video sitemap.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-31",
+"kind": "should",
+"text": "Provide the video file URL (the actual content bytes) as VideoObject.contentUrl in structured data, or as <video:content_loc> in a video sitemap.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-32",
+"kind": "must",
+"text": "To be eligible to appear in video features, a video must have a valid thumbnail image.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-35",
+"kind": "should",
+"text": "If you specify multiple metadata sources, use the same thumbnail URL per video across all metadata.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-36",
+"kind": "must",
+"text": "Thumbnail formats supported: BMP, GIF, JPEG, PNG, WebP, SVG, and AVIF.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-37",
+"kind": "must",
+"text": "Thumbnail size: minimum 60x30 pixels, larger preferred.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-38",
+"kind": "must",
+"text": "The thumbnail file must be accessible by Googlebot and Googlebot Images (don't block it with robots.txt or a login requirement).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-39",
+"kind": "must",
+"text": "Make sure the thumbnail file is consistently available at a stable URL.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-40",
+"kind": "must",
+"text": "At least 80% of the thumbnail's pixels must have an alpha (transparency) value greater than 250.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-41",
+"kind": "should",
+"text": "Ensure that any information in structured data is consistent with the actual video content and other metadata you provide.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-42",
+"kind": "should",
+"text": "Provide unique information in the thumbnailUrl, name, and description properties for each video on your site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-44",
+"kind": "must",
+"text": "To make videos eligible for video previews (a few seconds shown as a moving preview), allow Google to fetch your video files.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-53",
+"kind": "must",
+"text": "Google needs to successfully fetch the actual bytes of a video file to enable features like video previews and key moments.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-55",
+"kind": "must_not",
+"text": "Allow Google to fetch the video's streaming file URL (such as M3U8); don't block the URL of the actual video bytes with noindex or robots.txt.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-56",
+"kind": "must",
+"text": "The video file must be available at a stable URL.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-57",
+"kind": "should",
+"text": "Use structured data to provide the contentURL value of a supported file type.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-58",
+"kind": "must",
+"text": "The host of the watch page and the server streaming the video must both meet the technical requirements for Google Search and have enough server capacity to support crawling.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-61",
+"kind": "must_not",
+"text": "For removal to be permanent, the watch page must not be present or accessible to Google (return 404, use a noindex robots meta tag, or require server-side authentication).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-65",
+"kind": "should",
+"text": "Make sure expiration dates are correct for each video (it's easy to accidentally set a past date for an available video).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-66",
+"kind": "must_not",
+"text": "If a video doesn't expire, don't include expiration information.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-67",
+"kind": "should",
+"text": "If your video doesn't have any country restrictions, omit the country restriction tags.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-70",
+"kind": "must",
+"text": "Only one <video:restriction> tag is allowed per video entry.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-71",
+"kind": "must",
+"text": "<video:restriction> must contain one or more space-delimited ISO 3166-1 two- or three-letter country codes, and the relationship attribute (restriction type) is required.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-73",
+"kind": "should",
+"text": "Make sure Google understands the nature of your site so that SafeSearch filters can be applied if appropriate (label SafeSearch pages).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-APPEARANCE-VIDEO-76",
+"kind": "should",
+"text": "To influence how your videos appear on Google, describe your video with structured data.",
+"check": "auto:schema.none",
+"severity": "medium",
+"page": "search/docs/appearance/video"
+},
+{
+"id": "G-WEB-STORIES-CONTENT-POLICY-01",
+"kind": "must",
+"text": "To be eligible to appear on Discover and Search as single results, Web Stories must comply with Discover policies, Google Search Essentials, and Google Search's overall policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/web-stories-content-policy"
+},
+{
+"id": "G-WEB-STORIES-CONTENT-POLICY-02",
+"kind": "must",
+"text": "To appear in richer experiences (e.g. carousel view), Web Stories must also comply with the Search Feature content policies and the additional Web Story content policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/web-stories-content-policy"
+},
+{
+"id": "G-WEB-STORIES-CONTENT-POLICY-04",
+"kind": "must_not",
+"text": "Web Stories that infringe anyone's copyright are not allowed; don't include someone else's copyrighted work unless you have permission. Infringing stories may be blocked.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/web-stories-content-policy"
+},
+{
+"id": "G-WEB-STORIES-CONTENT-POLICY-06",
+"kind": "must_not",
+"text": "Text-heavy Web Stories are not allowed; stories may not be eligible if the majority of pages have more than 180 characters of text.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/web-stories-content-policy"
+},
+{
+"id": "G-WEB-STORIES-CONTENT-POLICY-07",
+"kind": "should",
+"text": "Usage of bite-sized video (less than 60 seconds per page) wherever possible is encouraged.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-content-policy"
+},
+{
+"id": "G-WEB-STORIES-CONTENT-POLICY-08",
+"kind": "must_not",
+"text": "No stretched out or pixelated images and video assets that negatively impact the viewer's experience.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/web-stories-content-policy"
+},
+{
+"id": "G-WEB-STORIES-CONTENT-POLICY-09",
+"kind": "must_not",
+"text": "No Web Stories missing a binding theme or narrative structure from page to page.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/web-stories-content-policy"
+},
+{
+"id": "G-WEB-STORIES-CONTENT-POLICY-10",
+"kind": "must_not",
+"text": "No incomplete stories or stories that require users to click links to other websites or apps to get essential information.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/web-stories-content-policy"
+},
+{
+"id": "G-WEB-STORIES-CONTENT-POLICY-11",
+"kind": "must_not",
+"text": "No Web Stories whose sole goal is to advertise a service or product, especially if you may directly benefit from users consuming the story.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/web-stories-content-policy"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-01",
+"kind": "should",
+"text": "Video first: use as much video as possible, and supplement with images and text.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-02",
+"kind": "should",
+"text": "Bring your perspective: go beyond the facts, share your opinions, be the protagonist of your own story, make it relatable.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-03",
+"kind": "should",
+"text": "Have a narrative arc: create suspense from page to page, provide context and narrative, and deliver payoff to the end.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-04",
+"kind": "avoid",
+"text": "Avoid multiple pages with walls of text; consider reducing text to approximately 280 characters per page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-05",
+"kind": "should",
+"text": "Make sure text is not blocked by other content on the page; avoid burned-in text.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-06",
+"kind": "should",
+"text": "Ensure all text is visible to the reader (within bounds); avoid burned-in text so it doesn't overflow when resized.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-07",
+"kind": "avoid",
+"text": "Use animations mindfully; avoid distracting or repetitive animations which can cause fatigue.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-08",
+"kind": "should",
+"text": "When re-creating stories from Instagram, Snapchat or YouTube, remove platform-specific calls to action; make sure users can follow any actions suggested in your Web Story.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-09",
+"kind": "should",
+"text": "Use full bleed videos and images.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-10",
+"kind": "avoid",
+"text": "Avoid low resolution or distorted images and videos; use high-quality images and take care when resizing images to portrait.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-11",
+"kind": "should",
+"text": "Add a high-resolution logo representing your brand to the cover page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-12",
+"kind": "should",
+"text": "We recommend videos under 15 seconds per page, 60 seconds maximum.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-13",
+"kind": "should",
+"text": "Include high-quality audio clips at least 5 seconds long with balanced volume, and ensure speech is audible.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-14",
+"kind": "should",
+"text": "Consider auto-advance for video-only stories.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-16",
+"kind": "should",
+"text": "Provide high-quality, useful and interesting content with a complete narrative.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-17",
+"kind": "should",
+"text": "Keep titles shorter than 90 characters.",
+"check": "auto:title.long",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-18",
+"kind": "should",
+"text": "We recommend a descriptive title shorter than 70 characters.",
+"check": "auto:title.long",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-19",
+"kind": "must_not",
+"text": "Don't include a noindex attribute in your story; it blocks Google from indexing the page.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-20",
+"kind": "should",
+"text": "Add your Web Stories to your sitemap.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-22",
+"kind": "must",
+"text": "All Web Stories must be canonical: each story must have a link rel=\"canonical\" to itself.",
+"check": "auto:canonical.missing",
+"severity": "high",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-23",
+"kind": "should",
+"text": "If there are multiple language versions of the same story, tell Google about the localized versions.",
+"check": "auto:hreflang.invalid",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-24",
+"kind": "should",
+"text": "Follow the AMP story metadata guidelines.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-25",
+"kind": "should",
+"text": "We recommend including structured data in your Web Story.",
+"check": "auto:schema.none",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-26",
+"kind": "should",
+"text": "We recommend including alt text on images.",
+"check": "auto:img.no_alt",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-27",
+"kind": "should",
+"text": "We recommend integrating Web Stories into your website, e.g. linking them from the home page or category pages; a dedicated stories landing page linked from key pages might also make sense.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-28",
+"kind": "should",
+"text": "There is no need to indicate in the URL that a page uses the Web Stories or AMP Stories format; ideally use the same URL structure as your other articles.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-30",
+"kind": "should",
+"text": "Add captions to video; avoid captions burned into the video so they don't overlap content or flow off screen.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-31",
+"kind": "should",
+"text": "Use semantic HTML to build your Web Story.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-32",
+"kind": "should",
+"text": "Only if you can't use semantic markup (video-per-slide with baked-in text), add the precise text displayed in the video as a title attribute on the amp-video element.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-33",
+"kind": "should",
+"text": "To enable Web Stories to appear in desktop Google Search results, add support for landscape displays.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-34",
+"kind": "must",
+"text": "Web Stories must be valid AMP pages; test with the AMP Validator and fix errors.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-35",
+"kind": "avoid",
+"text": "Avoid poster images that contain burned-in text, as it could obstruct the story title in Search previews.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-36",
+"kind": "should",
+"text": "The <amp-story> poster-portrait-src image must be at least 640x853px with a 3:4 aspect ratio.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-37",
+"kind": "should",
+"text": "The <amp-story> publisher-logo-src image must be at least 96x96 px with a 1:1 aspect ratio.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-38",
+"kind": "should",
+"text": "We recommend including og:image in your <meta> tags to improve discoverability.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-WEB-STORIES-CREATION-BEST-PRACTICES-40",
+"kind": "should",
+"text": "Include markup you would normally include on a web page: title and description meta tags, structured data, OGP, and Twitter card.",
+"check": "auto:meta.description_missing",
+"severity": "medium",
+"page": "search/docs/appearance/web-stories-creation-best-practices"
+},
+{
+"id": "G-LINKS-CRAWLABLE-02",
+"kind": "must",
+"text": "Generally Google can only crawl your link if it's an <a> HTML element with an href attribute. Google can't reliably extract URLs from <a> elements without href or other tags that act as links via script events (e.g. routerLink, <span href>, <a onclick>).",
+"check": "auto:links.not_crawlable",
+"severity": "high",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-04",
+"kind": "should",
+"text": "Make sure the URL in your <a> element resolves into an actual web address Google crawlers can send requests to (not javascript:goTo(...) or javascript:window.location.href=...).",
+"check": "auto:links.not_crawlable",
+"severity": "high",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-05",
+"kind": "should",
+"text": "Place anchor text (visible link text) between crawlable <a> elements; don't leave link text empty.",
+"check": "auto:links.empty_text",
+"severity": "high",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-07",
+"kind": "should",
+"text": "For images as links, Google uses the img alt attribute as anchor text: add descriptive alt text (don't leave both alt and link text empty).",
+"check": "auto:links.empty_text",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-08",
+"kind": "should",
+"text": "If you insert anchor text with JavaScript, use the URL Inspection Tool to make sure it's present in the rendered HTML.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-09",
+"kind": "should",
+"text": "Good anchor text is descriptive, reasonably concise, and relevant to the page it's on and the page it links to.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-10",
+"kind": "should_not",
+"text": "Avoid too generic anchor text such as \"Click here\", \"Read more\", \"website\" or \"article\"; it should make sense when read out of context.",
+"check": "auto:links.generic_text",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-11",
+"kind": "should_not",
+"text": "Avoid weirdly long anchor text.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-12",
+"kind": "must_not",
+"text": "Don't cram keywords into anchor text; keyword stuffing is a violation of Google's spam policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-13",
+"kind": "should",
+"text": "Give context to your links: the words before and after links matter.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-14",
+"kind": "must_not",
+"text": "Don't chain up links next to each other.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-15",
+"kind": "should",
+"text": "Every page you care about should have a link from at least one other page on your site.",
+"check": "auto:links.no_internal",
+"severity": "high",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-16",
+"kind": "should",
+"text": "Link in context to other resources on your site that help readers understand a given page.",
+"check": "auto:links.no_internal",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-18",
+"kind": "should",
+"text": "Using external links can help establish trustworthiness (for example citing sources); link out when it makes sense and give context about what readers can expect.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-19",
+"kind": "should",
+"text": "Use nofollow only when you don't trust the source, not for every external link on your site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-20",
+"kind": "should",
+"text": "If you were paid in some way for a link, qualify it with sponsored or nofollow.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-21",
+"kind": "should",
+"text": "If users can insert links on your site (forum, Q&A), add ugc or nofollow to these links.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-LINKS-CRAWLABLE-22",
+"kind": "should",
+"text": "Write anchor text as naturally as possible; ask whether the reader needs the keywords to understand the next page. If it feels like you're forcing keywords into the anchor text, it's probably too much.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/links-crawlable"
+},
+{
+"id": "G-PREVENT-IMAGES-ON-YOUR-PAGE-02",
+"kind": "should",
+"text": "Unless you also remove the images from your site or block them (robots.txt or noindex header), they may resurface once the removal request expires.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/prevent-images-on-your-page"
+},
+{
+"id": "G-PREVENT-IMAGES-ON-YOUR-PAGE-04",
+"kind": "should_not",
+"text": "Implementing both methods at the same time doesn't make sense: Googlebot has to crawl the URLs to extract HTTP headers.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/prevent-images-on-your-page"
+},
+{
+"id": "G-PREVENT-IMAGES-ON-YOUR-PAGE-06",
+"kind": "should",
+"text": "To block with robots.txt, add the robots.txt file to the root of the site that hosts the image.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/prevent-images-on-your-page"
+},
+{
+"id": "G-PREVENT-IMAGES-ON-YOUR-PAGE-10",
+"kind": "must",
+"text": "With the noindex X-Robots-Tag method you must allow crawling of the image URLs so Googlebot can extract the noindex rule.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/prevent-images-on-your-page"
+},
+{
+"id": "G-QUALIFY-OUTBOUND-LINKS-01",
+"kind": "should",
+"text": "For links where you want to tell Google your relationship with the linked page, use one or more of the rel values in the <a> tag. Regular links that you expect Google to fetch and parse without qualification don't need a rel attribute.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/qualify-outbound-links"
+},
+{
+"id": "G-QUALIFY-OUTBOUND-LINKS-02",
+"kind": "should",
+"text": "Mark links that are advertisements or paid placements (paid links) with rel=\"sponsored\" (nofollow is still an acceptable way to flag them, though sponsored is preferred).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/qualify-outbound-links"
+},
+{
+"id": "G-QUALIFY-OUTBOUND-LINKS-03",
+"kind": "should",
+"text": "Mark user-generated content links, such as comments and forum posts, with rel=\"ugc\".",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/qualify-outbound-links"
+},
+{
+"id": "G-QUALIFY-OUTBOUND-LINKS-05",
+"kind": "should",
+"text": "Use rel=\"nofollow\" when other values don't apply and you'd rather Google not associate your site with, or crawl the linked page from, your site.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/qualify-outbound-links"
+},
+{
+"id": "G-QUALIFY-OUTBOUND-LINKS-06",
+"kind": "should",
+"text": "For links within your own site, use the robots.txt disallow rule instead of nofollow.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/qualify-outbound-links"
+},
+{
+"id": "G-QUALIFY-OUTBOUND-LINKS-10",
+"kind": "should",
+"text": "To prevent Google from indexing a page, allow crawling and use the noindex robots rule.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/qualify-outbound-links"
+},
+{
+"id": "G-IMAGE-SITEMAPS-02",
+"kind": "should",
+"text": "General sitemap best practices also apply to image sitemaps.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/image-sitemaps"
+},
+{
+"id": "G-IMAGE-SITEMAPS-03",
+"kind": "should",
+"text": "We also recommend that you follow the general best practices for publishing images.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/image-sitemaps"
+},
+{
+"id": "G-IMAGE-SITEMAPS-04",
+"kind": "must",
+"text": "Required tags: <image:image> (encloses all information about a single image) and <image:loc> (the URL of the image), in namespace http://www.google.com/schemas/sitemap-image/1.1.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/image-sitemaps"
+},
+{
+"id": "G-IMAGE-SITEMAPS-05",
+"kind": "must",
+"text": "Each <url> tag can contain up to 1,000 <image:image> tags.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/image-sitemaps"
+},
+{
+"id": "G-IMAGE-SITEMAPS-07",
+"kind": "must",
+"text": "Make sure that your robots.txt file doesn't disallow the crawling of any content you want indexed.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/image-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-01",
+"kind": "should",
+"text": "Google recommends using video sitemaps (to help Google find and understand video content), though mRSS feeds are also supported.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-03",
+"kind": "should",
+"text": "General sitemap best practices also apply to video sitemaps.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-04",
+"kind": "must_not",
+"text": "Don't list videos that are unrelated to the content of the host page (e.g. a video that is a small addendum to the page, or unrelated to the main text content).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-05",
+"kind": "must_not",
+"text": "All files referenced in the video sitemap must be accessible to Googlebot: URLs in the video sitemap must not be disallowed for crawling by robots.txt rules.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-06",
+"kind": "must",
+"text": "URLs in the video sitemap must be accessible without metafiles and without logging in.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-07",
+"kind": "must_not",
+"text": "URLs in the video sitemap must not be blocked by firewalls or similar mechanisms.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-08",
+"kind": "must",
+"text": "URLs in the video sitemap must be accessible on a supported protocol: HTTP and FTP (streaming protocols are not supported).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-10",
+"kind": "must",
+"text": "Each video tag can only be added one time per video, unless otherwise specified.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-11",
+"kind": "must",
+"text": "Required tags: <video:video> (one per video on the hosting page), <video:thumbnail_loc>, <video:title>, <video:description> (namespace http://www.google.com/schemas/sitemap-video/1.1).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-12",
+"kind": "must",
+"text": "It's required to provide either a <video:content_loc> or <video:player_loc> tag.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-13",
+"kind": "should",
+"text": "We recommend providing <video:content_loc> if possible (the most effective way for Google to fetch video files); if not available, provide <video:player_loc>.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-14",
+"kind": "must",
+"text": "<video:thumbnail_loc> points to the video thumbnail image file; follow the video thumbnail requirements.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-15",
+"kind": "must",
+"text": "In <video:title> and <video:description> all HTML entities must be escaped or wrapped in a CDATA block.",
+"check": "auto:sitemap.xml_invalid",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-16",
+"kind": "should",
+"text": "We recommend that <video:title> match the video title displayed on the web page where the video is embedded.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-17",
+"kind": "must",
+"text": "<video:description>: maximum 2048 characters.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-18",
+"kind": "must",
+"text": "<video:description> must match the description displayed on the web page where the video is embedded (not necessarily word-for-word).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-19",
+"kind": "must",
+"text": "<video:content_loc> must point to the actual video media file in one of the supported formats; HTML and Flash aren't supported formats.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-20",
+"kind": "must_not",
+"text": "<video:content_loc> must not be the same as the URL in the parent <loc> tag (it is the equivalent of VideoObject.contentUrl).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-21",
+"kind": "should",
+"text": "If you want to restrict access to your content but still have it crawled, ensure that Googlebot can access it by using verifying Googlebot.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-22",
+"kind": "must_not",
+"text": "<video:player_loc> (URL of a player, usually the src of <embed>) must not be the same as the <loc> URL.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-24",
+"kind": "must",
+"text": "Optional <video:duration>: duration in seconds, value from 1 to 28800 (8 hours).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-25",
+"kind": "should",
+"text": "Optional <video:expiration_date> (W3C format: YYYY-MM-DD or YYYY-MM-DDThh:mm:ss+TZD): omit if the video doesn't expire; if present, Google Search won't show your video after this date.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-26",
+"kind": "should",
+"text": "For recurring videos at the same URL, update <video:expiration_date> to the new expiration date.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-27",
+"kind": "must",
+"text": "Optional <video:rating>: float from 0.0 (low) to 5.0 (high).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-32",
+"kind": "must",
+"text": "If <video:restriction> is used, the relationship attribute is required: allow (listed countries allowed, unlisted denied) or deny (listed denied, unlisted allowed).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-34",
+"kind": "must",
+"text": "If <video:platform> is used, the relationship attribute is required: allow (omitted platforms denied) or deny (omitted platforms allowed).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-36",
+"kind": "must",
+"text": "Optional <video:uploader>: the string value can be a maximum of 255 characters.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-37",
+"kind": "must",
+"text": "The optional info attribute of <video:uploader> (URL with information about the uploader) must be in the same domain as the <loc> tag.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-39",
+"kind": "must",
+"text": "Create a new <video:tag> element for each tag; a maximum of 32 tags is permitted per video.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-42",
+"kind": "must",
+"text": "mRSS required tags: <media:content>, <media:player> or the url attribute, <media:title>, <media:description>, <media:thumbnail>.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-43",
+"kind": "must",
+"text": "<media:content> attributes: medium (set to video) and url (direct URL to the raw video content); if url isn't specified you must specify <media:player>.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-44",
+"kind": "should",
+"text": "The duration attribute of <media:content> (length in seconds) is optional but recommended.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-45",
+"kind": "must",
+"text": "You must specify at least one of <media:player> or the url attribute in <media:content>.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-46",
+"kind": "must_not",
+"text": "The <media:player> URL must not be the same as the content of the <loc> tag, and it can't be the same URL as the <link> tag (the page hosting the video).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-47",
+"kind": "must",
+"text": "<media:title>: maximum 100 characters; all HTML entities must be escaped or wrapped in a CDATA block.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-48",
+"kind": "must",
+"text": "<media:description>: maximum 2048 characters; all HTML entities must be escaped or wrapped in a CDATA block.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-49",
+"kind": "must",
+"text": "<media:thumbnail> is a URL to a preview thumbnail; follow the video thumbnail requirements.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-52",
+"kind": "must",
+"text": "If <media:restriction> is used, required attributes: type set to country (only country restrictions are supported) and relationship (allow or deny).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-53",
+"kind": "must_not",
+"text": "Don't use <media:price> for videos that are available without payment.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+},
+{
+"id": "G-VIDEO-SITEMAPS-55",
+"kind": "must",
+"text": "If <media:price> is used, required attributes: currency (ISO 4217) and type (rent, purchase, package, or subscription).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/video-sitemaps"
+}
+]

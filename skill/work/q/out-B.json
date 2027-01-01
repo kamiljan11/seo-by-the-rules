@@ -1,0 +1,1139 @@
+{
+ "packet": "B",
+ "questions": [
+  {
+   "id": "Q-B-CRAWLERS-01",
+   "topic": "crawlers",
+   "scope": "owner",
+   "when": "feature:google-agent",
+   "ask": "WAF/CDN/bot rules: is verified Google-Agent allowed, without CAPTCHA or JS challenge (also widgets on forms/search), by a rule evaluated before ASN, managed-bot and AI-agent blocks, covering search, filters, detail, cart, booking and XHR/GraphQL/api calls, and exempt or allowed for in per-IP rate limits? Fail: only the homepage is allowed.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-ALLOW-GOOGLE-AGENT-01",
+    "G-ALLOW-GOOGLE-AGENT-07",
+    "G-ALLOW-GOOGLE-AGENT-08",
+    "G-ALLOW-GOOGLE-AGENT-09",
+    "G-ALLOW-GOOGLE-AGENT-10",
+    "G-ALLOW-GOOGLE-AGENT-11"
+   ]
+  },
+  {
+   "id": "Q-B-CRAWLERS-02",
+   "topic": "crawlers",
+   "scope": "owner",
+   "when": "feature:google-agent",
+   "ask": "If Google-Agent is not verified automatically: do you check both a User-Agent containing Google-Agent and an IP in user-triggered-agents.json (IP rules kept synced), verify Signature/Signature-Input for Signature-Agent https://agent.bot.goog (Web Bot Auth) when sent, and do proxies/load balancers keep client IP, User-Agent and the three Signature headers?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-ALLOW-GOOGLE-AGENT-05",
+    "G-ALLOW-GOOGLE-AGENT-06",
+    "G-ALLOW-GOOGLE-AGENT-12",
+    "G-ALLOW-GOOGLE-AGENT-13"
+   ]
+  },
+  {
+   "id": "Q-B-CRAWLERS-03",
+   "topic": "crawlers",
+   "scope": "owner",
+   "when": "feature:bot-verification",
+   "ask": "Where logs, firewall or code act on Google user agents: is the request verified as really from Google (IP ranges or reverse DNS), not trusted by User-Agent string alone, and do log searches/filters use a wildcard for the Chrome/W.X.Y.Z version instead of a fixed number? Fail: allow-list matching only the string 'Googlebot'.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-GOOGLE-COMMON-CRAWLERS-04",
+    "G-GOOGLE-COMMON-CRAWLERS-16",
+    "G-GOOGLE-SPECIAL-CASE-CRAWLERS-03",
+    "G-GOOGLE-USER-TRIGGERED-FETCHERS-03"
+   ]
+  },
+  {
+   "id": "Q-B-CRAWLERS-04",
+   "topic": "crawlers",
+   "scope": "owner",
+   "when": "feature:app",
+   "ask": "If the site receives APIs-Google push notifications: is its TLS certificate valid (not self-signed, not from an untrusted issuer, not revoked), and does the endpoint answer notifications within seconds so they are not retried? Pass also if no push notifications are used.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-APIS-USER-AGENT-04",
+    "G-APIS-USER-AGENT-05"
+   ]
+  },
+  {
+   "id": "Q-B-CACHING-01",
+   "topic": "caching",
+   "scope": "site",
+   "when": "always",
+   "ask": "Fetch headers of a few pages and assets. Pass: ETag sent (preferably with Last-Modified too); any Last-Modified uses HTTP date format, e.g. 'Fri, 4 Sep 1998 19:15:56 GMT'; Cache-Control max-age reflects how long content stays unchanged (not required). Fail: no validator at all, or Last-Modified like '2026-01-05'.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-OVERVIEW-GOOGLE-CRAWLERS-11",
+    "G-OVERVIEW-GOOGLE-CRAWLERS-13",
+    "G-OVERVIEW-GOOGLE-CRAWLERS-15",
+    "G-OVERVIEW-GOOGLE-CRAWLERS-16"
+   ]
+  },
+  {
+   "id": "Q-B-CRAWL-01",
+   "topic": "crawl",
+   "scope": "owner",
+   "when": "feature:troubleshooting",
+   "ask": "Have any URLs answered 500, 503 or 429 (e.g. to slow Google crawling, or during downtime/maintenance) for more than 1-2 days? Pass: never beyond 1-2 days. Longer can drop those URLs from Google's index. Check server logs or Search Console crawl stats.",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-REDUCE-CRAWL-RATE-06"
+   ]
+  },
+  {
+   "id": "Q-B-CRAWL-02",
+   "topic": "crawl",
+   "scope": "owner",
+   "when": "feature:custom-robots-rules",
+   "ask": "Is content published or syndicated on other domains than this one? Pass: the wanted robots.txt controls (e.g. Google-Extended) are applied on every domain where your content is published, or there is no such domain. Fail: blocked here, open on a second domain carrying the same content.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-GOOGLE-EXTENDED-06"
+   ]
+  },
+  {
+   "id": "Q-B-TROUBLESHOOTING-01",
+   "topic": "troubleshooting",
+   "scope": "owner",
+   "when": "feature:troubleshooting",
+   "ask": "If a Google testing tool (URL Inspection, Rich Results Test) reports an access error: was the page confirmed not blocked by robots.txt and not behind login, and tried from outside your firewall, another computer or a Chrome Incognito window? Pass also if no such error occurred.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-DEBUG-08",
+    "G-DEBUG-09"
+   ]
+  },
+  {
+   "id": "Q-B-REDIRECTS-01",
+   "topic": "redirects",
+   "scope": "site",
+   "when": "feature:redirects",
+   "ask": "Test the redirects. Pass: a permanent move (URL to change in Search) uses server-side 301/308; a temporary one uses 302/303/307; the type matches how long it stays and which URL should show in results; a permanent redirect used to fix duplicates only retires a duplicate page. Fail: 302 for a page moved for good.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-301-REDIRECTS-04",
+    "G-301-REDIRECTS-08",
+    "G-301-REDIRECTS-09",
+    "G-301-REDIRECTS-22",
+    "G-CONSOLIDATE-DUPLICATE-URLS-16"
+   ]
+  },
+  {
+   "id": "Q-B-REDIRECTS-02",
+   "topic": "redirects",
+   "scope": "site",
+   "when": "feature:redirects",
+   "ask": "How is each redirect made? Pass: server-side; else meta refresh in <head> or HTTP header; JavaScript only if neither is possible, setting location in a <head> script; crypto redirect only as last resort. Where no redirect is possible, the old page links to the new one with a short note. Fail: location.href in the footer on a server that can send 301.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-301-REDIRECTS-05",
+    "G-301-REDIRECTS-06",
+    "G-301-REDIRECTS-13",
+    "G-301-REDIRECTS-15",
+    "G-301-REDIRECTS-16"
+   ]
+  },
+  {
+   "id": "Q-B-REDIRECTS-03",
+   "topic": "redirects",
+   "scope": "owner",
+   "when": "feature:redirects",
+   "ask": "If redirects are made with PHP header(): are the headers set before any output is sent (no text, whitespace or HTML before header())? Pass also if PHP header() is not used.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-301-REDIRECTS-10"
+   ]
+  },
+  {
+   "id": "Q-B-REDIRECTS-04",
+   "topic": "redirects",
+   "scope": "owner",
+   "when": "feature:site-move",
+   "ask": "After merging sites or removing pages: do links to outdated URLs redirect to the matching new page (e.g. old /pricing -> new /pricing, not everything to the homepage), and are removed pages redirected where you want users sent to a replacement?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-301-REDIRECTS-20"
+   ]
+  },
+  {
+   "id": "Q-B-DUPLICATES-01",
+   "topic": "duplicates",
+   "scope": "site",
+   "when": "always",
+   "ask": "Try http/https, www/non-www, /index.html, /home and trailing-slash variants of the home page and a few pages. Pass: one variant is preferred and the others redirect to it server-side (HTTP redirect); no other duplicate pages are left live without redirect. Fail: http://, www and /index.html each answer 200.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-301-REDIRECTS-01",
+    "G-CONSOLIDATE-DUPLICATE-URLS-31",
+    "G-CONSOLIDATE-DUPLICATE-URLS-32"
+   ]
+  },
+  {
+   "id": "Q-B-HTTPS-01",
+   "topic": "https",
+   "scope": "site",
+   "when": "always",
+   "ask": "Check the certificate on every host variant (apex, www, subdomains). Pass: valid TLS certificate matching the full host name (or a wildcard covering it), and no HTTPS URL redirects to HTTP. Fail: certificate issued for another host, expired certificate, https->http redirect.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CONSOLIDATE-DUPLICATE-URLS-36",
+    "G-CONSOLIDATE-DUPLICATE-URLS-38",
+    "G-CONSOLIDATE-DUPLICATE-URLS-42"
+   ]
+  },
+  {
+   "id": "Q-B-CANONICAL-01",
+   "topic": "canonical",
+   "scope": "site",
+   "when": "always",
+   "ask": "Compare rel=canonical, Link header, sitemap and internal links. Pass: each page has one canonical URL, the same everywhere; duplicates and the canonical page carry it in <head>; internal links use it; it is listed in the sitemap; preferably only one of link element or header (header URL absolute). Fail: sitemap says /a, canonical says /a/?ref=1.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CONSOLIDATE-DUPLICATE-URLS-07",
+    "G-CONSOLIDATE-DUPLICATE-URLS-12",
+    "G-CONSOLIDATE-DUPLICATE-URLS-19",
+    "G-CONSOLIDATE-DUPLICATE-URLS-20",
+    "G-CONSOLIDATE-DUPLICATE-URLS-28",
+    "G-CONSOLIDATE-DUPLICATE-URLS-29",
+    "G-CONSOLIDATE-DUPLICATE-URLS-40"
+   ]
+  },
+  {
+   "id": "Q-B-INDEXING-01",
+   "topic": "indexing",
+   "scope": "site",
+   "when": "always",
+   "ask": "Check robots meta/X-Robots-Tag per page. Pass: every page meant to be kept out of search has <meta name=\"robots\" content=\"noindex\"> in <head> (name=\"googlebot\" only to target Google alone); no page meant to be indexed has noindex in its original HTML; noindex is not used just to pick a canonical among duplicates (use rel=canonical).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-BLOCK-INDEXING-07",
+    "G-OVERVIEW-06",
+    "G-CONSOLIDATE-DUPLICATE-URLS-10",
+    "G-JAVASCRIPT-SEO-BASICS-28"
+   ]
+  },
+  {
+   "id": "Q-B-PRIVACY-01",
+   "topic": "privacy",
+   "scope": "site",
+   "when": "always",
+   "ask": "Is any confidential or private content (customer data, internal documents, member-only files, staging copy) reachable without a password? Open links, sitemap and obvious paths found in the site. Pass: all such content needs authorisation; robots.txt, noindex or an unlisted URL alone is a fail.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CONTROL-WHAT-YOU-SHARE-07"
+   ]
+  },
+  {
+   "id": "Q-B-ROBOTS-01",
+   "topic": "robots",
+   "scope": "site",
+   "when": "feature:custom-robots-rules",
+   "ask": "Read robots.txt. Pass: it is not used to handle duplicates or choose canonicals. Fail: Disallow on ?sort=, print or other duplicate versions of pages so that Google picks another URL (blocked URLs can still be indexed without content; use rel=canonical or redirects).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CONSOLIDATE-DUPLICATE-URLS-05"
+   ]
+  },
+  {
+   "id": "Q-B-MULTILINGUAL-01",
+   "topic": "multilingual",
+   "scope": "site",
+   "when": "feature:multilingual",
+   "ask": "Language/country versions: pass if alternates are declared with link rel=alternate hreflang (or sitemap/header equivalent) plus any other fitting annotations, not with rel=canonical, and each page's canonical is in the same language (or the best substitute). Fail: /de/ page canonicalised to the English page.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CONSOLIDATE-DUPLICATE-URLS-11",
+    "G-CONSOLIDATE-DUPLICATE-URLS-22",
+    "G-CONSOLIDATE-DUPLICATE-URLS-43"
+   ]
+  },
+  {
+   "id": "Q-B-MULTILINGUAL-02",
+   "topic": "multilingual",
+   "scope": "site",
+   "when": "feature:geo-variants",
+   "ask": "Regional variants in the same language on different URLs (e.g. en-gb and en-us): pass if they use both a rel=canonical and hreflang annotations for the variants. Fail: near-identical regional pages with no hreflang, or without any canonical.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CANONICALIZATION-06"
+   ]
+  },
+  {
+   "id": "Q-B-SITEMAP-01",
+   "topic": "sitemap",
+   "scope": "site",
+   "when": "always",
+   "ask": "Open the sitemap(s). Pass: a sitemap exists (needed for large, new, media-rich or News sites; fine to skip only on a tiny well-linked site) and lists the preferred canonical URLs you want in Search, not every variant leading to the same content; no http:// version where HTTPS exists, in sitemap or hreflang.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-BUILD-SITEMAP-12",
+    "G-BUILD-SITEMAP-27",
+    "G-CONSOLIDATE-DUPLICATE-URLS-37",
+    "G-OVERVIEW-07"
+   ]
+  },
+  {
+   "id": "Q-B-SITEMAP-02",
+   "topic": "sitemap",
+   "scope": "site",
+   "when": "always",
+   "ask": "Sitemap files: UTF-8, preferably at site root, URL-safe file name. A text sitemap ends in .txt with one URL per line, nothing else. Each image/news/video/hreflang extension declares its xmlns on <urlset>, puts its tags one after another in the matching <url> and follows that extension's documentation. Pass if all that applies holds.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-BUILD-SITEMAP-08",
+    "G-BUILD-SITEMAP-10",
+    "G-BUILD-SITEMAP-24",
+    "G-BUILD-SITEMAP-25",
+    "G-BUILD-SITEMAP-26",
+    "G-BUILD-SITEMAP-29",
+    "G-COMBINE-SITEMAP-EXTENSIONS-01",
+    "G-COMBINE-SITEMAP-EXTENSIONS-03",
+    "G-COMBINE-SITEMAP-EXTENSIONS-04"
+   ]
+  },
+  {
+   "id": "Q-B-SITEMAP-03",
+   "topic": "sitemap",
+   "scope": "owner",
+   "when": "always",
+   "ask": "How is the sitemap produced? Pass: with more than a few dozen URLs it is generated by the site software/CMS (by hand only below that), and <lastmod> changes only on significant updates (main content, structured data, links), not on a copyright-year change or every build.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-BUILD-SITEMAP-18",
+    "G-BUILD-SITEMAP-28",
+    "G-BUILD-SITEMAP-31"
+   ]
+  },
+  {
+   "id": "Q-B-SITEMAP-04",
+   "topic": "sitemap",
+   "scope": "owner",
+   "when": "feature:large-site",
+   "ask": "If the site has a large number of URLs (also new sites and site moves): was a sitemap submitted to Google (Search Console or robots.txt), including language, video, image or news metadata where relevant? Pass also for a small established site.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-ASK-GOOGLE-TO-RECRAWL-07"
+   ]
+  },
+  {
+   "id": "Q-B-SITEMAP-05",
+   "topic": "sitemap",
+   "scope": "owner",
+   "when": "feature:large-site",
+   "ask": "If sitemaps are cross-submitted for several sites: are all of them uploaded to one site you control? Pass also if you do not cross-submit.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-BUILD-SITEMAP-41"
+   ]
+  },
+  {
+   "id": "Q-B-NEWS-01",
+   "topic": "news",
+   "scope": "site",
+   "when": "feature:news",
+   "ask": "News sitemap: pass if a publisher has one, updated (same file, not a new sitemap per update) as articles are published, holding only URLs of articles from the last 2 days (older URLs or their <news:news> removed), publication_date = first publication on the site, not time added; general sitemap rules also met.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-NEWS-SITEMAP-02",
+    "G-NEWS-SITEMAP-03",
+    "G-NEWS-SITEMAP-04",
+    "G-NEWS-SITEMAP-05",
+    "G-NEWS-SITEMAP-14",
+    "G-NEWS-SITEMAP-17"
+   ]
+  },
+  {
+   "id": "Q-B-NEWS-02",
+   "topic": "news",
+   "scope": "site",
+   "when": "feature:news",
+   "ask": "News sitemap tags: news:news, publication, name, language, publication_date, title present; one news:news per url, one publication per news:news, max 1,000 per file; name as on news.google.com without parentheses; ISO 639 language (zh-cn/zh-tw); W3C date; title as on site, without author, publication name or date.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-NEWS-SITEMAP-07",
+    "G-NEWS-SITEMAP-08",
+    "G-NEWS-SITEMAP-09",
+    "G-NEWS-SITEMAP-10",
+    "G-NEWS-SITEMAP-11",
+    "G-NEWS-SITEMAP-12",
+    "G-NEWS-SITEMAP-13",
+    "G-NEWS-SITEMAP-15",
+    "G-NEWS-SITEMAP-16"
+   ]
+  },
+  {
+   "id": "Q-B-HEAD-01",
+   "topic": "head",
+   "scope": "site",
+   "when": "always",
+   "ask": "Inspect raw HTML of each template. Pass: <head> is valid with all parents closed, contains only title, meta, link, script, style, base, noscript, template, and rel=canonical sits inside it. Fail: <div> or <img> in <head>, an unclosed tag, canonical in <body>.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-VALID-PAGE-METADATA-01",
+    "G-VALID-PAGE-METADATA-03",
+    "G-SPECIAL-TAGS-19",
+    "G-CONSOLIDATE-DUPLICATE-URLS-24"
+   ]
+  },
+  {
+   "id": "Q-B-HEAD-02",
+   "topic": "head",
+   "scope": "site",
+   "when": "always",
+   "ask": "Encoding: pass if pages are served as UTF-8/Unicode (preferred), and any http-equiv Content-Type meta has a quoted content value, e.g. content=\"text/html; charset=utf-8\". Fail: unquoted content=text/html; charset=utf-8 (charset may be misread).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SPECIAL-TAGS-11",
+    "G-SPECIAL-TAGS-12"
+   ]
+  },
+  {
+   "id": "Q-B-HEAD-03",
+   "topic": "head",
+   "scope": "owner",
+   "when": "feature:monitoring",
+   "ask": "If a google-site-verification meta tag is used: do its name and content match exactly what Search Console gave, including upper/lower case? Pass also if verification is done another way.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-SPECIAL-TAGS-10"
+   ]
+  },
+  {
+   "id": "Q-B-HEAD-04",
+   "topic": "head",
+   "scope": "page",
+   "when": "always",
+   "ask": "Does the page have its own <title> and meta description that describe this page specifically and differ from other pages? Fail example: every page titled 'Company - Welcome' with the same description.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-JAVASCRIPT-SEO-BASICS-10"
+   ]
+  },
+  {
+   "id": "Q-B-URLS-01",
+   "topic": "urls",
+   "scope": "site",
+   "when": "always",
+   "ask": "Look at URLs and hrefs. Pass: crawlable syntax per IETF STD 66: reserved characters percent-encoded, non-ASCII percent-encoded in hrefs, parameters as key=value joined by &, several values separated by e.g. a comma. Fail: ?category:shoes or [color:red], ',,' used instead of & or =, raw spaces.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-URL-STRUCTURE-01",
+    "G-URL-STRUCTURE-02",
+    "G-URL-STRUCTURE-04",
+    "G-URL-STRUCTURE-08"
+   ]
+  },
+  {
+   "id": "Q-B-URLS-02",
+   "topic": "urls",
+   "scope": "site",
+   "when": "always",
+   "ask": "URL paths: pass if logically organised and readable, words in the audience's language (transliterated if needed) instead of long IDs, separated by hyphens (not underscores, not joined like /summerclothingsale), and one consistent case if the server treats /Apple and /apple alike.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-URL-STRUCTURE-05",
+    "G-URL-STRUCTURE-06",
+    "G-URL-STRUCTURE-07",
+    "G-URL-STRUCTURE-09",
+    "G-URL-STRUCTURE-11"
+   ]
+  },
+  {
+   "id": "Q-B-URLS-03",
+   "topic": "urls",
+   "scope": "site",
+   "when": "always",
+   "ask": "Do internal links avoid parent-relative URLs such as href=\"../../page\" (use root-relative \"/page\" or absolute)? With a server that does not return 404 for bad paths these create endless URL spaces. Pass: none found.",
+   "evidence": "absence",
+   "severity": "medium",
+   "rules": [
+    "G-URL-STRUCTURE-18"
+   ],
+   "hint": "(href)\\s*=\\s*[\"'](\\.\\./)"
+  },
+  {
+   "id": "Q-B-URLS-04",
+   "topic": "urls",
+   "scope": "site",
+   "when": "feature:url-parameters",
+   "ask": "Parameter URLs: pass if parameters that don't change content are trimmed, no large sets of multi-parameter URLs show the same or similar content, and problematic/dynamic ones (internal search results, sorting, filtering, calendars) are considered for robots.txt blocking. Fail: endless ?sort=&ref= combinations open to crawl.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-URL-STRUCTURE-10",
+    "G-URL-STRUCTURE-13",
+    "G-URL-STRUCTURE-16",
+    "G-URL-STRUCTURE-19"
+   ]
+  },
+  {
+   "id": "Q-B-URLS-05",
+   "topic": "urls",
+   "scope": "site",
+   "when": "feature:faceted-navigation",
+   "ask": "Faceted navigation: pass if crawling of filter URLs is managed (robots.txt, fragments or similar) so combined filters do not explode into huge URL numbers, while Googlebot still reaches every item page through a few lists. Fail: every filter combination is a crawlable link.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-URL-STRUCTURE-14",
+    "G-URL-STRUCTURE-20"
+   ]
+  },
+  {
+   "id": "Q-B-URLS-06",
+   "topic": "urls",
+   "scope": "site",
+   "when": "feature:events",
+   "ask": "If there is an infinite calendar: do links to dynamically created future calendar pages carry rel=nofollow? Pass also if there is no endless calendar.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-URL-STRUCTURE-17"
+   ]
+  },
+  {
+   "id": "Q-B-URLS-07",
+   "topic": "urls",
+   "scope": "site",
+   "when": "feature:geo-variants",
+   "ask": "Multi-regional site: does the URL structure make the target region clear, e.g. country domain (example.de) or country subdirectory on a gTLD (example.com/de/)? Fail: regions distinguished only by cookie or ?loc= parameter.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-URL-STRUCTURE-12"
+   ]
+  },
+  {
+   "id": "Q-B-STATUS-01",
+   "topic": "status",
+   "scope": "site",
+   "when": "always",
+   "ask": "Open a made-up URL and a missing item. Pass: meaningful status (404 not found, 401 behind login); in a client-routed app, error views either JS-redirect to a URL answering 404 (e.g. /not-found) or add robots noindex by JS. Fail: 'Page not found' text served with 200 (soft 404).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-JAVASCRIPT-SEO-BASICS-18",
+    "G-JAVASCRIPT-SEO-BASICS-20",
+    "G-FIX-SEARCH-JAVASCRIPT-05"
+   ]
+  },
+  {
+   "id": "Q-B-JAVASCRIPT-01",
+   "topic": "javascript",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "Navigate between views. Pass: each distinct content has its own path/query URL, client routing uses the History API, and URL fragments never load different content. Fail example: <a href=\"#/products\"> or a hashchange handler swapping the page body.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-URL-STRUCTURE-03",
+    "G-FIX-SEARCH-JAVASCRIPT-08",
+    "G-FIX-SEARCH-JAVASCRIPT-09",
+    "G-JAVASCRIPT-SEO-BASICS-22",
+    "G-JAVASCRIPT-SEO-BASICS-23"
+   ]
+  },
+  {
+   "id": "Q-B-JAVASCRIPT-02",
+   "topic": "javascript",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "Compare the HTML served to a Googlebot user agent and to a browser. Pass: server-side/static rendering or hydration, no dynamic rendering (a temporary workaround only); if it is used, bots get similar content. Fail (cloaking): users see cats, crawlers see dogs.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-DYNAMIC-RENDERING-01",
+    "G-DYNAMIC-RENDERING-02",
+    "G-DYNAMIC-RENDERING-06",
+    "G-DYNAMIC-RENDERING-08"
+   ]
+  },
+  {
+   "id": "Q-B-JAVASCRIPT-03",
+   "topic": "javascript",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "Load pages in a fresh browser with no storage or cookies and all permission prompts denied. Pass: all content is accessible without granting camera/location/etc. and without data kept from earlier loads (localStorage, sessionStorage, cookies). Fail: content appears only after a second visit or after 'Allow'.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-FIX-SEARCH-JAVASCRIPT-07",
+    "G-FIX-SEARCH-JAVASCRIPT-10"
+   ]
+  },
+  {
+   "id": "Q-B-JAVASCRIPT-04",
+   "topic": "javascript",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "Read the scripts/test with WebGL, WebSocket and WebRTC off. Pass: code is Google-compatible, critical APIs are feature-detected with fallback or polyfill (differential serving; polyfill limits checked), and content also loads over plain HTTP. Fail: content only arrives by WebSocket, or a blank page without WebGL.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-FIX-SEARCH-JAVASCRIPT-12",
+    "G-FIX-SEARCH-JAVASCRIPT-13",
+    "G-JAVASCRIPT-SEO-BASICS-15",
+    "G-JAVASCRIPT-SEO-BASICS-16",
+    "G-JAVASCRIPT-SEO-BASICS-17"
+   ]
+  },
+  {
+   "id": "Q-B-JAVASCRIPT-05",
+   "topic": "javascript",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "Look at JS and CSS file names. Pass: long-cached assets carry a content fingerprint (e.g. main.2bb85551.js) that changes with content. Fail: main.js or style.css cached for a long time, so Googlebot may render with stale files.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-FIX-SEARCH-JAVASCRIPT-11",
+    "G-JAVASCRIPT-SEO-BASICS-29"
+   ]
+  },
+  {
+   "id": "Q-B-JAVASCRIPT-06",
+   "topic": "javascript",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "If web components/shadow DOM are used: does the rendered HTML (URL Inspection, Rich Results Test or headless DOM) contain all expected content, with light DOM projected via <slot> (or a component that does so)? Pass also if no web components are used.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-FIX-SEARCH-JAVASCRIPT-14",
+    "G-FIX-SEARCH-JAVASCRIPT-15",
+    "G-JAVASCRIPT-SEO-BASICS-33"
+   ]
+  },
+  {
+   "id": "Q-B-JAVASCRIPT-07",
+   "topic": "javascript",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "Are JavaScript errors kept out of the visible page (no error dumps or stack traces users or Googlebot could index)? Optionally, client errors are collected and audited. Pass: no error text in the rendered page and console errors do not block content.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-FIX-SEARCH-JAVASCRIPT-04",
+    "G-FIX-SEARCH-JAVASCRIPT-19"
+   ]
+  },
+  {
+   "id": "Q-B-JAVASCRIPT-08",
+   "topic": "javascript",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "Compare meta tags in raw HTML and rendered DOM. Pass: meta tags are not injected or changed by JavaScript, or, where unavoidable, the result was tested and is correct. Fail: description or robots meta appears or differs only after scripts run, untested.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SPECIAL-TAGS-22"
+   ]
+  },
+  {
+   "id": "Q-B-JAVASCRIPT-09",
+   "topic": "javascript",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "If structured data is generated by JavaScript: does the rendered DOM contain it, parsing without errors (Rich Results Test or headless render)? Pass also if all structured data is in the server HTML.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-JAVASCRIPT-SEO-BASICS-31"
+   ]
+  },
+  {
+   "id": "Q-B-PAYWALL-01",
+   "topic": "paywall",
+   "scope": "site",
+   "when": "feature:paywall",
+   "ask": "Paywall: fetch a locked article without subscribing. Pass: full content is sent only after subscription status is confirmed. Fail: full text is in the server response and merely hidden by JavaScript/CSS.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-FIX-SEARCH-JAVASCRIPT-16"
+   ]
+  },
+  {
+   "id": "Q-B-PAYWALL-02",
+   "topic": "paywall",
+   "scope": "site",
+   "when": "feature:paywall",
+   "ask": "If paywalled content must not be read aloud by Google: do those pages carry subscription/paywalled-content structured data with isAccessibleForFree set to False? Pass also if read-aloud is acceptable to you.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-READ-ALOUD-USER-AGENT-04"
+   ]
+  },
+  {
+   "id": "Q-B-LAZY-01",
+   "topic": "lazy",
+   "scope": "site",
+   "when": "feature:lazy-loading",
+   "ask": "Render without scrolling or clicking (tall viewport). Pass: offscreen images/content load when they enter the viewport (native loading=lazy, IntersectionObserver), with real src in <img>/<video>; nothing primary needs click, swipe or typing; above-the-fold content is not lazy; implementation was tested.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LAZY-LOADING-02",
+    "G-LAZY-LOADING-03",
+    "G-LAZY-LOADING-04",
+    "G-LAZY-LOADING-05",
+    "G-LAZY-LOADING-11",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-10",
+    "G-JAVASCRIPT-SEO-BASICS-34"
+   ]
+  },
+  {
+   "id": "Q-B-PAGINATION-01",
+   "topic": "pagination",
+   "scope": "site",
+   "when": "feature:pagination",
+   "ask": "Infinite scroll/pagination: pass if each chunk has its own persistent URL with stable content (e.g. ?page=12, never ?date=yesterday), pages link to each other in sequence with <a href>, and on scroll the address is updated with the History API to the chunk in view.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LAZY-LOADING-06",
+    "G-LAZY-LOADING-07",
+    "G-LAZY-LOADING-08",
+    "G-LAZY-LOADING-09",
+    "G-LAZY-LOADING-10"
+   ]
+  },
+  {
+   "id": "Q-B-MOBILE-01",
+   "topic": "mobile",
+   "scope": "page",
+   "when": "always",
+   "ask": "Render at 375px and desktop. Pass: mobile-friendly by responsive design (recommended), dynamic serving or separate URLs; page and resources load and render on mobile; primary content is the same as on desktop. Fail: horizontal scrolling desktop layout, or text/sections missing from the mobile DOM.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-02",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-03",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-04",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-08",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-12",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-45"
+   ]
+  },
+  {
+   "id": "Q-B-MOBILE-02",
+   "topic": "mobile",
+   "scope": "site",
+   "when": "feature:separate-mobile-urls",
+   "ask": "Separate URLs/dynamic serving: pass if mobile and desktop have the same robots meta tags, no noindex/nofollow on mobile, and robots.txt rules (normally identical) and meta rules were verified to work on both versions.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-09",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-46",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-38"
+   ]
+  },
+  {
+   "id": "Q-B-MOBILE-03",
+   "topic": "mobile",
+   "scope": "site",
+   "when": "feature:separate-mobile-urls",
+   "ask": "Separate URLs/dynamic serving: pass if mobile has the same meaningful headings, equivalent title and meta description, and the same structured data as desktop, with URLs in it changed to mobile URLs (if prioritising: Breadcrumb, Product, VideoObject first).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-15",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-16",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-17",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-18",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-20"
+   ]
+  },
+  {
+   "id": "Q-B-MOBILE-04",
+   "topic": "mobile",
+   "scope": "site",
+   "when": "feature:separate-mobile-urls",
+   "ask": "Separate URLs/dynamic serving: pass if mobile keeps the same image alt text (descriptive), titles, captions, filenames, surrounding text, the same image URLs and the same video structured data as desktop.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-25",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-26",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-27",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-30"
+   ]
+  },
+  {
+   "id": "Q-B-MOBILE-05",
+   "topic": "mobile",
+   "scope": "site",
+   "when": "feature:separate-mobile-urls",
+   "ask": "Separate mobile URLs: pass if desktop and mobile give the same status (no error only on mobile), mobile URLs have no # fragments, and each distinct desktop page has its own mobile equivalent. Fail: many desktop URLs redirect to the mobile home page.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-32",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-33",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-34"
+   ]
+  },
+  {
+   "id": "Q-B-MOBILE-06",
+   "topic": "mobile",
+   "scope": "site",
+   "when": "feature:separate-mobile-urls",
+   "ask": "Separate mobile URLs: desktop is canonical with self rel=canonical and rel=alternate media=\"only screen and (max-width: 640px)\" to mobile; mobile canonical points to desktop; hreflang links mobile to mobile and desktop to desktop. Pass only if all hold.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-36",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-39",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-40",
+    "G-CONSOLIDATE-DUPLICATE-URLS-21"
+   ]
+  },
+  {
+   "id": "Q-B-MOBILE-07",
+   "topic": "mobile",
+   "scope": "site",
+   "when": "feature:separate-mobile-urls",
+   "ask": "Separate mobile and desktop URLs: does the sitemap list only one version of each page, or, if it lists both, annotate which is desktop and which mobile?",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-BUILD-SITEMAP-13"
+   ]
+  },
+  {
+   "id": "Q-B-MOBILE-08",
+   "topic": "mobile",
+   "scope": "owner",
+   "when": "feature:separate-mobile-urls",
+   "ask": "Separate mobile site: does its server have enough capacity for a possible rise in Google's crawl rate (no timeouts or 5xx under load)?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-37"
+   ]
+  },
+  {
+   "id": "Q-B-MOBILE-09",
+   "topic": "mobile",
+   "scope": "page",
+   "when": "feature:ads",
+   "ask": "At mobile width: do ads follow the Better Ads Standards, e.g. no large ad at the top pushing content down, no pop-up or autoplay-with-sound ads? Fail: the first screen is mostly advertising.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-21"
+   ]
+  },
+  {
+   "id": "Q-B-IMAGES-01",
+   "topic": "images",
+   "scope": "page",
+   "when": "feature:images",
+   "ask": "Images on mobile: pass if sharp enough (not tiny/blurry), supported formats and tags (not a .jpg inside <image> in inline SVG, which is not indexed; SVG images are fine), and following image best practices (<img src>, descriptive alt and filename, relevant nearby text).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-22",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-23",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-43"
+   ]
+  },
+  {
+   "id": "Q-B-IMAGES-02",
+   "topic": "images",
+   "scope": "site",
+   "when": "feature:images",
+   "ask": "Load a page twice: do image URLs stay the same? Fail: URLs that change on every load (random token, timestamp query).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-24"
+   ]
+  },
+  {
+   "id": "Q-B-VIDEO-01",
+   "topic": "video",
+   "scope": "site",
+   "when": "feature:video",
+   "ask": "Load a video page twice: do video URLs stay the same? Fail: a video URL with a new token or timestamp on every load.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-28"
+   ]
+  },
+  {
+   "id": "Q-B-VIDEO-02",
+   "topic": "video",
+   "scope": "page",
+   "when": "feature:video",
+   "ask": "Video pages on mobile: pass if the video is a supported format inside <video>, <embed> or <object> (or a standard player iframe), easy to find without long scrolling, and follows video best practices (own watch page, thumbnail, title, description).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-29",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-31",
+    "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-44"
+   ]
+  },
+  {
+   "id": "Q-B-AMP-01",
+   "topic": "amp",
+   "scope": "site",
+   "when": "feature:amp",
+   "ask": "Validate AMP pages (AMP Test Tool/validator), including CMS-generated ones. Pass: valid AMP HTML per the specification, no errors, and Google's general and AMP guidelines followed. Fail: any validation error.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-AMP-04",
+    "G-AMP-05",
+    "G-AMP-08",
+    "G-ENHANCE-AMP-04",
+    "G-ENHANCE-AMP-09",
+    "G-ENHANCE-AMP-14",
+    "G-ENHANCE-AMP-16",
+    "G-VALIDATE-AMP-01",
+    "G-VALIDATE-AMP-09"
+   ]
+  },
+  {
+   "id": "Q-B-AMP-02",
+   "topic": "amp",
+   "scope": "site",
+   "when": "feature:amp",
+   "ask": "Compare AMP and canonical page. Pass: users get the same content and can complete the same actions, as far as possible. Fail: AMP is a teaser with a 'read on the full site' link, or the form/cart is missing.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-AMP-06",
+    "G-ENHANCE-AMP-03"
+   ]
+  },
+  {
+   "id": "Q-B-AMP-03",
+   "topic": "amp",
+   "scope": "site",
+   "when": "feature:amp",
+   "ask": "AMP linking: pass if pages are linked and discoverable, canonical (and mobile) pages carry rel=amphtml, URLs are understandable on the same domain (example.com/amp/x, /x/amp, x.amp.html, amp.example.com/x), canonical/AMP pair declared per AMP guidelines, and hreflang follows Google's rules.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-AMP-07",
+    "G-ENHANCE-AMP-01",
+    "G-ENHANCE-AMP-08",
+    "G-ENHANCE-AMP-10",
+    "G-VALIDATE-AMP-05",
+    "G-VALIDATE-AMP-06",
+    "G-VALIDATE-AMP-07",
+    "G-CONSOLIDATE-DUPLICATE-URLS-17"
+   ]
+  },
+  {
+   "id": "Q-B-AMP-04",
+   "topic": "amp",
+   "scope": "site",
+   "when": "feature:amp",
+   "ask": "Are AMP pages responsive (usable on desktop as well as mobile)? If AMP supports all needed functionality, consider standalone AMP pages serving both (not required).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-AMP-10",
+    "G-AMP-11"
+   ]
+  },
+  {
+   "id": "Q-B-AMP-05",
+   "topic": "amp",
+   "scope": "site",
+   "when": "feature:amp",
+   "ask": "If AMP pages do not appear in Search: are robots meta tags and X-Robots-Tag headers that restrict indexing removed from both canonical and AMP pages? Pass: neither carries any.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-VALIDATE-AMP-11"
+   ]
+  },
+  {
+   "id": "Q-B-AMP-06",
+   "topic": "amp",
+   "scope": "site",
+   "when": "feature:amp",
+   "ask": "Structured data on AMP: pass if it follows Google's structured data policies and feature guidelines, is built from a template for the content type, matches the canonical page's markup, and parses in the Rich Results Test.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-AMP-09",
+    "G-ENHANCE-AMP-05",
+    "G-ENHANCE-AMP-11",
+    "G-ENHANCE-AMP-13",
+    "G-VALIDATE-AMP-02",
+    "G-VALIDATE-AMP-12"
+   ]
+  },
+  {
+   "id": "Q-B-AMP-07",
+   "topic": "amp",
+   "scope": "site",
+   "when": "feature:amp",
+   "ask": "Does robots.txt allow Googlebot to crawl the canonical page, the AMP page and the URLs referenced in their structured data (images etc.)? Pass: none disallowed.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-VALIDATE-AMP-10"
+   ]
+  },
+  {
+   "id": "Q-B-AMP-08",
+   "topic": "amp",
+   "scope": "owner",
+   "when": "feature:amp",
+   "ask": "If AMP was removed: AMP-only removal = drop rel=amphtml and 301/302 the AMP URL to the canonical page (ask CMS provider if it does not); full removal = delete both versions and use Remove outdated content. Never just empty the files. Pass also if no AMP was removed.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-REMOVE-AMP-03",
+    "G-REMOVE-AMP-06",
+    "G-REMOVE-AMP-07",
+    "G-REMOVE-AMP-08",
+    "G-REMOVE-AMP-09",
+    "G-REMOVE-AMP-15"
+   ]
+  }
+ ],
+ "scripted": {
+  "G-BUILD-SITEMAP-05": [
+   "sitemap.limits"
+  ],
+  "G-BUILD-SITEMAP-33": [
+   "sitemap.limits"
+  ],
+  "G-COMBINE-SITEMAP-EXTENSIONS-06": [
+   "sitemap.limits"
+  ],
+  "G-BUILD-SITEMAP-14": [
+   "sitemap.xml_invalid"
+  ],
+  "G-BUILD-SITEMAP-23": [
+   "sitemap.xml_invalid"
+  ],
+  "G-BUILD-SITEMAP-30": [
+   "sitemap.xml_invalid"
+  ],
+  "G-BUILD-SITEMAP-11": [
+   "sitemap.relative_url"
+  ],
+  "G-BUILD-SITEMAP-17": [
+   "sitemap.lastmod_bad"
+  ],
+  "G-BUILD-SITEMAP-40": [
+   "sitemap.cross_host"
+  ],
+  "G-BUILD-SITEMAP-42": [
+   "robots.no_sitemap"
+  ],
+  "G-BLOCK-INDEXING-02": [
+   "robots.noindex_blocked"
+  ],
+  "G-BLOCK-INDEXING-12": [
+   "robots.noindex_blocked"
+  ],
+  "G-BLOCK-INDEXING-13": [
+   "robots.noindex_blocked"
+  ],
+  "G-CONSOLIDATE-DUPLICATE-URLS-08": [
+   "canonical.fragment"
+  ],
+  "G-CONSOLIDATE-DUPLICATE-URLS-23": [
+   "canonical.relative"
+  ],
+  "G-CONSOLIDATE-DUPLICATE-URLS-09": [
+   "canonical.missing"
+  ],
+  "G-ENHANCE-AMP-02": [
+   "canonical.missing"
+  ],
+  "G-VALIDATE-AMP-08": [
+   "canonical.missing"
+  ],
+  "G-CONSOLIDATE-DUPLICATE-URLS-13": [
+   "render.content_diff"
+  ],
+  "G-JAVASCRIPT-SEO-BASICS-12": [
+   "render.content_diff"
+  ],
+  "G-JAVASCRIPT-SEO-BASICS-13": [
+   "render.content_diff"
+  ],
+  "G-JAVASCRIPT-SEO-BASICS-24": [
+   "render.content_diff"
+  ],
+  "G-CONSOLIDATE-DUPLICATE-URLS-25": [
+   "canonical.multiple",
+   "render.content_diff"
+  ],
+  "G-JAVASCRIPT-SEO-BASICS-25": [
+   "canonical.multiple",
+   "render.content_diff"
+  ],
+  "G-JAVASCRIPT-SEO-BASICS-09": [
+   "render.client_side"
+  ],
+  "G-VALID-PAGE-METADATA-04": [
+   "head.invalid_element"
+  ],
+  "G-SPECIAL-TAGS-02": [
+   "meta.description_missing"
+  ],
+  "G-SPECIAL-TAGS-13": [
+   "redirect.meta_refresh"
+  ],
+  "G-URL-STRUCTURE-15": [
+   "url.quality"
+  ],
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-11": [
+   "robots.blocks_assets",
+   "robots.blocks_page"
+  ],
+  "G-ENHANCE-AMP-06": [
+   "robots.blocks_page"
+  ]
+ },
+ "na": {}
+}

@@ -1,0 +1,60 @@
+{
+ "packet": "H",
+ "questions": [
+  {
+   "id": "Q-H-DOMAINS-01",
+   "topic": "domains",
+   "scope": "owner",
+   "when": "always",
+   "ask": "Does the business own a second domain (or an old one) that shows the same content? Pass: it answers with a server-side 301 to the preferred domain, or there is none. Fail: two live domains with the same pages.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-CRAWLING-INDEX-FAQ-10",
+    "G-CRAWLING-INDEX-FAQ-17"
+   ]
+  },
+  {
+   "id": "Q-H-DOMAINS-02",
+   "topic": "domains",
+   "scope": "site",
+   "when": "always",
+   "ask": "Is every page served directly from this domain? Fail: the whole page sits in a frame/iframe of another host, or the domain uses 'masked' or 'framed' forwarding.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CRAWLING-INDEX-FAQ-15"
+   ]
+  },
+  {
+   "id": "Q-H-DOMAINS-03",
+   "topic": "domains",
+   "scope": "owner",
+   "when": "always",
+   "ask": "Has nobody else changed the site: no unknown pages, scripts, links or accounts, and no hacking warning from Google or the hosting? Fail: any unexplained change.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-CRAWLING-INDEX-FAQ-06"
+   ]
+  },
+  {
+   "id": "Q-H-DOMAINS-04",
+   "topic": "domains",
+   "scope": "site",
+   "when": "always",
+   "ask": "If there is a sitemap with <lastmod>: is the date updated when a page's content changes? Read how the site produces it. Pass if there is no sitemap or no lastmod.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CRAWLING-INDEX-FAQ-16"
+   ]
+  }
+ ],
+ "scripted": {
+  "G-CRAWLING-INDEX-FAQ-05": [
+   "robots.googlebot_blocked"
+  ]
+ },
+ "na": {}
+}

@@ -1,0 +1,5038 @@
+{
+ "packet": "E",
+ "questions": [
+  {
+   "id": "Q-E-PRODUCT-01",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Open each page with Product markup. Pass: anonymous visitor and Googlebot can open it (no login, robots.txt block or noindex) and the page follows Search Essentials, structured data, content and free-listing guidelines (markup matches what is shown, no spam). Fail: markup for facts not on the page, or a blocked page. On Rich Results Test errors, recheck the guidelines.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MERCHANT-LISTING-07",
+    "G-MERCHANT-LISTING-27",
+    "G-MERCHANT-LISTING-176",
+    "G-PRODUCT-SNIPPET-04",
+    "G-PRODUCT-SNIPPET-08",
+    "G-PRODUCT-SNIPPET-12",
+    "G-PRODUCT-SNIPPET-58"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-02",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Product markup: is each marked page about ONE product (or variants of it, each variant with its own URL)? Fail: category or list page such as 'shoes in our shop' marked as one Product. Markup should sit on product pages, not on listing/category pages.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MERCHANT-LISTING-30",
+    "G-MERCHANT-LISTING-31",
+    "G-PRODUCT-SNIPPET-13",
+    "G-PRODUCT-SNIPPET-14"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-03",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "On pages where the shopper can buy the product itself (not a link to another seller): Product has name, image (product photo URL or ImageObject) and offers of type Offer, not AggregateOffer. Fail: buy page with no image or only AggregateOffer; merchant-listing Offer markup on a page that only links to other shops.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MERCHANT-LISTING-28",
+    "G-MERCHANT-LISTING-40",
+    "G-MERCHANT-LISTING-46"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-04",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Shop that sells the product but marks only review/rating data: merchant listing markup (Offer with price) should be added. Editorial product review pages should carry product snippet markup. Fail: buy page without Offer, or editorial review of a product with no Product markup.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-MERCHANT-LISTING-02",
+    "G-PRODUCT-SNIPPET-02"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-05",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Product images in markup: URLs crawlable and indexable, show the marked product, in a Google Images format (JPEG, PNG, WebP, GIF, SVG, BMP, AVIF). Preferred: clear product shots (e.g. white background), several high-resolution versions (width x height at least 50,000 px) in 16x9, 4x3 and 1x1.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MERCHANT-LISTING-41",
+    "G-MERCHANT-LISTING-42",
+    "G-MERCHANT-LISTING-43",
+    "G-MERCHANT-LISTING-44",
+    "G-MERCHANT-LISTING-45"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-06",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Offer price in markup: every offer used to sell on the page has a price GREATER than 0 and a priceCurrency (ISO 4217; priceSpecification.priceCurrency when price sits in priceSpecification) equal to what the page shows. Price follows schema.org usage (number, dot decimals, no symbols). Fail: price 0, price without currency.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MERCHANT-LISTING-81",
+    "G-MERCHANT-LISTING-82",
+    "G-MERCHANT-LISTING-171"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-07",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Active price: has neither priceType nor validForMemberTier (never mark the current price with priceType), and no price specification carries both. Fail: current sale price node with priceType StrikethroughPrice or ListPrice.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MERCHANT-LISTING-11",
+    "G-MERCHANT-LISTING-12",
+    "G-MERCHANT-LISTING-17"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-08",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "If a crossed-out or member price is marked: old price has priceType StrikethroughPrice (ListPrice only in transition), used only when sale pricing should show, no validForMemberTier; member price has validForMemberTier, no priceType; in both cases a current regular/sale price without priceType is also given. membershipPointsEarned only with validForMemberTier. Pass if none marked.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MERCHANT-LISTING-13",
+    "G-MERCHANT-LISTING-14",
+    "G-MERCHANT-LISTING-101",
+    "G-MERCHANT-LISTING-102",
+    "G-MERCHANT-LISTING-104",
+    "G-MERCHANT-LISTING-107",
+    "G-MERCHANT-LISTING-188"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-09",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Sale period, if the page shows a time-limited price: validFrom and validThrough/priceValidUntil both given, ISO 8601 (time and timezone advised), start not after end. Inside a PriceSpecification node use validFrom+validThrough (priceValidUntil does not apply there). Pass if no sale.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MERCHANT-LISTING-18",
+    "G-MERCHANT-LISTING-19",
+    "G-MERCHANT-LISTING-20",
+    "G-MERCHANT-LISTING-21",
+    "G-MERCHANT-LISTING-23"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-10",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Markup priceValidUntil: no date in the past (the listing may not show). Fail: priceValidUntil '2023-12-31' on a product still on sale. Pass if absent.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MERCHANT-LISTING-92"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-11",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Unit pricing: where a price per litre/kg/metre applies (notably EU, New Zealand, Australia), is the active price in a UnitPriceSpecification with referenceQuantity? Fail: goods sold by weight/volume in the EU with a unit price on the page or legally due, but none in markup.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MERCHANT-LISTING-24"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-12",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Multi-currency shop: each currency has its own URL with matching Offer markup (e.g. separate CAD and USD URLs). Fail: one URL switching currency by cookie/IP/JavaScript. Pass if one currency.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MERCHANT-LISTING-33",
+    "G-PRODUCT-SNIPPET-16"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-13",
+   "topic": "product",
+   "scope": "page",
+   "when": "feature:ecommerce",
+   "ask": "Vehicles: a car marked with Product is co-typed as both Car and Product (Car alone is not treated as Product, so ratings and the feature are lost). Pass if the site sells no cars.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MERCHANT-LISTING-34",
+    "G-PRODUCT-SNIPPET-17"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-14",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Is Product markup present in the server HTML (view source), not only added by JavaScript? Recommended for merchants wanting all shopping results. Fail: JSON-LD with price appears only after JS runs.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MERCHANT-LISTING-35",
+    "G-PRODUCT-SNIPPET-19"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-15",
+   "topic": "product",
+   "scope": "owner",
+   "when": "schema:Product",
+   "ask": "Owner: if Product markup is generated with JavaScript, does the server have capacity for the extra Google fetch traffic? Pass if markup is in the server HTML.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-MERCHANT-LISTING-37",
+    "G-PRODUCT-SNIPPET-21"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-16",
+   "topic": "product",
+   "scope": "page",
+   "when": "feature:ecommerce",
+   "ask": "Site must not promote widely prohibited or regulated goods/services that can cause serious harm: firearms and weapons, recreational drugs, tobacco and vaping, gambling-related products. Fail: any product page selling or promoting these with product markup.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MERCHANT-LISTING-38",
+    "G-PRODUCT-SNIPPET-22"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-17",
+   "topic": "product",
+   "scope": "page",
+   "when": "feature:ecommerce",
+   "ask": "Adult-oriented products (per Google's adult content policy) must carry hasAdultConsideration; only the value SexualContentConsideration is supported. Fail: sex toy without it, or another value. Pass if no adult products.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MERCHANT-LISTING-61",
+    "G-MERCHANT-LISTING-62"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-18",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Product reviews in markup: each reviewer name is a real Person or Team name. Good: 'James Smith', 'CNET Reviewers'. Fail: '50% off on Black Friday' as author name. Pass if no review markup.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MERCHANT-LISTING-71",
+    "G-PRODUCT-SNIPPET-32"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-19",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Single-value fields in Product/Offer markup: at most one each of brand name, sku, size, inProductGroupWithID, subjectOf (3DModel), availability, itemCondition, Offer url; hasCertification lists at most 10. Fail: two brand names, or availability array.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MERCHANT-LISTING-50",
+    "G-MERCHANT-LISTING-85",
+    "G-MERCHANT-LISTING-90",
+    "G-MERCHANT-LISTING-97",
+    "G-MERCHANT-LISTING-183",
+    "G-MERCHANT-LISTING-184",
+    "G-MERCHANT-LISTING-185",
+    "G-MERCHANT-LISTING-186",
+    "G-MERCHANT-LISTING-187"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-20",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Product identifiers and category: use the most specific GTIN (gtin13/gtin12..., not generic gtin); isbn only on a node co-typed Book+Product, as ISBN-13; a Google product category is a CategoryCode with inCodeSet = Google Product Taxonomy URL and codeValue = ID or full path with '>' separators, a letter in each segment. Pass if none used.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-MERCHANT-LISTING-53",
+    "G-MERCHANT-LISTING-54",
+    "G-MERCHANT-LISTING-58",
+    "G-MERCHANT-LISTING-60",
+    "G-MERCHANT-LISTING-182"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-21",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Sizes and audience text values: at most two sizeGroup values; sizeGroup and sizeSystem use schema.org enumeration values, not free text (sizeGroup: Regular, Petite, Plus, Tall, Big, Maternity; sizeSystem e.g. US, UK, EU). Pass if no size markup.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-MERCHANT-LISTING-117",
+    "G-MERCHANT-LISTING-119"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-22",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Energy/vehicle certification markup: EU energy labels carry the certification code (merchants for NO, CH, UK without EPREL code may use certificationRating); if certificationRating is used it has ratingValue, and for EU energy classes also bestRating and worstRating. Older hasEnergyConsumptionDetails is better replaced by hasCertification. Pass if none.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MERCHANT-LISTING-64",
+    "G-MERCHANT-LISTING-127",
+    "G-MERCHANT-LISTING-130"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-23",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Return policy markup: a standard policy for most products is nested under Organization (global); Offer-level hasMerchantReturnPolicy only overrides it or when there is none (fewer properties). A global policy on another page is referenced from Offer by @id only. Fail: same policy copied into every Offer.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MERCHANT-LISTING-25",
+    "G-MERCHANT-LISTING-26",
+    "G-MERCHANT-LISTING-86",
+    "G-MERCHANT-LISTING-87",
+    "G-MERCHANT-LISTING-88"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-24",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Shipping markup: a standard policy is global under Organization; Offer shippingDetails only to override or when none exists (then add OfferShippingDetails on product pages besides Product). Reference a global one with only hasShippingService @id. Fail: identical full shipping block on every Offer.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MERCHANT-LISTING-93",
+    "G-MERCHANT-LISTING-94",
+    "G-MERCHANT-LISTING-95",
+    "G-MERCHANT-LISTING-132"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-25",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Offer shipping and region values: one deliveryTime and one shippingRate per OfferShippingDetails (several rates = several objects); shippingRate currency equals the offer currency; free shipping = value 0; a DefinedRegion gives region OR postal code, never both; addressRegion only for US, Australia, Japan. Pass if no Offer shipping.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MERCHANT-LISTING-134",
+    "G-MERCHANT-LISTING-137",
+    "G-MERCHANT-LISTING-138",
+    "G-MERCHANT-LISTING-140",
+    "G-MERCHANT-LISTING-144",
+    "G-MERCHANT-LISTING-145"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-26",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Return fee logic in markup: free return = returnFees FreeReturn; customer pays own shipping = ReturnFeesCustomerResponsibility (neither with returnShippingFeesAmount); fee paid to the shop = ReturnShippingFees with non-zero amount. merchantReturnDays required for MerchantReturnFiniteReturnWindow; returnMethod only for finite/unlimited windows.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MERCHANT-LISTING-154",
+    "G-MERCHANT-LISTING-157",
+    "G-MERCHANT-LISTING-158",
+    "G-MERCHANT-LISTING-174"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-27",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Loyalty: if member prices are marked, programs and tiers are defined in Merchant Center or with MemberProgram under Organization on a separate page. Pass if no member prices.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MERCHANT-LISTING-108"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-28",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Pros and cons in Product markup (positiveNotes/negativeNotes): only on editorial product review pages, never on shop product pages or customer reviews; at least two statements in total; each an ItemList with itemListElement ListItems in order, each with name (position from 1 advised). Pass if not used.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PRODUCT-SNIPPET-18",
+    "G-PRODUCT-SNIPPET-35",
+    "G-PRODUCT-SNIPPET-36",
+    "G-PRODUCT-SNIPPET-37",
+    "G-PRODUCT-SNIPPET-38",
+    "G-PRODUCT-SNIPPET-62"
+   ]
+  },
+  {
+   "id": "Q-E-PRODUCT-29",
+   "topic": "product",
+   "scope": "page",
+   "when": "schema:Product",
+   "ask": "Offer types: AggregateOffer is not used to describe variants of one product (mark variants as separate Offers/ProductGroup); price drop appearance needs Offer, not AggregateOffer. Fail: one product with sizes S-XL marked as AggregateOffer lowPrice-highPrice.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PRODUCT-SNIPPET-30",
+    "G-PRODUCT-SNIPPET-47"
+   ]
+  },
+  {
+   "id": "Q-E-FORUM-01",
+   "topic": "forum",
+   "scope": "page",
+   "when": "schema:DiscussionForumPosting,SocialMediaPosting",
+   "ask": "Forum/discussion pages with markup: open without login, not blocked by robots.txt or noindex, and follow Search Essentials, general structured data, content and technical guidelines. Fail: markup on a gated or noindexed thread.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-DISCUSSION-FORUM-14",
+    "G-DISCUSSION-FORUM-17"
+   ]
+  },
+  {
+   "id": "Q-E-FORUM-02",
+   "topic": "forum",
+   "scope": "page",
+   "when": "schema:DiscussionForumPosting,SocialMediaPosting",
+   "ask": "DiscussionForumPosting is used only for posts written by users. Fail: an article or blog post by the site's staff or agency (even with comments), or product reviews from customers, marked as DiscussionForumPosting. Content already correctly marked as Article/ImageObject/VideoObject should not use it.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-DISCUSSION-FORUM-18",
+    "G-DISCUSSION-FORUM-20",
+    "G-DISCUSSION-FORUM-21",
+    "G-DISCUSSION-FORUM-82"
+   ]
+  },
+  {
+   "id": "Q-E-FORUM-03",
+   "topic": "forum",
+   "scope": "page",
+   "when": "schema:DiscussionForumPosting,SocialMediaPosting",
+   "ask": "Format fit: if the forum is mainly question-then-answers, it uses QAPage markup instead; DiscussionForumPosting is for general discussion.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-DISCUSSION-FORUM-02",
+    "G-DISCUSSION-FORUM-22"
+   ]
+  },
+  {
+   "id": "Q-E-FORUM-04",
+   "topic": "forum",
+   "scope": "page",
+   "when": "schema:DiscussionForumPosting,SocialMediaPosting",
+   "ask": "Thread structure in markup: comments nested under their post as a comment tree (linear forums: all replies as comments of the first post), in the same order as on screen; later pages of a multi-page thread include the original post with the first page URL.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-DISCUSSION-FORUM-03",
+    "G-DISCUSSION-FORUM-04",
+    "G-DISCUSSION-FORUM-05",
+    "G-DISCUSSION-FORUM-32",
+    "G-DISCUSSION-FORUM-54"
+   ]
+  },
+  {
+   "id": "Q-E-FORUM-05",
+   "topic": "forum",
+   "scope": "page",
+   "when": "schema:DiscussionForumPosting,SocialMediaPosting",
+   "ask": "Main entity: a page about one post marks that DiscussionForumPosting with mainEntity or mainEntityOfPage; a listing/category page does not declare any single post as main entity.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-DISCUSSION-FORUM-06",
+    "G-DISCUSSION-FORUM-08"
+   ]
+  },
+  {
+   "id": "Q-E-FORUM-06",
+   "topic": "forum",
+   "scope": "page",
+   "when": "schema:DiscussionForumPosting,SocialMediaPosting",
+   "ask": "Markup holds the whole text of every post and reply shown on the page (no truncated excerpts). Microdata/RDFa is preferred to avoid duplicating long text; JSON-LD is fine.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-DISCUSSION-FORUM-23",
+    "G-DISCUSSION-FORUM-24"
+   ]
+  },
+  {
+   "id": "Q-E-FORUM-07",
+   "topic": "forum",
+   "scope": "page",
+   "when": "schema:DiscussionForumPosting,SocialMediaPosting",
+   "ask": "Each post and comment has at least one of text, image or video (only exception: a post shown on a list or later page that points to the full post via url).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-DISCUSSION-FORUM-29",
+    "G-DISCUSSION-FORUM-52"
+   ]
+  },
+  {
+   "id": "Q-E-FORUM-08",
+   "topic": "forum",
+   "scope": "page",
+   "when": "schema:DiscussionForumPosting,SocialMediaPosting",
+   "ask": "Headline and images: headline only when the post has its own title (no copy or truncation of the text; not on SocialMediaPosting); image in posts and comments holds only real inline images, never default, icon, placeholder or avatar; a link preview image goes in sharedContent WebPage image.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-DISCUSSION-FORUM-39",
+    "G-DISCUSSION-FORUM-40",
+    "G-DISCUSSION-FORUM-42",
+    "G-DISCUSSION-FORUM-43",
+    "G-DISCUSSION-FORUM-60"
+   ]
+  },
+  {
+   "id": "Q-E-FORUM-09",
+   "topic": "forum",
+   "scope": "page",
+   "when": "schema:DiscussionForumPosting,SocialMediaPosting",
+   "ask": "url and state fields: post url = canonical discussion URL (multi-page: first page); comment url only if it points to that comment, not the thread; creativeWorkStatus Deleted on kept deleted posts; dateModified only if edited; digitalSourceType on bot/AI-written items.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-DISCUSSION-FORUM-48",
+    "G-DISCUSSION-FORUM-64",
+    "G-DISCUSSION-FORUM-34",
+    "G-DISCUSSION-FORUM-56",
+    "G-DISCUSSION-FORUM-36",
+    "G-DISCUSSION-FORUM-58"
+   ]
+  },
+  {
+   "id": "Q-E-FORUM-10",
+   "topic": "forum",
+   "scope": "page",
+   "when": "schema:DiscussionForumPosting,SocialMediaPosting",
+   "ask": "Author data: each author has as many real author properties as the site has (name, url to a profile page marked with ProfilePage markup, per article/profile author practices).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-DISCUSSION-FORUM-26",
+    "G-DISCUSSION-FORUM-30",
+    "G-DISCUSSION-FORUM-53"
+   ]
+  },
+  {
+   "id": "Q-E-QAPAGE-01",
+   "topic": "qapage",
+   "scope": "page",
+   "when": "schema:QAPage",
+   "ask": "QAPage pages: open without login, not blocked by robots.txt/noindex, follow general structured data, Search Essentials and content guidelines, with no spammy content or markup (recheck these if Google does not show the result).",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-QAPAGE-04",
+    "G-QAPAGE-08",
+    "G-QAPAGE-12",
+    "G-QAPAGE-78"
+   ]
+  },
+  {
+   "id": "Q-E-QAPAGE-02",
+   "topic": "qapage",
+   "scope": "page",
+   "when": "schema:QAPage",
+   "ask": "QAPage only on pages with ONE question followed by answers, where users can submit answers. Fail: FAQ, several questions on a page, product page Q&A block, how-to, blog post answering a question, site-written single answer with no way to add more, any ad use.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-QAPAGE-13",
+    "G-QAPAGE-14",
+    "G-QAPAGE-16",
+    "G-QAPAGE-17"
+   ]
+  },
+  {
+   "id": "Q-E-QAPAGE-03",
+   "topic": "qapage",
+   "scope": "page",
+   "when": "schema:QAPage",
+   "ask": "QAPage is not sprayed across the site: only eligible question pages carry it (not home, listings or profile pages).",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-QAPAGE-15"
+   ]
+  },
+  {
+   "id": "Q-E-QAPAGE-04",
+   "topic": "qapage",
+   "scope": "page",
+   "when": "schema:QAPage",
+   "ask": "One QAPage and exactly one Question per page, nested in mainEntity; answers sit inside it as acceptedAnswer or suggestedAnswer.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-QAPAGE-26",
+    "G-QAPAGE-28",
+    "G-QAPAGE-49"
+   ]
+  },
+  {
+   "id": "Q-E-QAPAGE-05",
+   "topic": "qapage",
+   "scope": "page",
+   "when": "schema:QAPage",
+   "ask": "Question and answer texts in markup are complete (whole question, every whole answer), and name holds the full short question.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-QAPAGE-18"
+   ]
+  },
+  {
+   "id": "Q-E-QAPAGE-06",
+   "topic": "qapage",
+   "scope": "page",
+   "when": "schema:QAPage",
+   "ask": "Answer markup holds only answers to the question; comments on the question or on answers use comment/Comment.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-QAPAGE-19"
+   ]
+  },
+  {
+   "id": "Q-E-QAPAGE-07",
+   "topic": "qapage",
+   "scope": "page",
+   "when": "schema:QAPage",
+   "ask": "No question or answer contains obscene, profane, sexual, graphically violent, dangerous/illegal-activity, hateful or harassing language (it would not be shown).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-QAPAGE-20"
+   ]
+  },
+  {
+   "id": "Q-E-QAPAGE-08",
+   "topic": "qapage",
+   "scope": "page",
+   "when": "schema:QAPage",
+   "ask": "Counts: answerCount = all answers including ones on other pages (0 when unanswered); answerCount + commentCount = total replies; upvoteCount is one net number (5 up, 2 down = 3; no downvotes: upvotes).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-QAPAGE-31",
+    "G-QAPAGE-33",
+    "G-QAPAGE-47",
+    "G-QAPAGE-59"
+   ]
+  },
+  {
+   "id": "Q-E-QAPAGE-09",
+   "topic": "qapage",
+   "scope": "page",
+   "when": "schema:QAPage",
+   "ask": "acceptedAnswer is used only for answers really accepted on the site (by asker, moderator or vote), never chosen by newest-first or other sorting. Pass if only suggestedAnswer.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-QAPAGE-34",
+    "G-QAPAGE-35"
+   ]
+  },
+  {
+   "id": "Q-E-QAPAGE-10",
+   "topic": "qapage",
+   "scope": "page",
+   "when": "schema:QAPage",
+   "ask": "image fields of question, answers and comments hold only real inline images, never default, icon, placeholder or avatar pictures.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-QAPAGE-45",
+    "G-QAPAGE-58",
+    "G-QAPAGE-70"
+   ]
+  },
+  {
+   "id": "Q-E-QAPAGE-11",
+   "topic": "qapage",
+   "scope": "page",
+   "when": "schema:QAPage",
+   "ask": "Markup carries only properties the site really has (unsupported ones are omitted, no invented votes or dates); bot or AI written questions, answers and comments declare digitalSourceType.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-QAPAGE-29",
+    "G-QAPAGE-42",
+    "G-QAPAGE-50",
+    "G-QAPAGE-55",
+    "G-QAPAGE-67"
+   ]
+  },
+  {
+   "id": "Q-E-DATASET-01",
+   "topic": "dataset",
+   "scope": "page",
+   "when": "schema:Dataset",
+   "ask": "Dataset landing pages: open without login, not blocked by robots.txt/noindex and follow structured data guidelines.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-DATASET-06",
+    "G-DATASET-12"
+   ]
+  },
+  {
+   "id": "Q-E-DATASET-02",
+   "topic": "dataset",
+   "scope": "owner",
+   "when": "schema:Dataset",
+   "ask": "Owner: a dataset that should not appear in Dataset Search is excluded with a robots meta tag (changes take days or weeks). Pass if all datasets are meant to be found.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-DATASET-09"
+   ]
+  },
+  {
+   "id": "Q-E-DATASET-03",
+   "topic": "dataset",
+   "scope": "page",
+   "when": "schema:Dataset",
+   "ask": "Markup sits on each dataset's canonical landing page; copies/listings of the same dataset (search results, republications, further mentions) use sameAs pointing to the canonical or original page.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-DATASET-14",
+    "G-DATASET-15",
+    "G-DATASET-16",
+    "G-DATASET-73"
+   ]
+  },
+  {
+   "id": "Q-E-DATASET-04",
+   "topic": "dataset",
+   "scope": "page",
+   "when": "schema:Dataset",
+   "ask": "sameAs identifies exactly this dataset (never the same value on two datasets) and dataset names are unique where possible; significantly changed or aggregated republications use isBasedOn.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-DATASET-17",
+    "G-DATASET-18",
+    "G-DATASET-19",
+    "G-DATASET-33"
+   ]
+  },
+  {
+   "id": "Q-E-DATASET-05",
+   "topic": "dataset",
+   "scope": "page",
+   "when": "schema:Dataset",
+   "ask": "Provenance: datasets with identifiers or licences state identifier (DOI/Compact ID, repeated if several), license and sameAs.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-DATASET-20",
+    "G-DATASET-26"
+   ]
+  },
+  {
+   "id": "Q-E-DATASET-06",
+   "topic": "dataset",
+   "scope": "page",
+   "when": "schema:Dataset",
+   "ask": "description renders cleanly: images inside it use absolute URLs and line breaks in JSON-LD are written as \\n.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-DATASET-30",
+    "G-DATASET-31"
+   ]
+  },
+  {
+   "id": "Q-E-DATASET-07",
+   "topic": "dataset",
+   "scope": "page",
+   "when": "schema:Dataset",
+   "ask": "citation lists only academic articles to cite besides the dataset (with DOI where possible), never the citation of the dataset itself (that is name, identifier, creator, publisher). People/organisations in creator carry ORCID / ROR ID as sameAs.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-DATASET-36",
+    "G-DATASET-38",
+    "G-DATASET-39"
+   ]
+  },
+  {
+   "id": "Q-E-DATASET-08",
+   "topic": "dataset",
+   "scope": "page",
+   "when": "schema:Dataset",
+   "ask": "license is a URL naming a specific version, e.g. creativecommons.org/licenses/by/4.0, not .../licenses/by.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-DATASET-47"
+   ]
+  },
+  {
+   "id": "Q-E-DATASET-09",
+   "topic": "dataset",
+   "scope": "page",
+   "when": "schema:Dataset",
+   "ask": "spatialCoverage only for data with a place dimension (points in box/circle/line/polygon written 'lat long', space separated); temporalCoverage only for data with a time dimension.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-DATASET-51",
+    "G-DATASET-52",
+    "G-DATASET-54"
+   ]
+  },
+  {
+   "id": "Q-E-DATASET-10",
+   "topic": "dataset",
+   "scope": "page",
+   "when": "schema:Dataset",
+   "ask": "Datasets offered for download state distribution.contentUrl with the real download link (and ideally encodingFormat). Pass if nothing is downloadable.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-DATASET-59"
+   ]
+  },
+  {
+   "id": "Q-E-DATASET-11",
+   "topic": "dataset",
+   "scope": "site",
+   "when": "schema:Dataset",
+   "ask": "Is the organisation's logo shown correctly for the site (Organization logo markup, business details set with Google)? Fail: no logo markup or a wrong logo.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-DATASET-71"
+   ]
+  },
+  {
+   "id": "Q-E-SHIPPING-01",
+   "topic": "shipping",
+   "scope": "page",
+   "when": "schema:ShippingService,OfferShippingDetails",
+   "ask": "Page with shipping policy markup opens without login, is not blocked by robots.txt/noindex, and follows general structured data, Search Essentials and technical guidelines without spammy content or markup.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-SHIPPING-POLICY-06",
+    "G-SHIPPING-POLICY-10",
+    "G-SHIPPING-POLICY-14",
+    "G-SHIPPING-POLICY-66"
+   ]
+  },
+  {
+   "id": "Q-E-SHIPPING-02",
+   "topic": "shipping",
+   "scope": "site",
+   "when": "schema:ShippingService,OfferShippingDetails",
+   "ask": "The business shipping policy is described on one page, and its ShippingService markup is nested under Organization (not repeated on every page).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SHIPPING-POLICY-15",
+    "G-SHIPPING-POLICY-71"
+   ]
+  },
+  {
+   "id": "Q-E-SHIPPING-03",
+   "topic": "shipping",
+   "scope": "page",
+   "when": "schema:ShippingService,OfferShippingDetails",
+   "ask": "Product-specific exceptions use OfferShippingDetails directly under Offer via shippingDetails (only a subset of the organisation-level properties works there). Pass if no exceptions.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SHIPPING-POLICY-03",
+    "G-SHIPPING-POLICY-16"
+   ]
+  },
+  {
+   "id": "Q-E-SHIPPING-04",
+   "topic": "shipping",
+   "scope": "page",
+   "when": "schema:ShippingService,OfferShippingDetails",
+   "ask": "If member shipping benefits use validForMemberTier, at least one regular non-member shipping service is also marked.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SHIPPING-POLICY-25"
+   ]
+  },
+  {
+   "id": "Q-E-SHIPPING-05",
+   "topic": "shipping",
+   "scope": "page",
+   "when": "schema:ShippingService,OfferShippingDetails",
+   "ask": "ServicePeriod: when value is given for handling or transit time, minValue and maxValue are absent; for shipping rate, maxValue and value are not both given.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SHIPPING-POLICY-33",
+    "G-SHIPPING-POLICY-50",
+    "G-SHIPPING-POLICY-56"
+   ]
+  },
+  {
+   "id": "Q-E-SHIPPING-06",
+   "topic": "shipping",
+   "scope": "page",
+   "when": "schema:ShippingService,OfferShippingDetails",
+   "ask": "Rate logic: shippingRate is a MonetaryAmount with value or maxValue plus currency, or ShippingRateSettings with orderPercentage or weightPercentage; shippingRate and transitTime appear only where doesNotShip is absent or false.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SHIPPING-POLICY-40",
+    "G-SHIPPING-POLICY-42",
+    "G-SHIPPING-POLICY-55",
+    "G-SHIPPING-POLICY-58"
+   ]
+  },
+  {
+   "id": "Q-E-SHIPPING-07",
+   "topic": "shipping",
+   "scope": "page",
+   "when": "schema:ShippingService,OfferShippingDetails",
+   "ask": "Region and ranges: a DefinedRegion gives region or postal code, never both; postalCode only for AU, CA, US; addressRegion only for US, AU, JP; weight/numItems minValue is below maxValue.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SHIPPING-POLICY-45",
+    "G-SHIPPING-POLICY-46",
+    "G-SHIPPING-POLICY-52"
+   ]
+  },
+  {
+   "id": "Q-E-CAROUSEL-01",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Beta host carousel (ItemList of LocalBusiness/Restaurant/Hotel/VacationRental, Product or Event): the page follows Search Essentials and structured data guidelines and opens without login, robots block or noindex.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-CAROUSELS-BETA-11",
+    "G-CAROUSELS-BETA-14"
+   ]
+  },
+  {
+   "id": "Q-E-CAROUSEL-02",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Beta carousel setup: ItemList sits with a supported item type on ONE summary/category page listing at least three entities (itemListElement.item), linking to separate detail pages on your site. Fail: all-in-one page with #anchors, or fewer than three items. Detail pages need no markup. Mixed types are allowed.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-CAROUSELS-BETA-01",
+    "G-CAROUSELS-BETA-05",
+    "G-CAROUSELS-BETA-06",
+    "G-CAROUSELS-BETA-17",
+    "G-CAROUSELS-BETA-18",
+    "G-CAROUSELS-BETA-25",
+    "G-CAROUSELS-BETA-36"
+   ]
+  },
+  {
+   "id": "Q-E-CAROUSEL-03",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Every listed item has a unique detail page URL (canonical) on the same, sub or super domain as the summary page. Fail: two items with one URL, #fragment links, URLs to another site.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-CAROUSELS-BETA-19",
+    "G-CAROUSELS-BETA-24",
+    "G-CAROUSELS-BETA-35"
+   ]
+  },
+  {
+   "id": "Q-E-CAROUSEL-04",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Coverage: all items on the summary page are in the ItemList; each later page of a paginated category has its own ItemList; with infinite scroll at least the initially loaded items are marked.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CAROUSELS-BETA-20",
+    "G-CAROUSELS-BETA-21",
+    "G-CAROUSELS-BETA-22"
+   ]
+  },
+  {
+   "id": "Q-E-CAROUSEL-05",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Each carousel item (not breadcrumbs or other lists) has position (1-based integer), name, url and image, plus the required properties of its type (Hotel: priceRange and amenityFeature).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CAROUSELS-BETA-07",
+    "G-CAROUSELS-BETA-26",
+    "G-CAROUSELS-BETA-27",
+    "G-CAROUSELS-BETA-28",
+    "G-CAROUSELS-BETA-34"
+   ]
+  },
+  {
+   "id": "Q-E-CAROUSEL-06",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Carousel item images: no logos; crawlable and indexable; show the item; Google Images format; ideally several high-res versions (at least 50,000 px) in 16x9, 4x3, 1x1.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CAROUSELS-BETA-29",
+    "G-CAROUSELS-BETA-30",
+    "G-CAROUSELS-BETA-31",
+    "G-CAROUSELS-BETA-32",
+    "G-CAROUSELS-BETA-33"
+   ]
+  },
+  {
+   "id": "Q-E-CAROUSEL-07",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Types and recommended data: use the closest type (generic LocalBusiness is allowed) and add the recommended properties of that type; type-specific ones only on that type (amenityFeature needs LodgingBusiness).",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-CAROUSELS-BETA-08",
+    "G-CAROUSELS-BETA-55",
+    "G-CAROUSELS-BETA-56"
+   ]
+  },
+  {
+   "id": "Q-E-CAROUSEL-08",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Carousel value formats: priceRange like '$$' or '$-$$' and shorter than 12 characters; with lowPrice/highPrice no price property (products and events).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CAROUSELS-BETA-41",
+    "G-CAROUSELS-BETA-42",
+    "G-CAROUSELS-BETA-45",
+    "G-CAROUSELS-BETA-50"
+   ]
+  },
+  {
+   "id": "Q-E-CAROUSEL-09",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Event offers in markup: price is the ticket price including service charges and fees, kept up to date (price changes, sell-outs); free entry = price 0.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CAROUSELS-BETA-48",
+    "G-CAROUSELS-BETA-49"
+   ]
+  },
+  {
+   "id": "Q-E-LOCAL-01",
+   "topic": "local",
+   "scope": "page",
+   "when": "schema:LocalBusiness,Restaurant,Store,LodgingBusiness",
+   "ask": "LocalBusiness pages: open without login, not blocked by robots.txt/noindex, follow Search Essentials, general structured data and (if used) carousel guidelines; violations risk a manual action.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-LOCAL-BUSINESS-06",
+    "G-LOCAL-BUSINESS-16"
+   ]
+  },
+  {
+   "id": "Q-E-LOCAL-02",
+   "topic": "local",
+   "scope": "site",
+   "when": "schema:LocalBusiness,Restaurant,Store,LodgingBusiness",
+   "ask": "Each physical location is marked as its own LocalBusiness with the most specific subtype (Restaurant, DaySpa...); several types as an array, not additionalType; Organization fields are also worth filling.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-LOCAL-BUSINESS-18",
+    "G-LOCAL-BUSINESS-19",
+    "G-LOCAL-BUSINESS-20",
+    "G-LOCAL-BUSINESS-21"
+   ]
+  },
+  {
+   "id": "Q-E-LOCAL-03",
+   "topic": "local",
+   "scope": "page",
+   "when": "schema:LocalBusiness,Restaurant,Store,LodgingBusiness",
+   "ask": "Opening hours in markup match the page: past-midnight hours in one specification; 24 h = opens 00:00 closes 23:59; closed all day = 00:00/00:00; seasonal hours carry both validFrom and validThrough.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-LOCAL-BUSINESS-12",
+    "G-LOCAL-BUSINESS-13",
+    "G-LOCAL-BUSINESS-14"
+   ]
+  },
+  {
+   "id": "Q-E-LOCAL-04",
+   "topic": "local",
+   "scope": "page",
+   "when": "schema:LocalBusiness,Restaurant,Store,LodgingBusiness",
+   "ask": "Departments (own hours/phone) are marked as separate department items, named '{store} {department}' (gMart Pharmacy) unless the department is its own brand (Geek Squad). Pass if no departments.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-LOCAL-BUSINESS-15",
+    "G-LOCAL-BUSINESS-27",
+    "G-LOCAL-BUSINESS-28"
+   ]
+  },
+  {
+   "id": "Q-E-LOCAL-05",
+   "topic": "local",
+   "scope": "page",
+   "when": "schema:LocalBusiness,Restaurant,Store,LodgingBusiness",
+   "ask": "aggregateRating/review on LocalBusiness only if this site collects reviews about OTHER businesses. Fail: a business marking up ratings or testimonials about itself. Pass if none.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LOCAL-BUSINESS-25",
+    "G-LOCAL-BUSINESS-39"
+   ]
+  },
+  {
+   "id": "Q-E-LOCAL-06",
+   "topic": "local",
+   "scope": "page",
+   "when": "schema:LocalBusiness,Restaurant,Store,LodgingBusiness",
+   "ask": "Open the url given in LocalBusiness markup: it works (no 404, error page or dead domain).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-LOCAL-BUSINESS-44"
+   ]
+  },
+  {
+   "id": "Q-E-LOCAL-07",
+   "topic": "local",
+   "scope": "page",
+   "when": "schema:Restaurant,ItemList",
+   "ask": "Restaurant host carousel (limited access): needs a summary page with Carousel ItemList plus details pages; each restaurant has image and name. Pass if no restaurant list is meant for a carousel.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-LOCAL-BUSINESS-45",
+    "G-LOCAL-BUSINESS-46",
+    "G-LOCAL-BUSINESS-51"
+   ]
+  },
+  {
+   "id": "Q-E-LOCAL-08",
+   "topic": "local",
+   "scope": "page",
+   "when": "schema:Restaurant,LocalBusiness",
+   "ask": "Images in business markup are crawlable, indexable, show the business, use a Google Images format; ideally high-res (at least 50,000 px) in 16x9, 4x3 and 1x1.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LOCAL-BUSINESS-47",
+    "G-LOCAL-BUSINESS-48",
+    "G-LOCAL-BUSINESS-49",
+    "G-LOCAL-BUSINESS-50"
+   ]
+  },
+  {
+   "id": "Q-E-IMGLIC-01",
+   "topic": "imglic",
+   "scope": "page",
+   "when": "feature:image-license",
+   "ask": "Pages with licensable images: people and Googlebot reach them and the image files without account or login (no robots.txt or noindex block).",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-IMAGE-LICENSE-METADATA-03",
+    "G-IMAGE-LICENSE-METADATA-04",
+    "G-IMAGE-LICENSE-METADATA-17"
+   ]
+  },
+  {
+   "id": "Q-E-IMGLIC-02",
+   "topic": "imglic",
+   "scope": "page",
+   "when": "feature:image-license",
+   "ask": "Licensable image pages follow Search Essentials, general structured data guidelines and image SEO practices (crawlable <img src>, descriptive alt and filenames). Recheck after any structured data error.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-IMAGE-LICENSE-METADATA-05",
+    "G-IMAGE-LICENSE-METADATA-06",
+    "G-IMAGE-LICENSE-METADATA-14",
+    "G-IMAGE-LICENSE-METADATA-48"
+   ]
+  },
+  {
+   "id": "Q-E-IMGLIC-03",
+   "topic": "imglic",
+   "scope": "page",
+   "when": "feature:image-license",
+   "ask": "Every licensable image carries license data: ImageObject markup on every page where it appears (again for each use), or IPTC metadata embedded once in the file. License page via license / IPTC Web Statement of Rights; how-to-license via acquireLicensePage / IPTC Licensor URL.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-IMAGE-LICENSE-METADATA-08",
+    "G-IMAGE-LICENSE-METADATA-10",
+    "G-IMAGE-LICENSE-METADATA-12"
+   ]
+  },
+  {
+   "id": "Q-E-IMGLIC-04",
+   "topic": "imglic",
+   "scope": "page",
+   "when": "feature:image-license",
+   "ask": "ImageObject used for licensing has contentUrl (url only as fallback) pointing to that image, and at least one of creator, creditText, copyrightNotice, license.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-IMAGE-LICENSE-METADATA-13",
+    "G-IMAGE-LICENSE-METADATA-20",
+    "G-IMAGE-LICENSE-METADATA-21",
+    "G-IMAGE-LICENSE-METADATA-22"
+   ]
+  },
+  {
+   "id": "Q-E-IMGLIC-05",
+   "topic": "imglic",
+   "scope": "page",
+   "when": "feature:image-license",
+   "ask": "Licensable badge wanted: markup has license (preferably also acquireLicensePage), or the file's IPTC has Web Statement of Rights (preferably also Licensor URL, inside a Licensor object, not on the image itself).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-IMAGE-LICENSE-METADATA-30",
+    "G-IMAGE-LICENSE-METADATA-31",
+    "G-IMAGE-LICENSE-METADATA-36",
+    "G-IMAGE-LICENSE-METADATA-38",
+    "G-IMAGE-LICENSE-METADATA-39"
+   ]
+  },
+  {
+   "id": "Q-E-IMGLIC-06",
+   "topic": "imglic",
+   "scope": "page",
+   "when": "feature:image-license",
+   "ask": "Image files keep rights metadata after resizing/export: IPTC Creator, Credit Line, Copyright Notice (plus Web Statement of Rights, Licensor URL); Digital Source Type, if set, is trainedAlgorithmicMedia, compositeSynthetic, algorithmicMedia or compositeWithTrainedAlgorithmicMedia. Fail: build pipeline strips EXIF/IPTC.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-IMAGE-LICENSE-METADATA-33",
+    "G-IMAGE-LICENSE-METADATA-34",
+    "G-IMAGE-LICENSE-METADATA-35",
+    "G-IMAGE-LICENSE-METADATA-37",
+    "G-IMAGE-LICENSE-METADATA-46"
+   ]
+  },
+  {
+   "id": "Q-E-IMGLIC-07",
+   "topic": "imglic",
+   "scope": "owner",
+   "when": "feature:image-license",
+   "ask": "Owner: if C2PA provenance should show in 'About this image', the signing app/device supports C2PA 2.1+ and signs with a certificate from the C2PA Trust List. Pass if C2PA not used.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-IMAGE-LICENSE-METADATA-40"
+   ]
+  },
+  {
+   "id": "Q-E-MATH-01",
+   "topic": "math",
+   "scope": "page",
+   "when": "schema:MathSolver",
+   "ask": "Math solver pages follow general structured data, Search Essentials, technical and content guidelines; Googlebot can open and crawl them efficiently (no robots.txt/noindex/login block).",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MATH-SOLVERS-06",
+    "G-MATH-SOLVERS-10",
+    "G-MATH-SOLVERS-12"
+   ]
+  },
+  {
+   "id": "Q-E-MATH-02",
+   "topic": "math",
+   "scope": "site",
+   "when": "schema:MathSolver",
+   "ask": "MathSolver (with LearningResource) markup is on the site's home page.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MATH-SOLVERS-11",
+    "G-MATH-SOLVERS-19",
+    "G-MATH-SOLVERS-29"
+   ]
+  },
+  {
+   "id": "Q-E-MATH-03",
+   "topic": "math",
+   "scope": "page",
+   "when": "schema:MathSolver",
+   "ask": "Identical copies of a solver under several URLs each carry a canonical link.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MATH-SOLVERS-13"
+   ]
+  },
+  {
+   "id": "Q-E-MATH-04",
+   "topic": "math",
+   "scope": "page",
+   "when": "schema:MathSolver",
+   "ask": "Visitor from Google sees the solution and step-by-step walkthrough for the entered problem without login or payment (extras may be gated). Fail: answer fully behind a paywall.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MATH-SOLVERS-14",
+    "G-MATH-SOLVERS-15"
+   ]
+  },
+  {
+   "id": "Q-E-MATH-05",
+   "topic": "math",
+   "scope": "page",
+   "when": "schema:MathSolver",
+   "ask": "The solver is a real solver, not disguised promotion (e.g. third-party affiliate offers).",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MATH-SOLVERS-17"
+   ]
+  },
+  {
+   "id": "Q-E-MATH-06",
+   "topic": "math",
+   "scope": "page",
+   "when": "schema:MathSolver",
+   "ask": "Test a few problems of each advertised type: the solutions and problem types are correct.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MATH-SOLVERS-18"
+   ]
+  },
+  {
+   "id": "Q-E-MATH-07",
+   "topic": "math",
+   "scope": "page",
+   "when": "schema:MathSolver",
+   "ask": "The target accepts math_expression_string in these forms: derivatives ( expr ) ' or d/d x expr; integrals \\int expr or \\int_{a}^{b} expr; limits \\lim expr or \\lim_{x\\rightarrow a} expr.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-MATH-SOLVERS-22"
+   ]
+  },
+  {
+   "id": "Q-E-MATH-08",
+   "topic": "math",
+   "scope": "page",
+   "when": "schema:MathSolver",
+   "ask": "Problem types are declared with names like Algebra, Derivative, Integral, Limit, Linear Equation, Trigonometry in potentialAction.eduQuestionType, or assesses when HowTo markup is also used.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-MATH-SOLVERS-27",
+    "G-MATH-SOLVERS-31"
+   ]
+  },
+  {
+   "id": "Q-E-ARTICLE-01",
+   "topic": "article",
+   "scope": "page",
+   "when": "schema:Article,NewsArticle,BlogPosting",
+   "ask": "Article pages with markup: open without login, not robots.txt/noindex blocked, follow Search Essentials, structured data and technical guidelines; no spammy content or markup (check this and error reports when Google ignores valid markup).",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-ARTICLE-05",
+    "G-ARTICLE-07",
+    "G-ARTICLE-32"
+   ]
+  },
+  {
+   "id": "Q-E-ARTICLE-02",
+   "topic": "article",
+   "scope": "page",
+   "when": "schema:Article,NewsArticle,BlogPosting",
+   "ask": "Multi-part article series: rel=canonical of part 2+ points to itself or a view-all page, not to part 1. Pass if no series.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-ARTICLE-08"
+   ]
+  },
+  {
+   "id": "Q-E-ARTICLE-03",
+   "topic": "article",
+   "scope": "page",
+   "when": "schema:Article,NewsArticle,BlogPosting",
+   "ask": "Subscription or registration-gated articles carry paywalled-content markup (isAccessibleForFree etc.). Pass if all free.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-ARTICLE-09"
+   ]
+  },
+  {
+   "id": "Q-E-ARTICLE-04",
+   "topic": "article",
+   "scope": "page",
+   "when": "schema:Article,NewsArticle,BlogPosting",
+   "ask": "Article markup type is Article, NewsArticle or BlogPosting (not an unrelated type) for article content.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-ARTICLE-10"
+   ]
+  },
+  {
+   "id": "Q-E-ARTICLE-05",
+   "topic": "article",
+   "scope": "page",
+   "when": "schema:Article,NewsArticle,BlogPosting",
+   "ask": "Authors: every author shown on the page is in markup, each as a separate author item typed Person or Organization; name holds only the name (no 'posted by', job title, Dr., publisher name). Fail: 'John Smith, Jane Doe' in one name.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-ARTICLE-23",
+    "G-ARTICLE-24",
+    "G-ARTICLE-26",
+    "G-ARTICLE-27"
+   ]
+  },
+  {
+   "id": "Q-E-ARTICLE-06",
+   "topic": "article",
+   "scope": "page",
+   "when": "schema:Article,NewsArticle,BlogPosting",
+   "ask": "Internal author profile pages linked by author.url carry ProfilePage markup. Pass if author.url is external or absent.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-ARTICLE-13"
+   ]
+  },
+  {
+   "id": "Q-E-ARTICLE-07",
+   "topic": "article",
+   "scope": "page",
+   "when": "schema:Article,NewsArticle,BlogPosting",
+   "ask": "Article image is representative (not logo or caption graphic), crawlable, indexable, in a Google Images format; ideally high-res (at least 50,000 px) in 16x9, 4x3, 1x1.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-ARTICLE-18",
+    "G-ARTICLE-19",
+    "G-ARTICLE-20",
+    "G-ARTICLE-21",
+    "G-ARTICLE-22"
+   ]
+  },
+  {
+   "id": "Q-E-ARTICLE-08",
+   "topic": "article",
+   "scope": "owner",
+   "when": "schema:Article,NewsArticle,BlogPosting",
+   "ask": "Owner: after deploying markup, were a few pages tested with URL Inspection and recrawl requested?",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-ARTICLE-30"
+   ]
+  },
+  {
+   "id": "Q-E-QUIZ-01",
+   "topic": "quiz",
+   "scope": "page",
+   "when": "schema:Quiz",
+   "ask": "Flashcard pages open without login or robots/noindex block, can be crawled efficiently, and follow structured data, Search Essentials, technical, content and Q&A page guidelines.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-EDUCATION-QA-08",
+    "G-EDUCATION-QA-11",
+    "G-EDUCATION-QA-15",
+    "G-EDUCATION-QA-19"
+   ]
+  },
+  {
+   "id": "Q-E-QUIZ-02",
+   "topic": "quiz",
+   "scope": "page",
+   "when": "schema:Quiz",
+   "ask": "Right format: flashcards (question, answer on the other side) use Quiz; a page with one question and several user-submitted answers uses QAPage instead.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EDUCATION-QA-02",
+    "G-EDUCATION-QA-17"
+   ]
+  },
+  {
+   "id": "Q-E-QUIZ-03",
+   "topic": "quiz",
+   "scope": "page",
+   "when": "schema:Quiz",
+   "ask": "Quiz markup sits on the most detailed leaf page that shows the questions; no markup on pages without questions (index, category).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EDUCATION-QA-12",
+    "G-EDUCATION-QA-13"
+   ]
+  },
+  {
+   "id": "Q-E-QUIZ-04",
+   "topic": "quiz",
+   "scope": "page",
+   "when": "schema:Quiz",
+   "ask": "All questions are Flashcard type (other types are ineligible), education-related, visible on the page itself (not only in a file or PDF), each with an answer that really answers it.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-EDUCATION-QA-14",
+    "G-EDUCATION-QA-16",
+    "G-EDUCATION-QA-20"
+   ]
+  },
+  {
+   "id": "Q-E-QUIZ-05",
+   "topic": "quiz",
+   "scope": "page",
+   "when": "schema:Quiz",
+   "ask": "Sample several flashcards: answers are accurate and pedagogically sound.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-EDUCATION-QA-21"
+   ]
+  },
+  {
+   "id": "Q-E-QUIZ-06",
+   "topic": "quiz",
+   "scope": "page",
+   "when": "schema:Quiz",
+   "ask": "Each Question has exactly one acceptedAnswer and the full question and answer text.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EDUCATION-QA-30"
+   ]
+  },
+  {
+   "id": "Q-E-QUIZ-07",
+   "topic": "quiz",
+   "scope": "page",
+   "when": "schema:Quiz",
+   "ask": "educationalAlignment uses alignmentType educationalSubject (field) or educationalLevel (grade/standard) with targetName from a recognised framework. Pass if not used.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-EDUCATION-QA-27"
+   ]
+  },
+  {
+   "id": "Q-E-COURSE-01",
+   "topic": "course",
+   "scope": "page",
+   "when": "schema:Course",
+   "ask": "Course pages open without login or robots/noindex block and follow content, technical, carousel, Search Essentials and structured data guidelines.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-COURSE-06",
+    "G-COURSE-11"
+   ]
+  },
+  {
+   "id": "Q-E-COURSE-02",
+   "topic": "course",
+   "scope": "page",
+   "when": "schema:Course",
+   "ask": "Each Course is real curriculum (lectures, lessons or modules on a subject), with a learning outcome, instructor(s) and students. Fail: a general event like 'Astronomy Day' or a 2-minute how-to video.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-COURSE-12",
+    "G-COURSE-13",
+    "G-COURSE-14"
+   ]
+  },
+  {
+   "id": "Q-E-COURSE-03",
+   "topic": "course",
+   "scope": "site",
+   "when": "schema:Course",
+   "ask": "Course list: at least three courses marked, with Carousel ItemList on a summary page (paired with each single detail page) or on an all-in-one page.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-COURSE-09",
+    "G-COURSE-15",
+    "G-COURSE-16"
+   ]
+  },
+  {
+   "id": "Q-E-COURSE-04",
+   "topic": "course",
+   "scope": "page",
+   "when": "schema:Course",
+   "ask": "Course titles name the course only: no promotion ('Best school in the world'), price ('only $30'), discount or buy offer, or non-course phrase ('Make money fast').",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-COURSE-18",
+    "G-COURSE-19",
+    "G-COURSE-20",
+    "G-COURSE-21"
+   ]
+  },
+  {
+   "id": "Q-E-COURSE-05",
+   "topic": "course",
+   "scope": "page",
+   "when": "schema:Course",
+   "ask": "Summary ItemList: every ListItem has position and the canonical url of its course page, each URL unique.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-COURSE-25",
+    "G-COURSE-26",
+    "G-COURSE-27"
+   ]
+  },
+  {
+   "id": "Q-E-EMPRATING-01",
+   "topic": "emprating",
+   "scope": "page",
+   "when": "schema:EmployerAggregateRating",
+   "ask": "Employer rating pages open without login or robots/noindex block and follow technical, content, job search quality, Search Essentials and structured data guidelines.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-EMPLOYER-RATING-08",
+    "G-EMPLOYER-RATING-11"
+   ]
+  },
+  {
+   "id": "Q-E-EMPRATING-02",
+   "topic": "emprating",
+   "scope": "site",
+   "when": "feature:reviews-content",
+   "ask": "Site publishing user ratings of hiring organisations marks them with EmployerAggregateRating (moving from review snippet markup). Pass if it rates no employers.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-EMPLOYER-RATING-01",
+    "G-EMPLOYER-RATING-02"
+   ]
+  },
+  {
+   "id": "Q-E-EMPRATING-03",
+   "topic": "emprating",
+   "scope": "site",
+   "when": "feature:jobs",
+   "ask": "Site with job postings carries JobPosting markup on them.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-EMPLOYER-RATING-03"
+   ]
+  },
+  {
+   "id": "Q-E-EMPRATING-04",
+   "topic": "emprating",
+   "scope": "page",
+   "when": "schema:EmployerAggregateRating",
+   "ask": "The rating is about one specific employer (not a list like 'top 10 places to work') and visible at a glance on the marked page.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-EMPLOYER-RATING-12",
+    "G-EMPLOYER-RATING-13"
+   ]
+  },
+  {
+   "id": "Q-E-EMPRATING-05",
+   "topic": "emprating",
+   "scope": "site",
+   "when": "schema:EmployerAggregateRating",
+   "ask": "Users can post their own ratings and the site hosts them. Fail: scores copied from elsewhere or written by the site.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-EMPLOYER-RATING-15"
+   ]
+  },
+  {
+   "id": "Q-E-EMPRATING-06",
+   "topic": "emprating",
+   "scope": "owner",
+   "when": "schema:EmployerAggregateRating",
+   "ask": "Owner: do ratingCount/reviewCount equal the real number of user ratings, and is ratingValue computed from them?",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-EMPLOYER-RATING-16",
+    "G-EMPLOYER-RATING-17"
+   ]
+  },
+  {
+   "id": "Q-E-MOVIE-01",
+   "topic": "movie",
+   "scope": "page",
+   "when": "schema:Movie",
+   "ask": "Movie list pages open without login or robots/noindex block and follow carousel, Search Essentials and structured data guidelines.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MOVIE-07",
+    "G-MOVIE-11"
+   ]
+  },
+  {
+   "id": "Q-E-MOVIE-02",
+   "topic": "movie",
+   "scope": "page",
+   "when": "schema:Movie",
+   "ask": "Movies are marked inside a Carousel ItemList with the Movie properties.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MOVIE-12"
+   ]
+  },
+  {
+   "id": "Q-E-MOVIE-03",
+   "topic": "movie",
+   "scope": "page",
+   "when": "schema:Movie",
+   "ask": "Movie images are .jpg, .png or .gif, high resolution, aspect ratio 6:9 (poster), crawlable, indexable and show that movie. Fail: 16:9 still.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MOVIE-14",
+    "G-MOVIE-15",
+    "G-MOVIE-16",
+    "G-MOVIE-17"
+   ]
+  },
+  {
+   "id": "Q-E-BREADCRUMB-01",
+   "topic": "breadcrumb",
+   "scope": "page",
+   "when": "schema:BreadcrumbList",
+   "ask": "Pages with BreadcrumbList open without login or robots/noindex block and follow Search Essentials and structured data guidelines.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-BREADCRUMB-04",
+    "G-BREADCRUMB-07"
+   ]
+  },
+  {
+   "id": "Q-E-BREADCRUMB-02",
+   "topic": "breadcrumb",
+   "scope": "page",
+   "when": "schema:BreadcrumbList",
+   "ask": "Trail shows a typical user path, not a copy of the URL folders.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-BREADCRUMB-08"
+   ]
+  },
+  {
+   "id": "Q-E-BREADCRUMB-03",
+   "topic": "breadcrumb",
+   "scope": "page",
+   "when": "schema:BreadcrumbList",
+   "ask": "BreadcrumbList has at least two ListItems and every one except the last has item with a URL.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-BREADCRUMB-10",
+    "G-BREADCRUMB-13"
+   ]
+  },
+  {
+   "id": "Q-E-BREADCRUMB-04",
+   "topic": "breadcrumb",
+   "scope": "owner",
+   "when": "schema:BreadcrumbList",
+   "ask": "Owner: were a few marked pages checked with URL Inspection and recrawl requested?",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-BREADCRUMB-20"
+   ]
+  },
+  {
+   "id": "Q-E-SPEAKABLE-01",
+   "topic": "speakable",
+   "scope": "site",
+   "when": "feature:news",
+   "ask": "News site wanting voice answers adds speakable markup (cssSelector or xPath) following the guidelines.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-SPEAKABLE-05"
+   ]
+  },
+  {
+   "id": "Q-E-SPEAKABLE-02",
+   "topic": "speakable",
+   "scope": "page",
+   "when": "schema:SpeakableSpecification",
+   "ask": "Speakable pages follow technical, content, Search Essentials and structured data guidelines, without spammy content or markup.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-SPEAKABLE-06",
+    "G-SPEAKABLE-18"
+   ]
+  },
+  {
+   "id": "Q-E-SPEAKABLE-03",
+   "topic": "speakable",
+   "scope": "page",
+   "when": "schema:SpeakableSpecification",
+   "ask": "Selected text works read aloud: key points only (not the whole article), no datelines, captions or credits; concise informative headline/summary; story opening split into short sentences; about 20-30 s (2-3 sentences) per section.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SPEAKABLE-07",
+    "G-SPEAKABLE-08",
+    "G-SPEAKABLE-09",
+    "G-SPEAKABLE-10",
+    "G-SPEAKABLE-11"
+   ]
+  },
+  {
+   "id": "Q-E-SPEAKABLE-04",
+   "topic": "speakable",
+   "scope": "page",
+   "when": "schema:SpeakableSpecification",
+   "ask": "Each speakable specification uses cssSelector OR xPath, never both.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SPEAKABLE-15"
+   ]
+  },
+  {
+   "id": "Q-E-BOOK-01",
+   "topic": "book",
+   "scope": "owner",
+   "when": "schema:Book",
+   "ask": "Owner: Book actions feed follows general structured data, Search Essentials and Book actions guidelines and the specified feed format and type definitions. Pass if only plain Book markup, no feed.",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-BOOK-03"
+   ]
+  },
+  {
+   "id": "Q-E-BOOK-02",
+   "topic": "book",
+   "scope": "page",
+   "when": "schema:Book",
+   "ask": "Book work link is the canonical URL with title and book data; read/borrow links open a page where the user can buy or borrow directly (not search results or a summary needing more clicks); test a few.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-BOOK-12",
+    "G-BOOK-13",
+    "G-BOOK-25"
+   ]
+  },
+  {
+   "id": "Q-E-ECOMMERCE-01",
+   "topic": "ecommerce",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Shop with a physical store has LocalBusiness markup (location, opening hours) on its business info page. Pass if online only.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-INCLUDE-STRUCTURED-DATA-RELEVANT-TO-EC-05"
+   ]
+  },
+  {
+   "id": "Q-E-ECOMMERCE-02",
+   "topic": "ecommerce",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Structured data covers the whole shopping journey, not only product pages (e.g. business info, organisation, breadcrumbs, reviews where real).",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-INCLUDE-STRUCTURED-DATA-RELEVANT-TO-EC-11"
+   ]
+  },
+  {
+   "id": "Q-E-GALLERY-01",
+   "topic": "gallery",
+   "scope": "site",
+   "when": "feature:structured-data",
+   "ask": "For each rich result the site aims at, the markup follows that feature's own guide (right types on the right pages).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SEARCH-GALLERY-01"
+   ]
+  },
+  {
+   "id": "Q-E-GALLERY-02",
+   "topic": "gallery",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Classic (non-beta) single-site carousel: the ItemList is combined with Recipe, Course, Restaurant or Movie items. Pass if it is the beta LocalBusiness/Product/Event carousel.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SEARCH-GALLERY-04"
+   ]
+  }
+ ],
+ "scripted": {
+  "G-MERCHANT-LISTING-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-DISCUSSION-FORUM-16": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-QAPAGE-11": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-DATASET-08": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-DATASET-13": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-SHIPPING-POLICY-13": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-CAROUSELS-BETA-13": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-PRODUCT-SNIPPET-11": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-LOCAL-BUSINESS-08": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-IMAGE-LICENSE-METADATA-07": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-IMAGE-LICENSE-METADATA-19": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-MATH-SOLVERS-08": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-ARTICLE-06": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-BREADCRUMB-05": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-EDUCATION-QA-10": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-COURSE-08": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-EMPLOYER-RATING-10": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-MOVIE-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-MERCHANT-LISTING-04": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-DISCUSSION-FORUM-11": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-QAPAGE-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-DATASET-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-SHIPPING-POLICY-07": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-CAROUSELS-BETA-09": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-PRODUCT-SNIPPET-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-LOCAL-BUSINESS-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-IMAGE-LICENSE-METADATA-15": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-MATH-SOLVERS-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-ARTICLE-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-EDUCATION-QA-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-COURSE-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-EMPLOYER-RATING-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-MOVIE-04": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-BREADCRUMB-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-MERCHANT-LISTING-05": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-DISCUSSION-FORUM-12": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-QAPAGE-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-DATASET-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-SHIPPING-POLICY-08": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-PRODUCT-SNIPPET-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-LOCAL-BUSINESS-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-MATH-SOLVERS-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-ARTICLE-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-EDUCATION-QA-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-COURSE-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-EMPLOYER-RATING-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-MOVIE-05": [
+   "schema.recommended",
+   "schema.value"
+  ]
+ },
+ "props": {
+  "Product": {
+   "page": "search/docs/appearance/structured-data/product-snippet",
+   "subtypes": [
+    "ProductGroup",
+    "Car"
+   ],
+   "nested_in": [],
+   "required": {
+    "name": {
+     "rules": [
+      "G-MERCHANT-LISTING-03",
+      "G-MERCHANT-LISTING-39",
+      "G-PRODUCT-SNIPPET-03",
+      "G-PRODUCT-SNIPPET-23",
+      "G-PRODUCT-SNIPPET-25"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "aggregateRating": {
+     "rules": [
+      "G-MERCHANT-LISTING-47",
+      "G-PRODUCT-SNIPPET-28"
+     ],
+     "expect": "type:AggregateRating"
+    },
+    "review": {
+     "rules": [
+      "G-MERCHANT-LISTING-70",
+      "G-PRODUCT-SNIPPET-31"
+     ],
+     "expect": "type:Review"
+    },
+    "offers": {
+     "rules": [
+      "G-PRODUCT-SNIPPET-29",
+      "G-CAROUSELS-BETA-44"
+     ],
+     "expect": "type:Offer,AggregateOffer"
+    },
+    "audience": {
+     "rules": [
+      "G-MERCHANT-LISTING-48"
+     ],
+     "expect": "type:PeopleAudience"
+    },
+    "brand.name": {
+     "rules": [
+      "G-MERCHANT-LISTING-49"
+     ],
+     "expect": "text"
+    },
+    "category": {
+     "rules": [
+      "G-MERCHANT-LISTING-51"
+     ],
+     "expect": "any"
+    },
+    "color": {
+     "rules": [
+      "G-MERCHANT-LISTING-55"
+     ],
+     "expect": "text"
+    },
+    "description": {
+     "rules": [
+      "G-MERCHANT-LISTING-56"
+     ],
+     "expect": "text"
+    },
+    "material": {
+     "rules": [
+      "G-MERCHANT-LISTING-67"
+     ],
+     "expect": "text"
+    },
+    "mpn": {
+     "rules": [
+      "G-MERCHANT-LISTING-68"
+     ],
+     "expect": "text"
+    },
+    "pattern": {
+     "rules": [
+      "G-MERCHANT-LISTING-69"
+     ],
+     "expect": "text"
+    },
+    "hasCertification": {
+     "rules": [
+      "G-MERCHANT-LISTING-63"
+     ],
+     "expect": "type:Certification"
+    },
+    "inProductGroupWithID": {
+     "rules": [
+      "G-MERCHANT-LISTING-65"
+     ],
+     "expect": "text"
+    },
+    "isVariantOf": {
+     "rules": [
+      "G-MERCHANT-LISTING-66"
+     ],
+     "expect": "type:ProductGroup"
+    },
+    "size": {
+     "rules": [
+      "G-MERCHANT-LISTING-72"
+     ],
+     "expect": "any"
+    },
+    "sku": {
+     "rules": [
+      "G-MERCHANT-LISTING-73"
+     ],
+     "expect": "text"
+    },
+    "subjectOf": {
+     "rules": [
+      "G-MERCHANT-LISTING-77"
+     ],
+     "expect": "type:3DModel"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "review",
+      "aggregateRating",
+      "offers"
+     ],
+     "rules": [
+      "G-PRODUCT-SNIPPET-26"
+     ],
+     "level": "required"
+    },
+    {
+     "props": [
+      "gtin",
+      "gtin8",
+      "gtin12",
+      "gtin13",
+      "gtin14",
+      "isbn"
+     ],
+     "rules": [
+      "G-MERCHANT-LISTING-57"
+     ],
+     "level": "recommended"
+    }
+   ],
+   "values": [
+    {
+     "prop": "audience",
+     "test": "regex:.*PeopleAudience.*",
+     "rules": [
+      "G-MERCHANT-LISTING-181"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "category",
+     "test": "max_len:750",
+     "rules": [
+      "G-MERCHANT-LISTING-52"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "gtin",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-MERCHANT-LISTING-59"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "gtin8",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-MERCHANT-LISTING-59"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "gtin12",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-MERCHANT-LISTING-59"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "gtin13",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-MERCHANT-LISTING-59"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "gtin14",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-MERCHANT-LISTING-59"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "sku",
+     "test": "regex:^\\S+$",
+     "rules": [
+      "G-MERCHANT-LISTING-74",
+      "G-MERCHANT-LISTING-75"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "sku",
+     "test": "regex:^[\\x00-\\x7F]*$",
+     "rules": [
+      "G-MERCHANT-LISTING-76"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "3DModel": {
+   "page": "search/docs/appearance/structured-data/merchant-listing",
+   "subtypes": [],
+   "nested_in": [
+    "Product"
+   ],
+   "required": {
+    "encoding": {
+     "rules": [
+      "G-MERCHANT-LISTING-78"
+     ],
+     "expect": "type:MediaObject"
+    },
+    "encoding.contentUrl": {
+     "rules": [
+      "G-MERCHANT-LISTING-79"
+     ],
+     "expect": "url"
+    }
+   },
+   "recommended": {},
+   "values": [
+    {
+     "prop": "encoding.contentUrl",
+     "test": "regex:(?i)\\.(gltf|glb)(\\?.*)?$",
+     "rules": [
+      "G-MERCHANT-LISTING-79"
+     ],
+     "severity": "high"
+    }
+   ]
+  },
+  "Offer": {
+   "page": "search/docs/appearance/structured-data/merchant-listing",
+   "subtypes": [],
+   "nested_in": [
+    "Product",
+    "Event"
+   ],
+   "required": {},
+   "recommended": {
+    "priceCurrency": {
+     "rules": [
+      "G-PRODUCT-SNIPPET-42"
+     ],
+     "expect": "text"
+    },
+    "availability": {
+     "rules": [
+      "G-MERCHANT-LISTING-84",
+      "G-PRODUCT-SNIPPET-41"
+     ],
+     "expect": "text"
+    },
+    "itemCondition": {
+     "rules": [
+      "G-MERCHANT-LISTING-89"
+     ],
+     "expect": "text"
+    },
+    "priceValidUntil": {
+     "rules": [
+      "G-MERCHANT-LISTING-91",
+      "G-PRODUCT-SNIPPET-43"
+     ],
+     "expect": "date"
+    },
+    "url": {
+     "rules": [
+      "G-MERCHANT-LISTING-96"
+     ],
+     "expect": "url"
+    },
+    "validFrom": {
+     "rules": [
+      "G-MERCHANT-LISTING-98"
+     ],
+     "expect": "datetime"
+    },
+    "validThrough": {
+     "rules": [
+      "G-MERCHANT-LISTING-98"
+     ],
+     "expect": "datetime"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "price",
+      "priceSpecification.price"
+     ],
+     "rules": [
+      "G-MERCHANT-LISTING-80",
+      "G-PRODUCT-SNIPPET-39"
+     ],
+     "level": "required"
+    }
+   ],
+   "values": [
+    {
+     "prop": "priceCurrency",
+     "test": "currency",
+     "rules": [
+      "G-PRODUCT-SNIPPET-42"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "priceSpecification.priceCurrency",
+     "test": "currency",
+     "rules": [
+      "G-PRODUCT-SNIPPET-42"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "price",
+     "test": "regex:^\\d+(\\.\\d+)?$",
+     "rules": [
+      "G-PRODUCT-SNIPPET-39"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "availability",
+     "test": "regex:^(https?://schema\\.org/)?(BackOrder|Discontinued|InStock|InStoreOnly|LimitedAvailability|OnlineOnly|OutOfStock|PreOrder|PreSale|SoldOut)$",
+     "rules": [
+      "G-MERCHANT-LISTING-84",
+      "G-PRODUCT-SNIPPET-41"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "itemCondition",
+     "test": "regex:^(https?://schema\\.org/)?(New|Refurbished|Used)Condition$",
+     "rules": [
+      "G-MERCHANT-LISTING-89"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "priceValidUntil",
+     "test": "iso8601",
+     "rules": [
+      "G-MERCHANT-LISTING-91",
+      "G-PRODUCT-SNIPPET-43"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "AggregateOffer": {
+   "page": "search/docs/appearance/structured-data/product-snippet",
+   "subtypes": [],
+   "nested_in": [
+    "Product",
+    "Event"
+   ],
+   "required": {
+    "lowPrice": {
+     "rules": [
+      "G-PRODUCT-SNIPPET-48"
+     ],
+     "expect": "number"
+    },
+    "priceCurrency": {
+     "rules": [
+      "G-PRODUCT-SNIPPET-48"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "highPrice": {
+     "rules": [
+      "G-PRODUCT-SNIPPET-49"
+     ],
+     "expect": "number"
+    },
+    "offerCount": {
+     "rules": [
+      "G-PRODUCT-SNIPPET-49"
+     ],
+     "expect": "integer"
+    }
+   },
+   "values": [
+    {
+     "prop": "priceCurrency",
+     "test": "currency",
+     "rules": [
+      "G-PRODUCT-SNIPPET-48"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "lowPrice",
+     "test": "regex:^\\d+(\\.\\d+)?$",
+     "rules": [
+      "G-PRODUCT-SNIPPET-48"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "UnitPriceSpecification": {
+   "page": "search/docs/appearance/structured-data/merchant-listing",
+   "subtypes": [],
+   "nested_in": [
+    "Offer"
+   ],
+   "required": {
+    "price": {
+     "rules": [
+      "G-MERCHANT-LISTING-99",
+      "G-PRODUCT-SNIPPET-45"
+     ],
+     "expect": "number"
+    },
+    "priceCurrency": {
+     "rules": [
+      "G-MERCHANT-LISTING-100",
+      "G-PRODUCT-SNIPPET-46"
+     ],
+     "expect": "text"
+    },
+    "referenceQuantity.unitCode": {
+     "rules": [
+      "G-MERCHANT-LISTING-112"
+     ],
+     "expect": "text"
+    },
+    "referenceQuantity.value": {
+     "rules": [
+      "G-MERCHANT-LISTING-113"
+     ],
+     "expect": "number"
+    }
+   },
+   "recommended": {
+    "referenceQuantity": {
+     "rules": [
+      "G-MERCHANT-LISTING-105"
+     ],
+     "expect": "type:QuantitativeValue"
+    },
+    "validFrom": {
+     "rules": [
+      "G-MERCHANT-LISTING-110"
+     ],
+     "expect": "datetime"
+    },
+    "validThrough": {
+     "rules": [
+      "G-MERCHANT-LISTING-110"
+     ],
+     "expect": "datetime"
+    },
+    "referenceQuantity.valueReference": {
+     "rules": [
+      "G-MERCHANT-LISTING-114"
+     ],
+     "expect": "any"
+    }
+   },
+   "values": [
+    {
+     "prop": "priceCurrency",
+     "test": "currency",
+     "rules": [
+      "G-MERCHANT-LISTING-100"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "priceType",
+     "test": "regex:(StrikethroughPrice|ListPrice)$",
+     "rules": [
+      "G-MERCHANT-LISTING-103"
+     ],
+     "severity": "high"
+    }
+   ]
+  },
+  "OfferShippingDetails": {
+   "page": "search/docs/appearance/structured-data/merchant-listing",
+   "subtypes": [],
+   "nested_in": [
+    "Offer"
+   ],
+   "required": {
+    "deliveryTime": {
+     "rules": [
+      "G-MERCHANT-LISTING-133"
+     ],
+     "expect": "type:ShippingDeliveryTime"
+    },
+    "shippingDestination": {
+     "rules": [
+      "G-MERCHANT-LISTING-135"
+     ],
+     "expect": "type:DefinedRegion"
+    },
+    "shippingDestination.addressCountry": {
+     "rules": [
+      "G-MERCHANT-LISTING-135"
+     ],
+     "expect": "text"
+    },
+    "shippingRate": {
+     "rules": [
+      "G-MERCHANT-LISTING-136"
+     ],
+     "expect": "type:MonetaryAmount"
+    },
+    "shippingRate.currency": {
+     "rules": [
+      "G-MERCHANT-LISTING-136"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {},
+   "one_of": [
+    {
+     "props": [
+      "shippingRate.value",
+      "shippingRate.maxValue"
+     ],
+     "rules": [
+      "G-MERCHANT-LISTING-136"
+     ],
+     "level": "required"
+    }
+   ],
+   "values": [
+    {
+     "prop": "shippingRate.value",
+     "test": "regex:^\\d+(\\.\\d+)?$",
+     "rules": [
+      "G-MERCHANT-LISTING-139"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "shippingRate.maxValue",
+     "test": "regex:^\\d+(\\.\\d+)?$",
+     "rules": [
+      "G-MERCHANT-LISTING-139"
+     ],
+     "severity": "medium"
+    }
+   ],
+   "skip_if": [
+    "hasShippingService"
+   ]
+  },
+  "ShippingDeliveryTime": {
+   "page": "search/docs/appearance/structured-data/merchant-listing",
+   "subtypes": [],
+   "nested_in": [
+    "OfferShippingDetails"
+   ],
+   "required": {
+    "handlingTime.minValue": {
+     "rules": [
+      "G-MERCHANT-LISTING-149"
+     ],
+     "expect": "integer"
+    },
+    "handlingTime.maxValue": {
+     "rules": [
+      "G-MERCHANT-LISTING-149"
+     ],
+     "expect": "integer"
+    },
+    "handlingTime.unitCode": {
+     "rules": [
+      "G-MERCHANT-LISTING-150"
+     ],
+     "expect": "text"
+    },
+    "transitTime.minValue": {
+     "rules": [
+      "G-MERCHANT-LISTING-149"
+     ],
+     "expect": "integer"
+    },
+    "transitTime.maxValue": {
+     "rules": [
+      "G-MERCHANT-LISTING-149"
+     ],
+     "expect": "integer"
+    },
+    "transitTime.unitCode": {
+     "rules": [
+      "G-MERCHANT-LISTING-150"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "handlingTime": {
+     "rules": [
+      "G-MERCHANT-LISTING-147"
+     ],
+     "expect": "type:QuantitativeValue"
+    },
+    "transitTime": {
+     "rules": [
+      "G-MERCHANT-LISTING-148"
+     ],
+     "expect": "type:QuantitativeValue"
+    }
+   },
+   "values": [
+    {
+     "prop": "handlingTime.minValue",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-MERCHANT-LISTING-149"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "handlingTime.maxValue",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-MERCHANT-LISTING-149"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "handlingTime.unitCode",
+     "test": "regex:^(DAY|d)$",
+     "rules": [
+      "G-MERCHANT-LISTING-150"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "transitTime.minValue",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-MERCHANT-LISTING-149"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "transitTime.maxValue",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-MERCHANT-LISTING-149"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "transitTime.unitCode",
+     "test": "regex:^(DAY|d)$",
+     "rules": [
+      "G-MERCHANT-LISTING-150"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "DefinedRegion": {
+   "page": "search/docs/appearance/structured-data/merchant-listing",
+   "subtypes": [],
+   "nested_in": [
+    "OfferShippingDetails",
+    "ShippingConditions"
+   ],
+   "required": {
+    "addressCountry": {
+     "rules": [
+      "G-MERCHANT-LISTING-142",
+      "G-SHIPPING-POLICY-43"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {},
+   "one_of": [
+    {
+     "props": [
+      "addressRegion",
+      "postalCode"
+     ],
+     "rules": [
+      "G-MERCHANT-LISTING-143",
+      "G-SHIPPING-POLICY-44"
+     ],
+     "level": "recommended"
+    }
+   ],
+   "values": [
+    {
+     "prop": "addressCountry",
+     "test": "country",
+     "rules": [
+      "G-MERCHANT-LISTING-142",
+      "G-SHIPPING-POLICY-43"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "addressRegion",
+     "test": "regex:^[A-Z0-9]{2,3}$",
+     "rules": [
+      "G-SHIPPING-POLICY-44",
+      "G-SHIPPING-POLICY-70"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "MerchantReturnPolicy": {
+   "page": "search/docs/appearance/structured-data/merchant-listing",
+   "subtypes": [],
+   "nested_in": [
+    "Offer",
+    "Organization"
+   ],
+   "required": {
+    "applicableCountry": {
+     "rules": [
+      "G-MERCHANT-LISTING-152"
+     ],
+     "expect": "any"
+    },
+    "returnPolicyCategory": {
+     "rules": [
+      "G-MERCHANT-LISTING-153"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "merchantReturnDays": {
+     "rules": [
+      "G-MERCHANT-LISTING-155"
+     ],
+     "expect": "integer"
+    },
+    "returnFees": {
+     "rules": [
+      "G-MERCHANT-LISTING-156"
+     ],
+     "expect": "text"
+    },
+    "returnMethod": {
+     "rules": [
+      "G-MERCHANT-LISTING-159"
+     ],
+     "expect": "text"
+    },
+    "returnShippingFeesAmount": {
+     "rules": [
+      "G-MERCHANT-LISTING-160"
+     ],
+     "expect": "any"
+    }
+   },
+   "values": [
+    {
+     "prop": "applicableCountry",
+     "test": "country",
+     "rules": [
+      "G-MERCHANT-LISTING-152"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "returnPolicyCategory",
+     "test": "regex:MerchantReturn(FiniteReturnWindow|NotPermitted|UnlimitedWindow)$",
+     "rules": [
+      "G-MERCHANT-LISTING-153"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "returnFees",
+     "test": "regex:(FreeReturn|ReturnFeesCustomerResponsibility|ReturnShippingFees)$",
+     "rules": [
+      "G-MERCHANT-LISTING-156"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "returnMethod",
+     "test": "regex:Return(AtKiosk|ByMail|InStore)$",
+     "rules": [
+      "G-MERCHANT-LISTING-159"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "SizeSpecification": {
+   "page": "search/docs/appearance/structured-data/merchant-listing",
+   "subtypes": [],
+   "nested_in": [
+    "Product"
+   ],
+   "required": {},
+   "recommended": {
+    "name": {
+     "rules": [
+      "G-MERCHANT-LISTING-115"
+     ],
+     "expect": "text"
+    },
+    "sizeGroup": {
+     "rules": [
+      "G-MERCHANT-LISTING-116"
+     ],
+     "expect": "any"
+    },
+    "sizeSystem": {
+     "rules": [
+      "G-MERCHANT-LISTING-118"
+     ],
+     "expect": "text"
+    }
+   }
+  },
+  "PeopleAudience": {
+   "page": "search/docs/appearance/structured-data/merchant-listing",
+   "subtypes": [],
+   "nested_in": [
+    "Product"
+   ],
+   "required": {},
+   "recommended": {
+    "suggestedGender": {
+     "rules": [
+      "G-MERCHANT-LISTING-120"
+     ],
+     "expect": "text"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "suggestedMaxAge",
+      "suggestedAge.maxValue"
+     ],
+     "rules": [
+      "G-MERCHANT-LISTING-122"
+     ],
+     "level": "recommended"
+    },
+    {
+     "props": [
+      "suggestedMinAge",
+      "suggestedAge.minValue"
+     ],
+     "rules": [
+      "G-MERCHANT-LISTING-123"
+     ],
+     "level": "recommended"
+    }
+   ],
+   "values": [
+    {
+     "prop": "suggestedGender",
+     "test": "regex:(?i)^(https?://schema\\.org/(Male|Female)|Unisex)$",
+     "rules": [
+      "G-MERCHANT-LISTING-121",
+      "G-MERCHANT-LISTING-172"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "Certification": {
+   "page": "search/docs/appearance/structured-data/merchant-listing",
+   "subtypes": [],
+   "nested_in": [
+    "Product"
+   ],
+   "required": {
+    "issuedBy": {
+     "rules": [
+      "G-MERCHANT-LISTING-124"
+     ],
+     "expect": "type:Organization"
+    },
+    "issuedBy.name": {
+     "rules": [
+      "G-MERCHANT-LISTING-124"
+     ],
+     "expect": "enum:EC,European_Commission,ADEME,BMWK"
+    },
+    "name": {
+     "rules": [
+      "G-MERCHANT-LISTING-125"
+     ],
+     "expect": "enum:EPREL,Vehicle_CO2_Class,Vehicle_CO2_Class_Discharged_Battery"
+    }
+   },
+   "recommended": {
+    "certificationIdentification": {
+     "rules": [
+      "G-MERCHANT-LISTING-126"
+     ],
+     "expect": "text"
+    },
+    "certificationRating": {
+     "rules": [
+      "G-MERCHANT-LISTING-128"
+     ],
+     "expect": "type:Rating"
+    }
+   },
+   "values": [
+    {
+     "prop": "issuedBy.name",
+     "test": "enum:EC,European_Commission,ADEME,BMWK",
+     "rules": [
+      "G-MERCHANT-LISTING-124"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "name",
+     "test": "enum:EPREL,Vehicle_CO2_Class,Vehicle_CO2_Class_Discharged_Battery",
+     "rules": [
+      "G-MERCHANT-LISTING-125"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "DiscussionForumPosting": {
+   "page": "search/docs/appearance/structured-data/discussion-forum",
+   "subtypes": [
+    "SocialMediaPosting"
+   ],
+   "nested_in": [],
+   "required": {
+    "author": {
+     "rules": [
+      "G-DISCUSSION-FORUM-10",
+      "G-DISCUSSION-FORUM-25"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "author.name": {
+     "rules": [
+      "G-DISCUSSION-FORUM-27"
+     ],
+     "expect": "text"
+    },
+    "datePublished": {
+     "rules": [
+      "G-DISCUSSION-FORUM-28"
+     ],
+     "expect": "datetime"
+    },
+    "comment.author": {
+     "rules": [
+      "G-DISCUSSION-FORUM-50"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "comment.datePublished": {
+     "rules": [
+      "G-DISCUSSION-FORUM-51"
+     ],
+     "expect": "datetime"
+    }
+   },
+   "recommended": {
+    "comment": {
+     "rules": [
+      "G-DISCUSSION-FORUM-31"
+     ],
+     "expect": "type:Comment"
+    },
+    "commentCount": {
+     "rules": [
+      "G-DISCUSSION-FORUM-33"
+     ],
+     "expect": "integer"
+    },
+    "dateModified": {
+     "rules": [
+      "G-DISCUSSION-FORUM-35"
+     ],
+     "expect": "datetime"
+    },
+    "headline": {
+     "rules": [
+      "G-DISCUSSION-FORUM-38"
+     ],
+     "expect": "text"
+    },
+    "image": {
+     "rules": [
+      "G-DISCUSSION-FORUM-41"
+     ],
+     "expect": "image"
+    },
+    "interactionStatistic": {
+     "rules": [
+      "G-DISCUSSION-FORUM-44"
+     ],
+     "expect": "type:InteractionCounter"
+    },
+    "isPartOf": {
+     "rules": [
+      "G-DISCUSSION-FORUM-45"
+     ],
+     "expect": "any"
+    },
+    "sharedContent": {
+     "rules": [
+      "G-DISCUSSION-FORUM-46"
+     ],
+     "expect": "any"
+    },
+    "text": {
+     "rules": [
+      "G-DISCUSSION-FORUM-47"
+     ],
+     "expect": "text"
+    },
+    "video": {
+     "rules": [
+      "G-DISCUSSION-FORUM-49"
+     ],
+     "expect": "any"
+    },
+    "comment.commentCount": {
+     "rules": [
+      "G-DISCUSSION-FORUM-55"
+     ],
+     "expect": "integer"
+    },
+    "comment.dateModified": {
+     "rules": [
+      "G-DISCUSSION-FORUM-57"
+     ],
+     "expect": "datetime"
+    },
+    "comment.image": {
+     "rules": [
+      "G-DISCUSSION-FORUM-59"
+     ],
+     "expect": "image"
+    },
+    "comment.interactionStatistic": {
+     "rules": [
+      "G-DISCUSSION-FORUM-61"
+     ],
+     "expect": "type:InteractionCounter"
+    },
+    "comment.sharedContent": {
+     "rules": [
+      "G-DISCUSSION-FORUM-62"
+     ],
+     "expect": "any"
+    },
+    "comment.url": {
+     "rules": [
+      "G-DISCUSSION-FORUM-63"
+     ],
+     "expect": "url"
+    },
+    "comment.video": {
+     "rules": [
+      "G-DISCUSSION-FORUM-65"
+     ],
+     "expect": "any"
+    }
+   },
+   "values": [
+    {
+     "prop": "datePublished",
+     "test": "iso8601",
+     "rules": [
+      "G-DISCUSSION-FORUM-28"
+     ],
+     "severity": "high"
+    }
+   ]
+  },
+  "InteractionCounter": {
+   "page": "search/docs/appearance/structured-data/discussion-forum",
+   "subtypes": [],
+   "nested_in": [
+    "DiscussionForumPosting",
+    "Comment"
+   ],
+   "required": {
+    "userInteractionCount": {
+     "rules": [
+      "G-DISCUSSION-FORUM-66"
+     ],
+     "expect": "integer"
+    },
+    "interactionType": {
+     "rules": [
+      "G-DISCUSSION-FORUM-67"
+     ],
+     "expect": "any"
+    }
+   },
+   "recommended": {},
+   "values": [
+    {
+     "prop": "interactionType",
+     "test": "regex:(Like|Dislike|View|Comment|Reply|Share)Action$",
+     "rules": [
+      "G-DISCUSSION-FORUM-44",
+      "G-DISCUSSION-FORUM-61"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "QAPage": {
+   "page": "search/docs/appearance/structured-data/qapage",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "mainEntity": {
+     "rules": [
+      "G-QAPAGE-03",
+      "G-QAPAGE-22",
+      "G-QAPAGE-27"
+     ],
+     "expect": "type:Question"
+    },
+    "mainEntity.name": {
+     "rules": [
+      "G-QAPAGE-37"
+     ],
+     "expect": "text"
+    },
+    "mainEntity.answerCount": {
+     "rules": [
+      "G-QAPAGE-30"
+     ],
+     "expect": "integer"
+    },
+    "mainEntity.comment.text": {
+     "rules": [
+      "G-QAPAGE-63"
+     ],
+     "expect": "text"
+    },
+    "mainEntity.acceptedAnswer.text": {
+     "rules": [
+      "G-QAPAGE-51"
+     ],
+     "expect": "text"
+    },
+    "mainEntity.acceptedAnswer.comment.text": {
+     "rules": [
+      "G-QAPAGE-63"
+     ],
+     "expect": "text"
+    },
+    "mainEntity.suggestedAnswer.text": {
+     "rules": [
+      "G-QAPAGE-51"
+     ],
+     "expect": "text"
+    },
+    "mainEntity.suggestedAnswer.comment.text": {
+     "rules": [
+      "G-QAPAGE-63"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "mainEntity.author": {
+     "rules": [
+      "G-QAPAGE-38"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "mainEntity.author.url": {
+     "rules": [
+      "G-QAPAGE-39"
+     ],
+     "expect": "url"
+    },
+    "mainEntity.comment": {
+     "rules": [
+      "G-QAPAGE-40"
+     ],
+     "expect": "type:Comment"
+    },
+    "mainEntity.commentCount": {
+     "rules": [
+      "G-QAPAGE-40"
+     ],
+     "expect": "integer"
+    },
+    "mainEntity.dateModified": {
+     "rules": [
+      "G-QAPAGE-41"
+     ],
+     "expect": "datetime"
+    },
+    "mainEntity.datePublished": {
+     "rules": [
+      "G-QAPAGE-41"
+     ],
+     "expect": "datetime"
+    },
+    "mainEntity.image": {
+     "rules": [
+      "G-QAPAGE-44"
+     ],
+     "expect": "image"
+    },
+    "mainEntity.text": {
+     "rules": [
+      "G-QAPAGE-46"
+     ],
+     "expect": "text"
+    },
+    "mainEntity.video": {
+     "rules": [
+      "G-QAPAGE-48"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.acceptedAnswer.author": {
+     "rules": [
+      "G-QAPAGE-52"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "mainEntity.acceptedAnswer.author.url": {
+     "rules": [
+      "G-QAPAGE-53"
+     ],
+     "expect": "url"
+    },
+    "mainEntity.acceptedAnswer.comment": {
+     "rules": [
+      "G-QAPAGE-54"
+     ],
+     "expect": "type:Comment"
+    },
+    "mainEntity.acceptedAnswer.commentCount": {
+     "rules": [
+      "G-QAPAGE-54"
+     ],
+     "expect": "integer"
+    },
+    "mainEntity.acceptedAnswer.dateModified": {
+     "rules": [
+      "G-QAPAGE-54"
+     ],
+     "expect": "datetime"
+    },
+    "mainEntity.acceptedAnswer.datePublished": {
+     "rules": [
+      "G-QAPAGE-54"
+     ],
+     "expect": "datetime"
+    },
+    "mainEntity.acceptedAnswer.image": {
+     "rules": [
+      "G-QAPAGE-57"
+     ],
+     "expect": "image"
+    },
+    "mainEntity.acceptedAnswer.url": {
+     "rules": [
+      "G-QAPAGE-60"
+     ],
+     "expect": "url"
+    },
+    "mainEntity.acceptedAnswer.video": {
+     "rules": [
+      "G-QAPAGE-61"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.suggestedAnswer.author": {
+     "rules": [
+      "G-QAPAGE-52"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "mainEntity.suggestedAnswer.author.url": {
+     "rules": [
+      "G-QAPAGE-53"
+     ],
+     "expect": "url"
+    },
+    "mainEntity.suggestedAnswer.comment": {
+     "rules": [
+      "G-QAPAGE-54"
+     ],
+     "expect": "type:Comment"
+    },
+    "mainEntity.suggestedAnswer.commentCount": {
+     "rules": [
+      "G-QAPAGE-54"
+     ],
+     "expect": "integer"
+    },
+    "mainEntity.suggestedAnswer.dateModified": {
+     "rules": [
+      "G-QAPAGE-54"
+     ],
+     "expect": "datetime"
+    },
+    "mainEntity.suggestedAnswer.datePublished": {
+     "rules": [
+      "G-QAPAGE-54"
+     ],
+     "expect": "datetime"
+    },
+    "mainEntity.suggestedAnswer.image": {
+     "rules": [
+      "G-QAPAGE-57"
+     ],
+     "expect": "image"
+    },
+    "mainEntity.suggestedAnswer.url": {
+     "rules": [
+      "G-QAPAGE-60"
+     ],
+     "expect": "url"
+    },
+    "mainEntity.suggestedAnswer.video": {
+     "rules": [
+      "G-QAPAGE-61"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.comment.author": {
+     "rules": [
+      "G-QAPAGE-64"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "mainEntity.comment.author.url": {
+     "rules": [
+      "G-QAPAGE-65"
+     ],
+     "expect": "url"
+    },
+    "mainEntity.comment.comment": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.comment.commentCount": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.comment.dateModified": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.comment.datePublished": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.comment.video": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.comment.image": {
+     "rules": [
+      "G-QAPAGE-69"
+     ],
+     "expect": "image"
+    },
+    "mainEntity.acceptedAnswer.comment.author": {
+     "rules": [
+      "G-QAPAGE-64"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "mainEntity.acceptedAnswer.comment.author.url": {
+     "rules": [
+      "G-QAPAGE-65"
+     ],
+     "expect": "url"
+    },
+    "mainEntity.acceptedAnswer.comment.comment": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.acceptedAnswer.comment.commentCount": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.acceptedAnswer.comment.dateModified": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.acceptedAnswer.comment.datePublished": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.acceptedAnswer.comment.video": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.acceptedAnswer.comment.image": {
+     "rules": [
+      "G-QAPAGE-69"
+     ],
+     "expect": "image"
+    },
+    "mainEntity.suggestedAnswer.comment.author": {
+     "rules": [
+      "G-QAPAGE-64"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "mainEntity.suggestedAnswer.comment.author.url": {
+     "rules": [
+      "G-QAPAGE-65"
+     ],
+     "expect": "url"
+    },
+    "mainEntity.suggestedAnswer.comment.comment": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.suggestedAnswer.comment.commentCount": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.suggestedAnswer.comment.dateModified": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.suggestedAnswer.comment.datePublished": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.suggestedAnswer.comment.video": {
+     "rules": [
+      "G-QAPAGE-66"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.suggestedAnswer.comment.image": {
+     "rules": [
+      "G-QAPAGE-69"
+     ],
+     "expect": "image"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "mainEntity.acceptedAnswer",
+      "mainEntity.suggestedAnswer"
+     ],
+     "rules": [
+      "G-QAPAGE-32"
+     ],
+     "level": "required"
+    }
+   ]
+  },
+  "Dataset": {
+   "page": "search/docs/appearance/structured-data/dataset",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "name": {
+     "rules": [
+      "G-DATASET-02",
+      "G-DATASET-32",
+      "G-DATASET-42"
+     ],
+     "expect": "text"
+    },
+    "description": {
+     "rules": [
+      "G-DATASET-02",
+      "G-DATASET-27",
+      "G-DATASET-42"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "alternateName": {
+     "rules": [
+      "G-DATASET-34"
+     ],
+     "expect": "text"
+    },
+    "creator": {
+     "rules": [
+      "G-DATASET-35"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "citation": {
+     "rules": [
+      "G-DATASET-37"
+     ],
+     "expect": "any"
+    },
+    "funder": {
+     "rules": [
+      "G-DATASET-40"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "identifier": {
+     "rules": [
+      "G-DATASET-43"
+     ],
+     "expect": "any"
+    },
+    "isAccessibleForFree": {
+     "rules": [
+      "G-DATASET-44"
+     ],
+     "expect": "boolean"
+    },
+    "keywords": {
+     "rules": [
+      "G-DATASET-45"
+     ],
+     "expect": "any"
+    },
+    "license": {
+     "rules": [
+      "G-DATASET-46"
+     ],
+     "expect": "any"
+    },
+    "measurementTechnique": {
+     "rules": [
+      "G-DATASET-48"
+     ],
+     "expect": "any"
+    },
+    "sameAs": {
+     "rules": [
+      "G-DATASET-49"
+     ],
+     "expect": "url"
+    },
+    "spatialCoverage": {
+     "rules": [
+      "G-DATASET-50"
+     ],
+     "expect": "any"
+    },
+    "temporalCoverage": {
+     "rules": [
+      "G-DATASET-53"
+     ],
+     "expect": "text"
+    },
+    "variableMeasured": {
+     "rules": [
+      "G-DATASET-55"
+     ],
+     "expect": "any"
+    },
+    "version": {
+     "rules": [
+      "G-DATASET-56"
+     ],
+     "expect": "any"
+    },
+    "url": {
+     "rules": [
+      "G-DATASET-57"
+     ],
+     "expect": "url"
+    },
+    "includedInDataCatalog": {
+     "rules": [
+      "G-DATASET-58"
+     ],
+     "expect": "any"
+    },
+    "distribution": {
+     "rules": [
+      "G-DATASET-60"
+     ],
+     "expect": "type:DataDownload"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "hasPart",
+      "isPartOf"
+     ],
+     "rules": [
+      "G-DATASET-41"
+     ],
+     "level": "recommended"
+    }
+   ],
+   "values": [
+    {
+     "prop": "description",
+     "test": "regex:(?s)^.{50,5000}$",
+     "rules": [
+      "G-DATASET-28"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "name",
+     "test": "max_len:5000",
+     "rules": [
+      "G-DATASET-21"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "description",
+     "test": "max_len:5000",
+     "rules": [
+      "G-DATASET-21"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "alternateName",
+     "test": "max_len:5000",
+     "rules": [
+      "G-DATASET-21"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "keywords",
+     "test": "max_len:5000",
+     "rules": [
+      "G-DATASET-21"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "DataDownload": {
+   "page": "search/docs/appearance/structured-data/dataset",
+   "subtypes": [],
+   "nested_in": [
+    "Dataset"
+   ],
+   "required": {},
+   "recommended": {
+    "encodingFormat": {
+     "rules": [
+      "G-DATASET-61"
+     ],
+     "expect": "text"
+    }
+   }
+  },
+  "ShippingService": {
+   "page": "search/docs/appearance/structured-data/shipping-policy",
+   "subtypes": [],
+   "nested_in": [
+    "Organization"
+   ],
+   "required": {
+    "shippingConditions": {
+     "rules": [
+      "G-SHIPPING-POLICY-05",
+      "G-SHIPPING-POLICY-17",
+      "G-SHIPPING-POLICY-19"
+     ],
+     "expect": "type:ShippingConditions"
+    }
+   },
+   "recommended": {
+    "name": {
+     "rules": [
+      "G-SHIPPING-POLICY-21"
+     ],
+     "expect": "text"
+    },
+    "description": {
+     "rules": [
+      "G-SHIPPING-POLICY-21"
+     ],
+     "expect": "text"
+    },
+    "fulfillmentType": {
+     "rules": [
+      "G-SHIPPING-POLICY-22"
+     ],
+     "expect": "text"
+    },
+    "handlingTime": {
+     "rules": [
+      "G-SHIPPING-POLICY-23"
+     ],
+     "expect": "type:ServicePeriod"
+    },
+    "validForMemberTier": {
+     "rules": [
+      "G-SHIPPING-POLICY-24"
+     ],
+     "expect": "any"
+    }
+   },
+   "values": [
+    {
+     "prop": "fulfillmentType",
+     "test": "regex:FulfillmentType(Delivery|CollectionPoint)$",
+     "rules": [
+      "G-SHIPPING-POLICY-22"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "ServicePeriod": {
+   "page": "search/docs/appearance/structured-data/shipping-policy",
+   "subtypes": [],
+   "nested_in": [
+    "ShippingService",
+    "ShippingConditions"
+   ],
+   "required": {
+    "duration.unitCode": {
+     "rules": [
+      "G-SHIPPING-POLICY-30",
+      "G-SHIPPING-POLICY-48"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "businessDays": {
+     "rules": [
+      "G-SHIPPING-POLICY-27",
+      "G-SHIPPING-POLICY-47"
+     ],
+     "expect": "any"
+    },
+    "duration": {
+     "rules": [
+      "G-SHIPPING-POLICY-27",
+      "G-SHIPPING-POLICY-47"
+     ],
+     "expect": "type:QuantitativeValue"
+    },
+    "cutoffTime": {
+     "rules": [
+      "G-SHIPPING-POLICY-27"
+     ],
+     "expect": "text"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "duration.value",
+      "duration.maxValue"
+     ],
+     "rules": [
+      "G-SHIPPING-POLICY-30",
+      "G-SHIPPING-POLICY-48"
+     ],
+     "level": "required"
+    }
+   ],
+   "values": [
+    {
+     "prop": "duration.value",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-SHIPPING-POLICY-31",
+      "G-SHIPPING-POLICY-49"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "duration.minValue",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-SHIPPING-POLICY-31",
+      "G-SHIPPING-POLICY-49"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "duration.maxValue",
+     "test": "regex:^\\d+$",
+     "rules": [
+      "G-SHIPPING-POLICY-31",
+      "G-SHIPPING-POLICY-49"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "duration.unitCode",
+     "test": "regex:^(DAY|d)$",
+     "rules": [
+      "G-SHIPPING-POLICY-32",
+      "G-SHIPPING-POLICY-49"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "ShippingConditions": {
+   "page": "search/docs/appearance/structured-data/shipping-policy",
+   "subtypes": [],
+   "nested_in": [
+    "ShippingService"
+   ],
+   "required": {
+    "weight.unitCode": {
+     "rules": [
+      "G-SHIPPING-POLICY-53"
+     ],
+     "expect": "text"
+    },
+    "orderValue.currency": {
+     "rules": [
+      "G-SHIPPING-POLICY-54"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "doesNotShip": {
+     "rules": [
+      "G-SHIPPING-POLICY-35"
+     ],
+     "expect": "boolean"
+    },
+    "numItems": {
+     "rules": [
+      "G-SHIPPING-POLICY-36"
+     ],
+     "expect": "any"
+    },
+    "orderValue": {
+     "rules": [
+      "G-SHIPPING-POLICY-36"
+     ],
+     "expect": "any"
+    },
+    "weight": {
+     "rules": [
+      "G-SHIPPING-POLICY-36"
+     ],
+     "expect": "any"
+    },
+    "shippingDestination": {
+     "rules": [
+      "G-SHIPPING-POLICY-37"
+     ],
+     "expect": "type:DefinedRegion"
+    },
+    "shippingOrigin": {
+     "rules": [
+      "G-SHIPPING-POLICY-37"
+     ],
+     "expect": "type:DefinedRegion"
+    },
+    "seasonalOverride": {
+     "rules": [
+      "G-SHIPPING-POLICY-38"
+     ],
+     "expect": "type:OpeningHoursSpecification"
+    },
+    "shippingRate": {
+     "rules": [
+      "G-SHIPPING-POLICY-39"
+     ],
+     "expect": "type:ShippingRateSettings,MonetaryAmount"
+    },
+    "transitTime": {
+     "rules": [
+      "G-SHIPPING-POLICY-41"
+     ],
+     "expect": "type:ServicePeriod"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "weight.minValue",
+      "weight.maxValue"
+     ],
+     "rules": [
+      "G-SHIPPING-POLICY-51"
+     ],
+     "level": "required"
+    },
+    {
+     "props": [
+      "numItems.minValue",
+      "numItems.maxValue"
+     ],
+     "rules": [
+      "G-SHIPPING-POLICY-51"
+     ],
+     "level": "required"
+    },
+    {
+     "props": [
+      "orderValue.minValue",
+      "orderValue.maxValue"
+     ],
+     "rules": [
+      "G-SHIPPING-POLICY-54"
+     ],
+     "level": "required"
+    },
+    {
+     "props": [
+      "seasonalOverride.validFrom",
+      "seasonalOverride.validThrough"
+     ],
+     "rules": [
+      "G-SHIPPING-POLICY-60"
+     ],
+     "level": "required"
+    }
+   ],
+   "values": [
+    {
+     "prop": "weight.unitCode",
+     "test": "regex:^(LBR|KGM)$",
+     "rules": [
+      "G-SHIPPING-POLICY-53"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "numItems.unitCode",
+     "test": "regex:^H87$",
+     "rules": [
+      "G-SHIPPING-POLICY-53"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "orderValue.currency",
+     "test": "currency",
+     "rules": [
+      "G-SHIPPING-POLICY-54"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "shippingRate.currency",
+     "test": "currency",
+     "rules": [
+      "G-SHIPPING-POLICY-54"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "shippingRate.orderPercentage",
+     "test": "min:0",
+     "rules": [
+      "G-SHIPPING-POLICY-59"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "shippingRate.weightPercentage",
+     "test": "min:0",
+     "rules": [
+      "G-SHIPPING-POLICY-59"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "shippingRate.orderPercentage",
+     "test": "max:1",
+     "rules": [
+      "G-SHIPPING-POLICY-59"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "shippingRate.weightPercentage",
+     "test": "max:1",
+     "rules": [
+      "G-SHIPPING-POLICY-59"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "AggregateRating": {
+   "page": "search/docs/appearance/structured-data/carousels-beta",
+   "subtypes": [],
+   "nested_in": [
+    "LocalBusiness",
+    "Product",
+    "Event",
+    "Movie"
+   ],
+   "required": {},
+   "recommended": {
+    "bestRating": {
+     "rules": [
+      "G-CAROUSELS-BETA-37"
+     ],
+     "expect": "number"
+    },
+    "ratingCount": {
+     "rules": [
+      "G-CAROUSELS-BETA-37"
+     ],
+     "expect": "number"
+    },
+    "ratingValue": {
+     "rules": [
+      "G-CAROUSELS-BETA-37"
+     ],
+     "expect": "number"
+    }
+   },
+   "values": [
+    {
+     "prop": "ratingValue",
+     "test": "regex:^[^,]*$",
+     "rules": [
+      "G-CAROUSELS-BETA-39"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "LocalBusiness": {
+   "page": "search/docs/appearance/structured-data/local-business",
+   "subtypes": [
+    "Restaurant",
+    "Store",
+    "LodgingBusiness",
+    "Hotel",
+    "FoodEstablishment",
+    "HealthAndBeautyBusiness",
+    "DaySpa",
+    "HealthClub",
+    "ProfessionalService",
+    "AutomotiveBusiness",
+    "MedicalBusiness",
+    "Dentist"
+   ],
+   "nested_in": [],
+   "required": {
+    "name": {
+     "rules": [
+      "G-LOCAL-BUSINESS-02",
+      "G-LOCAL-BUSINESS-24"
+     ],
+     "expect": "text"
+    },
+    "address": {
+     "rules": [
+      "G-LOCAL-BUSINESS-02",
+      "G-LOCAL-BUSINESS-22"
+     ],
+     "expect": "type:PostalAddress"
+    }
+   },
+   "recommended": {
+    "address.streetAddress": {
+     "rules": [
+      "G-LOCAL-BUSINESS-23",
+      "G-LOCAL-BUSINESS-52"
+     ],
+     "expect": "text"
+    },
+    "address.addressLocality": {
+     "rules": [
+      "G-LOCAL-BUSINESS-23",
+      "G-LOCAL-BUSINESS-52"
+     ],
+     "expect": "text"
+    },
+    "address.addressRegion": {
+     "rules": [
+      "G-LOCAL-BUSINESS-23",
+      "G-LOCAL-BUSINESS-52"
+     ],
+     "expect": "text"
+    },
+    "address.postalCode": {
+     "rules": [
+      "G-LOCAL-BUSINESS-23",
+      "G-LOCAL-BUSINESS-52"
+     ],
+     "expect": "text"
+    },
+    "address.addressCountry": {
+     "rules": [
+      "G-LOCAL-BUSINESS-23",
+      "G-LOCAL-BUSINESS-52"
+     ],
+     "expect": "text"
+    },
+    "department": {
+     "rules": [
+      "G-LOCAL-BUSINESS-26"
+     ],
+     "expect": "type:LocalBusiness"
+    },
+    "geo": {
+     "rules": [
+      "G-LOCAL-BUSINESS-29"
+     ],
+     "expect": "type:GeoCoordinates"
+    },
+    "geo.latitude": {
+     "rules": [
+      "G-LOCAL-BUSINESS-30"
+     ],
+     "expect": "number"
+    },
+    "geo.longitude": {
+     "rules": [
+      "G-LOCAL-BUSINESS-30"
+     ],
+     "expect": "number"
+    },
+    "openingHoursSpecification": {
+     "rules": [
+      "G-LOCAL-BUSINESS-33"
+     ],
+     "expect": "type:OpeningHoursSpecification"
+    },
+    "openingHoursSpecification.opens": {
+     "rules": [
+      "G-LOCAL-BUSINESS-34"
+     ],
+     "expect": "text"
+    },
+    "openingHoursSpecification.closes": {
+     "rules": [
+      "G-LOCAL-BUSINESS-34"
+     ],
+     "expect": "text"
+    },
+    "openingHoursSpecification.dayOfWeek": {
+     "rules": [
+      "G-LOCAL-BUSINESS-35"
+     ],
+     "expect": "any"
+    },
+    "openingHoursSpecification.validFrom": {
+     "rules": [
+      "G-LOCAL-BUSINESS-36"
+     ],
+     "expect": "date"
+    },
+    "openingHoursSpecification.validThrough": {
+     "rules": [
+      "G-LOCAL-BUSINESS-36"
+     ],
+     "expect": "date"
+    },
+    "priceRange": {
+     "rules": [
+      "G-LOCAL-BUSINESS-37"
+     ],
+     "expect": "text"
+    },
+    "telephone": {
+     "rules": [
+      "G-LOCAL-BUSINESS-41"
+     ],
+     "expect": "text"
+    },
+    "url": {
+     "rules": [
+      "G-LOCAL-BUSINESS-43"
+     ],
+     "expect": "url"
+    }
+   },
+   "values": [
+    {
+     "prop": "geo.latitude",
+     "test": "regex:^-?\\d+\\.\\d{5,}$",
+     "rules": [
+      "G-LOCAL-BUSINESS-31"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "geo.longitude",
+     "test": "regex:^-?\\d+\\.\\d{5,}$",
+     "rules": [
+      "G-LOCAL-BUSINESS-31"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "openingHoursSpecification.opens",
+     "test": "regex:^\\d{2}:\\d{2}(:\\d{2})?",
+     "rules": [
+      "G-LOCAL-BUSINESS-34"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "openingHoursSpecification.closes",
+     "test": "regex:^\\d{2}:\\d{2}(:\\d{2})?",
+     "rules": [
+      "G-LOCAL-BUSINESS-34"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "priceRange",
+     "test": "max_len:99",
+     "rules": [
+      "G-LOCAL-BUSINESS-38"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "telephone",
+     "test": "regex:^\\s*\\+",
+     "rules": [
+      "G-LOCAL-BUSINESS-42"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "url",
+     "test": "absolute_url",
+     "rules": [
+      "G-LOCAL-BUSINESS-43"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "Restaurant": {
+   "page": "search/docs/appearance/structured-data/local-business",
+   "subtypes": [],
+   "nested_in": [
+    "ItemList"
+   ],
+   "required": {},
+   "recommended": {
+    "menu": {
+     "rules": [
+      "G-LOCAL-BUSINESS-32"
+     ],
+     "expect": "url"
+    },
+    "servesCuisine": {
+     "rules": [
+      "G-LOCAL-BUSINESS-40",
+      "G-LOCAL-BUSINESS-53",
+      "G-CAROUSELS-BETA-43"
+     ],
+     "expect": "any"
+    }
+   },
+   "values": [
+    {
+     "prop": "menu",
+     "test": "absolute_url",
+     "rules": [
+      "G-LOCAL-BUSINESS-32"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "LodgingBusiness": {
+   "page": "search/docs/appearance/structured-data/carousels-beta",
+   "subtypes": [
+    "Hotel",
+    "VacationRental"
+   ],
+   "nested_in": [],
+   "required": {},
+   "recommended": {
+    "amenityFeature": {
+     "rules": [
+      "G-CAROUSELS-BETA-40"
+     ],
+     "expect": "type:LocationFeatureSpecification"
+    }
+   }
+  },
+  "Event": {
+   "page": "search/docs/appearance/structured-data/carousels-beta",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {},
+   "recommended": {
+    "offers": {
+     "rules": [
+      "G-CAROUSELS-BETA-47"
+     ],
+     "expect": "type:Offer,AggregateOffer"
+    }
+   }
+  },
+  "ImageObject": {
+   "page": "search/docs/appearance/structured-data/image-license-metadata",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {},
+   "recommended": {
+    "acquireLicensePage": {
+     "rules": [
+      "G-IMAGE-LICENSE-METADATA-24"
+     ],
+     "expect": "url"
+    },
+    "creator": {
+     "rules": [
+      "G-IMAGE-LICENSE-METADATA-25"
+     ],
+     "expect": "type:Organization,Person"
+    },
+    "creator.name": {
+     "rules": [
+      "G-IMAGE-LICENSE-METADATA-26"
+     ],
+     "expect": "text"
+    },
+    "creditText": {
+     "rules": [
+      "G-IMAGE-LICENSE-METADATA-27"
+     ],
+     "expect": "text"
+    },
+    "copyrightNotice": {
+     "rules": [
+      "G-IMAGE-LICENSE-METADATA-28"
+     ],
+     "expect": "text"
+    },
+    "license": {
+     "rules": [
+      "G-IMAGE-LICENSE-METADATA-29"
+     ],
+     "expect": "url"
+    }
+   },
+   "applies_if": [
+    "license",
+    "acquireLicensePage",
+    "creator",
+    "creditText",
+    "copyrightNotice"
+   ]
+  },
+  "MathSolver": {
+   "page": "search/docs/appearance/structured-data/math-solvers",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "potentialAction": {
+     "rules": [
+      "G-MATH-SOLVERS-02",
+      "G-MATH-SOLVERS-20",
+      "G-MATH-SOLVERS-34"
+     ],
+     "expect": "type:SolveMathAction"
+    },
+    "potentialAction.mathExpression-input": {
+     "rules": [
+      "G-MATH-SOLVERS-21"
+     ],
+     "expect": "text"
+    },
+    "url": {
+     "rules": [
+      "G-MATH-SOLVERS-23"
+     ],
+     "expect": "url"
+    },
+    "usageInfo": {
+     "rules": [
+      "G-MATH-SOLVERS-24"
+     ],
+     "expect": "url"
+    },
+    "potentialAction.target": {
+     "rules": [
+      "G-MATH-SOLVERS-25"
+     ],
+     "expect": "any"
+    },
+    "learningResourceType": {
+     "rules": [
+      "G-MATH-SOLVERS-30"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "inLanguage": {
+     "rules": [
+      "G-MATH-SOLVERS-26"
+     ],
+     "expect": "any"
+    },
+    "potentialAction.eduQuestionType": {
+     "rules": [
+      "G-MATH-SOLVERS-28"
+     ],
+     "expect": "any"
+    }
+   },
+   "values": [
+    {
+     "prop": "learningResourceType",
+     "test": "regex:(?i)math ?solver",
+     "rules": [
+      "G-MATH-SOLVERS-30"
+     ],
+     "severity": "high"
+    }
+   ]
+  },
+  "Article": {
+   "page": "search/docs/appearance/structured-data/article",
+   "subtypes": [
+    "NewsArticle",
+    "BlogPosting"
+   ],
+   "nested_in": [],
+   "required": {},
+   "recommended": {
+    "author": {
+     "rules": [
+      "G-ARTICLE-02",
+      "G-ARTICLE-11"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "author.name": {
+     "rules": [
+      "G-ARTICLE-12"
+     ],
+     "expect": "text"
+    },
+    "datePublished": {
+     "rules": [
+      "G-ARTICLE-14"
+     ],
+     "expect": "datetime"
+    },
+    "dateModified": {
+     "rules": [
+      "G-ARTICLE-15"
+     ],
+     "expect": "datetime"
+    },
+    "headline": {
+     "rules": [
+      "G-ARTICLE-17"
+     ],
+     "expect": "text"
+    },
+    "image": {
+     "rules": [
+      "G-ARTICLE-02"
+     ],
+     "expect": "image"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "author.url",
+      "author.sameAs"
+     ],
+     "rules": [
+      "G-ARTICLE-12",
+      "G-ARTICLE-25"
+     ],
+     "level": "recommended"
+    }
+   ],
+   "values": [
+    {
+     "prop": "datePublished",
+     "test": "iso8601",
+     "rules": [
+      "G-ARTICLE-14",
+      "G-ARTICLE-15"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "dateModified",
+     "test": "iso8601",
+     "rules": [
+      "G-ARTICLE-14",
+      "G-ARTICLE-15"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "datePublished",
+     "test": "regex:(Z|[+-]\\d{2}:?\\d{2})$",
+     "rules": [
+      "G-ARTICLE-16"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "dateModified",
+     "test": "regex:(Z|[+-]\\d{2}:?\\d{2})$",
+     "rules": [
+      "G-ARTICLE-16"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "Quiz": {
+   "page": "search/docs/appearance/structured-data/education-qa",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "hasPart": {
+     "rules": [
+      "G-EDUCATION-QA-04",
+      "G-EDUCATION-QA-23"
+     ],
+     "expect": "type:Question"
+    },
+    "hasPart.acceptedAnswer": {
+     "rules": [
+      "G-EDUCATION-QA-29"
+     ],
+     "expect": "type:Answer"
+    },
+    "hasPart.eduQuestionType": {
+     "rules": [
+      "G-EDUCATION-QA-31"
+     ],
+     "expect": "enum:Flashcard"
+    },
+    "hasPart.text": {
+     "rules": [
+      "G-EDUCATION-QA-32"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "about": {
+     "rules": [
+      "G-EDUCATION-QA-24"
+     ],
+     "expect": "any"
+    },
+    "about.name": {
+     "rules": [
+      "G-EDUCATION-QA-25"
+     ],
+     "expect": "text"
+    },
+    "educationalAlignment": {
+     "rules": [
+      "G-EDUCATION-QA-26"
+     ],
+     "expect": "type:AlignmentObject"
+    },
+    "educationalAlignment.targetName": {
+     "rules": [
+      "G-EDUCATION-QA-28"
+     ],
+     "expect": "text"
+    }
+   },
+   "values": [
+    {
+     "prop": "hasPart.eduQuestionType",
+     "test": "enum:Flashcard",
+     "rules": [
+      "G-EDUCATION-QA-31"
+     ],
+     "severity": "high"
+    }
+   ]
+  },
+  "Course": {
+   "page": "search/docs/appearance/structured-data/course",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "name": {
+     "rules": [
+      "G-COURSE-02",
+      "G-COURSE-17",
+      "G-COURSE-23"
+     ],
+     "expect": "text"
+    },
+    "description": {
+     "rules": [
+      "G-COURSE-02",
+      "G-COURSE-22"
+     ],
+     "expect": "text"
+    },
+    "provider": {
+     "rules": [
+      "G-COURSE-17",
+      "G-COURSE-24"
+     ],
+     "expect": "type:Organization"
+    }
+   },
+   "recommended": {},
+   "values": [
+    {
+     "prop": "description",
+     "test": "max_len:60",
+     "rules": [
+      "G-COURSE-22"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "EmployerAggregateRating": {
+   "page": "search/docs/appearance/structured-data/employer-rating",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "itemReviewed": {
+     "rules": [
+      "G-EMPLOYER-RATING-04",
+      "G-EMPLOYER-RATING-18"
+     ],
+     "expect": "type:Organization"
+    },
+    "ratingValue": {
+     "rules": [
+      "G-EMPLOYER-RATING-04",
+      "G-EMPLOYER-RATING-20"
+     ],
+     "expect": "any"
+    }
+   },
+   "recommended": {
+    "bestRating": {
+     "rules": [
+      "G-EMPLOYER-RATING-22"
+     ],
+     "expect": "number"
+    },
+    "worstRating": {
+     "rules": [
+      "G-EMPLOYER-RATING-23"
+     ],
+     "expect": "number"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "ratingCount",
+      "reviewCount"
+     ],
+     "rules": [
+      "G-EMPLOYER-RATING-19"
+     ],
+     "level": "required"
+    }
+   ]
+  },
+  "Movie": {
+   "page": "search/docs/appearance/structured-data/movie",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "name": {
+     "rules": [
+      "G-MOVIE-03",
+      "G-MOVIE-18"
+     ],
+     "expect": "text"
+    },
+    "image": {
+     "rules": [
+      "G-MOVIE-03",
+      "G-MOVIE-13"
+     ],
+     "expect": "image"
+    }
+   },
+   "recommended": {
+    "aggregateRating": {
+     "rules": [
+      "G-MOVIE-19"
+     ],
+     "expect": "type:AggregateRating"
+    },
+    "dateCreated": {
+     "rules": [
+      "G-MOVIE-20"
+     ],
+     "expect": "date"
+    },
+    "director": {
+     "rules": [
+      "G-MOVIE-21"
+     ],
+     "expect": "type:Person"
+    },
+    "review": {
+     "rules": [
+      "G-MOVIE-22"
+     ],
+     "expect": "type:Review"
+    }
+   }
+  },
+  "BreadcrumbList": {
+   "page": "search/docs/appearance/structured-data/breadcrumb",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "itemListElement": {
+     "rules": [
+      "G-BREADCRUMB-02",
+      "G-BREADCRUMB-12"
+     ],
+     "expect": "type:ListItem"
+    },
+    "itemListElement.position": {
+     "rules": [
+      "G-BREADCRUMB-15"
+     ],
+     "expect": "integer"
+    }
+   },
+   "recommended": {},
+   "one_of": [
+    {
+     "props": [
+      "itemListElement.name",
+      "itemListElement.item.name"
+     ],
+     "rules": [
+      "G-BREADCRUMB-14"
+     ],
+     "level": "required"
+    }
+   ]
+  },
+  "SpeakableSpecification": {
+   "page": "search/docs/appearance/structured-data/speakable",
+   "subtypes": [],
+   "nested_in": [
+    "WebPage",
+    "Article"
+   ],
+   "required": {},
+   "recommended": {},
+   "one_of": [
+    {
+     "props": [
+      "cssSelector",
+      "xPath"
+     ],
+     "rules": [
+      "G-SPEAKABLE-13",
+      "G-SPEAKABLE-14"
+     ],
+     "level": "required"
+    }
+   ]
+  },
+  "Book": {
+   "page": "search/docs/appearance/structured-data/book",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {},
+   "recommended": {
+    "author.sameAs": {
+     "rules": [
+      "G-BOOK-59"
+     ],
+     "expect": "url"
+    }
+   }
+  }
+ },
+ "na": {}
+}

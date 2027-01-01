@@ -1,0 +1,2034 @@
+[
+{
+"id": "G-AGGREGATOR-FEATURE-04",
+"kind": "must",
+"text": "To be eligible for an aggregator feature in AI Mode and AI Overviews (EEA), ensure your site is included in Search generative AI features in Search Console.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/aggregator-feature"
+},
+{
+"id": "G-AGGREGATOR-FEATURE-05",
+"kind": "must",
+"text": "Businesses are eligible only when approved as a Vertical Search Service (VSS), they provide the necessary data, and they meet the established quality standards.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/aggregator-feature"
+},
+{
+"id": "G-AGGREGATOR-FEATURE-08",
+"kind": "must",
+"text": "Businesses must have relevant content for the respective query to be eligible for the aggregator feature.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/aggregator-feature"
+},
+{
+"id": "G-AGGREGATOR-FEATURE-09",
+"kind": "must",
+"text": "Participating aggregators must provide data to populate the feature through direct data feed integrations or real-time APIs: hotels - Lodging Point of Interest Feed; ground transportation - Transport features API; flights - Partner standard Live API; products - product pages across Google; local business and things to do - Local and things to do Point of Interest Feed.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/aggregator-feature"
+},
+{
+"id": "G-AGGREGATOR-FEATURE-10",
+"kind": "must",
+"text": "All content in the aggregator feature must comply with Google Search's content policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/aggregator-feature"
+},
+{
+"id": "G-AGGREGATOR-FEATURE-11",
+"kind": "should",
+"text": "Include rich entity details where available: images of the entity, detailed descriptions and specifications, verified user ratings and review counts, specific categories (for example 'Boutique hotel', not just 'Hotel'), key amenities, features and operating hours.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/aggregator-feature"
+},
+{
+"id": "G-AGGREGATOR-FEATURE-12",
+"kind": "should",
+"text": "Use factual, descriptive titles formatted in title case.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/aggregator-feature"
+},
+{
+"id": "G-AGGREGATOR-FEATURE-13",
+"kind": "avoid",
+"text": "Avoid all caps, excessive punctuation, emoji, or promotional text (such as 'BEST DEALS' or 'Free shipping') in entity names.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/aggregator-feature"
+},
+{
+"id": "G-AGGREGATOR-FEATURE-14",
+"kind": "should",
+"text": "Provide high-quality, clear, original photography with clean backgrounds, without watermarks or promotional overlay badges, in high resolution where possible.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/aggregator-feature"
+},
+{
+"id": "G-AGGREGATOR-FEATURE-15",
+"kind": "should",
+"text": "Keep pricing and availability up to date: feeds should match the landing page as closely as possible and be refreshed regularly to remove expired or out-of-stock listings.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/aggregator-feature"
+},
+{
+"id": "G-ECOSYSTEM-CAROUSEL-03",
+"kind": "must",
+"text": "To be eligible for an ecosystem carousel in AI Mode (EEA), make sure your site is included in Search generative AI features in Search Console.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/ecosystem-carousel"
+},
+{
+"id": "G-ECOSYSTEM-CAROUSEL-04",
+"kind": "must",
+"text": "Your website must serve users in the EEA.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/ecosystem-carousel"
+},
+{
+"id": "G-ECOSYSTEM-CAROUSEL-05",
+"kind": "must",
+"text": "Your website publishes relevant finance, weather or sports information, or provides translation.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/ecosystem-carousel"
+},
+{
+"id": "G-ECOSYSTEM-CAROUSEL-06",
+"kind": "must",
+"text": "Your website must be an authoritative source or a specialized provider in its domain (for example, major media outlets or commercial weather services).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/ecosystem-carousel"
+},
+{
+"id": "G-ECOSYSTEM-CAROUSEL-09",
+"kind": "must",
+"text": "To be eligible to appear in the carousel, check that you meet the requirements and, if you do, express interest in the feature.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/ecosystem-carousel"
+},
+{
+"id": "G-FAVORITES-03",
+"kind": "must",
+"text": "To be eligible for display as a favorite in AI Mode and AI Overviews, make sure your site is included in Search generative AI features in Search Console.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/favorites"
+},
+{
+"id": "G-FAVORITES-04",
+"kind": "must",
+"text": "Only domain-level and subdomain-level sites are eligible for the favorites tool; subdirectories (for example /blog) aren't.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/favorites"
+},
+{
+"id": "G-FAVORITES-05",
+"kind": "should",
+"text": "If you have a custom design asset or deeplink with 'Preferred Sources' branding, update it to use the 'Add to favorites' text.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/favorites"
+},
+{
+"id": "G-FAVORITES-07",
+"kind": "should",
+"text": "Standard JavaScript implementation is recommended: add <script async src=\"https://news.google.com/swg/js/v1/publisher.js\"></script> (preferably in <head>) and <div google-favorites-btn></div> where the button should appear.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/favorites"
+},
+{
+"id": "G-FAVORITES-14",
+"kind": "should",
+"text": "For standard script tag integrations, load publisher.js in the <head> of your document with the preferred-sources-control=\"manual\" attribute to prevent automatic button rendering (without it the library immediately initializes elements with google-favorites-btn), then use the global PREFERRED_SOURCE callback queue to initialize options and bind custom triggers.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/favorites"
+},
+{
+"id": "G-FAVORITES-17",
+"kind": "should",
+"text": "Before guiding readers to select your site as a favorite, check that it appears in the favorites tool (enter your site in the tool's search box); the button and deeplink methods apply if it does.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/favorites"
+},
+{
+"id": "G-FLEXIBLE-SAMPLING-02",
+"kind": "should",
+"text": "Two types of sampling are advised: metering (a quota of articles before users must subscribe or log in) and lead-in (a portion of an article's content shown without the full text).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/flexible-sampling"
+},
+{
+"id": "G-FLEXIBLE-SAMPLING-03",
+"kind": "should",
+"text": "Publishers are encouraged to experiment cautiously with different amounts of sampling.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/flexible-sampling"
+},
+{
+"id": "G-FLEXIBLE-SAMPLING-04",
+"kind": "should",
+"text": "Use monthly, rather than daily, metering: it provides more flexibility and a safer environment for testing and focuses paywall views on the most engaged users. 'Paywall' applies equally to barriers requiring subscription or merely registration.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/flexible-sampling"
+},
+{
+"id": "G-FLEXIBLE-SAMPLING-06",
+"kind": "should",
+"text": "As a starting point, provide 10 articles per month to Google search users and iterate from there.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/flexible-sampling"
+},
+{
+"id": "G-FLEXIBLE-SAMPLING-07",
+"kind": "should",
+"text": "Analyze the current percentage of search users who land on your paywalls, and select a monthly number that achieves a similar result (you can lower it later).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/flexible-sampling"
+},
+{
+"id": "G-FLEXIBLE-SAMPLING-08",
+"kind": "should",
+"text": "Show the article lead (first few sentences 'above the fold' of the paywall) after the meter has run out.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/flexible-sampling"
+},
+{
+"id": "G-FLEXIBLE-SAMPLING-09",
+"kind": "should",
+"text": "We recommend caution in approaching the point where paywalls are shown more than 10% of the time (generally about 3% of the audience exposed to the paywall): general user satisfaction starts to degrade significantly and you may alienate users not yet convinced of the value of your content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/flexible-sampling"
+},
+{
+"id": "G-FLEXIBLE-SAMPLING-11",
+"kind": "should",
+"text": "Enclose paywalled content with structured data to help Google differentiate paywalled content from cloaking (content served to Googlebot differing from content served to users).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/flexible-sampling"
+},
+{
+"id": "G-FLEXIBLE-SAMPLING-12",
+"kind": "should",
+"text": "If you don't want the content to be accessible to the browser at the time of serving, choose a paywall implementation that doesn't supply the paywalled content to the browser.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/flexible-sampling"
+},
+{
+"id": "G-GOOGLE-DISCOVER-01",
+"kind": "must",
+"text": "Content is automatically eligible to appear in Discover if it is indexed by Google and meets Discover's content policies.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-05",
+"kind": "should",
+"text": "Create helpful, reliable, people-first content: Discover uses many of the same signals and systems as Search.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-06",
+"kind": "avoid",
+"text": "Avoid clickbait and similar tactics that artificially inflate engagement by using misleading or exaggerated details in preview content (title, snippets, or images), or by withholding crucial information required to understand what the content is about.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-07",
+"kind": "should",
+"text": "Use page titles and headlines that capture the essence of the content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-08",
+"kind": "avoid",
+"text": "Avoid sensationalism tactics that manipulate appeal by catering to morbid curiosity, titillation, or outrage.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-09",
+"kind": "should",
+"text": "Provide content that's timely for current interests, tells a story well, or provides unique insights.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-10",
+"kind": "should",
+"text": "Include compelling, high-quality, relevant images, especially large images, which are more likely to generate visits from Discover.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-11",
+"kind": "should",
+"text": "Use Discover images at least 1200 px wide.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-12",
+"kind": "should",
+"text": "Use high-resolution images of more than 300,000 total pixels (e.g. 1280x720 = 921,600).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-13",
+"kind": "should",
+"text": "Use images with a 16x9 aspect ratio.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-14",
+"kind": "should",
+"text": "If you choose to crop images yourself, be sure they are well-cropped and positioned for landscape usage, and that important details are included in the cropped version specified in the og:image meta tag.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-15",
+"kind": "should",
+"text": "Enable large images with the max-image-preview:large setting, or by using AMP.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-16",
+"kind": "should",
+"text": "Use either schema.org markup or the og:image meta tag to specify a large, relevant and representative image; this can influence which image is chosen as the Discover thumbnail.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-17",
+"kind": "avoid",
+"text": "Avoid using generic images (for example, your site logo) in the schema.org markup or og:image meta tag.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-18",
+"kind": "avoid",
+"text": "For best results, avoid using text-heavy images in the schema.org markup or og:image meta tag.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-19",
+"kind": "should",
+"text": "Provide an overall great page experience.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-GOOGLE-DISCOVER-26",
+"kind": "avoid",
+"text": "If you crop images yourself, avoid automatically applying an aspect ratio.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/google-discover"
+},
+{
+"id": "G-PUBLICATION-DATES-02",
+"kind": "should",
+"text": "Add a user-visible date to the page and feature it prominently.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/publication-dates"
+},
+{
+"id": "G-PUBLICATION-DATES-03",
+"kind": "should",
+"text": "Label visible dates appropriately with text like 'Publish' or 'Last updated'. You can provide a publication date and/or a last updated date.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/publication-dates"
+},
+{
+"id": "G-PUBLICATION-DATES-04",
+"kind": "should",
+"text": "Add a subtype of CreativeWork (such as Article, BlogPosting, or VideoObject) and specify datePublished and/or dateModified.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/publication-dates"
+},
+{
+"id": "G-PUBLICATION-DATES-05",
+"kind": "should",
+"text": "Follow Google's structured data guidelines so crawlers understand your article dates.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/publication-dates"
+},
+{
+"id": "G-PUBLICATION-DATES-07",
+"kind": "must",
+"text": "Provide the date (required); time is optional.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/publication-dates"
+},
+{
+"id": "G-PUBLICATION-DATES-08",
+"kind": "should",
+"text": "Provide a time and timezone in markup for added precision.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/publication-dates"
+},
+{
+"id": "G-PUBLICATION-DATES-09",
+"kind": "should",
+"text": "If you specify the timezone, provide the correct timezone, taking into account daylight saving time as appropriate.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/publication-dates"
+},
+{
+"id": "G-PUBLICATION-DATES-10",
+"kind": "should",
+"text": "Make dates and times consistent: the date (and optional time and timezone) must match between the user-visible and structured values. Time and timezone are optional in user-visible data even if provided in structured data.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/publication-dates"
+},
+{
+"id": "G-PUBLICATION-DATES-11",
+"kind": "must_not",
+"text": "Don't specify future dates, or the date of the action described on the page; dates must describe the publication or update date of the page, not the stories or events described.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/publication-dates"
+},
+{
+"id": "G-PUBLICATION-DATES-13",
+"kind": "should",
+"text": "Minimize the presence of other dates on the page; if incorrect dates are selected despite best practices, consider removing some or all other dates.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/publication-dates"
+},
+{
+"id": "G-PUBLICATION-DATES-14",
+"kind": "should",
+"text": "If your page is intended to show up in Google News, follow the additional Google News date guidelines.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/publication-dates"
+},
+{
+"id": "G-SEARCH-PROFILES-04",
+"kind": "should",
+"text": "Follow the brand guidelines when deciding where to place the badge.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/search-profiles"
+},
+{
+"id": "G-SEARCH-PROFILES-05",
+"kind": "should",
+"text": "Keep the badge's clickable target at least 48x48 dp on Android and 44x44 px on iOS and web.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/search-profiles"
+},
+{
+"id": "G-SEARCH-PROFILES-06",
+"kind": "must_not",
+"text": "With official Google assets, don't stretch, distort, rotate, or alter the colors of the 'Super G' icon and Search profile button.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/search-profiles"
+},
+{
+"id": "G-SEARCH-PROFILES-07",
+"kind": "avoid",
+"text": "Avoid mixing monochrome badges with colorful badges (if all icons are monochrome, use the monochrome 'G' icon).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/search-profiles"
+},
+{
+"id": "G-SEARCH-PROFILES-08",
+"kind": "should",
+"text": "If using both the Search profile badge and Favorites badge, use the higher emphasis Search profile button with the label; don't use the 'Super G' icon for the Search profile paired with the Favorites badge.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/search-profiles"
+},
+{
+"id": "G-SEARCH-PROFILES-09",
+"kind": "should",
+"text": "Use the badge HTML snippet: a link to https://profile.google.com/@handle with aria-label \"Find us on Google Search\" around the badge image with alt \"Google Search\".",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/search-profiles"
+},
+{
+"id": "G-SEARCH-PROFILES-10",
+"kind": "must_not",
+"text": "Don't use the 'Super G' icon for the Search profile paired with the Favorites badge.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/search-profiles"
+},
+{
+"id": "G-SUPPLIER-FEATURE-04",
+"kind": "must",
+"text": "To be eligible for the supplier feature, your website must serve users in the EEA or South Africa.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/supplier-feature"
+},
+{
+"id": "G-SUPPLIER-FEATURE-05",
+"kind": "must",
+"text": "To be eligible, your business must be a direct provider that could appear for queries related to hotels, flights, long-distance trains or buses, products, local businesses and things to do.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/supplier-feature"
+},
+{
+"id": "G-TOP-PLACES-LIST-03",
+"kind": "must",
+"text": "To be eligible, a \"top places\" list must be curated by the content provider, be genuine, independent, and not sponsored.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/top-places-list"
+},
+{
+"id": "G-TOP-PLACES-LIST-04",
+"kind": "must_not",
+"text": "The list must not consist of templated sentences built from data or automated metrics.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/top-places-list"
+},
+{
+"id": "G-TOP-PLACES-LIST-05",
+"kind": "must_not",
+"text": "The list must not contain vulgar or potentially offensive language.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/top-places-list"
+},
+{
+"id": "G-UGC-FRESH-DATA-PROGRAM-05",
+"kind": "must",
+"text": "Content focus: the platform must primarily host UGC, social postings, forum discussions, or peer-to-peer Q&A discussions (UGC = material created entirely by independent users rather than the platform itself).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/ugc-fresh-data-program"
+},
+{
+"id": "G-UGC-FRESH-DATA-PROGRAM-06",
+"kind": "should",
+"text": "UGC content should be hosted on dedicated pages with stable URLs, not on profile or feed pages.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/ugc-fresh-data-program"
+},
+{
+"id": "G-UGC-FRESH-DATA-PROGRAM-08",
+"kind": "must",
+"text": "Content accessibility: content must be on public web pages accessible to Googlebot and users; gated content (requiring a login or paywall to view) is ineligible.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/ugc-fresh-data-program"
+},
+{
+"id": "G-UGC-FRESH-DATA-PROGRAM-09",
+"kind": "must",
+"text": "All UGC must be attributable to a uniquely identifiable creator.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/ugc-fresh-data-program"
+},
+{
+"id": "G-UGC-FRESH-DATA-PROGRAM-10",
+"kind": "must",
+"text": "Dedicated public creator profile pages are required for standard social and creator platforms (optional for forum and Q&A platforms).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/ugc-fresh-data-program"
+},
+{
+"id": "G-UGC-FRESH-DATA-PROGRAM-12",
+"kind": "must",
+"text": "The platform must already utilize (or be prepared to implement) valid on-page schema.org structured data across its URLs, e.g. SocialMediaPosting or DiscussionForumPosting with interactionStatistic sub-fields, or QAPage with upvoteCount and answerCount.",
+"check": "auto:schema.none",
+"severity": "high",
+"page": "search/docs/appearance/ugc-fresh-data-program"
+},
+{
+"id": "G-UGC-FRESH-DATA-PROGRAM-13",
+"kind": "must_not",
+"text": "Content health: the platform must not publish illegal content.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/ugc-fresh-data-program"
+},
+{
+"id": "G-UGC-FRESH-DATA-PROGRAM-14",
+"kind": "must",
+"text": "The platform must maintain active content moderation, including a user reporting mechanism.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/ugc-fresh-data-program"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-04",
+"kind": "should",
+"text": "If you need to remove information from a file, remove it completely before the file is made public.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-05",
+"kind": "should",
+"text": "Edit images before embedding them into a document, not after: redaction done only with the document's editing tools can fail when the image is indexed apart from the document.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-06",
+"kind": "should",
+"text": "Crop unwanted information from images before embedding them; some editing tools keep uncropped images in the public version. Review the tool's documentation thoroughly to learn whether it keeps uncropped images.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-07",
+"kind": "should",
+"text": "Completely remove or obscure any text or other non-public parts of images, as OCR may turn image text into searchable text.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-08",
+"kind": "should",
+"text": "Remove any undesired image metadata.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-09",
+"kind": "should",
+"text": "Export or save updated images as non-vector or flattened formats such as PNG or WEBP.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-10",
+"kind": "should",
+"text": "Before generating the public document, remove any text you don't want displayed, and move to a public format that does not keep your previous change history.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-11",
+"kind": "should",
+"text": "Use proper document redacting tools; for example, avoid placing black rectangles over text as a redaction method, since the text can still be included.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-12",
+"kind": "should",
+"text": "Double-check the document metadata in the public file.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-13",
+"kind": "should",
+"text": "Follow the document redaction best practices for the format you use (PDF, image, etc).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-14",
+"kind": "should",
+"text": "Consider information in the URL or file name: URLs blocked by robots.txt may still be indexed (without content). Use hashes in URL parameters instead of email addresses or names.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-15",
+"kind": "should",
+"text": "Consider using authentication to limit access to redacted content, and serve the login page with a noindex robots meta tag.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-17",
+"kind": "should",
+"text": "If improperly redacted documents are indexed: remove the live document from where you published it.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-KEEP-REDACTED-INFORMATION-OUT-19",
+"kind": "should",
+"text": "Host the properly redacted document under a different URL and update links to it.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/keep-redacted-information-out"
+},
+{
+"id": "G-SPAM-POLICIES-01",
+"kind": "must_not",
+"text": "To be eligible to appear in Google web search, content (web pages, images, videos, news or other material) shouldn't violate Google Search's overall policies or the spam policies; they apply to all web search results, including Google's own properties.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-02",
+"kind": "must_not",
+"text": "Don't use techniques to deceive users or manipulate Search systems, including attempting to manipulate rankings or generative AI responses in Google Search.",
+"check": "auto:spam.ai_instructions",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-04",
+"kind": "must_not",
+"text": "Cloaking: don't present different content to users and search engines with the intent to manipulate rankings and mislead users (e.g. travel page to search engines, drugs page to users).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-05",
+"kind": "must_not",
+"text": "Don't insert text or keywords into a page only when the requesting user agent is a search engine, not a human visitor.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-06",
+"kind": "should",
+"text": "If your site uses technologies search engines have difficulty accessing (JavaScript, images), make that content accessible to search engines and users without cloaking.",
+"check": "auto:render.client_side",
+"severity": "high",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-08",
+"kind": "must_not",
+"text": "Doorway abuse: don't create sites or pages to rank for specific similar queries that lead users to intermediate pages less useful than the final destination.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-09",
+"kind": "must_not",
+"text": "Don't have multiple websites with slight variations to the URL and home page to maximize reach for any specific query.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-10",
+"kind": "must_not",
+"text": "Don't have multiple domain names or pages targeted at specific regions or cities that funnel users to one page.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-11",
+"kind": "must_not",
+"text": "Don't generate pages to funnel visitors into the actual usable or relevant portion of a site.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-12",
+"kind": "must_not",
+"text": "Don't create substantially similar pages that are closer to search results than a clearly defined, browseable hierarchy.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-13",
+"kind": "must_not",
+"text": "Expired domain abuse: don't buy and repurpose an expired domain primarily to manipulate rankings with content of little to no value (e.g. affiliate content on a former government site, medical products on a former charity site, casino content on a former school site).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-14",
+"kind": "must_not",
+"text": "Don't allow hacked content (placed without permission via security vulnerabilities): code injection, including malicious JavaScript in pages or iframes.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-15",
+"kind": "must_not",
+"text": "Hacked content includes page injection: new spammy or malicious pages added to your site (often to manipulate search engines or phish).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-16",
+"kind": "must_not",
+"text": "Hacked content includes content injection: hidden links or hidden text added via CSS or HTML, or cloaking.",
+"check": "auto:spam.hidden_text",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-17",
+"kind": "must_not",
+"text": "Hacked content includes injected redirects sending some users to harmful or spammy pages (depending on referrer, user agent, or device).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-18",
+"kind": "must_not",
+"text": "Don't place content on a page solely to manipulate search engines that isn't easily viewable by humans: white text on white background, text hidden behind an image, CSS off-screen positioning, font size or opacity 0.",
+"check": "auto:spam.hidden_text",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-19",
+"kind": "must_not",
+"text": "Don't hide a link by only linking one small character (e.g. a hyphen in the middle of a paragraph).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-21",
+"kind": "must_not",
+"text": "Keyword stuffing: don't fill a page with keywords or numbers to manipulate rankings (unnatural lists or groups, out of context).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-22",
+"kind": "must_not",
+"text": "Don't include lists of phone numbers without substantial added value.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-23",
+"kind": "must_not",
+"text": "Don't include blocks of text listing cities and regions a page is trying to rank for.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-24",
+"kind": "must_not",
+"text": "Don't repeat the same words or phrases so often that it sounds unnatural.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-25",
+"kind": "must_not",
+"text": "Link spam: don't create links to or from a site primarily to manipulate search rankings.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-26",
+"kind": "must_not",
+"text": "Don't buy or sell links for ranking purposes: exchanging money for links or posts containing links, goods or services for links, or sending a product in exchange for a written mention with a link.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-27",
+"kind": "must_not",
+"text": "Don't do excessive link exchanges (\"Link to me and I'll link to you\") or partner pages exclusively for cross-linking.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-29",
+"kind": "must_not",
+"text": "Don't require a link as part of Terms of Service, contract or similar arrangement without letting the third-party content owner qualify the outbound link.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-30",
+"kind": "must_not",
+"text": "No text advertisements or text links that don't block ranking credit.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-31",
+"kind": "must_not",
+"text": "No paid advertorials or native advertising with links passing ranking credit, or links with optimized anchor text in articles, guest posts, or press releases distributed on other sites.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-32",
+"kind": "must_not",
+"text": "Don't use low-quality directory or bookmark site links.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-33",
+"kind": "must_not",
+"text": "Don't embed keyword-rich, hidden, or low-quality links in widgets distributed across various sites.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-34",
+"kind": "must_not",
+"text": "Don't widely distribute links in the footers or templates of various sites.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-35",
+"kind": "must_not",
+"text": "Don't use forum comments with optimized links in the post or signature.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-36",
+"kind": "must_not",
+"text": "Don't create low-value content primarily to manipulate linking and ranking signals.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-37",
+"kind": "must",
+"text": "Links bought or sold for advertising and sponsorship are not a violation only if qualified with rel=\"nofollow\" or rel=\"sponsored\" on the <a> tag.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-38",
+"kind": "must_not",
+"text": "Don't send automated queries to Google (including scraping results for rank-checking or other automated access to Google Search without express permission); violates spam policies and Google Terms of Service.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-39",
+"kind": "must_not",
+"text": "Don't engage in malicious practices that create a mismatch between user expectations and actual outcome (deceptive experience, compromised security or privacy).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-40",
+"kind": "must_not",
+"text": "Don't host malware (software or apps designed to harm devices or users, e.g. installing software without consent, viruses), including inadvertently in downloadable files.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-41",
+"kind": "must_not",
+"text": "Don't distribute unwanted software (deceptive, unexpected or harmful to the experience, e.g. changing home page or browser settings, leaking private information without disclosure); follow the Unwanted Software Policy.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-42",
+"kind": "must_not",
+"text": "No back button hijacking: don't interfere with browser navigation by manipulating browser history or other functionality so users can't use the back button to immediately return to the page they came from.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-47",
+"kind": "must_not",
+"text": "Don't create sites that trick users into thinking they can access content or services they can't (e.g. fake generator of app store credit).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-48",
+"kind": "must_not",
+"text": "Don't claim functionality (PDF merge, countdown timer, online dictionary) and lead users to deceptive ads instead.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-49",
+"kind": "must_not",
+"text": "Scaled content abuse: don't generate many pages primarily to manipulate rankings and not help users (large amounts of unoriginal, low-value content, no matter how it's created).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-50",
+"kind": "must_not",
+"text": "Don't use generative AI or similar tools to generate many pages without adding value for users.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-51",
+"kind": "must_not",
+"text": "Don't scrape feeds, search results or other content to generate many pages (including synonymizing, translating or obfuscation) with little value to users.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-52",
+"kind": "must_not",
+"text": "Don't stitch or combine content from different web pages without adding value.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-53",
+"kind": "must_not",
+"text": "Don't create multiple sites to hide the scaled nature of the content.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-54",
+"kind": "must_not",
+"text": "Don't create many pages where content makes little or no sense to a reader but contains search keywords.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-55",
+"kind": "must",
+"text": "If you're hosting such content on your site, exclude it from Search.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-56",
+"kind": "must_not",
+"text": "Don't republish content from other sites without adding original content or value, or even citing the original source.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-57",
+"kind": "must_not",
+"text": "Don't copy content from other sites, modify it slightly (e.g. synonyms or automated techniques) and republish it.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-58",
+"kind": "must_not",
+"text": "Don't reproduce content feeds from other sites without some unique benefit to the user.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-59",
+"kind": "must_not",
+"text": "Don't create sites dedicated to embedding or compiling videos, images or other media from other sites without substantial added value.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-60",
+"kind": "must_not",
+"text": "Site reputation policy: don't publish third-party content on a host site mainly because of the host's already-established ranking signals, so it ranks better than on its own.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-62",
+"kind": "must_not",
+"text": "Examples inconsistent with the policy: an educational site hosting third-party sponsored reviews of payday loans also distributed to other sites; a medical site hosting a low-quality, non-integrated third-party \"best casinos\" page placed to rank off the site's signals.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-76",
+"kind": "must_not",
+"text": "Sneaky redirects: don't redirect maliciously to show users and search engines different content or show users unexpected content that doesn't fulfill their original needs.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-77",
+"kind": "must_not",
+"text": "Don't show search engines one type of content while redirecting users to something significantly different.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-78",
+"kind": "must_not",
+"text": "Don't show desktop users a normal page while redirecting mobile users to a completely different spam domain.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-80",
+"kind": "must_not",
+"text": "Thin affiliation: don't publish affiliate pages with product descriptions and reviews copied from the merchant without original content or added value, or cookie-cutter affiliate templates replicated across sites, domains or languages.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-81",
+"kind": "should",
+"text": "Good affiliate sites add value with meaningful content or features: additional price information, original product reviews, rigorous testing and ratings, product or category navigation, and comparisons.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-82",
+"kind": "must_not",
+"text": "Prevent user-generated spam: spammy accounts, forum posts, comment spam, spammy file uploads; site owners should prevent abuse of public areas.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-86",
+"kind": "must_not",
+"text": "Don't circumvent spam or content policies (e.g. using or creating new subdomains, subdirectories or sites to continue violating them); this may remove eligibility for search features (Top Stories, Discover) and broaden action. Circumvention also includes other methods intended to continue distributing content or behavior that violates the policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-87",
+"kind": "must_not",
+"text": "Scam and fraud are prohibited: don't impersonate an official business or service through imposter sites, display false information about a business or service, or attract users on false pretenses.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-88",
+"kind": "must_not",
+"text": "Don't impersonate a well-known business or provider to trick users into paying the wrong party, or create fake official customer support sites or provide fake contact information of a business.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-SPAM-POLICIES-90",
+"kind": "should",
+"text": "If your site is hacked, follow the guidance on fixing hacked sites and avoiding being hacked (hackers often use cloaking to make a hack harder to detect).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/essentials/spam-policies"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-04",
+"kind": "should",
+"text": "Provide a unique point of view (e.g. first-hand review); create content yourself from your in-depth experience rather than recycling what others said or what generative AI could easily produce.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-05",
+"kind": "should",
+"text": "Write non-commodity content that is helpful, reliable and people-first, with unique expert or experienced takes beyond common knowledge.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-06",
+"kind": "should",
+"text": "Keep important information accurate and up to date: check pages for factual errors and update them when information changes.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-07",
+"kind": "should",
+"text": "Organize content to help readers: well written, easy to follow, organized by paragraphs and sections with headings giving clear structure.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-08",
+"kind": "should",
+"text": "When it makes sense, support textual content with high-quality, relevant images and videos (following image and video SEO best practices).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-09",
+"kind": "must_not",
+"text": "Don't create separate content for every possible search variation (e.g. fan-out queries) primarily to manipulate rankings or generative AI responses: it violates the scaled content abuse spam policy and a high quantity of pages doesn't make a site higher quality or more relevant.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-10",
+"kind": "should",
+"text": "If you use generative AI tools to assist in content creation, be sure the work meets the Search Essentials and spam policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-11",
+"kind": "should",
+"text": "Focus on what your visitors would enjoy, find helpful and feel satisfied with after visiting.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-13",
+"kind": "must",
+"text": "To be eligible for generative AI features on Google Search, a page must be indexed and eligible to be shown in Google Search with a snippet, fulfilling the Search technical requirements.",
+"check": "auto:meta.nosnippet",
+"severity": "blocker",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-16",
+"kind": "should",
+"text": "Follow crawling best practices and ensure content is crawlable: generative AI models in Search use publicly accessible, crawlable content.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "high",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-18",
+"kind": "should",
+"text": "Perfectly semantic HTML isn't required (Google can understand invalid HTML), but try to use semantic HTML when possible as it helps screen readers and other users.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-19",
+"kind": "should",
+"text": "If you're using JavaScript, follow JavaScript SEO best practices; Google can process content within JavaScript as long as it isn't blocked (JavaScript sites are generally more complex).",
+"check": "auto:render.client_side",
+"severity": "high",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-20",
+"kind": "should",
+"text": "Provide a good page experience: display well across all devices, reduce latency, and make main content easy to distinguish from other elements.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-21",
+"kind": "should",
+"text": "Reduce duplicate content if you have time.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-28",
+"kind": "should_not",
+"text": "Don't seek inauthentic \"mentions\" across the web; core ranking systems focus on high-quality content and other systems block spam.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-35",
+"kind": "should",
+"text": "If relevant and you have time, check agentic experiences and agent-friendly website best practices: browser agents may analyze screenshots, DOM structure and the accessibility tree.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-37",
+"kind": "should",
+"text": "Prioritize foundational SEO best practices (clear technical structure, unique valuable content) over \"AEO/GEO hacks\".",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-41",
+"kind": "should",
+"text": "Continue using structured data as part of your overall SEO strategy, as it helps with being eligible for rich results on Google Search.",
+"check": "auto:schema.none",
+"severity": "low",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-AI-OPTIMIZATION-GUIDE-42",
+"kind": "should",
+"text": "Make pages for your audience, not just for generative AI search.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/ai-optimization-guide"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-02",
+"kind": "should",
+"text": "Self-assess your content against the questions.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-03",
+"kind": "should",
+"text": "Content should provide original information, reporting, research or analysis.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-04",
+"kind": "should",
+"text": "Content should provide a substantial, complete or comprehensive description of the topic.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-05",
+"kind": "should",
+"text": "Content should provide insightful analysis or interesting information beyond the obvious.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-06",
+"kind": "avoid",
+"text": "If content draws on other sources, avoid simply copying or rewriting them; provide substantial additional value and originality.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-07",
+"kind": "should",
+"text": "The main heading or page title should provide a descriptive, helpful summary of the content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-08",
+"kind": "avoid",
+"text": "The main heading or page title should avoid exaggerating or being shocking.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-09",
+"kind": "should",
+"text": "Make pages you'd want to bookmark, share or recommend, and would expect to see in or referenced by a printed magazine, encyclopedia or book.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-10",
+"kind": "should",
+"text": "Provide substantial value compared to other pages in search results.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-11",
+"kind": "should_not",
+"text": "Content should not have spelling or stylistic issues.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-12",
+"kind": "should_not",
+"text": "Content should not appear sloppy or hastily produced.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-13",
+"kind": "should_not",
+"text": "Avoid content mass-produced by or outsourced to many creators or spread across a large network of sites so pages don't get enough attention or care.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-14",
+"kind": "should",
+"text": "Present information in a way that builds trust: clear sourcing, evidence of expertise, background about the author or site (author page, About page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-15",
+"kind": "should",
+"text": "The site producing the content should be seen as well-trusted or widely-recognized as an authority on its topic.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-16",
+"kind": "should",
+"text": "Content should be written or reviewed by an expert or enthusiast who demonstrably knows the topic well.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-17",
+"kind": "should_not",
+"text": "Content should have no easily-verified factual errors.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-18",
+"kind": "should",
+"text": "Provide an overall great page experience across many aspects, not just one or two.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-19",
+"kind": "should",
+"text": "Have an existing or intended audience that would find the content useful if they came directly to you.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-20",
+"kind": "should",
+"text": "Clearly demonstrate first-hand expertise and depth of knowledge (e.g. from actually using a product or visiting a place).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-21",
+"kind": "should",
+"text": "Your site should have a primary purpose or focus.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-22",
+"kind": "should",
+"text": "Readers should leave having learned enough to achieve their goal and feeling they had a satisfying experience.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-23",
+"kind": "avoid",
+"text": "Don't make content primarily to attract visits from search engines; create people-first content.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-24",
+"kind": "avoid",
+"text": "Don't produce lots of content on many different topics in hopes some performs well.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-25",
+"kind": "avoid",
+"text": "Don't use extensive automation to produce content on many topics.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-26",
+"kind": "avoid",
+"text": "Don't mainly summarize what others have to say without adding much value.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-27",
+"kind": "avoid",
+"text": "Don't write about things just because they seem trending rather than for your existing audience.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-28",
+"kind": "avoid",
+"text": "Don't leave readers needing to search again to get better information elsewhere.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-29",
+"kind": "avoid",
+"text": "Don't write to a particular word count; Google has no preferred word count.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-30",
+"kind": "avoid",
+"text": "Don't enter a niche without real expertise mainly for search traffic.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-31",
+"kind": "avoid",
+"text": "Don't promise to answer a question that has no answer (e.g. an unconfirmed release date).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-32",
+"kind": "avoid",
+"text": "Don't change the date of pages to make them seem fresh when content hasn't substantially changed.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-33",
+"kind": "avoid",
+"text": "Don't add or remove a lot of content mainly to make the site seem \"fresh\" for rankings; it won't help.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-42",
+"kind": "should",
+"text": "Informational pages should be factually accurate; YMYL content must be highly accurate and consistent with established expert consensus.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-43",
+"kind": "should",
+"text": "Evaluate content in terms of \"Who, How, and Why\".",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-44",
+"kind": "should",
+"text": "Make it self-evident who authored content; add bylines where readers might expect them, leading to further information about the authors (strongly encouraged).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-45",
+"kind": "avoid",
+"text": "Avoid deceptive authorship: don't fabricate creator profiles (AI-generated headshots, made-up names, false credentials) to make content look written by human experts; any deception makes a page untrustworthy and low quality.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-46",
+"kind": "should",
+"text": "Show how content was produced where relevant (e.g. product reviews: number of products tested, results, method, evidence such as photographs).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-47",
+"kind": "should",
+"text": "If automation substantially generates content, disclose AI/automation use (self-evident or via disclosure), explain how it was used and why, when it would be reasonably expected.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-48",
+"kind": "should",
+"text": "Create content primarily to help people, useful to visitors who come to your site directly.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-49",
+"kind": "must_not",
+"text": "Don't use automation, including AI generation, to produce content primarily to manipulate search rankings; it violates spam policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-CREATING-HELPFUL-CONTENT-50",
+"kind": "must",
+"text": "For topics that could significantly impact people's lives or well-being (YMYL topics), the content must be highly accurate and consistent with established expert consensus.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/creating-helpful-content"
+},
+{
+"id": "G-GEN-AI-ATTRIBUTION-FACTUALITY-11",
+"kind": "must",
+"text": "Make sure your page is eligible: only pages that are indexed and eligible to be shown in Search with a snippet, meeting the technical requirements, can be shown as supporting links.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/fundamentals/gen-ai-attribution-factuality"
+},
+{
+"id": "G-GEN-AI-ATTRIBUTION-FACTUALITY-12",
+"kind": "must",
+"text": "Your site must be included in Search generative AI features in Search Console to be shown as a supporting link.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/fundamentals/gen-ai-attribution-factuality"
+},
+{
+"id": "G-GEN-AI-ATTRIBUTION-FACTUALITY-13",
+"kind": "should",
+"text": "Focus on helpful, reliable content designed to benefit people; core ranking systems prioritize it.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/gen-ai-attribution-factuality"
+},
+{
+"id": "G-GEN-AI-ATTRIBUTION-FACTUALITY-14",
+"kind": "should",
+"text": "Make sure important information is available in text.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/gen-ai-attribution-factuality"
+},
+{
+"id": "G-GEN-AI-ATTRIBUTION-FACTUALITY-15",
+"kind": "should",
+"text": "Consider ways to help readers trust your content, such as clear sourcing and background about the author or your site (for example through author pages or an About page).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/gen-ai-attribution-factuality"
+},
+{
+"id": "G-GEN-AI-ATTRIBUTION-FACTUALITY-16",
+"kind": "should",
+"text": "Keep important information accurate and up to date: check your pages for factual errors and update them when information changes.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/gen-ai-attribution-factuality"
+},
+{
+"id": "G-GEN-AI-ATTRIBUTION-FACTUALITY-17",
+"kind": "avoid",
+"text": "Avoid changing a page's date unless the content has substantially changed.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/gen-ai-attribution-factuality"
+},
+{
+"id": "G-GEN-AI-ATTRIBUTION-FACTUALITY-21",
+"kind": "should",
+"text": "If the issue is about a page you own (for example incorrect or ambiguous wording), update that page; Google picks up the change at the next crawl, and you can ask Google to recrawl it.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/gen-ai-attribution-factuality"
+},
+{
+"id": "G-GEN-AI-ATTRIBUTION-FACTUALITY-23",
+"kind": "should",
+"text": "If you syndicate content and another site is credited for it, ask your partners to block indexing of your content on their sites.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/gen-ai-attribution-factuality"
+},
+{
+"id": "G-GEN-AI-CONTROLS-13",
+"kind": "should",
+"text": "To enable Google Search including generative AI features, AI training and grounding: make sure your site is accessible to Googlebot, without disallowing Google-Extended in robots.txt or excluding your site with the Search generative AI control.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "high",
+"page": "search/docs/fundamentals/gen-ai-controls"
+},
+{
+"id": "G-GEN-AI-CONTROLS-18",
+"kind": "should",
+"text": "To keep a page out of Google Search (including AI Overviews and AI Mode) completely, use the noindex rule.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/gen-ai-controls"
+},
+{
+"id": "G-USING-GEN-AI-CONTENT-01",
+"kind": "must_not",
+"text": "Don't use generative AI or similar tools to generate many pages without adding value for users; this may violate the spam policy on scaled content abuse.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/fundamentals/using-gen-ai-content"
+},
+{
+"id": "G-USING-GEN-AI-CONTENT-02",
+"kind": "should",
+"text": "If using generative AI content, make sure your work meets the standards of the Search Essentials and spam policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/fundamentals/using-gen-ai-content"
+},
+{
+"id": "G-USING-GEN-AI-CONTENT-04",
+"kind": "should",
+"text": "Focus on accuracy, quality, and relevance when creating content, especially when generating it automatically; generative models don't retrieve facts and outputs may contain inaccuracies (hallucinations).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/using-gen-ai-content"
+},
+{
+"id": "G-USING-GEN-AI-CONTENT-05",
+"kind": "should",
+"text": "Manually factcheck and review all AI-generated content for accuracy and trustworthiness before publishing.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/using-gen-ai-content"
+},
+{
+"id": "G-USING-GEN-AI-CONTENT-06",
+"kind": "should",
+"text": "Apply this review to metadata too: <title> elements, meta description elements, structured data, and image alt text.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/using-gen-ai-content"
+},
+{
+"id": "G-USING-GEN-AI-CONTENT-07",
+"kind": "should",
+"text": "For structured data, ensure compliance with the general guidelines and the feature-specific policies, and validate the markup to ensure eligibility for Search features.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "high",
+"page": "search/docs/fundamentals/using-gen-ai-content"
+},
+{
+"id": "G-USING-GEN-AI-CONTENT-08",
+"kind": "should",
+"text": "Share information about how content was created; if generating content automatically, consider adding how it was created (for example how automation was used, and image metadata).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/using-gen-ai-content"
+},
+{
+"id": "G-USING-GEN-AI-CONTENT-09",
+"kind": "must",
+"text": "For ecommerce: AI-generated images must contain IPTC DigitalSourceType TrainedAlgorithmicMedia metadata (Google Merchant Center policy).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/using-gen-ai-content"
+},
+{
+"id": "G-USING-GEN-AI-CONTENT-10",
+"kind": "must",
+"text": "For ecommerce: AI-generated product data such as title and description attributes must be specified separately and labeled as AI-generated (Google Merchant Center policy).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/using-gen-ai-content"
+},
+{
+"id": "G-CORE-UPDATES-09",
+"kind": "should",
+"text": "For a sustained, large drop for the site as a whole, use the self-assessment to check whether the site overall (not just individual pages) delivers helpful, reliable, people-first content.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/ranking/core-updates"
+},
+{
+"id": "G-CORE-UPDATES-10",
+"kind": "should",
+"text": "Look at your site as a whole objectively; you might ask trusted people unaffiliated with your site to assess it.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/ranking/core-updates"
+},
+{
+"id": "G-CORE-UPDATES-11",
+"kind": "should",
+"text": "Evaluate the most impacted pages against the self-assessment questions.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/ranking/core-updates"
+},
+{
+"id": "G-CORE-UPDATES-12",
+"kind": "avoid",
+"text": "Avoid \"quick fix\" changes (like removing a page element because you heard it was bad for SEO); make changes that make sense for users and are sustainable long term.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/ranking/core-updates"
+},
+{
+"id": "G-CORE-UPDATES-13",
+"kind": "should",
+"text": "Improve content in meaningful ways, for example rewriting or restructuring it so the audience can read and navigate the page more easily.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/ranking/core-updates"
+},
+{
+"id": "G-CORE-UPDATES-14",
+"kind": "should",
+"text": "Treat deleting content as a last resort, only if it can't be salvaged.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/ranking/core-updates"
+},
+{
+"id": "G-CORE-UPDATES-20",
+"kind": "should",
+"text": "If you're seeing a drop in position and suspect it might correlate with the timing of a core update, use Search Console to determine whether you need to make a change.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/ranking/core-updates"
+},
+{
+"id": "G-REVIEWS-SYSTEM-01",
+"kind": "should",
+"text": "Write reviews that provide insightful analysis and original research, by experts or enthusiasts who know the topic well.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/ranking/reviews-system"
+},
+{
+"id": "G-REVIEWS-SYSTEM-02",
+"kind": "should_not",
+"text": "Avoid thin review content that simply summarizes a bunch of products, services or other things; the reviews system favors in-depth research.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/ranking/reviews-system"
+},
+{
+"id": "G-REVIEWS-SYSTEM-09",
+"kind": "should",
+"text": "To create content that's successful with the reviews system, follow Google's guidance on how to write high quality reviews.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/ranking/reviews-system"
+},
+{
+"id": "G-SPAM-UPDATES-02",
+"kind": "should",
+"text": "Sites that see a change after a spam update should review the spam policies to ensure they comply.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/ranking/spam-updates"
+},
+{
+"id": "G-GUIDELINES-12",
+"kind": "should",
+"text": "Platforms featuring sexually explicit content should implement publisher verification and content moderation processes (recommended).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/specialty/explicit/guidelines"
+},
+{
+"id": "G-GUIDELINES-13",
+"kind": "should",
+"text": "To prevent distribution of CSAM in user-generated content, platforms should use industry-standard techniques such as hash matching for known violative content and classifiers for novel content (recommended).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/specialty/explicit/guidelines"
+},
+{
+"id": "G-GUIDELINES-14",
+"kind": "should",
+"text": "Allow Googlebot to fetch your video content files, so Google can understand the video content and reduce the chance of exposing users to violative explicit content.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/specialty/explicit/guidelines"
+},
+{
+"id": "G-GUIDELINES-20",
+"kind": "should",
+"text": "If content is behind an age gate or other access restriction, allow Googlebot to crawl it without triggering the age gate (by verifying Googlebot requests and serving the content without age gate).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/specialty/explicit/guidelines"
+},
+{
+"id": "G-GUIDELINES-23",
+"kind": "should",
+"text": "If your site contains significant amounts of explicit and non-explicit content, group explicit pages on a separate domain or subdomain (e.g. https://explicit.example.com/... vs https://www.example.com/...) (recommended).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/specialty/explicit/guidelines"
+},
+{
+"id": "G-GUIDELINES-27",
+"kind": "should",
+"text": "Add rating markup with the adult value, as a meta tag (<meta name=\"rating\" content=\"adult\">) or an HTTP response header, to any page with sexually explicit content (recommended).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/specialty/explicit/guidelines"
+},
+{
+"id": "G-GUIDELINES-29",
+"kind": "should",
+"text": "If you have videos including both all-ages and sexually explicit or graphic violence content, use the <video:family_friendly> tag in your video sitemap; only needed (set to no) for explicit videos.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/specialty/explicit/guidelines"
+},
+{
+"id": "G-GUIDELINES-30",
+"kind": "should",
+"text": "For Google Shopping features: label products considered adult-oriented (per adult-oriented content policy) in Merchant Center feeds with the adult attribute or with hasAdultConsideration structured data markup.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/specialty/explicit/guidelines"
+}
+]

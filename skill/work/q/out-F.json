@@ -1,0 +1,4920 @@
+{
+ "packet": "F",
+ "questions": [
+  {
+   "id": "Q-F-JOB-ACCESS-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Open each job page logged out. Pass: full description is readable without login or registration; page and its sitemap URL are not disallowed in robots.txt, noindexed or firewalled from Googlebot; server answers quickly. Fail example: 'Sign in to view this job'.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-JOB-POSTING-03",
+    "G-JOB-POSTING-09",
+    "G-JOB-POSTING-28",
+    "G-JOB-POSTING-46"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-LEAF-01",
+   "topic": "job-posting",
+   "scope": "site",
+   "when": "schema:JobPosting",
+   "ask": "Which pages carry JobPosting markup? Pass: only leaf pages describing exactly one job. Fail: markup on a job list, search results, careers overview, home page or a page listing no job. (After fixing a list page that was penalised, a reconsideration request is needed.)",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-JOB-POSTING-23",
+    "G-JOB-POSTING-24",
+    "G-JOB-POSTING-33",
+    "G-JOB-POSTING-104"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-COVER-01",
+   "topic": "job-posting",
+   "scope": "site",
+   "when": "feature:jobs",
+   "ask": "Open the job openings. Pass: every advertised job, including work-from-home ones, has its own JobPosting markup on the same page where a visitor reads that job's description. Fail: a job with no markup, or markup on a different URL than the readable description.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-JOB-POSTING-25",
+    "G-JOB-POSTING-16"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-SITEMAP-01",
+   "topic": "job-posting",
+   "scope": "site",
+   "when": "schema:JobPosting",
+   "ask": "Open the sitemap(s). Pass: every job has its canonical job-page URL listed; no job search results, job list or other dynamic pages are included. Fail example: '/jobs?q=driver&page=2' in the sitemap.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-JOB-POSTING-30",
+    "G-JOB-POSTING-31"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-EXPIRE-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Is any job closed, filled or past its deadline but still shown with live markup? Pass: expired or filled jobs are removed (404/410), or lose JobPosting markup, or have validThrough in the past; no Apply button or link leads to an expired job page. Fail: 'Applications closed' with a future or missing validThrough.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-JOB-POSTING-13",
+    "G-JOB-POSTING-14",
+    "G-JOB-POSTING-44",
+    "G-JOB-POSTING-92",
+    "G-JOB-POSTING-107"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-VALID-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Compare the posting's deadline with validThrough. Pass: a job with an expiry date has validThrough in ISO 8601; a job that never expires or whose expiry is unknown has no validThrough. Fail: page says 'apply by 30 June' but no validThrough, or an invented far-future date.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-JOB-POSTING-90",
+    "G-JOB-POSTING-91"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-REAL-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Is this a real open position? Pass: describes the job and needed qualifications and has a way to apply. Fail: fake job, data or CV collection without hiring, applicant offering their own services, applicant must pay, career-fair or event ad, no way to apply.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-JOB-POSTING-37",
+    "G-JOB-POSTING-45",
+    "G-JOB-POSTING-47",
+    "G-JOB-POSTING-48",
+    "G-JOB-POSTING-49",
+    "G-JOB-POSTING-50"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-HONEST-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Is the employer represented truthfully? Fail: impersonating a company or person, implying affiliation or endorsement that does not exist, posting for an organization without authorization, unrealistic pay or claims, false job location (city added only to attract searches), multiple accounts to evade rules.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-JOB-POSTING-35",
+    "G-JOB-POSTING-36",
+    "G-JOB-POSTING-39",
+    "G-JOB-POSTING-40"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-CONTENT-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Read title and description. Fail: keyword stuffing; obscene or offensive words; promotion disguised as a job (e.g. third-party affiliate program); obstructive or distracting ads, images or text; repeated ! or * (numbers, / and - are fine); ALL CAPS, bad grammar or capitalization, obscure abbreviations.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-JOB-POSTING-38",
+    "G-JOB-POSTING-41",
+    "G-JOB-POSTING-42",
+    "G-JOB-POSTING-51",
+    "G-JOB-POSTING-71",
+    "G-JOB-POSTING-52"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-DESC-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Check the description property. Pass: complete job (responsibilities, qualifications, skills, working hours, education and experience), not just the title, formatted as HTML with at least paragraph breaks (<br>, <p> or \\n). Fail: one-line teaser, truncated text, or one unbroken block.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-JOB-POSTING-34",
+    "G-JOB-POSTING-55",
+    "G-JOB-POSTING-56",
+    "G-JOB-POSTING-57"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-TITLE-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Check the title property. Pass: concise, readable name of the job itself, in title (not only name). Fail: job codes, address, date, salary or company name in it. Fail example: 'REF123 Nurse, 5 Main St, $30/h at Acme'.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-JOB-POSTING-68",
+    "G-JOB-POSTING-69",
+    "G-JOB-POSTING-70",
+    "G-JOB-POSTING-72"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-TITLE-02",
+   "topic": "job-posting",
+   "scope": "site",
+   "when": "schema:JobPosting",
+   "ask": "Only if this site is a third-party job board: compare titles with what employers sent. Pass: title is passed on as received. Fail: the board rewrites or decorates employer titles to satisfy guidelines. A company's own careers site passes.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-JOB-POSTING-73"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-MATCH-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Compare JSON-LD with the visible job page. Pass: every marked-up fact (title, salary, location, dates) is visible to the reader; single-value properties appear once. Fail: salary only in markup, or two different titles or datePosted values on one page.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-JOB-POSTING-105",
+    "G-JOB-POSTING-26"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-EMPLOYER-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Check hiringOrganization.name. Pass: the company name, not a branch or workplace ('Acme', not 'Acme Store Oslo North'); for anonymous hiring exactly 'confidential'.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-JOB-POSTING-60",
+    "G-JOB-POSTING-61"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-LOGO-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Check the employer logo (hiringOrganization.logo or the organization's logo). Pass: width/height ratio between 0.75 and 2.5, follows logo image guidelines, is the correct logo. Fail: 1200x200 wordmark banner (ratio 6). A wrong logo in Google is fixed via this property or a knowledge panel change.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-JOB-POSTING-63",
+    "G-JOB-POSTING-109"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-LOCATION-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Check jobLocation. Pass: it is where the employee reports to work (not where the ad was posted), every jobLocation has addressCountry, and several workplaces are listed as an array of jobLocation entries. Fail: head-office address for a job done elsewhere, or only one of several stated sites.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-JOB-POSTING-20",
+    "G-JOB-POSTING-66"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-REMOTE-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Compare remote-work wording with jobLocationType. Pass: a 100% remote job has jobLocationType TELECOMMUTE (not the old additionalProperty form) and the description clearly says fully remote. Fail: TELECOMMUTE on hybrid, occasional or negotiable home office, or a fully remote job without it.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-JOB-POSTING-67",
+    "G-JOB-POSTING-85",
+    "G-JOB-POSTING-86",
+    "G-JOB-POSTING-87",
+    "G-JOB-POSTING-118"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-REMOTE-02",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Work-from-home job: pass = at least one country is given in applicantLocationRequirements (preferred) or via jobLocation's country; that property is present when applicants to a 100% remote job must be in certain areas, and the description states the limit. Fail: 'remote, US only' in text with no applicantLocationRequirements.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-JOB-POSTING-18",
+    "G-JOB-POSTING-74",
+    "G-JOB-POSTING-75",
+    "G-JOB-POSTING-76",
+    "G-JOB-POSTING-88"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-REMOTE-03",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Match the scenario: home only with area limits, no office = applicantLocationRequirements + jobLocationType; workplace or home = jobLocation + jobLocationType; workplace, or home only in certain areas = jobLocation + jobLocationType + applicantLocationRequirements. Pass: the markup uses the set that fits the page text.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-JOB-POSTING-122"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-SALARY-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "If baseSalary is marked up: pass = it is the actual base pay given by the employer (not the site's or a third party's estimate), and a salary range uses minValue and maxValue instead of one value. Fail: a job board's 'estimated salary' in baseSalary.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-JOB-POSTING-78",
+    "G-JOB-POSTING-80"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-DIRECT-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Try to apply. Pass: the page offers a way to apply; directApply true only if the process is short, on this page, with no extra steps (no apply/data entry twice, no signing in twice); email, phone, address or interview instructions contact the hiring company or its representative.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-JOB-POSTING-82",
+    "G-JOB-POSTING-108"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-EDU-01",
+   "topic": "job-posting",
+   "scope": "page",
+   "when": "schema:JobPosting",
+   "ask": "Education and experience: pass = requirements also written in description; educationRequirements omitted if unknown; monthsOfExperience is the minimum months (lowest of alternatives, total for cumulative ones); with experienceInPlaceOfEducation true, both experienceRequirements and educationRequirements exist.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-JOB-POSTING-95",
+    "G-JOB-POSTING-97",
+    "G-JOB-POSTING-99",
+    "G-JOB-POSTING-100",
+    "G-JOB-POSTING-130"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-POLICY-01",
+   "topic": "job-posting",
+   "scope": "site",
+   "when": "schema:JobPosting",
+   "ask": "Read Google's job posting content policies and technical guidelines against the site's job pages. Pass: no posting breaks them (real, complete, free to apply, honest, on single-job pages). Note any violation not covered by the other job checks.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-JOB-POSTING-06"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-EMPREVIEW-01",
+   "topic": "job-posting",
+   "scope": "site",
+   "when": "feature:jobs",
+   "ask": "Does the site publish reviews or ratings of employers other than itself? Pass: no such reviews, or each rated employer has EmployerAggregateRating markup. Fail: visible employer star ratings without it.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-JOB-POSTING-02"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-ACCESS-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Open each event page logged out. Pass: it is visible without login and not blocked by robots.txt or noindex. Fail: event details only after sign-in.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-EVENT-07"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-LEAF-01",
+   "topic": "event",
+   "scope": "site",
+   "when": "schema:Event",
+   "ask": "Pass: each event has its own URL with Event markup there, focused on one event; separate performances on different days with own tickets, and simultaneous events at different places, are separate Event items. Fail: markup only on a schedule or multi-event list page.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EVENT-12",
+    "G-EVENT-13",
+    "G-EVENT-14",
+    "G-EVENT-16",
+    "G-EVENT-37",
+    "G-EVENT-105"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-ELIGIBLE-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Is each marked-up item a real event? Fail: trip package or other product/service, discount or 'buy tickets now' offer, opening hours, coupon or voucher, membership- or invitation-only event, school-premises event with minors as performers and audience, online-only event with no physical location.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-EVENT-18",
+    "G-EVENT-19",
+    "G-EVENT-20",
+    "G-EVENT-21",
+    "G-EVENT-22",
+    "G-EVENT-23",
+    "G-EVENT-24"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-ACCURATE-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Compare markup name, startDate and location with the visible page and reality. Pass: all three match. Fail: old date left in markup, or venue differs from the text.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-EVENT-17"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-DATES-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "For events over several days. Pass: markup has both startDate and endDate. Fail: a 3-day festival with only the first day.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EVENT-15",
+    "G-EVENT-27"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-TIME-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Check startDate/endDate. Pass: a known start time is included with the correct UTC/GMT offset for that date including daylight saving (2019-07-20T17:00:00-07:00); if the offset cannot be determined, local time without offset. Fail: known time omitted, or wrong offset.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EVENT-25",
+    "G-EVENT-29",
+    "G-EVENT-45",
+    "G-EVENT-95"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-TIME-02",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "If the start time is unknown or the event is all day: pass = date only, no hour (all day: same date as startDate and endDate is fine). Fail: invented 00:00:00 or 23:59:59 placeholders.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EVENT-28",
+    "G-EVENT-30",
+    "G-EVENT-31",
+    "G-EVENT-96"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-NAME-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Check name. Pass: the event's full title, ideally showing what is unique. Fail: venue name, just the type ('Concert'), URLs, prices, performer lists or promotions ('buy your tickets now') in name.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EVENT-39",
+    "G-EVENT-40",
+    "G-EVENT-41",
+    "G-EVENT-42",
+    "G-EVENT-43"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-DESC-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Check description. Pass: clear details about the event itself. Fail: advertising the website's features, or repeating date and location that belong in their own properties.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-EVENT-47",
+    "G-EVENT-48"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-VENUE-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Check location.name. Pass: the venue's name; left out if unknown or the venue has none. Fail: event title as venue name, or a city name in it (allowed only for a city-wide event).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EVENT-64",
+    "G-EVENT-65",
+    "G-EVENT-66",
+    "G-EVENT-109",
+    "G-EVENT-110"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-PLACE-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Check location.address. Pass: enough for Google to match a real place (addressLocality or addressRegion at least); no fixed venue = city or most representative spot; event spanning streets = starting point, details in description.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-EVENT-35",
+    "G-EVENT-36",
+    "G-EVENT-93",
+    "G-EVENT-108"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-STATUS-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "For cancelled or postponed events. Pass: startDate and all other values are kept; only eventStatus changes (EventCancelled, or EventPostponed while the new date is unknown; then EventRescheduled with new startDate/endDate). Fail: page or properties deleted.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EVENT-53",
+    "G-EVENT-54",
+    "G-EVENT-55"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-RESCHED-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "For rescheduled events. Pass: startDate and endDate hold only the new dates; previousStartDate (repeatable) is optional and, if present, eventStatus is EventRescheduled and nothing else. Fail: old date in startDate, or previousStartDate with EventScheduled.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EVENT-56",
+    "G-EVENT-82",
+    "G-EVENT-83",
+    "G-EVENT-84"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-IMAGE-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Open the event images in markup. Pass: at least 720px wide (ideally 1920px), shows this event/tour or its logo, crawlable and indexable URL, Google Images format. Fail: 400px thumbnail, unrelated stock photo, robots-blocked file.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EVENT-58",
+    "G-EVENT-59",
+    "G-EVENT-60",
+    "G-EVENT-61",
+    "G-EVENT-106"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-IMAGE-02",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Pass: the event markup gives several high-resolution images (width x height at least 50,000 pixels) in 16x9, 4x3 and 1x1 ratios. Fail: one small image.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-EVENT-62"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-PRICE-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Check offers. Pass: one Offer per ticket type; price is the lowest currently available including service charges and fees, updated as tickets sell; 0 if truly free; validFrom present when sales are date-restricted. Fail: price without booking fee, or sold-out tier still shown.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-EVENT-67",
+    "G-EVENT-70",
+    "G-EVENT-71",
+    "G-EVENT-107"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-TICKETURL-01",
+   "topic": "event",
+   "scope": "page",
+   "when": "schema:Event",
+   "ask": "Follow offers.url. Pass: a link clickable from the event page, not blocked by robots.txt, landing on a page that mainly sells a ticket to this very event to any member of the public. Fail: home page, general listing or members-only shop. (Ticket option appears after Google recrawls.)",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-EVENT-75",
+    "G-EVENT-76",
+    "G-EVENT-77",
+    "G-EVENT-94"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-POLICY-01",
+   "topic": "event",
+   "scope": "site",
+   "when": "schema:Event",
+   "ask": "Read Google's event content, technical and date/time guidelines against the marked-up events. Pass: no violation (violations risk a manual action; fix, then request reconsideration). Note anything the other event checks do not cover.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-EVENT-11"
+   ]
+  },
+  {
+   "id": "Q-F-EVENT-REPORT-01",
+   "topic": "event",
+   "scope": "owner",
+   "when": "schema:Event",
+   "ask": "Search Console: are there event structured data errors or an 'Unparsable structured data' report? Pass: none, or they were reviewed against the guidelines and fixed.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-EVENT-100"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-ACCESS-01",
+   "topic": "recipe",
+   "scope": "page",
+   "when": "schema:Recipe",
+   "ask": "Open each recipe page logged out. Pass: readable without login and not blocked by robots.txt or noindex. Fail: ingredients or steps only for registered users.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-RECIPE-06"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-DISH-01",
+   "topic": "recipe",
+   "scope": "page",
+   "when": "schema:Recipe",
+   "ask": "Is Recipe markup only on content about preparing a particular dish, with name = the dish name? Fail examples: 'facial scrub', 'party ideas', or a promotional headline as name.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-RECIPE-13",
+    "G-RECIPE-24"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-POLICY-01",
+   "topic": "recipe",
+   "scope": "site",
+   "when": "schema:Recipe",
+   "ask": "Read the general structured data guidelines and the recipe guidelines against the marked-up recipe pages. Pass: markup is true, visible on the page and not spammy. Note any violation not covered by the other recipe checks.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-RECIPE-02",
+    "G-RECIPE-11"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-LIST-01",
+   "topic": "recipe",
+   "scope": "site",
+   "when": "schema:Recipe",
+   "ask": "If recipes should appear as a carousel/grid: pass = a summary page lists all recipes of the collection (reachable from Search), has ItemList markup where each ListItem has position (integer order) and url (canonical recipe page), every url unique. Fail: no summary page or duplicate urls.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-RECIPE-14",
+    "G-RECIPE-15",
+    "G-RECIPE-65",
+    "G-RECIPE-66"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-IMAGE-01",
+   "topic": "recipe",
+   "scope": "page",
+   "when": "schema:Recipe",
+   "ask": "Open the recipe images. Pass: show the finished dish; crawlable, indexable URLs; Google Images format; ideally several high-resolution files (width x height at least 50,000 px) in 16x9, 4x3 and 1x1. Fail: stock photo of another dish or robots-blocked image.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-RECIPE-19",
+    "G-RECIPE-20",
+    "G-RECIPE-21",
+    "G-RECIPE-22"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-RATING-01",
+   "topic": "recipe",
+   "scope": "page",
+   "when": "schema:Recipe",
+   "ask": "If the Recipe has a single review: pass = reviewer name is a real person or organization. Fail example: '50% off ingredients' as the author name.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-RECIPE-26"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-KEYWORDS-01",
+   "topic": "recipe",
+   "scope": "page",
+   "when": "schema:Recipe",
+   "ask": "Check keywords. Pass: several entries separated by commas, extra terms like season or occasion. Fail: a value that is really the category or cuisine ('dinner', 'Italian') or an unseparated word list.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-RECIPE-32",
+    "G-RECIPE-33"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-YIELD-01",
+   "topic": "recipe",
+   "scope": "page",
+   "when": "schema:Recipe",
+   "ask": "If nutrition values per serving (e.g. nutrition.calories) are marked up: pass = recipeYield gives the number of servings. Fail: calories with no recipeYield.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-RECIPE-35",
+    "G-RECIPE-47"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-TIME-01",
+   "topic": "recipe",
+   "scope": "page",
+   "when": "schema:Recipe",
+   "ask": "Check times. Pass: totalTime, or cookTime and prepTime together. Fail: only cookTime or only prepTime given.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-RECIPE-48",
+    "G-RECIPE-78"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-INGREDIENT-01",
+   "topic": "recipe",
+   "scope": "page",
+   "when": "schema:Recipe",
+   "ask": "Check recipeIngredient. Pass: each entry is only what is needed to make the dish (amount and ingredient). Fail: definitions or sales text, e.g. 'basil, a fragrant herb loved in Italy'.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-RECIPE-40",
+    "G-RECIPE-41"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-STEPS-01",
+   "topic": "recipe",
+   "scope": "page",
+   "when": "schema:Recipe",
+   "ask": "Check instruction texts and step names. Pass: only how-to text. Fail: 'Directions', 'Watch the video', 'Step 1' in text, author/cuisine/category/keywords inside instructions, step names like 'Step 1: ...' or '1. ...' or non-descriptive ones.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-RECIPE-44",
+    "G-RECIPE-45",
+    "G-RECIPE-56",
+    "G-RECIPE-60"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-SECTION-01",
+   "topic": "recipe",
+   "scope": "page",
+   "when": "schema:Recipe",
+   "ask": "Check recipeInstructions structure. Pass: steps split into HowToStep (inside recipeInstructions or a HowToSection); HowToSection used only when the recipe really has several sections, never to hold different recipes (use separate Recipe objects).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-RECIPE-42",
+    "G-RECIPE-50",
+    "G-RECIPE-51",
+    "G-RECIPE-52",
+    "G-RECIPE-54"
+   ]
+  },
+  {
+   "id": "Q-F-RECIPE-STEPIMG-01",
+   "topic": "recipe",
+   "scope": "page",
+   "when": "schema:Recipe",
+   "ask": "If steps have images: pass = crawlable, indexable .jpg, .png or .gif files that show that step. Fail: .webp or blocked files, or decorative pictures unrelated to the step.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-RECIPE-57",
+    "G-RECIPE-58",
+    "G-RECIPE-79"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-ADD-01",
+   "topic": "video",
+   "scope": "page",
+   "when": "feature:video",
+   "ask": "On pages whose main purpose is watching a video: pass = VideoObject markup is present, and it sits only on pages where the visitor can actually play that video. Fail: watch page without markup, or markup on a page with only a link or thumbnail.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-VIDEO-02",
+    "G-VIDEO-32"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-ACCESS-01",
+   "topic": "video",
+   "scope": "page",
+   "when": "schema:VideoObject",
+   "ask": "Open each video page logged out. Pass: visible without login and not blocked by robots.txt or noindex. Fail: player behind sign-in.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-VIDEO-15"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-POLICY-01",
+   "topic": "video",
+   "scope": "site",
+   "when": "schema:VideoObject",
+   "ask": "Check video pages against Search Essentials, general structured data guidelines, video indexing requirements and the video guidelines. Pass: no violation. Note anything the other video checks do not cover.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-VIDEO-11",
+    "G-VIDEO-19"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-UNIQUE-01",
+   "topic": "video",
+   "scope": "site",
+   "when": "schema:VideoObject",
+   "ask": "Compare VideoObject name and description across the site. Pass: every video has its own name and description. Fail: the same 'Our video' title or boilerplate text on several videos.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-VIDEO-41",
+    "G-VIDEO-53"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-URLS-01",
+   "topic": "video",
+   "scope": "page",
+   "when": "schema:VideoObject",
+   "ask": "Open contentUrl and embedUrl. Pass: contentUrl is the video file itself, embedUrl is the player URL (usually the src of the embed), both following video best practices. Fail: either one is just the address of the page holding the video.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-VIDEO-46",
+    "G-VIDEO-47",
+    "G-VIDEO-56"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-CREATOR-01",
+   "topic": "video",
+   "scope": "page",
+   "when": "schema:VideoObject",
+   "ask": "If creator/author is given: pass = it has name or alternateName, and ideally url pointing to a page identifying that creator (profile or homepage). Fail: empty creator object or url to an unrelated page.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-VIDEO-50",
+    "G-VIDEO-51"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-META-01",
+   "topic": "video",
+   "scope": "page",
+   "when": "schema:VideoObject",
+   "ask": "Pass: expires only on videos that really expire; region limits use ineligibleRegion or regionsAllowed with ISO 3166-1 codes matching reality; counts use interactionStatistic rather than interactionCount. Fail: invented expiry date on a permanent video.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-VIDEO-58",
+    "G-VIDEO-60",
+    "G-VIDEO-61",
+    "G-VIDEO-63"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-CLIPS-01",
+   "topic": "video",
+   "scope": "page",
+   "when": "schema:VideoObject",
+   "ask": "If key moments are wanted: pass = own chapters use Clip markup in hasPart (not SeekToAction), each url is the video page path plus a time parameter (?t=30) that really jumps there; Clip/SeekToAction/LIVE and YouTube timestamp best practices followed where they apply.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-VIDEO-21",
+    "G-VIDEO-31",
+    "G-VIDEO-59",
+    "G-VIDEO-71",
+    "G-VIDEO-74"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-CLIPS-02",
+   "topic": "video",
+   "scope": "page",
+   "when": "schema:VideoObject",
+   "ask": "Only with Clip or SeekToAction: pass = video is at least 30 seconds, has all required VideoObject properties, no two clips of one video on the page share a start time, and for SeekToAction Google can fetch the video file (not blocked or login-protected).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-VIDEO-33",
+    "G-VIDEO-34",
+    "G-VIDEO-35",
+    "G-VIDEO-36"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-LIVE-01",
+   "topic": "video",
+   "scope": "page",
+   "when": "feature:video",
+   "ask": "Only for livestreams wanting the LIVE badge: pass = LIVE guidelines followed, VideoObject has publication (BroadcastEvent), and endDate is set once it ends (approximate end date before start if unknown). Sites without live video pass.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-VIDEO-04",
+    "G-VIDEO-64",
+    "G-VIDEO-65",
+    "G-VIDEO-66"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-LIVE-02",
+   "topic": "video",
+   "scope": "page",
+   "when": "schema:BroadcastEvent",
+   "ask": "Read all BroadcastEvent markup. Pass: no vulgar or potentially offensive language in any value.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-VIDEO-22"
+   ]
+  },
+  {
+   "id": "Q-F-VIDEO-LIVE-03",
+   "topic": "video",
+   "scope": "owner",
+   "when": "schema:BroadcastEvent",
+   "ask": "Do you call Google's Indexing API when a livestream goes live, when it ends (markup updated with endDate) and whenever that markup changes? Pass: yes, automated or a fixed routine.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-VIDEO-23"
+   ]
+  },
+  {
+   "id": "Q-F-ORG-ACCESS-01",
+   "topic": "organization",
+   "scope": "page",
+   "when": "schema:Organization,LocalBusiness,OnlineStore",
+   "ask": "Open the page carrying Organization markup logged out. Pass: visible without login, not blocked by robots.txt or noindex.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-ORGANIZATION-07"
+   ]
+  },
+  {
+   "id": "Q-F-ORG-POLICY-01",
+   "topic": "organization",
+   "scope": "site",
+   "when": "schema:Organization,LocalBusiness,OnlineStore",
+   "ask": "Check Organization markup against technical guidelines, Search Essentials and general structured data guidelines. Pass: truthful, visible, not misleading (violations risk a manual action; fix, then request reconsideration).",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-ORGANIZATION-10"
+   ]
+  },
+  {
+   "id": "Q-F-ORG-PLACE-01",
+   "topic": "organization",
+   "scope": "site",
+   "when": "schema:Organization,LocalBusiness,OnlineStore",
+   "ask": "Where is the Organization markup? Pass: on the home page or one page describing the organization (not necessarily every page), giving name/alternateName, real-world presence (address or telephone) and online presence (url or logo).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-ORGANIZATION-11",
+    "G-ORGANIZATION-14"
+   ]
+  },
+  {
+   "id": "Q-F-ORG-TYPE-01",
+   "topic": "organization",
+   "scope": "site",
+   "when": "schema:Organization,LocalBusiness,OnlineStore",
+   "ask": "Check @type. Pass: most specific subtype (OnlineStore, not OnlineBusiness, for a shop; for a restaurant or physical store the exact LocalBusiness subtype with its required and recommended fields, primary email and phone on that level before any contactPoint list).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-ORGANIZATION-12",
+    "G-ORGANIZATION-13",
+    "G-ORGANIZATION-23"
+   ]
+  },
+  {
+   "id": "Q-F-ORG-CONTACT-01",
+   "topic": "organization",
+   "scope": "site",
+   "when": "schema:Organization,LocalBusiness,OnlineStore",
+   "ask": "Compare contact options offered to users (phone, email, chat, forms, departments) with contactPoint. Pass: every support method is listed. Fail: only one phone marked up while the site offers several channels.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-ORGANIZATION-19"
+   ]
+  },
+  {
+   "id": "Q-F-ORG-POLICIES-01",
+   "topic": "organization",
+   "scope": "site",
+   "when": "schema:Organization,LocalBusiness,OnlineStore",
+   "ask": "For a shop: pass = return and shipping policies are given on the Organization (hasMerchantReturnPolicy, hasShippingService), or under merchant listing markup where no organization-wide one exists or certain products need overrides. Non-shops pass.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-ORGANIZATION-30",
+    "G-ORGANIZATION-33"
+   ]
+  },
+  {
+   "id": "Q-F-ORG-LOGO-01",
+   "topic": "organization",
+   "scope": "site",
+   "when": "schema:Organization,LocalBusiness,OnlineStore",
+   "ask": "Open the logo from markup. Pass: at least 112x112px, crawlable and indexable URL, Google Images format, looks right on pure white (a white logo on transparent background fails); an ImageObject logo has a valid contentUrl or url meeting the same.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-ORGANIZATION-39",
+    "G-ORGANIZATION-40",
+    "G-ORGANIZATION-41",
+    "G-ORGANIZATION-42",
+    "G-ORGANIZATION-43"
+   ]
+  },
+  {
+   "id": "Q-F-ORG-NAME-01",
+   "topic": "organization",
+   "scope": "site",
+   "when": "schema:Organization,LocalBusiness,OnlineStore",
+   "ask": "Compare Organization name and alternateName with the names used for the site name (WebSite markup, og:site_name, home title). Pass: same names. Fail: legal entity name in one place and brand in another.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-ORGANIZATION-46"
+   ]
+  },
+  {
+   "id": "Q-F-ORG-TAXID-01",
+   "topic": "organization",
+   "scope": "site",
+   "when": "schema:Organization,LocalBusiness,OnlineStore",
+   "ask": "If taxID is given: pass = it is a tax number of the country stated in address.addressCountry. Fail: a Polish NIP with a US address.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-ORGANIZATION-50"
+   ]
+  },
+  {
+   "id": "Q-F-FC-ACCESS-01",
+   "topic": "factcheck",
+   "scope": "page",
+   "when": "schema:ClaimReview",
+   "ask": "Open each fact-check page logged out. Pass: visible without login, not blocked by robots.txt or noindex.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-FACTCHECK-07"
+   ]
+  },
+  {
+   "id": "Q-F-FC-SITE-01",
+   "topic": "factcheck",
+   "scope": "site",
+   "when": "schema:ClaimReview",
+   "ask": "Pass: several pages carry ClaimReview; the site meets Google News standards for accountability, transparency, readability and honest representation; has a corrections policy or error-report mechanism; is not a campaign, party or elected official's site.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-FACTCHECK-11",
+    "G-FACTCHECK-14",
+    "G-FACTCHECK-15",
+    "G-FACTCHECK-16"
+   ]
+  },
+  {
+   "id": "Q-F-FC-AGGREGATE-01",
+   "topic": "factcheck",
+   "scope": "site",
+   "when": "schema:ClaimReview",
+   "ask": "Pass: each specific ClaimReview sits on only one page (mobile/desktop variants excepted); an aggregator publishes an open public list of all fact-check sites it collects and every article meets the criteria.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-FACTCHECK-22",
+    "G-FACTCHECK-23"
+   ]
+  },
+  {
+   "id": "Q-F-FC-MATCH-01",
+   "topic": "factcheck",
+   "scope": "page",
+   "when": "schema:ClaimReview",
+   "ask": "Compare markup with the article. Pass: general SD guidelines and Search Essentials met, no mismatch; the body shows at least a brief summary of the check, and the reader can easily see which claim was checked and the conclusion.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-FACTCHECK-12",
+    "G-FACTCHECK-13",
+    "G-FACTCHECK-17",
+    "G-FACTCHECK-21"
+   ]
+  },
+  {
+   "id": "Q-F-FC-SOURCE-01",
+   "topic": "factcheck",
+   "scope": "page",
+   "when": "schema:ClaimReview",
+   "ask": "Pass: the claim is attributed to a distinct, traceable origin other than this site (website, public statement, social post), and the analysis states sources and method with citations of primary sources.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-FACTCHECK-18",
+    "G-FACTCHECK-19"
+   ]
+  },
+  {
+   "id": "Q-F-FC-ONE-01",
+   "topic": "factcheck",
+   "scope": "page",
+   "when": "schema:ClaimReview",
+   "ask": "Pass: the page has exactly one ClaimReview element. Fail: two or more on one page.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-FACTCHECK-20"
+   ]
+  },
+  {
+   "id": "Q-F-FC-CLAIM-01",
+   "topic": "factcheck",
+   "scope": "page",
+   "when": "schema:ClaimReview",
+   "ask": "Pass: claimReviewed states only the claim (no verdict such as 'False:'), and ClaimReview url is the direct final address of the fact-check article on the same domain or a subdomain (no redirect or shortener).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-FACTCHECK-27",
+    "G-FACTCHECK-32"
+   ]
+  },
+  {
+   "id": "Q-F-FC-SCALE-01",
+   "topic": "factcheck",
+   "scope": "site",
+   "when": "schema:ClaimReview",
+   "ask": "Pass: the rating scheme is documented; with numeric scores there is one number-to-text scale used for all checks (1 = False ... 5 = True). Fail: numbers with no stated or a changing meaning.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-FACTCHECK-30"
+   ]
+  },
+  {
+   "id": "Q-F-FC-RATING-01",
+   "topic": "factcheck",
+   "scope": "page",
+   "when": "schema:ClaimReview",
+   "ask": "If a numeric rating is given: pass = ratingValue is numeric (integers preferred) and within worstRating..bestRating; bestRating > worstRating; worstRating at least 1. Fail: ratingValue 0, or 'mostly false' as ratingValue.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-FACTCHECK-47",
+    "G-FACTCHECK-49",
+    "G-FACTCHECK-50",
+    "G-FACTCHECK-64",
+    "G-FACTCHECK-65",
+    "G-FACTCHECK-66"
+   ]
+  },
+  {
+   "id": "Q-F-FC-RATING-02",
+   "topic": "factcheck",
+   "scope": "page",
+   "when": "schema:ClaimReview",
+   "ask": "Check the text verdict. Pass: it is in alternateName (name only as a fallback), and if it is a long sentence its first words already carry the meaning ('False: ...').",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-FACTCHECK-46",
+    "G-FACTCHECK-48"
+   ]
+  },
+  {
+   "id": "Q-F-FC-AUTHOR-01",
+   "topic": "factcheck",
+   "scope": "page",
+   "when": "schema:ClaimReview",
+   "ask": "Check ClaimReview author. Pass: the publisher of the fact check (not who made the claim), an Organization or Person with name or url, following author markup best practices.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-FACTCHECK-34",
+    "G-FACTCHECK-35"
+   ]
+  },
+  {
+   "id": "Q-F-FC-APPEAR-01",
+   "topic": "factcheck",
+   "scope": "page",
+   "when": "schema:ClaimReview",
+   "ask": "Check itemReviewed. Pass: the Claim names where it appeared, using either appearance or firstAppearance (one is enough), pointing at the real source.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-FACTCHECK-37",
+    "G-FACTCHECK-38",
+    "G-FACTCHECK-44"
+   ]
+  },
+  {
+   "id": "Q-F-FC-CLAIMAUTHOR-01",
+   "topic": "factcheck",
+   "scope": "page",
+   "when": "schema:ClaimReview",
+   "ask": "Check Claim author. Pass: the party who made the claim, with name and ideally sameAs (home page, Wikipedia or Wikidata), author/appearance repeated for several parties; omitted when the claim has no author. Fail: 'Unknown' or the fact checker's name.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-FACTCHECK-39",
+    "G-FACTCHECK-40",
+    "G-FACTCHECK-41",
+    "G-FACTCHECK-42"
+   ]
+  },
+  {
+   "id": "Q-F-REV-ACCESS-01",
+   "topic": "review-snippet",
+   "scope": "page",
+   "when": "schema:Review,AggregateRating",
+   "ask": "Open pages with review markup logged out. Pass: visible without login, not blocked by robots.txt or noindex.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-REVIEW-SNIPPET-10"
+   ]
+  },
+  {
+   "id": "Q-F-REV-EMPLOYER-01",
+   "topic": "review-snippet",
+   "scope": "site",
+   "when": "feature:reviews-content",
+   "ask": "Does the site publish reviews of other employers? Pass: no, or their ratings use EmployerAggregateRating markup.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-REVIEW-SNIPPET-04"
+   ]
+  },
+  {
+   "id": "Q-F-REV-POLICY-01",
+   "topic": "review-snippet",
+   "scope": "site",
+   "when": "schema:Review,AggregateRating",
+   "ask": "Check review markup against technical and general structured data guidelines and Search Essentials, including spammy content or markup the Rich Results Test cannot detect. Pass: no violation. Note anything the other review checks miss.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-REVIEW-SNIPPET-06",
+    "G-REVIEW-SNIPPET-16",
+    "G-REVIEW-SNIPPET-59"
+   ]
+  },
+  {
+   "id": "Q-F-REV-AGG-01",
+   "topic": "review-snippet",
+   "scope": "page",
+   "when": "schema:Review,AggregateRating",
+   "ask": "Pass: an evaluation by many people is marked as AggregateRating with the average rating, and a page marking several individual reviews also marks their aggregate. Fail: an average marked as a single Review.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-REVIEW-SNIPPET-15",
+    "G-REVIEW-SNIPPET-18",
+    "G-REVIEW-SNIPPET-23"
+   ]
+  },
+  {
+   "id": "Q-F-REV-ITEM-01",
+   "topic": "review-snippet",
+   "scope": "page",
+   "when": "schema:Review,AggregateRating",
+   "ask": "Pass: each rating is about one specific item (not a category or list), nested in that item or with itemReviewed of a supported type (Product, Recipe, LocalBusiness, Organization, Book, Course, Event, Movie, Game, SoftwareApplication etc.), and the item has a name.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-REVIEW-SNIPPET-19",
+    "G-REVIEW-SNIPPET-22",
+    "G-REVIEW-SNIPPET-34",
+    "G-REVIEW-SNIPPET-36",
+    "G-REVIEW-SNIPPET-44",
+    "G-REVIEW-SNIPPET-45"
+   ]
+  },
+  {
+   "id": "Q-F-REV-NEST-01",
+   "topic": "review-snippet",
+   "scope": "page",
+   "when": "schema:Review,AggregateRating",
+   "ask": "Where a Review is nested via review (or AggregateRating via aggregateRating) inside the reviewed item: pass = it has no itemReviewed of its own.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-REVIEW-SNIPPET-35"
+   ]
+  },
+  {
+   "id": "Q-F-REV-VISIBLE-01",
+   "topic": "review-snippet",
+   "scope": "page",
+   "when": "schema:Review,AggregateRating",
+   "ask": "Pass: visitors see on the same page the review text and rating that are marked up, and the aggregate rating if AggregateRating is used. Fail: stars only in JSON-LD.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-REVIEW-SNIPPET-20"
+   ]
+  },
+  {
+   "id": "Q-F-REV-GENUINE-01",
+   "topic": "review-snippet",
+   "scope": "site",
+   "when": "schema:Review,AggregateRating",
+   "ask": "Pass: reviews are first-hand, not copied or aggregated from other websites; any benefit (money, discount, voucher, free product) is clearly disclosed; no fake reviews. Good practice: ratings accepted only with a comment and author name.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-REVIEW-SNIPPET-21",
+    "G-REVIEW-SNIPPET-24",
+    "G-REVIEW-SNIPPET-25"
+   ]
+  },
+  {
+   "id": "Q-F-REV-SELF-01",
+   "topic": "review-snippet",
+   "scope": "site",
+   "when": "schema:LocalBusiness,Organization",
+   "ask": "Does a business or organization mark up stars about itself? Fail: own-site markup or embedded Google/Facebook review widget about the entity that controls the site; ratings written, curated or compiled by human editors instead of coming directly from users.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-REVIEW-SNIPPET-26",
+    "G-REVIEW-SNIPPET-27",
+    "G-REVIEW-SNIPPET-28"
+   ]
+  },
+  {
+   "id": "Q-F-REV-AUTHOR-01",
+   "topic": "review-snippet",
+   "scope": "page",
+   "when": "schema:Review,AggregateRating",
+   "ask": "Check the review author. Pass: a Person or Organization with a real name, marked up following author markup best practices. Fail example: author name '50% off until Saturday' or a slogan.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-REVIEW-SNIPPET-31",
+    "G-REVIEW-SNIPPET-33"
+   ]
+  },
+  {
+   "id": "Q-F-REV-SCALE-01",
+   "topic": "review-snippet",
+   "scope": "page",
+   "when": "schema:Review,AggregateRating",
+   "ask": "Compare the rating scale. Pass: plain numbers are on a 1-5 scale, or bestRating and worstRating state the real scale (fractions '6 / 10' and percentages carry their own). Fail: ratingValue 9 with no bestRating on a 10-point scale.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-REVIEW-SNIPPET-39",
+    "G-REVIEW-SNIPPET-48"
+   ]
+  },
+  {
+   "id": "Q-F-VR-ACCESS-01",
+   "topic": "vacation-rental",
+   "scope": "page",
+   "when": "schema:VacationRental",
+   "ask": "Open each rental listing logged out. Pass: visible without login, not blocked by robots.txt or noindex.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-VACATION-RENTAL-09"
+   ]
+  },
+  {
+   "id": "Q-F-VR-POLICY-01",
+   "topic": "vacation-rental",
+   "scope": "site",
+   "when": "schema:VacationRental",
+   "ask": "Check listings against Vacation Rental Policies, Search Essentials, general structured data guidelines and the feature guidelines. Pass: no violation; data is true and visible.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-VACATION-RENTAL-05",
+    "G-VACATION-RENTAL-13"
+   ]
+  },
+  {
+   "id": "Q-F-VR-ID-01",
+   "topic": "vacation-rental",
+   "scope": "site",
+   "when": "schema:VacationRental",
+   "ask": "Check identifier. Pass: stable ID independent of content (does not change when name or bedroom count changes) and identical across language versions of the listing. Fail: a slug built from the title.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-VACATION-RENTAL-20",
+    "G-VACATION-RENTAL-21"
+   ]
+  },
+  {
+   "id": "Q-F-VR-IMAGES-01",
+   "topic": "vacation-rental",
+   "scope": "page",
+   "when": "schema:VacationRental",
+   "ask": "Count image URLs. Pass: at least 8 photos including at least one bedroom, one bathroom and one common area, meeting the property listing image requirements.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-VACATION-RENTAL-22",
+    "G-VACATION-RENTAL-23"
+   ]
+  },
+  {
+   "id": "Q-F-VR-ADDRESS-01",
+   "topic": "vacation-rental",
+   "scope": "page",
+   "when": "schema:VacationRental",
+   "ask": "Check address. Pass: a full physical address. Fail: P.O. box or other mailing-only address.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-VACATION-RENTAL-28"
+   ]
+  },
+  {
+   "id": "Q-F-VR-AMENITY-01",
+   "topic": "vacation-rental",
+   "scope": "page",
+   "when": "schema:VacationRental",
+   "ask": "Check amenityFeature. Pass: names and values are the documented English ones even on non-English pages (wifi, kitchen, pool, petsAllowed; internetType/parkingType Free, Paid, None; poolType Indoor, Outdoor, None). Fail: 'kuchnia'.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-VACATION-RENTAL-35",
+    "G-VACATION-RENTAL-37"
+   ]
+  },
+  {
+   "id": "Q-F-VR-LICENSE-01",
+   "topic": "vacation-rental",
+   "scope": "page",
+   "when": "schema:VacationRental",
+   "ask": "If the rental's region requires a tourist or business licence number: pass = it is shown and given as amenityFeature licenseNum, with the authority added when there are several ('Paris: 123456ABC').",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-VACATION-RENTAL-38",
+    "G-VACATION-RENTAL-60"
+   ]
+  },
+  {
+   "id": "Q-F-VR-REVIEW-01",
+   "topic": "vacation-rental",
+   "scope": "page",
+   "when": "schema:VacationRental",
+   "ask": "If listing reviews are marked up: pass = each has datePublished, and for properties in France also contentReferenceTime (start of the author's stay).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-VACATION-RENTAL-46",
+    "G-VACATION-RENTAL-47"
+   ]
+  },
+  {
+   "id": "Q-F-VR-BATH-01",
+   "topic": "vacation-rental",
+   "scope": "page",
+   "when": "schema:VacationRental",
+   "ask": "Check numberOfBathroomsTotal. Pass: simple sum following real-estate convention (two full and one half bathroom = 2.5), matching the listing text.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-VACATION-RENTAL-41"
+   ]
+  },
+  {
+   "id": "Q-F-RET-ACCESS-01",
+   "topic": "return-policy",
+   "scope": "page",
+   "when": "schema:MerchantReturnPolicy",
+   "ask": "Open the return-policy page logged out. Pass: visible without login, not blocked by robots.txt or noindex.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-RETURN-POLICY-10"
+   ]
+  },
+  {
+   "id": "Q-F-RET-POLICY-01",
+   "topic": "return-policy",
+   "scope": "site",
+   "when": "schema:MerchantReturnPolicy",
+   "ask": "Check return markup against general structured data guidelines, Search Essentials and technical guidelines. Pass: matches the written policy, visible, no violation.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-RETURN-POLICY-06",
+    "G-RETURN-POLICY-14"
+   ]
+  },
+  {
+   "id": "Q-F-RET-PLACE-01",
+   "topic": "return-policy",
+   "scope": "site",
+   "when": "schema:MerchantReturnPolicy",
+   "ask": "Pass: the store-wide MerchantReturnPolicy is nested under Organization, on one page describing the business return policy (not needed everywhere). Fail: standalone policy object with no Organization.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-RETURN-POLICY-15",
+    "G-RETURN-POLICY-52"
+   ]
+  },
+  {
+   "id": "Q-F-RET-OVERRIDE-01",
+   "topic": "return-policy",
+   "scope": "page",
+   "when": "feature:shipping-returns",
+   "ask": "Do some products have other return terms than the standard? Pass: those products carry their own MerchantReturnPolicy under Offer (only a subset of organization-level properties is supported there). No exceptions = pass.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-RETURN-POLICY-03",
+    "G-RETURN-POLICY-16"
+   ]
+  },
+  {
+   "id": "Q-F-RET-OPTION-01",
+   "topic": "return-policy",
+   "scope": "site",
+   "when": "schema:MerchantReturnPolicy",
+   "ask": "Pass: either merchantReturnLink, or applicableCountry (ISO alpha-2, max 50) together with returnPolicyCategory (finite window, not permitted, unlimited); a finite window also states merchantReturnDays (days from delivery) equal to the written policy.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-RETURN-POLICY-19",
+    "G-RETURN-POLICY-20",
+    "G-RETURN-POLICY-22"
+   ]
+  },
+  {
+   "id": "Q-F-RET-FEES-01",
+   "topic": "return-policy",
+   "scope": "site",
+   "when": "schema:MerchantReturnPolicy",
+   "ask": "Check returnFees vs returnShippingFeesAmount. Pass: the amount is given (non-zero) only with ReturnShippingFees, and never with FreeReturn or ReturnFeesCustomerResponsibility.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-RETURN-POLICY-24",
+    "G-RETURN-POLICY-25",
+    "G-RETURN-POLICY-27"
+   ]
+  },
+  {
+   "id": "Q-F-RET-FEES-02",
+   "topic": "return-policy",
+   "scope": "site",
+   "when": "schema:MerchantReturnPolicy",
+   "ask": "If customers pay a non-zero shipping fee for change-of-mind returns or for defective items: pass = customerRemorseReturnShippingFeesAmount or itemDefectReturnShippingFeesAmount states it.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-RETURN-POLICY-30",
+    "G-RETURN-POLICY-34",
+    "G-RETURN-POLICY-53",
+    "G-RETURN-POLICY-54"
+   ]
+  },
+  {
+   "id": "Q-F-RET-WINDOW-01",
+   "topic": "return-policy",
+   "scope": "site",
+   "when": "schema:MerchantReturnPolicy",
+   "ask": "If returnPolicyCategory is a finite or unlimited window: pass = markup also covers customerRemorse* and itemDefect* fees/labels, itemCondition, refundType, restockingFee, returnLabelSource and returnPolicyCountry where the written policy says something about them.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-RETURN-POLICY-51"
+   ]
+  },
+  {
+   "id": "Q-F-RET-SEASON-01",
+   "topic": "return-policy",
+   "scope": "site",
+   "when": "schema:MerchantReturnPolicy",
+   "ask": "Is there a holiday or seasonal return window? Pass: it is in returnPolicySeasonalOverride (array allowed) with returnPolicyCategory, plus merchantReturnDays for a finite window. No seasonal terms = pass.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-RETURN-POLICY-39",
+    "G-RETURN-POLICY-40"
+   ]
+  },
+  {
+   "id": "Q-F-VAR-ADD-01",
+   "topic": "product-variants",
+   "scope": "page",
+   "when": "feature:product-variants",
+   "ask": "Open a product sold in variants. Pass: ProductGroup with variesBy, hasVariant and productGroupID groups them, and each variant also has Product markup with the required merchant listing or product snippet properties.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PRODUCT-VARIANTS-01",
+    "G-PRODUCT-VARIANTS-21"
+   ]
+  },
+  {
+   "id": "Q-F-VAR-ACCESS-01",
+   "topic": "product-variants",
+   "scope": "page",
+   "when": "schema:ProductGroup",
+   "ask": "Open variant product pages logged out. Pass: visible without login, not blocked by robots.txt or noindex.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-PRODUCT-VARIANTS-09"
+   ]
+  },
+  {
+   "id": "Q-F-VAR-POLICY-01",
+   "topic": "product-variants",
+   "scope": "site",
+   "when": "schema:ProductGroup",
+   "ask": "Check variant markup against general structured data guidelines, Search Essentials, technical and (for merchant listings) free listings guidelines. Pass: no violation.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-PRODUCT-VARIANTS-05",
+    "G-PRODUCT-VARIANTS-18"
+   ]
+  },
+  {
+   "id": "Q-F-VAR-NEST-01",
+   "topic": "product-variants",
+   "scope": "page",
+   "when": "schema:ProductGroup",
+   "ask": "Check structure. Pass: variants nested in ProductGroup hasVariant (or referencing it with isVariantOf), shared facts on the group, and each variant's title and description more specific, naming color, size or material. Fail: identical text on all variants.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-PRODUCT-VARIANTS-13",
+    "G-PRODUCT-VARIANTS-33",
+    "G-PRODUCT-VARIANTS-37",
+    "G-PRODUCT-VARIANTS-49"
+   ]
+  },
+  {
+   "id": "Q-F-VAR-ID-01",
+   "topic": "product-variants",
+   "scope": "site",
+   "when": "schema:ProductGroup",
+   "ask": "Check IDs. Pass: each variant has its own sku or gtin; each group has a unique productGroupID (or inProductGroupWithID on variants), and where both are given they match.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PRODUCT-VARIANTS-19",
+    "G-PRODUCT-VARIANTS-20",
+    "G-PRODUCT-VARIANTS-38"
+   ]
+  },
+  {
+   "id": "Q-F-VAR-MULTI-01",
+   "topic": "product-variants",
+   "scope": "page",
+   "when": "schema:ProductGroup",
+   "ask": "Only when variants are on separate pages: pass = every variant page repeats the full, self-contained ProductGroup and entities (no reference to another page), lists other variants as entries with just url, and ProductGroup itself has no url.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PRODUCT-VARIANTS-15",
+    "G-PRODUCT-VARIANTS-17",
+    "G-PRODUCT-VARIANTS-23",
+    "G-PRODUCT-VARIANTS-41"
+   ]
+  },
+  {
+   "id": "Q-F-VAR-SINGLE-01",
+   "topic": "product-variants",
+   "scope": "page",
+   "when": "schema:ProductGroup",
+   "ask": "Only when all variants are on one page: pass = one canonical URL for the whole group (base URL, no variant preselected), also given as ProductGroup url without variant parameters.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PRODUCT-VARIANTS-22",
+    "G-PRODUCT-VARIANTS-40"
+   ]
+  },
+  {
+   "id": "Q-F-VAR-URL-01",
+   "topic": "product-variants",
+   "scope": "page",
+   "when": "feature:product-variants",
+   "ask": "Open each variant by its own URL (query parameter). Pass: that variant is preselected with the right image, price and availability and can be added to cart. Fail: choosing a variant does not change the URL, or the URL shows the default.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PRODUCT-VARIANTS-24"
+   ]
+  },
+  {
+   "id": "Q-F-VAR-HTML-01",
+   "topic": "product-variants",
+   "scope": "page",
+   "when": "feature:product-variants",
+   "ask": "View raw page source without JavaScript. Pass: Product markup is already in the initial HTML. Fail: added only by script.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PRODUCT-VARIANTS-25"
+   ]
+  },
+  {
+   "id": "Q-F-VAR-LOAD-01",
+   "topic": "product-variants",
+   "scope": "owner",
+   "when": "feature:product-variants",
+   "ask": "If Product markup is generated by JavaScript: does the server have capacity for the extra Google crawl traffic? Pass: yes, or markup is not script-generated.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-PRODUCT-VARIANTS-27"
+   ]
+  },
+  {
+   "id": "Q-F-VAR-ADULT-01",
+   "topic": "product-variants",
+   "scope": "site",
+   "when": "feature:product-variants",
+   "ask": "Does the shop sell adult-oriented products (per Google's adult content policy)? Pass: none, or each is labelled with hasAdultConsideration.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-PRODUCT-VARIANTS-34"
+   ]
+  },
+  {
+   "id": "Q-F-PROF-ACCESS-01",
+   "topic": "profile-page",
+   "scope": "page",
+   "when": "schema:ProfilePage",
+   "ask": "Open profile pages logged out. Pass: visible without login, not blocked by robots.txt or noindex.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-PROFILE-PAGE-08"
+   ]
+  },
+  {
+   "id": "Q-F-PROF-POLICY-01",
+   "topic": "profile-page",
+   "scope": "site",
+   "when": "schema:ProfilePage",
+   "ask": "Check profile markup against general, content and technical structured data guidelines and Search Essentials. Pass: true, visible, no violation.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-PROFILE-PAGE-04",
+    "G-PROFILE-PAGE-12"
+   ]
+  },
+  {
+   "id": "Q-F-PROF-FOCUS-01",
+   "topic": "profile-page",
+   "scope": "page",
+   "when": "schema:ProfilePage",
+   "ask": "Pass: the page is mainly about one person or organization affiliated with the site (author page, forum/user profile, About Me, employee page). Fail: a shop's home page or an organization review page marked as ProfilePage.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-PROFILE-PAGE-13"
+   ]
+  },
+  {
+   "id": "Q-F-PROF-TYPE-01",
+   "topic": "profile-page",
+   "scope": "page",
+   "when": "schema:ProfilePage",
+   "ask": "Check mainEntity. Pass: Person or Organization as it really is (Person if unknown); name holds the real name and handles go in alternateName (handle in name only when the site knows nothing else).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PROFILE-PAGE-18",
+    "G-PROFILE-PAGE-22"
+   ]
+  },
+  {
+   "id": "Q-F-PROF-DATE-01",
+   "topic": "profile-page",
+   "scope": "page",
+   "when": "schema:ProfilePage",
+   "ask": "Check dateModified. Pass: it changes when the profile information itself is edited (ideally by a human), not because new links to the profile were added or the page was rebuilt.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-PROFILE-PAGE-20"
+   ]
+  },
+  {
+   "id": "Q-F-PROF-IMAGE-01",
+   "topic": "profile-page",
+   "scope": "page",
+   "when": "schema:ProfilePage",
+   "ask": "Open the profile image. Pass: shows this person/organization (never a default avatar, icon or placeholder: omit instead), crawlable and indexable, Google Images format, ideally several high-resolution files (50,000+ px) in 16x9, 4x3, 1x1.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PROFILE-PAGE-28",
+    "G-PROFILE-PAGE-29",
+    "G-PROFILE-PAGE-30",
+    "G-PROFILE-PAGE-31",
+    "G-PROFILE-PAGE-32"
+   ]
+  },
+  {
+   "id": "Q-F-PROF-STATS-01",
+   "topic": "profile-page",
+   "scope": "page",
+   "when": "schema:ProfilePage",
+   "ask": "If interactionStatistic is given: pass = counts refer only to this platform. Fail: follower numbers from YouTube or Instagram on a company-site profile.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PROFILE-PAGE-34"
+   ]
+  },
+  {
+   "id": "Q-F-SD-ACCESS-01",
+   "topic": "sd-policies",
+   "scope": "site",
+   "when": "feature:structured-data",
+   "ask": "Open pages carrying structured data logged out. Pass: no noindex, login or other access control keeps Google from them.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-SD-POLICIES-08"
+   ]
+  },
+  {
+   "id": "Q-F-SD-SPAM-01",
+   "topic": "sd-policies",
+   "scope": "site",
+   "when": "feature:structured-data",
+   "ask": "Do marked-up pages comply with Google's content and spam policies and the general structured data guidelines? Pass: no spam tactics or policy-breaking content on them.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-SD-POLICIES-01",
+    "G-SD-POLICIES-02",
+    "G-SD-POLICIES-10"
+   ]
+  },
+  {
+   "id": "Q-F-SD-VISIBLE-01",
+   "topic": "sd-policies",
+   "scope": "page",
+   "when": "feature:structured-data",
+   "ask": "Compare all JSON-LD/microdata with the visible page. Pass: everything marked up is readable by visitors (a performer in markup is named in the text) and items are complete, e.g. all reviews shown are marked up.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-SD-POLICIES-13",
+    "G-SD-POLICIES-31"
+   ]
+  },
+  {
+   "id": "Q-F-SD-TRUE-01",
+   "topic": "sd-policies",
+   "scope": "page",
+   "when": "feature:structured-data",
+   "ask": "Pass: markup truly describes this page's main content. Fail: fake or unrelated reviews, a sports broadcast marked as local Event, woodworking steps marked as Recipe, impersonation or false ownership/affiliation, anything deceiving users.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-SD-POLICIES-14",
+    "G-SD-POLICIES-15",
+    "G-SD-POLICIES-16",
+    "G-SD-POLICIES-18"
+   ]
+  },
+  {
+   "id": "Q-F-SD-REVIEWS-01",
+   "topic": "sd-policies",
+   "scope": "site",
+   "when": "feature:structured-data",
+   "ask": "Pass: every marked-up review or rating comes from actual users. Fail: invented, staff-written or generated ratings (risk of manual action).",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-SD-POLICIES-21"
+   ]
+  },
+  {
+   "id": "Q-F-SD-FRESH-01",
+   "topic": "sd-policies",
+   "scope": "page",
+   "when": "feature:structured-data",
+   "ask": "Pass: marked-up information is current (no expired events, jobs or offers kept as live) and is original content made by the site or its users, not copied.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SD-POLICIES-11",
+    "G-SD-POLICIES-12"
+   ]
+  },
+  {
+   "id": "Q-F-SD-FEATURE-01",
+   "topic": "sd-policies",
+   "scope": "site",
+   "when": "feature:structured-data",
+   "ask": "For each rich result type used, read its feature guide. Pass: its extra content rules and guidelines are followed (e.g. job posting content policies).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SD-POLICIES-17",
+    "G-SD-POLICIES-25"
+   ]
+  },
+  {
+   "id": "Q-F-SD-PAGE-01",
+   "topic": "sd-policies",
+   "scope": "site",
+   "when": "feature:structured-data",
+   "ask": "Pass: markup sits on the page it describes (unless the feature docs say otherwise), and duplicate versions of a page carry the same markup as the canonical one.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SD-POLICIES-22",
+    "G-SD-POLICIES-23"
+   ]
+  },
+  {
+   "id": "Q-F-SD-MAIN-01",
+   "topic": "sd-policies",
+   "scope": "page",
+   "when": "feature:structured-data",
+   "ask": "Pass: the page's main subject has its own most specific schema.org type (Recipe on a recipe page, not just Video and Review), and related items are linked with @id where that helps (video about that recipe).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SD-POLICIES-24",
+    "G-SD-POLICIES-29",
+    "G-SD-POLICIES-30"
+   ]
+  },
+  {
+   "id": "Q-F-SD-IMAGE-01",
+   "topic": "sd-policies",
+   "scope": "page",
+   "when": "feature:structured-data",
+   "ask": "Open every image URL in the markup. Pass: relevant to this page, loads, crawlable and indexable (not robots-blocked or behind login).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SD-POLICIES-26",
+    "G-SD-POLICIES-27"
+   ]
+  },
+  {
+   "id": "Q-F-CAR-ACCESS-01",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Open pages with carousel ItemList logged out. Pass: visible without login, not blocked by robots.txt or noindex.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-CAROUSEL-05"
+   ]
+  },
+  {
+   "id": "Q-F-CAR-TYPE-01",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "For a carousel ItemList (not breadcrumbs or pros/cons). Pass: combined with a supported content type (Course, Movie, Recipe or Restaurant), all items of that one type, each detail page has valid markup of that type. Fail: mixed recipes and courses in one list.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CAROUSEL-01",
+    "G-CAROUSEL-08",
+    "G-CAROUSEL-10"
+   ]
+  },
+  {
+   "id": "Q-F-CAR-COMPLETE-01",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "For a carousel ItemList. Pass: it contains every item shown on the page, at least two ListItems, texts similar to the visible ones, and follows Search Essentials and general SD guidelines.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-CAROUSEL-09",
+    "G-CAROUSEL-11",
+    "G-CAROUSEL-12",
+    "G-CAROUSEL-15"
+   ]
+  },
+  {
+   "id": "Q-F-CAR-SUMMARY-01",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Carousel summary page: pass = short description of each item linking to its own detail page about that item only; each ListItem has only @type, position (integer from 1) and url (canonical detail page).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CAROUSEL-07",
+    "G-CAROUSEL-19",
+    "G-CAROUSEL-32"
+   ]
+  },
+  {
+   "id": "Q-F-CAR-SUMMARY-02",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "Check carousel list URLs. Pass: all unique and on the same domain (or sub/super domain) as the list page; on a summary page each points to a different page.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CAROUSEL-17",
+    "G-CAROUSEL-20"
+   ]
+  },
+  {
+   "id": "Q-F-CAR-ALLINONE-01",
+   "topic": "carousel",
+   "scope": "page",
+   "when": "schema:ItemList",
+   "ask": "All-in-one carousel page (items shown in full there): pass = each ListItem has position (from 1) and item with name (the carousel title), all properties its type requires, and url = this page's full URL plus #anchor that exists next to the visible item.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CAROUSEL-18",
+    "G-CAROUSEL-21",
+    "G-CAROUSEL-22",
+    "G-CAROUSEL-24",
+    "G-CAROUSEL-25"
+   ]
+  },
+  {
+   "id": "Q-F-CAR-TEST-01",
+   "topic": "carousel",
+   "scope": "owner",
+   "when": "schema:ItemList",
+   "ask": "Were a few marked-up list pages checked with URL Inspection in Search Console and, when they looked right, recrawl requested? Pass: yes.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-CAROUSEL-28"
+   ]
+  },
+  {
+   "id": "Q-F-LOY-ACCESS-01",
+   "topic": "loyalty-program",
+   "scope": "page",
+   "when": "schema:MemberProgram",
+   "ask": "Open the loyalty program page logged out. Pass: visible without login, not blocked by robots.txt or noindex.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-LOYALTY-PROGRAM-09"
+   ]
+  },
+  {
+   "id": "Q-F-LOY-POLICY-01",
+   "topic": "loyalty-program",
+   "scope": "site",
+   "when": "schema:MemberProgram",
+   "ask": "Check loyalty markup against general structured data guidelines, Search Essentials and technical guidelines. Pass: matches the real program terms, no violation.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-LOYALTY-PROGRAM-12"
+   ]
+  },
+  {
+   "id": "Q-F-LOY-PLACE-01",
+   "topic": "loyalty-program",
+   "scope": "site",
+   "when": "schema:MemberProgram",
+   "ask": "Pass: MemberProgram is nested under Organization on the page that sets out the business's details and policies. Fail: standalone object or placed on product pages.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LOYALTY-PROGRAM-13"
+   ]
+  },
+  {
+   "id": "Q-F-LOY-PRICE-01",
+   "topic": "loyalty-program",
+   "scope": "page",
+   "when": "schema:MemberProgram",
+   "ask": "For products with member prices or points: pass = the benefit is given per product with UnitPriceSpecification under Offer (see merchant listings), not only in the program description.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LOYALTY-PROGRAM-03"
+   ]
+  },
+  {
+   "id": "Q-F-LOY-TIER-01",
+   "topic": "loyalty-program",
+   "scope": "site",
+   "when": "schema:MemberProgram",
+   "ask": "Pass: program and each tier have at most one url; a points benefit also has membershipPointsEarned; each paid or conditional tier states hasTierRequirement with the matching type (card, minimum spend, periodic fee or text).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-LOYALTY-PROGRAM-19",
+    "G-LOYALTY-PROGRAM-22",
+    "G-LOYALTY-PROGRAM-26",
+    "G-LOYALTY-PROGRAM-29"
+   ]
+  },
+  {
+   "id": "Q-F-PAY-ADD-01",
+   "topic": "paywalled-content",
+   "scope": "site",
+   "when": "feature:paywall",
+   "ask": "Is content behind subscription or registration meant to be indexed? Pass: paywalled-content markup (isAccessibleForFree false plus class on locked sections) on every version of the page, AMP and non-AMP.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PAYWALLED-CONTENT-10",
+    "G-PAYWALLED-CONTENT-16",
+    "G-PAYWALLED-CONTENT-11"
+   ]
+  },
+  {
+   "id": "Q-F-PAY-CLASS-01",
+   "topic": "paywalled-content",
+   "scope": "page",
+   "when": "feature:paywall",
+   "ask": "Inspect the HTML. Pass: each paywalled section has its own class, cssSelector names it, several sections = hasPart array of WebPageElement; sections are not nested in one another.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PAYWALLED-CONTENT-06",
+    "G-PAYWALLED-CONTENT-12",
+    "G-PAYWALLED-CONTENT-14"
+   ]
+  },
+  {
+   "id": "Q-F-PAY-SERVE-01",
+   "topic": "paywalled-content",
+   "scope": "page",
+   "when": "feature:paywall",
+   "ask": "View source logged out. Pass: if locked text must stay secret, it is not sent to the browser at all; a client-side JavaScript paywall follows Google's JavaScript paywall guidance. Fail: full text in HTML only hidden by CSS although meant to be secret.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PAYWALLED-CONTENT-08",
+    "G-PAYWALLED-CONTENT-09"
+   ]
+  },
+  {
+   "id": "Q-F-PAY-BOT-01",
+   "topic": "paywalled-content",
+   "scope": "owner",
+   "when": "feature:paywall",
+   "ask": "Do your paywall and server let Googlebot (and Googlebot-News if you are in News) fetch pages including the paywalled sections you want indexed? Pass: yes, verified, e.g. with URL Inspection.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-PAYWALLED-CONTENT-22"
+   ]
+  },
+  {
+   "id": "Q-F-PAY-AMP-01",
+   "topic": "paywalled-content",
+   "scope": "site",
+   "when": "feature:amp",
+   "ask": "For paywalled AMP pages: pass = amp-subscriptions used where appropriate, the authorization endpoint grants Google's (and other) bots access, and bot access rules are the same as on non-AMP pages. No paywalled AMP = pass.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PAYWALLED-CONTENT-18",
+    "G-PAYWALLED-CONTENT-19",
+    "G-PAYWALLED-CONTENT-20"
+   ]
+  },
+  {
+   "id": "Q-F-PAY-POLICY-01",
+   "topic": "paywalled-content",
+   "scope": "site",
+   "when": "feature:paywall",
+   "ask": "Check paywalled pages against general and technical structured data guidelines, including spammy content or markup the Rich Results Test cannot detect. Pass: no violation.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-PAYWALLED-CONTENT-03",
+    "G-PAYWALLED-CONTENT-31"
+   ]
+  },
+  {
+   "id": "Q-F-PAY-SNIPPET-01",
+   "topic": "paywalled-content",
+   "scope": "site",
+   "when": "feature:paywall",
+   "ask": "Are there sections that must not appear in Google snippets? Pass: none, or each is wrapped with the data-nosnippet attribute.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-PAYWALLED-CONTENT-24"
+   ]
+  },
+  {
+   "id": "Q-F-APP-ACCESS-01",
+   "topic": "software-app",
+   "scope": "page",
+   "when": "schema:SoftwareApplication,MobileApplication,WebApplication,VideoGame",
+   "ask": "Open app pages logged out. Pass: visible without login, not blocked by robots.txt or noindex.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-SOFTWARE-APP-08"
+   ]
+  },
+  {
+   "id": "Q-F-APP-POLICY-01",
+   "topic": "software-app",
+   "scope": "site",
+   "when": "schema:SoftwareApplication,MobileApplication,WebApplication,VideoGame",
+   "ask": "Check app markup against Search Essentials, general and software app guidelines, including spammy content or markup the Rich Results Test cannot detect. Pass: true, visible, no violation.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-SOFTWARE-APP-04",
+    "G-SOFTWARE-APP-12",
+    "G-SOFTWARE-APP-27"
+   ]
+  },
+  {
+   "id": "Q-F-APP-CURRENCY-01",
+   "topic": "software-app",
+   "scope": "page",
+   "when": "schema:SoftwareApplication,MobileApplication,WebApplication,VideoGame",
+   "ask": "If offers.price is above 0: pass = offers.priceCurrency is given and matches the visible price. Free apps pass.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SOFTWARE-APP-18"
+   ]
+  },
+  {
+   "id": "Q-F-APP-GAME-01",
+   "topic": "software-app",
+   "scope": "page",
+   "when": "schema:VideoGame",
+   "ask": "Check @type of game markup. Pass: VideoGame is combined with an app type, e.g. [\"VideoGame\",\"MobileApplication\"]. Fail: VideoGame alone.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SOFTWARE-APP-24"
+   ]
+  },
+  {
+   "id": "Q-F-PROD-KIND-01",
+   "topic": "product",
+   "scope": "page",
+   "when": "feature:ecommerce",
+   "ask": "Pass: pages where the product can be bought use merchant listing markup (sizes, shipping, returns); pages only reviewing or describing it use product snippet markup (pros/cons). Fail: a buy page with snippet-only markup.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PRODUCT-02",
+    "G-PRODUCT-03",
+    "G-PRODUCT-14"
+   ]
+  },
+  {
+   "id": "Q-F-PROD-VARIANT-01",
+   "topic": "product",
+   "scope": "page",
+   "when": "feature:product-variants",
+   "ask": "Do products come in variants (size, color)? Pass: variant markup (ProductGroup) shows they belong to one parent product.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PRODUCT-06"
+   ]
+  },
+  {
+   "id": "Q-F-PROD-POLICY-01",
+   "topic": "product",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Pass: the shop's return policy and, if it has one, loyalty program are marked up under Organization, besides product markup.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PRODUCT-07"
+   ]
+  },
+  {
+   "id": "Q-F-PROD-INFO-01",
+   "topic": "product",
+   "scope": "page",
+   "when": "feature:ecommerce",
+   "ask": "On product pages: pass = rich product data, including availability, shipping cost (especially free shipping) and return window and fees, both visible and in markup.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PRODUCT-08",
+    "G-PRODUCT-16",
+    "G-PRODUCT-17",
+    "G-PRODUCT-18"
+   ]
+  },
+  {
+   "id": "Q-F-PROD-REVIEWS-01",
+   "topic": "product",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Do product pages show genuine customer reviews and ratings, marked up? Pass: yes. Fail: no way for customers to review.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-PRODUCT-13"
+   ]
+  },
+  {
+   "id": "Q-F-PROD-PROSCONS-01",
+   "topic": "product",
+   "scope": "page",
+   "when": "feature:reviews-content",
+   "ask": "On editorial product reviews: pass = pros and cons are clearly identified in the review text so Google can highlight them.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-PRODUCT-15"
+   ]
+  },
+  {
+   "id": "Q-F-SDI-EMPTY-01",
+   "topic": "intro-structured-data",
+   "scope": "site",
+   "when": "feature:structured-data",
+   "ask": "Pass: no blank or near-empty page exists only to hold structured data.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-INTRO-STRUCTURED-DATA-04"
+   ]
+  },
+  {
+   "id": "Q-F-SDI-HIDDEN-01",
+   "topic": "intro-structured-data",
+   "scope": "page",
+   "when": "feature:structured-data",
+   "ask": "Pass: no markup states information the visitor cannot see, even if accurate, and general plus type-specific guidelines are followed.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-INTRO-STRUCTURED-DATA-05",
+    "G-INTRO-STRUCTURED-DATA-15"
+   ]
+  },
+  {
+   "id": "Q-F-SDI-QUALITY-01",
+   "topic": "intro-structured-data",
+   "scope": "page",
+   "when": "feature:structured-data",
+   "ask": "Check property values. Pass: every given property is complete, well-formed and accurate (fewer is better than padded). Fail: empty strings, placeholders such as 'N/A' or 'TODO', guessed values.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-INTRO-STRUCTURED-DATA-10"
+   ]
+  },
+  {
+   "id": "Q-F-SDI-MONITOR-01",
+   "topic": "intro-structured-data",
+   "scope": "owner",
+   "when": "feature:structured-data",
+   "ask": "Do you test structured data during development and watch Search Console rich result status reports after each deploy? Pass: yes.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-INTRO-STRUCTURED-DATA-08"
+   ]
+  },
+  {
+   "id": "Q-F-SDJ-LOAD-01",
+   "topic": "javascript-structured-data",
+   "scope": "owner",
+   "when": "feature:ecommerce",
+   "ask": "Shop optimizing for all shopping results: can the server handle the increased traffic from Google (especially with script-generated markup)? Pass: yes.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-02"
+   ]
+  },
+  {
+   "id": "Q-F-SDJ-GTM-01",
+   "topic": "javascript-structured-data",
+   "scope": "site",
+   "when": "feature:javascript",
+   "ask": "If structured data is injected through Google Tag Manager: pass = tags read values from the page via GTM variables. Fail: facts typed a second time into the tag (they drift from page content). No GTM markup = pass.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-04"
+   ]
+  },
+  {
+   "id": "Q-F-JOB-CANON-01",
+   "topic": "job-posting",
+   "scope": "site",
+   "when": "schema:JobPosting",
+   "ask": "Is the same job reachable under several URLs (tracking parameters, category paths, print view)? Pass: no, or every copy has rel=canonical pointing to one preferred URL. Fail: copies with self-referencing or no canonical.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-JOB-POSTING-04"
+   ]
+  },
+  {
+   "id": "Q-F-SD-FORMAT-01",
+   "topic": "sd-policies",
+   "scope": "site",
+   "when": "feature:structured-data",
+   "ask": "In which format is structured data written? Pass: JSON-LD (recommended), Microdata or RDFa. Fail: only an unsupported form (invented meta tags, data attributes). Note where JSON-LD would be possible but is not used.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SD-POLICIES-06",
+    "G-SD-POLICIES-34",
+    "G-INTRO-STRUCTURED-DATA-13"
+   ]
+  }
+ ],
+ "scripted": {
+  "G-JOB-POSTING-07": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-JOB-POSTING-12": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-EVENT-04": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-EVENT-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-EVENT-05": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-RECIPE-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-RECIPE-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-RECIPE-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-VIDEO-12": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-VIDEO-18": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-VIDEO-13": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-ORGANIZATION-04": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-ORGANIZATION-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-ORGANIZATION-05": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-FACTCHECK-04": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-FACTCHECK-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-FACTCHECK-05": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-REVIEW-SNIPPET-07": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-REVIEW-SNIPPET-13": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-REVIEW-SNIPPET-08": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-VACATION-RENTAL-06": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-VACATION-RENTAL-12": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-VACATION-RENTAL-07": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-RETURN-POLICY-07": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-RETURN-POLICY-13": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-RETURN-POLICY-08": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-PRODUCT-VARIANTS-06": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-PRODUCT-VARIANTS-12": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-PRODUCT-VARIANTS-07": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-PROFILE-PAGE-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-PROFILE-PAGE-11": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-PROFILE-PAGE-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-LOYALTY-PROGRAM-06": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-LOYALTY-PROGRAM-11": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-LOYALTY-PROGRAM-07": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-SOFTWARE-APP-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-SOFTWARE-APP-11": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-SOFTWARE-APP-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-CAROUSEL-06": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-CAROUSEL-14": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value",
+   "site.broken_link"
+  ],
+  "G-CAROUSEL-31": [
+   "schema.recommended"
+  ],
+  "G-PAYWALLED-CONTENT-13": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-08": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-11": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-INTRO-STRUCTURED-DATA-09": [
+   "schema.required"
+  ],
+  "G-JOB-POSTING-27": [
+   "sitemap.xml_invalid",
+   "sitemap.status",
+   "sitemap.limits",
+   "sitemap.cross_host",
+   "sitemap.bad_url",
+   "sitemap.relative_url"
+  ],
+  "G-JOB-POSTING-29": [
+   "sitemap.no_lastmod",
+   "sitemap.lastmod_bad"
+  ],
+  "G-SD-POLICIES-07": [
+   "robots.blocks_page"
+  ],
+  "G-SD-POLICIES-19": [
+   "schema.required"
+  ],
+  "G-SD-POLICIES-20": [
+   "schema.recommended"
+  ]
+ },
+ "props": {
+  "JobPosting": {
+   "page": "search/docs/appearance/structured-data/job-posting",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "datePosted": {
+     "rules": [
+      "G-JOB-POSTING-05",
+      "G-JOB-POSTING-53"
+     ],
+     "expect": "date"
+    },
+    "description": {
+     "rules": [
+      "G-JOB-POSTING-05",
+      "G-JOB-POSTING-54"
+     ],
+     "expect": "text"
+    },
+    "hiringOrganization": {
+     "rules": [
+      "G-JOB-POSTING-05",
+      "G-JOB-POSTING-59"
+     ],
+     "expect": "type:Organization"
+    },
+    "title": {
+     "rules": [
+      "G-JOB-POSTING-05"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "jobLocation.address.streetAddress": {
+     "rules": [
+      "G-JOB-POSTING-65"
+     ],
+     "expect": "text"
+    },
+    "jobLocation.address.addressLocality": {
+     "rules": [
+      "G-JOB-POSTING-65"
+     ],
+     "expect": "text"
+    },
+    "jobLocation.address.addressRegion": {
+     "rules": [
+      "G-JOB-POSTING-65"
+     ],
+     "expect": "text"
+    },
+    "jobLocation.address.postalCode": {
+     "rules": [
+      "G-JOB-POSTING-65"
+     ],
+     "expect": "text"
+    },
+    "jobLocation.address.addressCountry": {
+     "rules": [
+      "G-JOB-POSTING-65"
+     ],
+     "expect": "text"
+    },
+    "baseSalary": {
+     "rules": [
+      "G-JOB-POSTING-77",
+      "G-JOB-POSTING-117"
+     ],
+     "expect": "any"
+    },
+    "directApply": {
+     "rules": [
+      "G-JOB-POSTING-81",
+      "G-JOB-POSTING-117"
+     ],
+     "expect": "boolean"
+    },
+    "employmentType": {
+     "rules": [
+      "G-JOB-POSTING-83",
+      "G-JOB-POSTING-117"
+     ],
+     "expect": "any"
+    },
+    "identifier": {
+     "rules": [
+      "G-JOB-POSTING-84",
+      "G-JOB-POSTING-117"
+     ],
+     "expect": "any"
+    },
+    "educationRequirements": {
+     "rules": [
+      "G-JOB-POSTING-94",
+      "G-JOB-POSTING-117"
+     ],
+     "expect": "any"
+    },
+    "experienceRequirements": {
+     "rules": [
+      "G-JOB-POSTING-98",
+      "G-JOB-POSTING-117"
+     ],
+     "expect": "any"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "jobLocation",
+      "jobLocationType"
+     ],
+     "rules": [
+      "G-JOB-POSTING-05",
+      "G-JOB-POSTING-64"
+     ],
+     "level": "required"
+    },
+    {
+     "props": [
+      "jobLocation.address.addressLocality",
+      "jobLocation.address.addressRegion"
+     ],
+     "rules": [
+      "G-JOB-POSTING-110"
+     ],
+     "level": "recommended"
+    }
+   ],
+   "values": [
+    {
+     "prop": "datePosted",
+     "test": "iso8601",
+     "rules": [
+      "G-JOB-POSTING-53"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "validThrough",
+     "test": "iso8601",
+     "rules": [
+      "G-JOB-POSTING-53"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "baseSalary.value.unitText",
+     "test": "regex:^(HOUR|DAY|WEEK|MONTH|YEAR)$",
+     "rules": [
+      "G-JOB-POSTING-79"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "employmentType",
+     "test": "enum:FULL_TIME,PART_TIME,CONTRACTOR,TEMPORARY,INTERN,VOLUNTEER,PER_DIEM,OTHER",
+     "rules": [
+      "G-JOB-POSTING-83",
+      "G-JOB-POSTING-128"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "educationRequirements.credentialCategory",
+     "test": "enum:high school,associate degree,bachelor degree,professional certificate,postgraduate degree",
+     "rules": [
+      "G-JOB-POSTING-96",
+      "G-JOB-POSTING-129"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "Event": {
+   "page": "search/docs/appearance/structured-data/event",
+   "subtypes": [
+    "BusinessEvent",
+    "ChildrensEvent",
+    "ComedyEvent",
+    "CourseInstance",
+    "DanceEvent",
+    "DeliveryEvent",
+    "EducationEvent",
+    "ExhibitionEvent",
+    "Festival",
+    "FoodEvent",
+    "LiteraryEvent",
+    "MusicEvent",
+    "PublicationEvent",
+    "SaleEvent",
+    "ScreeningEvent",
+    "SocialEvent",
+    "SportsEvent",
+    "TheaterEvent",
+    "VisualArtsEvent"
+   ],
+   "nested_in": [],
+   "required": {
+    "name": {
+     "rules": [
+      "G-EVENT-03",
+      "G-EVENT-38"
+     ],
+     "expect": "text"
+    },
+    "startDate": {
+     "rules": [
+      "G-EVENT-03",
+      "G-EVENT-44"
+     ],
+     "expect": "date"
+    },
+    "location": {
+     "rules": [
+      "G-EVENT-03",
+      "G-EVENT-33"
+     ],
+     "expect": "type:Place"
+    },
+    "location.address": {
+     "rules": [
+      "G-EVENT-03",
+      "G-EVENT-33",
+      "G-EVENT-34"
+     ],
+     "expect": "any"
+    }
+   },
+   "recommended": {
+    "description": {
+     "rules": [
+      "G-EVENT-46"
+     ],
+     "expect": "text"
+    },
+    "endDate": {
+     "rules": [
+      "G-EVENT-50"
+     ],
+     "expect": "date"
+    },
+    "eventStatus": {
+     "rules": [
+      "G-EVENT-51"
+     ],
+     "expect": "any"
+    },
+    "image": {
+     "rules": [
+      "G-EVENT-57"
+     ],
+     "expect": "image"
+    },
+    "location.name": {
+     "rules": [
+      "G-EVENT-63"
+     ],
+     "expect": "text"
+    },
+    "offers.availability": {
+     "rules": [
+      "G-EVENT-68"
+     ],
+     "expect": "any"
+    },
+    "offers.priceCurrency": {
+     "rules": [
+      "G-EVENT-72"
+     ],
+     "expect": "text"
+    },
+    "offers.validFrom": {
+     "rules": [
+      "G-EVENT-73"
+     ],
+     "expect": "date"
+    },
+    "offers.url": {
+     "rules": [
+      "G-EVENT-74"
+     ],
+     "expect": "url"
+    },
+    "organizer": {
+     "rules": [
+      "G-EVENT-78"
+     ],
+     "expect": "type:Organization,Person"
+    },
+    "organizer.name": {
+     "rules": [
+      "G-EVENT-79"
+     ],
+     "expect": "text"
+    },
+    "organizer.url": {
+     "rules": [
+      "G-EVENT-79"
+     ],
+     "expect": "url"
+    },
+    "performer": {
+     "rules": [
+      "G-EVENT-80"
+     ],
+     "expect": "type:PerformingGroup,Person"
+    },
+    "performer.name": {
+     "rules": [
+      "G-EVENT-81"
+     ],
+     "expect": "text"
+    }
+   },
+   "one_of": [],
+   "values": [
+    {
+     "prop": "startDate",
+     "test": "iso8601",
+     "rules": [
+      "G-EVENT-44"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "endDate",
+     "test": "iso8601",
+     "rules": [
+      "G-EVENT-50"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "eventStatus",
+     "test": "enum:EventCancelled,EventPostponed,EventRescheduled,EventScheduled",
+     "rules": [
+      "G-EVENT-51"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "offers.availability",
+     "test": "enum:InStock,SoldOut,PreOrder",
+     "rules": [
+      "G-EVENT-68"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "offers.priceCurrency",
+     "test": "currency",
+     "rules": [
+      "G-EVENT-72"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "offers.validFrom",
+     "test": "iso8601",
+     "rules": [
+      "G-EVENT-73"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "Recipe": {
+   "page": "search/docs/appearance/structured-data/recipe",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "image": {
+     "rules": [
+      "G-RECIPE-01",
+      "G-RECIPE-16",
+      "G-RECIPE-18"
+     ],
+     "expect": "image"
+    },
+    "name": {
+     "rules": [
+      "G-RECIPE-01",
+      "G-RECIPE-16"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "aggregateRating": {
+     "rules": [
+      "G-RECIPE-25"
+     ],
+     "expect": "type:AggregateRating"
+    },
+    "author": {
+     "rules": [
+      "G-RECIPE-27"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "datePublished": {
+     "rules": [
+      "G-RECIPE-29"
+     ],
+     "expect": "date"
+    },
+    "description": {
+     "rules": [
+      "G-RECIPE-30"
+     ],
+     "expect": "text"
+    },
+    "keywords": {
+     "rules": [
+      "G-RECIPE-31"
+     ],
+     "expect": "text"
+    },
+    "nutrition.calories": {
+     "rules": [
+      "G-RECIPE-34"
+     ],
+     "expect": "any"
+    },
+    "recipeCategory": {
+     "rules": [
+      "G-RECIPE-37"
+     ],
+     "expect": "text"
+    },
+    "recipeCuisine": {
+     "rules": [
+      "G-RECIPE-38"
+     ],
+     "expect": "text"
+    },
+    "recipeIngredient": {
+     "rules": [
+      "G-RECIPE-39"
+     ],
+     "expect": "text"
+    },
+    "recipeYield": {
+     "rules": [
+      "G-RECIPE-46"
+     ],
+     "expect": "any"
+    },
+    "video": {
+     "rules": [
+      "G-RECIPE-49"
+     ],
+     "expect": "type:VideoObject"
+    }
+   },
+   "one_of": [],
+   "values": [
+    {
+     "prop": "cookTime",
+     "test": "regex:^P(?=.)(\\d+D)?(T(\\d+H)?(\\d+M)?(\\d+S)?)?$",
+     "rules": [
+      "G-RECIPE-28"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "prepTime",
+     "test": "regex:^P(?=.)(\\d+D)?(T(\\d+H)?(\\d+M)?(\\d+S)?)?$",
+     "rules": [
+      "G-RECIPE-36"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "totalTime",
+     "test": "regex:^P(?=.)(\\d+D)?(T(\\d+H)?(\\d+M)?(\\d+S)?)?$",
+     "rules": [
+      "G-RECIPE-28",
+      "G-RECIPE-36"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "datePublished",
+     "test": "iso8601",
+     "rules": [
+      "G-RECIPE-29"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "HowToSection": {
+   "page": "search/docs/appearance/structured-data/recipe",
+   "subtypes": [],
+   "nested_in": [
+    "Recipe"
+   ],
+   "required": {
+    "itemListElement": {
+     "rules": [
+      "G-RECIPE-53"
+     ],
+     "expect": "any"
+    },
+    "name": {
+     "rules": [
+      "G-RECIPE-53"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {},
+   "one_of": [],
+   "values": []
+  },
+  "HowToStep": {
+   "page": "search/docs/appearance/structured-data/recipe",
+   "subtypes": [],
+   "nested_in": [
+    "Recipe",
+    "HowToSection"
+   ],
+   "required": {},
+   "recommended": {
+    "name": {
+     "rules": [
+      "G-RECIPE-59"
+     ],
+     "expect": "text"
+    },
+    "url": {
+     "rules": [
+      "G-RECIPE-61"
+     ],
+     "expect": "url"
+    },
+    "video": {
+     "rules": [
+      "G-RECIPE-61"
+     ],
+     "expect": "type:VideoObject,Clip"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "text",
+      "itemListElement"
+     ],
+     "rules": [
+      "G-RECIPE-55"
+     ],
+     "level": "required"
+    }
+   ],
+   "values": []
+  },
+  "HowToDirection": {
+   "page": "search/docs/appearance/structured-data/recipe",
+   "subtypes": [],
+   "nested_in": [
+    "HowToStep"
+   ],
+   "required": {
+    "text": {
+     "rules": [
+      "G-RECIPE-63"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {},
+   "one_of": [],
+   "values": []
+  },
+  "HowToTip": {
+   "page": "search/docs/appearance/structured-data/recipe",
+   "subtypes": [],
+   "nested_in": [
+    "HowToStep"
+   ],
+   "required": {
+    "text": {
+     "rules": [
+      "G-RECIPE-63"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {},
+   "one_of": [],
+   "values": []
+  },
+  "VideoObject": {
+   "page": "search/docs/appearance/structured-data/video",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "name": {
+     "rules": [
+      "G-VIDEO-10",
+      "G-VIDEO-37",
+      "G-VIDEO-39",
+      "G-VIDEO-40"
+     ],
+     "expect": "text"
+    },
+    "thumbnailUrl": {
+     "rules": [
+      "G-VIDEO-10",
+      "G-VIDEO-37",
+      "G-VIDEO-39",
+      "G-VIDEO-42"
+     ],
+     "expect": "url"
+    },
+    "uploadDate": {
+     "rules": [
+      "G-VIDEO-10",
+      "G-VIDEO-37",
+      "G-VIDEO-39",
+      "G-VIDEO-43"
+     ],
+     "expect": "datetime"
+    }
+   },
+   "recommended": {
+    "description": {
+     "rules": [
+      "G-VIDEO-52"
+     ],
+     "expect": "text"
+    },
+    "duration": {
+     "rules": [
+      "G-VIDEO-54"
+     ],
+     "expect": "duration"
+    },
+    "embedUrl": {
+     "rules": [
+      "G-VIDEO-55"
+     ],
+     "expect": "url"
+    },
+    "interactionStatistic": {
+     "rules": [
+      "G-VIDEO-62"
+     ],
+     "expect": "any"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "contentUrl",
+      "embedUrl"
+     ],
+     "rules": [
+      "G-VIDEO-45"
+     ],
+     "level": "recommended"
+    },
+    {
+     "props": [
+      "creator",
+      "author"
+     ],
+     "rules": [
+      "G-VIDEO-49"
+     ],
+     "level": "recommended"
+    }
+   ],
+   "values": [
+    {
+     "prop": "uploadDate",
+     "test": "iso8601",
+     "rules": [
+      "G-VIDEO-43"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "uploadDate",
+     "test": "regex:(Z|[+-]\\d{2}(:?\\d{2})?)$",
+     "rules": [
+      "G-VIDEO-44"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "expires",
+     "test": "regex:^\\d{4}-\\d{2}-\\d{2}T.*(Z|[+-]\\d{2}(:?\\d{2})?)$",
+     "rules": [
+      "G-VIDEO-57"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "duration",
+     "test": "regex:^PT?(\\d+[DHMS]|T)+$",
+     "rules": [
+      "G-VIDEO-54"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "BroadcastEvent": {
+   "page": "search/docs/appearance/structured-data/video",
+   "subtypes": [],
+   "nested_in": [
+    "VideoObject"
+   ],
+   "required": {
+    "isLiveBroadcast": {
+     "rules": [
+      "G-VIDEO-68"
+     ],
+     "expect": "boolean"
+    },
+    "startDate": {
+     "rules": [
+      "G-VIDEO-69"
+     ],
+     "expect": "datetime"
+    }
+   },
+   "recommended": {},
+   "one_of": [],
+   "values": [
+    {
+     "prop": "startDate",
+     "test": "iso8601",
+     "rules": [
+      "G-VIDEO-69"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "endDate",
+     "test": "iso8601",
+     "rules": [
+      "G-VIDEO-69"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "Clip": {
+   "page": "search/docs/appearance/structured-data/video",
+   "subtypes": [],
+   "nested_in": [
+    "VideoObject",
+    "HowToStep"
+   ],
+   "required": {
+    "name": {
+     "rules": [
+      "G-VIDEO-70"
+     ],
+     "expect": "text"
+    },
+    "startOffset": {
+     "rules": [
+      "G-VIDEO-70"
+     ],
+     "expect": "number"
+    },
+    "url": {
+     "rules": [
+      "G-VIDEO-70"
+     ],
+     "expect": "url"
+    }
+   },
+   "recommended": {
+    "endOffset": {
+     "rules": [
+      "G-VIDEO-72"
+     ],
+     "expect": "number"
+    }
+   },
+   "one_of": [],
+   "values": []
+  },
+  "SeekToAction": {
+   "page": "search/docs/appearance/structured-data/video",
+   "subtypes": [],
+   "nested_in": [
+    "VideoObject"
+   ],
+   "required": {
+    "startOffset-input": {
+     "rules": [
+      "G-VIDEO-73"
+     ],
+     "expect": "text"
+    },
+    "target": {
+     "rules": [
+      "G-VIDEO-73"
+     ],
+     "expect": "url"
+    }
+   },
+   "recommended": {},
+   "one_of": [],
+   "values": [
+    {
+     "prop": "startOffset-input",
+     "test": "regex:^required name=seek_to_second_number$",
+     "rules": [
+      "G-VIDEO-75"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "target",
+     "test": "regex:\\{seek_to_second_number\\}",
+     "rules": [
+      "G-VIDEO-76"
+     ],
+     "severity": "high"
+    }
+   ]
+  },
+  "Organization": {
+   "page": "search/docs/appearance/structured-data/organization",
+   "subtypes": [
+    "OnlineBusiness",
+    "OnlineStore",
+    "Corporation",
+    "NewsMediaOrganization",
+    "EducationalOrganization",
+    "NGO",
+    "LocalBusiness"
+   ],
+   "nested_in": [],
+   "required": {},
+   "recommended": {
+    "address": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-15"
+     ],
+     "expect": "any"
+    },
+    "address.addressCountry": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-16"
+     ],
+     "expect": "text"
+    },
+    "address.addressLocality": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-17"
+     ],
+     "expect": "text"
+    },
+    "address.addressRegion": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-17"
+     ],
+     "expect": "text"
+    },
+    "address.postalCode": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-17"
+     ],
+     "expect": "text"
+    },
+    "address.streetAddress": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-17"
+     ],
+     "expect": "text"
+    },
+    "alternateName": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-18"
+     ],
+     "expect": "text"
+    },
+    "contactPoint.email": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-20"
+     ],
+     "expect": "text"
+    },
+    "contactPoint.telephone": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-21"
+     ],
+     "expect": "text"
+    },
+    "description": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-24"
+     ],
+     "expect": "text"
+    },
+    "duns": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-25"
+     ],
+     "expect": "text"
+    },
+    "email": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-26"
+     ],
+     "expect": "text"
+    },
+    "foundingDate": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-27"
+     ],
+     "expect": "date"
+    },
+    "globalLocationNumber": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-28"
+     ],
+     "expect": "text"
+    },
+    "hasMerchantReturnPolicy": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-29"
+     ],
+     "expect": "type:MerchantReturnPolicy"
+    },
+    "hasMemberProgram": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-31"
+     ],
+     "expect": "type:MemberProgram"
+    },
+    "hasShippingService": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-32"
+     ],
+     "expect": "type:ShippingService"
+    },
+    "iso6523Code": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-34"
+     ],
+     "expect": "text"
+    },
+    "legalName": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-36"
+     ],
+     "expect": "text"
+    },
+    "leiCode": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-37"
+     ],
+     "expect": "text"
+    },
+    "logo": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-38"
+     ],
+     "expect": "image"
+    },
+    "naics": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-44"
+     ],
+     "expect": "text"
+    },
+    "name": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-45"
+     ],
+     "expect": "text"
+    },
+    "numberOfEmployees": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-47"
+     ],
+     "expect": "any"
+    },
+    "sameAs": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-48"
+     ],
+     "expect": "url"
+    },
+    "taxID": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-49"
+     ],
+     "expect": "text"
+    },
+    "telephone": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-51"
+     ],
+     "expect": "text"
+    },
+    "url": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-53"
+     ],
+     "expect": "url"
+    },
+    "vatID": {
+     "rules": [
+      "G-ORGANIZATION-03",
+      "G-ORGANIZATION-54"
+     ],
+     "expect": "text"
+    }
+   },
+   "one_of": [],
+   "values": [
+    {
+     "prop": "address.addressCountry",
+     "test": "country",
+     "rules": [
+      "G-ORGANIZATION-16"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "contactPoint.telephone",
+     "test": "regex:^\\+",
+     "rules": [
+      "G-ORGANIZATION-22"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "telephone",
+     "test": "regex:^\\+",
+     "rules": [
+      "G-ORGANIZATION-52"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "iso6523Code",
+     "test": "regex:^\\d{4}:.+",
+     "rules": [
+      "G-ORGANIZATION-35"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "foundingDate",
+     "test": "iso8601",
+     "rules": [
+      "G-ORGANIZATION-27"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "url",
+     "test": "absolute_url",
+     "rules": [
+      "G-ORGANIZATION-53"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "ClaimReview": {
+   "page": "search/docs/appearance/structured-data/factcheck",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "claimReviewed": {
+     "rules": [
+      "G-FACTCHECK-03",
+      "G-FACTCHECK-25"
+     ],
+     "expect": "text"
+    },
+    "reviewRating": {
+     "rules": [
+      "G-FACTCHECK-03",
+      "G-FACTCHECK-24",
+      "G-FACTCHECK-28"
+     ],
+     "expect": "type:Rating"
+    },
+    "reviewRating.alternateName": {
+     "rules": [
+      "G-FACTCHECK-03",
+      "G-FACTCHECK-45"
+     ],
+     "expect": "text"
+    },
+    "url": {
+     "rules": [
+      "G-FACTCHECK-03",
+      "G-FACTCHECK-31"
+     ],
+     "expect": "url"
+    }
+   },
+   "recommended": {
+    "author": {
+     "rules": [
+      "G-FACTCHECK-33"
+     ],
+     "expect": "type:Organization,Person"
+    },
+    "itemReviewed": {
+     "rules": [
+      "G-FACTCHECK-36"
+     ],
+     "expect": "type:Claim,CreativeWork"
+    },
+    "itemReviewed.datePublished": {
+     "rules": [
+      "G-FACTCHECK-43"
+     ],
+     "expect": "date"
+    }
+   },
+   "one_of": [],
+   "values": [
+    {
+     "prop": "url",
+     "test": "absolute_url",
+     "rules": [
+      "G-FACTCHECK-31"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "claimReviewed",
+     "test": "max_len:75",
+     "rules": [
+      "G-FACTCHECK-26"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "Review": {
+   "page": "search/docs/appearance/structured-data/review-snippet",
+   "subtypes": [
+    "CriticReview",
+    "UserReview",
+    "EmployerReview"
+   ],
+   "nested_in": [],
+   "required": {
+    "author": {
+     "rules": [
+      "G-REVIEW-SNIPPET-05",
+      "G-REVIEW-SNIPPET-29"
+     ],
+     "expect": "type:Person,Organization"
+    },
+    "reviewRating": {
+     "rules": [
+      "G-REVIEW-SNIPPET-05",
+      "G-REVIEW-SNIPPET-29",
+      "G-REVIEW-SNIPPET-37"
+     ],
+     "expect": "type:Rating"
+    },
+    "reviewRating.ratingValue": {
+     "rules": [
+      "G-REVIEW-SNIPPET-05",
+      "G-REVIEW-SNIPPET-29",
+      "G-REVIEW-SNIPPET-38"
+     ],
+     "expect": "any"
+    }
+   },
+   "recommended": {
+    "datePublished": {
+     "rules": [
+      "G-REVIEW-SNIPPET-41"
+     ],
+     "expect": "date"
+    },
+    "reviewRating.bestRating": {
+     "rules": [
+      "G-REVIEW-SNIPPET-42"
+     ],
+     "expect": "number"
+    },
+    "reviewRating.worstRating": {
+     "rules": [
+      "G-REVIEW-SNIPPET-43"
+     ],
+     "expect": "number"
+    }
+   },
+   "one_of": [],
+   "values": [
+    {
+     "prop": "author.name",
+     "test": "max_len:99",
+     "rules": [
+      "G-REVIEW-SNIPPET-32"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "reviewRating.ratingValue",
+     "test": "regex:^\\s*-?\\d+(\\.\\d+)?\\s*(%|/\\s*\\d+(\\.\\d+)?)?\\s*$",
+     "rules": [
+      "G-REVIEW-SNIPPET-38",
+      "G-REVIEW-SNIPPET-40"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "datePublished",
+     "test": "iso8601",
+     "rules": [
+      "G-REVIEW-SNIPPET-41"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "AggregateRating": {
+   "page": "search/docs/appearance/structured-data/review-snippet",
+   "subtypes": [
+    "EmployerAggregateRating"
+   ],
+   "nested_in": [],
+   "required": {
+    "ratingValue": {
+     "rules": [
+      "G-REVIEW-SNIPPET-05",
+      "G-REVIEW-SNIPPET-29",
+      "G-REVIEW-SNIPPET-47"
+     ],
+     "expect": "any"
+    }
+   },
+   "recommended": {
+    "bestRating": {
+     "rules": [
+      "G-REVIEW-SNIPPET-50"
+     ],
+     "expect": "number"
+    },
+    "worstRating": {
+     "rules": [
+      "G-REVIEW-SNIPPET-51"
+     ],
+     "expect": "number"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "ratingCount",
+      "reviewCount"
+     ],
+     "rules": [
+      "G-REVIEW-SNIPPET-05",
+      "G-REVIEW-SNIPPET-29",
+      "G-REVIEW-SNIPPET-46"
+     ],
+     "level": "required"
+    }
+   ],
+   "values": [
+    {
+     "prop": "ratingValue",
+     "test": "regex:^\\s*-?\\d+(\\.\\d+)?\\s*(%|/\\s*\\d+(\\.\\d+)?)?\\s*$",
+     "rules": [
+      "G-REVIEW-SNIPPET-47",
+      "G-REVIEW-SNIPPET-49"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "VacationRental": {
+   "page": "search/docs/appearance/structured-data/vacation-rental",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "containsPlace": {
+     "rules": [
+      "G-VACATION-RENTAL-04",
+      "G-VACATION-RENTAL-15",
+      "G-VACATION-RENTAL-17"
+     ],
+     "expect": "type:Accommodation"
+    },
+    "containsPlace.occupancy": {
+     "rules": [
+      "G-VACATION-RENTAL-04",
+      "G-VACATION-RENTAL-15",
+      "G-VACATION-RENTAL-18"
+     ],
+     "expect": "any"
+    },
+    "containsPlace.occupancy.value": {
+     "rules": [
+      "G-VACATION-RENTAL-04",
+      "G-VACATION-RENTAL-15",
+      "G-VACATION-RENTAL-18"
+     ],
+     "expect": "integer"
+    },
+    "identifier": {
+     "rules": [
+      "G-VACATION-RENTAL-04",
+      "G-VACATION-RENTAL-15",
+      "G-VACATION-RENTAL-19"
+     ],
+     "expect": "text"
+    },
+    "image": {
+     "rules": [
+      "G-VACATION-RENTAL-04",
+      "G-VACATION-RENTAL-15"
+     ],
+     "expect": "image"
+    },
+    "name": {
+     "rules": [
+      "G-VACATION-RENTAL-04",
+      "G-VACATION-RENTAL-15",
+      "G-VACATION-RENTAL-25"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "additionalType": {
+     "rules": [
+      "G-VACATION-RENTAL-26"
+     ],
+     "expect": "text"
+    },
+    "address": {
+     "rules": [
+      "G-VACATION-RENTAL-27"
+     ],
+     "expect": "type:PostalAddress"
+    },
+    "address.addressCountry": {
+     "rules": [
+      "G-VACATION-RENTAL-29"
+     ],
+     "expect": "text"
+    },
+    "address.addressLocality": {
+     "rules": [
+      "G-VACATION-RENTAL-29"
+     ],
+     "expect": "text"
+    },
+    "address.addressRegion": {
+     "rules": [
+      "G-VACATION-RENTAL-29"
+     ],
+     "expect": "text"
+    },
+    "address.postalCode": {
+     "rules": [
+      "G-VACATION-RENTAL-29"
+     ],
+     "expect": "text"
+    },
+    "address.streetAddress": {
+     "rules": [
+      "G-VACATION-RENTAL-29"
+     ],
+     "expect": "text"
+    },
+    "aggregateRating": {
+     "rules": [
+      "G-VACATION-RENTAL-30"
+     ],
+     "expect": "type:AggregateRating"
+    },
+    "brand": {
+     "rules": [
+      "G-VACATION-RENTAL-31"
+     ],
+     "expect": "type:Brand"
+    },
+    "checkinTime": {
+     "rules": [
+      "G-VACATION-RENTAL-32"
+     ],
+     "expect": "text"
+    },
+    "checkoutTime": {
+     "rules": [
+      "G-VACATION-RENTAL-32"
+     ],
+     "expect": "text"
+    },
+    "containsPlace.additionalType": {
+     "rules": [
+      "G-VACATION-RENTAL-33"
+     ],
+     "expect": "text"
+    },
+    "containsPlace.amenityFeature": {
+     "rules": [
+      "G-VACATION-RENTAL-34"
+     ],
+     "expect": "any"
+    },
+    "containsPlace.bed": {
+     "rules": [
+      "G-VACATION-RENTAL-39"
+     ],
+     "expect": "any"
+    },
+    "containsPlace.bed.numberOfBeds": {
+     "rules": [
+      "G-VACATION-RENTAL-39"
+     ],
+     "expect": "integer"
+    },
+    "containsPlace.bed.typeOfBed": {
+     "rules": [
+      "G-VACATION-RENTAL-39"
+     ],
+     "expect": "text"
+    },
+    "containsPlace.floorSize": {
+     "rules": [
+      "G-VACATION-RENTAL-40"
+     ],
+     "expect": "any"
+    },
+    "containsPlace.numberOfBedrooms": {
+     "rules": [
+      "G-VACATION-RENTAL-42"
+     ],
+     "expect": "integer"
+    },
+    "containsPlace.numberOfRooms": {
+     "rules": [
+      "G-VACATION-RENTAL-42"
+     ],
+     "expect": "integer"
+    },
+    "description": {
+     "rules": [
+      "G-VACATION-RENTAL-43"
+     ],
+     "expect": "text"
+    },
+    "knowsLanguage": {
+     "rules": [
+      "G-VACATION-RENTAL-44"
+     ],
+     "expect": "text"
+    },
+    "review": {
+     "rules": [
+      "G-VACATION-RENTAL-45"
+     ],
+     "expect": "type:Review"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "latitude",
+      "geo.latitude"
+     ],
+     "rules": [
+      "G-VACATION-RENTAL-04",
+      "G-VACATION-RENTAL-15",
+      "G-VACATION-RENTAL-24"
+     ],
+     "level": "required"
+    },
+    {
+     "props": [
+      "longitude",
+      "geo.longitude"
+     ],
+     "rules": [
+      "G-VACATION-RENTAL-04",
+      "G-VACATION-RENTAL-15",
+      "G-VACATION-RENTAL-24"
+     ],
+     "level": "required"
+    }
+   ],
+   "values": [
+    {
+     "prop": "latitude",
+     "test": "regex:^-?\\d+\\.\\d{5,}$",
+     "rules": [
+      "G-VACATION-RENTAL-24"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "geo.latitude",
+     "test": "regex:^-?\\d+\\.\\d{5,}$",
+     "rules": [
+      "G-VACATION-RENTAL-24"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "longitude",
+     "test": "regex:^-?\\d+\\.\\d{5,}$",
+     "rules": [
+      "G-VACATION-RENTAL-24"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "geo.longitude",
+     "test": "regex:^-?\\d+\\.\\d{5,}$",
+     "rules": [
+      "G-VACATION-RENTAL-24"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "address.addressCountry",
+     "test": "country",
+     "rules": [
+      "G-VACATION-RENTAL-29"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "checkinTime",
+     "test": "regex:^\\d{2}:\\d{2}(:\\d{2})?",
+     "rules": [
+      "G-VACATION-RENTAL-32"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "checkoutTime",
+     "test": "regex:^\\d{2}:\\d{2}(:\\d{2})?",
+     "rules": [
+      "G-VACATION-RENTAL-32"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "containsPlace.additionalType",
+     "test": "enum:EntirePlace,PrivateRoom,SharedRoom",
+     "rules": [
+      "G-VACATION-RENTAL-33",
+      "G-VACATION-RENTAL-61"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "containsPlace.floorSize.unitCode",
+     "test": "enum:FTK,SQFT,MTK,SQM",
+     "rules": [
+      "G-VACATION-RENTAL-40",
+      "G-VACATION-RENTAL-59"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "knowsLanguage",
+     "test": "language",
+     "rules": [
+      "G-VACATION-RENTAL-44"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "MerchantReturnPolicy": {
+   "page": "search/docs/appearance/structured-data/return-policy",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {},
+   "recommended": {
+    "returnFees": {
+     "rules": [
+      "G-RETURN-POLICY-23"
+     ],
+     "expect": "any"
+    },
+    "returnMethod": {
+     "rules": [
+      "G-RETURN-POLICY-26"
+     ],
+     "expect": "any"
+    },
+    "customerRemorseReturnFees": {
+     "rules": [
+      "G-RETURN-POLICY-28"
+     ],
+     "expect": "any"
+    },
+    "customerRemorseReturnLabelSource": {
+     "rules": [
+      "G-RETURN-POLICY-29"
+     ],
+     "expect": "any"
+    },
+    "itemCondition": {
+     "rules": [
+      "G-RETURN-POLICY-31"
+     ],
+     "expect": "any"
+    },
+    "itemDefectReturnFees": {
+     "rules": [
+      "G-RETURN-POLICY-32"
+     ],
+     "expect": "any"
+    },
+    "itemDefectReturnLabelSource": {
+     "rules": [
+      "G-RETURN-POLICY-33"
+     ],
+     "expect": "any"
+    },
+    "refundType": {
+     "rules": [
+      "G-RETURN-POLICY-35"
+     ],
+     "expect": "any"
+    },
+    "returnLabelSource": {
+     "rules": [
+      "G-RETURN-POLICY-37"
+     ],
+     "expect": "any"
+    },
+    "restockingFee": {
+     "rules": [
+      "G-RETURN-POLICY-36"
+     ],
+     "expect": "any"
+    },
+    "returnPolicyCountry": {
+     "rules": [
+      "G-RETURN-POLICY-38"
+     ],
+     "expect": "text"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "applicableCountry",
+      "merchantReturnLink"
+     ],
+     "rules": [
+      "G-RETURN-POLICY-05",
+      "G-RETURN-POLICY-17",
+      "G-RETURN-POLICY-21"
+     ],
+     "level": "required"
+    }
+   ],
+   "values": [
+    {
+     "prop": "returnFees",
+     "test": "enum:FreeReturn,ReturnFeesCustomerResponsibility,ReturnShippingFees",
+     "rules": [
+      "G-RETURN-POLICY-23"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "returnMethod",
+     "test": "enum:ReturnAtKiosk,ReturnByMail,ReturnInStore",
+     "rules": [
+      "G-RETURN-POLICY-26"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "customerRemorseReturnFees",
+     "test": "enum:FreeReturn,ReturnFeesCustomerResponsibility,ReturnShippingFees",
+     "rules": [
+      "G-RETURN-POLICY-28"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "customerRemorseReturnLabelSource",
+     "test": "enum:ReturnLabelCustomerResponsibility,ReturnLabelDownloadAndPrint,ReturnLabelInBox",
+     "rules": [
+      "G-RETURN-POLICY-29"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "itemCondition",
+     "test": "enum:DamagedCondition,NewCondition,RefurbishedCondition,UsedCondition",
+     "rules": [
+      "G-RETURN-POLICY-31"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "itemDefectReturnFees",
+     "test": "enum:FreeReturn,ReturnFeesCustomerResponsibility,ReturnShippingFees",
+     "rules": [
+      "G-RETURN-POLICY-32"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "itemDefectReturnLabelSource",
+     "test": "enum:ReturnLabelCustomerResponsibility,ReturnLabelDownloadAndPrint,ReturnLabelInBox",
+     "rules": [
+      "G-RETURN-POLICY-33"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "refundType",
+     "test": "enum:ExchangeRefund,FullRefund,StoreCreditRefund",
+     "rules": [
+      "G-RETURN-POLICY-35"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "returnLabelSource",
+     "test": "enum:ReturnLabelCustomerResponsibility,ReturnLabelDownloadAndPrint,ReturnLabelInBox",
+     "rules": [
+      "G-RETURN-POLICY-37"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "applicableCountry",
+     "test": "country",
+     "rules": [
+      "G-RETURN-POLICY-17"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "returnPolicyCountry",
+     "test": "country",
+     "rules": [
+      "G-RETURN-POLICY-38"
+     ],
+     "severity": "medium"
+    },
+    {
+     "prop": "merchantReturnLink",
+     "test": "absolute_url",
+     "rules": [
+      "G-RETURN-POLICY-21"
+     ],
+     "severity": "high"
+    },
+    {
+     "prop": "returnPolicyCategory",
+     "test": "enum:MerchantReturnFiniteReturnWindow,MerchantReturnNotPermitted,MerchantReturnUnlimitedWindow",
+     "rules": [
+      "G-RETURN-POLICY-17"
+     ],
+     "severity": "high"
+    }
+   ]
+  },
+  "MerchantReturnPolicySeasonalOverride": {
+   "page": "search/docs/appearance/structured-data/return-policy",
+   "subtypes": [],
+   "nested_in": [
+    "MerchantReturnPolicy"
+   ],
+   "required": {},
+   "recommended": {
+    "startDate": {
+     "rules": [
+      "G-RETURN-POLICY-41"
+     ],
+     "expect": "date"
+    },
+    "endDate": {
+     "rules": [
+      "G-RETURN-POLICY-41"
+     ],
+     "expect": "date"
+    }
+   },
+   "one_of": [],
+   "values": [
+    {
+     "prop": "startDate",
+     "test": "iso8601",
+     "rules": [
+      "G-RETURN-POLICY-41"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "endDate",
+     "test": "iso8601",
+     "rules": [
+      "G-RETURN-POLICY-41"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "ProductGroup": {
+   "page": "search/docs/appearance/structured-data/product-variants",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "name": {
+     "rules": [
+      "G-PRODUCT-VARIANTS-04",
+      "G-PRODUCT-VARIANTS-28",
+      "G-PRODUCT-VARIANTS-30"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "aggregateRating": {
+     "rules": [
+      "G-PRODUCT-VARIANTS-31"
+     ],
+     "expect": "type:AggregateRating"
+    },
+    "brand": {
+     "rules": [
+      "G-PRODUCT-VARIANTS-32"
+     ],
+     "expect": "type:Brand"
+    },
+    "brand.name": {
+     "rules": [
+      "G-PRODUCT-VARIANTS-32"
+     ],
+     "expect": "text"
+    },
+    "review": {
+     "rules": [
+      "G-PRODUCT-VARIANTS-39"
+     ],
+     "expect": "type:Review"
+    },
+    "variesBy": {
+     "rules": [
+      "G-PRODUCT-VARIANTS-42"
+     ],
+     "expect": "any"
+    }
+   },
+   "one_of": [],
+   "values": [
+    {
+     "prop": "variesBy",
+     "test": "regex:^https?://schema\\.org/(color|size|suggestedAge|suggestedGender|material|pattern)$",
+     "rules": [
+      "G-PRODUCT-VARIANTS-42",
+      "G-PRODUCT-VARIANTS-50"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "ProfilePage": {
+   "page": "search/docs/appearance/structured-data/profile-page",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "mainEntity": {
+     "rules": [
+      "G-PROFILE-PAGE-03",
+      "G-PROFILE-PAGE-15",
+      "G-PROFILE-PAGE-17"
+     ],
+     "expect": "type:Person,Organization"
+    }
+   },
+   "recommended": {
+    "dateCreated": {
+     "rules": [
+      "G-PROFILE-PAGE-19"
+     ],
+     "expect": "datetime"
+    },
+    "mainEntity.agentInteractionStatistic": {
+     "rules": [
+      "G-PROFILE-PAGE-23"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.alternateName": {
+     "rules": [
+      "G-PROFILE-PAGE-24"
+     ],
+     "expect": "text"
+    },
+    "mainEntity.description": {
+     "rules": [
+      "G-PROFILE-PAGE-25"
+     ],
+     "expect": "text"
+    },
+    "mainEntity.identifier": {
+     "rules": [
+      "G-PROFILE-PAGE-26"
+     ],
+     "expect": "text"
+    },
+    "mainEntity.image": {
+     "rules": [
+      "G-PROFILE-PAGE-27"
+     ],
+     "expect": "image"
+    },
+    "mainEntity.interactionStatistic": {
+     "rules": [
+      "G-PROFILE-PAGE-33"
+     ],
+     "expect": "any"
+    },
+    "mainEntity.sameAs": {
+     "rules": [
+      "G-PROFILE-PAGE-35"
+     ],
+     "expect": "url"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "mainEntity.name",
+      "mainEntity.alternateName"
+     ],
+     "rules": [
+      "G-PROFILE-PAGE-03",
+      "G-PROFILE-PAGE-15",
+      "G-PROFILE-PAGE-21"
+     ],
+     "level": "required"
+    }
+   ],
+   "values": [
+    {
+     "prop": "dateCreated",
+     "test": "iso8601",
+     "rules": [
+      "G-PROFILE-PAGE-19"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "mainEntity.agentInteractionStatistic.interactionType",
+     "test": "enum:FollowAction,LikeAction,WriteAction,ShareAction",
+     "rules": [
+      "G-PROFILE-PAGE-23"
+     ],
+     "severity": "low"
+    },
+    {
+     "prop": "mainEntity.interactionStatistic.interactionType",
+     "test": "enum:FollowAction,LikeAction,BefriendAction",
+     "rules": [
+      "G-PROFILE-PAGE-33"
+     ],
+     "severity": "low"
+    }
+   ]
+  },
+  "MemberProgram": {
+   "page": "search/docs/appearance/structured-data/loyalty-program",
+   "subtypes": [],
+   "nested_in": [
+    "Organization"
+   ],
+   "required": {
+    "description": {
+     "rules": [
+      "G-LOYALTY-PROGRAM-05",
+      "G-LOYALTY-PROGRAM-15"
+     ],
+     "expect": "text"
+    },
+    "hasTiers": {
+     "rules": [
+      "G-LOYALTY-PROGRAM-05",
+      "G-LOYALTY-PROGRAM-16"
+     ],
+     "expect": "type:MemberProgramTier"
+    },
+    "name": {
+     "rules": [
+      "G-LOYALTY-PROGRAM-05",
+      "G-LOYALTY-PROGRAM-17"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "url": {
+     "rules": [
+      "G-LOYALTY-PROGRAM-18"
+     ],
+     "expect": "url"
+    }
+   },
+   "one_of": [],
+   "values": []
+  },
+  "MemberProgramTier": {
+   "page": "search/docs/appearance/structured-data/loyalty-program",
+   "subtypes": [],
+   "nested_in": [
+    "MemberProgram"
+   ],
+   "required": {
+    "hasTierBenefit": {
+     "rules": [
+      "G-LOYALTY-PROGRAM-05",
+      "G-LOYALTY-PROGRAM-21"
+     ],
+     "expect": "any"
+    },
+    "name": {
+     "rules": [
+      "G-LOYALTY-PROGRAM-05",
+      "G-LOYALTY-PROGRAM-23"
+     ],
+     "expect": "text"
+    }
+   },
+   "recommended": {
+    "hasTierRequirement": {
+     "rules": [
+      "G-LOYALTY-PROGRAM-24"
+     ],
+     "expect": "any"
+    },
+    "membershipPointsEarned": {
+     "rules": [
+      "G-LOYALTY-PROGRAM-27"
+     ],
+     "expect": "any"
+    },
+    "url": {
+     "rules": [
+      "G-LOYALTY-PROGRAM-28"
+     ],
+     "expect": "url"
+    }
+   },
+   "one_of": [],
+   "values": [
+    {
+     "prop": "hasTierBenefit",
+     "test": "enum:TierBenefitLoyaltyPoints,TierBenefitLoyaltyPrice",
+     "rules": [
+      "G-LOYALTY-PROGRAM-21"
+     ],
+     "severity": "high"
+    }
+   ]
+  },
+  "WebPageElement": {
+   "page": "search/docs/appearance/structured-data/paywalled-content",
+   "subtypes": [],
+   "nested_in": [
+    "CreativeWork",
+    "Article",
+    "NewsArticle",
+    "BlogPosting",
+    "WebPage"
+   ],
+   "required": {},
+   "recommended": {
+    "cssSelector": {
+     "rules": [
+      "G-PAYWALLED-CONTENT-17"
+     ],
+     "expect": "text"
+    },
+    "isAccessibleForFree": {
+     "rules": [
+      "G-PAYWALLED-CONTENT-17"
+     ],
+     "expect": "boolean"
+    }
+   },
+   "one_of": [],
+   "values": [
+    {
+     "prop": "cssSelector",
+     "test": "regex:^\\.[A-Za-z_-][\\w-]*$",
+     "rules": [
+      "G-PAYWALLED-CONTENT-07"
+     ],
+     "severity": "high"
+    }
+   ]
+  },
+  "SoftwareApplication": {
+   "page": "search/docs/appearance/structured-data/software-app",
+   "subtypes": [
+    "MobileApplication",
+    "WebApplication",
+    "VideoGame"
+   ],
+   "nested_in": [],
+   "required": {
+    "name": {
+     "rules": [
+      "G-SOFTWARE-APP-03",
+      "G-SOFTWARE-APP-14",
+      "G-SOFTWARE-APP-16"
+     ],
+     "expect": "text"
+    },
+    "offers.price": {
+     "rules": [
+      "G-SOFTWARE-APP-03",
+      "G-SOFTWARE-APP-14",
+      "G-SOFTWARE-APP-17"
+     ],
+     "expect": "number"
+    }
+   },
+   "recommended": {
+    "applicationCategory": {
+     "rules": [
+      "G-SOFTWARE-APP-20"
+     ],
+     "expect": "text"
+    },
+    "operatingSystem": {
+     "rules": [
+      "G-SOFTWARE-APP-21"
+     ],
+     "expect": "text"
+    }
+   },
+   "one_of": [
+    {
+     "props": [
+      "aggregateRating",
+      "review"
+     ],
+     "rules": [
+      "G-SOFTWARE-APP-03",
+      "G-SOFTWARE-APP-14",
+      "G-SOFTWARE-APP-19"
+     ],
+     "level": "required"
+    }
+   ],
+   "values": [
+    {
+     "prop": "applicationCategory",
+     "test": "enum:GameApplication,SocialNetworkingApplication,TravelApplication,ShoppingApplication,SportsApplication,LifestyleApplication,BusinessApplication,DesignApplication,DeveloperApplication,DriverApplication,EducationalApplication,HealthApplication,FinanceApplication,SecurityApplication,BrowserApplication,CommunicationApplication,DesktopEnhancementApplication,EntertainmentApplication,MultimediaApplication,HomeApplication,UtilitiesApplication,ReferenceApplication",
+     "rules": [
+      "G-SOFTWARE-APP-20",
+      "G-SOFTWARE-APP-31"
+     ],
+     "severity": "medium"
+    }
+   ]
+  },
+  "ItemList": {
+   "page": "search/docs/appearance/structured-data/carousel",
+   "subtypes": [],
+   "nested_in": [],
+   "required": {
+    "itemListElement": {
+     "rules": [
+      "G-CAROUSEL-04",
+      "G-CAROUSEL-16",
+      "G-RECIPE-64"
+     ],
+     "expect": "any"
+    }
+   },
+   "recommended": {},
+   "one_of": [],
+   "values": []
+  }
+ },
+ "na": {}
+}

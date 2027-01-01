@@ -1,0 +1,47 @@
+{
+ "Q-PRODUCT-04": {
+  "regex": "\"(Car|Vehicle|Motorcycle)\"|schema\\.org/(Car|Vehicle)\\b",
+  "control": "\"@type\": \"Car\"",
+  "what": "a vehicle in structured data"
+ },
+ "Q-PRODUCT-17": {
+  "regex": "priceValidUntil",
+  "control": "\"priceValidUntil\": \"2023-12-31\"",
+  "what": "priceValidUntil"
+ },
+ "Q-PRODUCT-23": {
+  "regex": "sizeGroup|sizeSystem|suggestedGender|PeopleAudience|SizeSpecification",
+  "control": "\"sizeGroup\": \"Regular\"",
+  "what": "size or audience markup"
+ },
+ "Q-PRODUCT-24": {
+  "regex": "hasCertification|\"Certification\"|hasEnergyConsumptionDetails|EnergyConsumption",
+  "control": "\"hasCertification\": {",
+  "what": "certification or energy markup"
+ },
+ "Q-PRODUCT-29": {
+  "regex": "positiveNotes|negativeNotes",
+  "control": "\"positiveNotes\": {",
+  "what": "pros and cons markup"
+ },
+ "Q-JAVASCRIPT-STRUCTURED-DATA-01": {
+  "regex": "googletagmanager\\.com|gtm\\.js|GTM-[A-Z0-9]{4,}",
+  "control": "https://www.googletagmanager.com/gtm.js?id=GTM-ABC123",
+  "what": "Google Tag Manager"
+ },
+ "Q-PROFILE-PAGE-05": {
+  "regex": "interactionStatistic|InteractionCounter",
+  "control": "\"interactionStatistic\": {",
+  "what": "interaction counts in markup"
+ },
+ "Q-VIDEO-19": {
+  "regex": "\"Clip\"|SeekToAction",
+  "control": "\"@type\": \"Clip\"",
+  "what": "Clip or SeekToAction markup"
+ },
+ "Q-ORGANIZATION-06": {
+  "regex": "taxID",
+  "control": "\"taxID\": \"PL1234567890\"",
+  "what": "taxID"
+ }
+}

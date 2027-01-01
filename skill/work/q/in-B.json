@@ -1,0 +1,2098 @@
+[
+{
+"id": "G-ALLOW-GOOGLE-AGENT-01",
+"kind": "should",
+"text": "Explicitly allowing Google-Agent traffic in your CDN, WAF or bot-detection service helps prevent legitimate requests from being blocked while preserving existing security controls.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/allow-google-agent"
+},
+{
+"id": "G-ALLOW-GOOGLE-AGENT-05",
+"kind": "should",
+"text": "If your service doesn't verify Google-Agent automatically: confirm User-Agent contains Google-Agent and the IP is in user-triggered-agents.json.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/allow-google-agent"
+},
+{
+"id": "G-ALLOW-GOOGLE-AGENT-06",
+"kind": "should",
+"text": "If provided, confirm the signed request by verifying Signature and Signature-Input for Signature-Agent g=\"https://agent.bot.goog\" according to Web Bot Auth.",
+"check": "manual",
+"severity": "low",
+"page": "crawling/docs/crawlers-fetchers/allow-google-agent"
+},
+{
+"id": "G-ALLOW-GOOGLE-AGENT-07",
+"kind": "should",
+"text": "For verified Google-Agent requests, skip bot challenges.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/allow-google-agent"
+},
+{
+"id": "G-ALLOW-GOOGLE-AGENT-08",
+"kind": "should",
+"text": "Rule priority: the allow rule should have higher priority than (and evaluate before) broad cloud/data center ASN blocks, managed bot rules or category-level AI agent block policies.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/allow-google-agent"
+},
+{
+"id": "G-ALLOW-GOOGLE-AGENT-09",
+"kind": "should",
+"text": "The allow rule should skip interactive CAPTCHAs and JavaScript challenges as well as HTTP blocks, including in-page CAPTCHA widgets on search or form submission.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/allow-google-agent"
+},
+{
+"id": "G-ALLOW-GOOGLE-AGENT-10",
+"kind": "should",
+"text": "Confirm that allowing covers actions beyond initial homepage loads: on-site search, filtering, detail pages, add-to-cart, booking, and underlying XHR, GraphQL or api.* endpoints.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/allow-google-agent"
+},
+{
+"id": "G-ALLOW-GOOGLE-AGENT-11",
+"kind": "should",
+"text": "Per-IP rate limiting should account for or exempt verified Google-Agent IP ranges (concurrent requests from multiple users share the same egress pool).",
+"check": "manual",
+"severity": "low",
+"page": "crawling/docs/crawlers-fetchers/allow-google-agent"
+},
+{
+"id": "G-ALLOW-GOOGLE-AGENT-12",
+"kind": "should",
+"text": "Keep IP-based rules synced with the latest ranges in user-triggered-agents.json.",
+"check": "manual",
+"severity": "low",
+"page": "crawling/docs/crawlers-fetchers/allow-google-agent"
+},
+{
+"id": "G-ALLOW-GOOGLE-AGENT-13",
+"kind": "should",
+"text": "Load balancers and intermediate proxies should preserve the original client IP, the User-Agent header and (for signed requests) Signature, Signature-Input and Signature-Agent headers.",
+"check": "manual",
+"severity": "low",
+"page": "crawling/docs/crawlers-fetchers/allow-google-agent"
+},
+{
+"id": "G-APIS-USER-AGENT-04",
+"kind": "must",
+"text": "To receive APIs-Google push notifications your site needs a valid SSL certificate: not self-signed, not signed by an untrusted source, not revoked.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/apis-user-agent"
+},
+{
+"id": "G-APIS-USER-AGENT-05",
+"kind": "should",
+"text": "Ensure your application responds promptly to notification messages (within seconds) to avoid unnecessary retries.",
+"check": "manual",
+"severity": "low",
+"page": "crawling/docs/crawlers-fetchers/apis-user-agent"
+},
+{
+"id": "G-GOOGLE-COMMON-CRAWLERS-04",
+"kind": "should",
+"text": "The HTTP user agent string can be spoofed: verify whether a request is from Google.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/google-common-crawlers"
+},
+{
+"id": "G-GOOGLE-COMMON-CRAWLERS-16",
+"kind": "should",
+"text": "Chrome/W.X.Y.Z in user agents is a version placeholder that increases over time: use wildcards for the version number when searching logs or filtering.",
+"check": "manual",
+"severity": "low",
+"page": "crawling/docs/crawlers-fetchers/google-common-crawlers"
+},
+{
+"id": "G-GOOGLE-SPECIAL-CASE-CRAWLERS-03",
+"kind": "should",
+"text": "The user agent string can be spoofed: verify whether a requestor is from Google.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/google-special-case-crawlers"
+},
+{
+"id": "G-GOOGLE-USER-TRIGGERED-FETCHERS-03",
+"kind": "should",
+"text": "The user agent string can be spoofed: verify whether a request is from Google.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/google-user-triggered-fetchers"
+},
+{
+"id": "G-OVERVIEW-GOOGLE-CRAWLERS-11",
+"kind": "should",
+"text": "Consider setting both ETag and Last-Modified values regardless of crawler preference (also used by CMSes).",
+"check": "manual",
+"severity": "low",
+"page": "crawling/docs/crawlers-fetchers/overview-google-crawlers"
+},
+{
+"id": "G-OVERVIEW-GOOGLE-CRAWLERS-13",
+"kind": "should",
+"text": "For Google's crawlers, use ETag instead of Last-Modified to indicate caching preference (no date formatting issues).",
+"check": "manual",
+"severity": "low",
+"page": "crawling/docs/crawlers-fetchers/overview-google-crawlers"
+},
+{
+"id": "G-OVERVIEW-GOOGLE-CRAWLERS-15",
+"kind": "must",
+"text": "The Last-Modified date must be formatted according to the HTTP standard; recommended \"Weekday, DD Mon YYYY HH:MM:SS Timezone\", e.g. \"Fri, 4 Sep 1998 19:15:56 GMT\".",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/overview-google-crawlers"
+},
+{
+"id": "G-OVERVIEW-GOOGLE-CRAWLERS-16",
+"kind": "should",
+"text": "While not required, consider setting Cache-Control max-age to the expected number of seconds the content will be unchanged, to help crawlers decide when to recrawl.",
+"check": "manual",
+"severity": "low",
+"page": "crawling/docs/crawlers-fetchers/overview-google-crawlers"
+},
+{
+"id": "G-READ-ALOUD-USER-AGENT-04",
+"kind": "should",
+"text": "To prevent paywalled content from being read aloud, use subscription and paywalled content structured data with isAccessibleForFree set to False.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/crawlers-fetchers/read-aloud-user-agent"
+},
+{
+"id": "G-REDUCE-CRAWL-RATE-06",
+"kind": "should_not",
+"text": "Don't serve these status codes longer than 1-2 days: it may harm how the site appears in Google products; in Search, URLs returning them for multiple days may be dropped from the index.",
+"check": "auto:http.status",
+"severity": "blocker",
+"page": "crawling/docs/crawlers-fetchers/reduce-crawl-rate"
+},
+{
+"id": "G-GOOGLE-EXTENDED-06",
+"kind": "should",
+"text": "Each site owner is responsible for applying robots.txt controls on the domains where their content is published or syndicated.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/google-extended"
+},
+{
+"id": "G-301-REDIRECTS-01",
+"kind": "should",
+"text": "If your home page can be reached in multiple ways, pick one URL as the preferred (canonical) destination and redirect traffic from the other URLs to it.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-301-REDIRECTS-04",
+"kind": "should",
+"text": "Use permanent redirects when you're sure the redirect won't be reverted.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-301-REDIRECTS-05",
+"kind": "should",
+"text": "Only use JavaScript redirects if you can't do server-side or meta refresh redirects.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-301-REDIRECTS-06",
+"kind": "must_not",
+"text": "Don't rely on crypto redirects for letting search engines know your content has moved unless you have no other choice.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-301-REDIRECTS-08",
+"kind": "should",
+"text": "If you need to change the URL of a page as shown in search results, use a permanent server-side redirect (301/308) whenever possible.",
+"check": "auto:http.temp_redirect",
+"severity": "high",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-301-REDIRECTS-09",
+"kind": "should",
+"text": "If you only want to send users to a different page temporarily, use a temporary redirect, which may help keep the old URL in search results.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-301-REDIRECTS-10",
+"kind": "must",
+"text": "With PHP header() redirects, set the headers before sending anything to the screen.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-301-REDIRECTS-13",
+"kind": "should",
+"text": "Place the meta refresh redirect either in the <head> element of the HTML or in the HTTP header.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-301-REDIRECTS-15",
+"kind": "should",
+"text": "To set up a JavaScript redirect, set the location property to the target URL in a script block in the HTML head.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-301-REDIRECTS-16",
+"kind": "should",
+"text": "If you can't implement any other redirect method, still let users know the page has moved, e.g. add a link to the new page with a short explanation.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-301-REDIRECTS-20",
+"kind": "should",
+"text": "If you're merging two websites, make sure links to outdated URLs are redirected to the correct pages (also redirect when you removed a page and want to send users to a new one).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-301-REDIRECTS-22",
+"kind": "should",
+"text": "Choose the redirect type that works for your situation and site, depending on how long the redirect will be in place and which page you want Google Search to show.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/301-redirects"
+},
+{
+"id": "G-AMP-04",
+"kind": "should",
+"text": "All best practices for making a site Google-friendly also apply to AMP.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp"
+},
+{
+"id": "G-AMP-05",
+"kind": "must",
+"text": "Your AMP page must follow the AMP HTML specification.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/amp"
+},
+{
+"id": "G-AMP-06",
+"kind": "must",
+"text": "Users must be able to experience the same content and complete the same actions on AMP pages as on the corresponding canonical pages, where possible.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/amp"
+},
+{
+"id": "G-AMP-07",
+"kind": "must",
+"text": "Your AMP URL scheme must make sense to the user (e.g. amp.example.com/giraffes or example.com/amp/giraffes for example.com/giraffes, not test.com/giraffes).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp"
+},
+{
+"id": "G-AMP-08",
+"kind": "must",
+"text": "Your AMP page must be valid.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/amp"
+},
+{
+"id": "G-AMP-09",
+"kind": "must",
+"text": "If you add structured data, follow the structured data policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/amp"
+},
+{
+"id": "G-AMP-10",
+"kind": "should",
+"text": "AMP pages are not mobile-only; build your AMP pages with responsive design.",
+"check": "auto:html.viewport",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp"
+},
+{
+"id": "G-AMP-11",
+"kind": "should",
+"text": "If AMP supports all the functionality that you need, consider creating your pages as standalone AMP pages to support both desktop and mobile visitors for the same page.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/amp"
+},
+{
+"id": "G-ENHANCE-AMP-01",
+"kind": "should",
+"text": "Make your content discoverable by linking your pages.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-02",
+"kind": "must",
+"text": "Google Search requires that an AMP page links to a canonical page (a non-AMP version or the AMP page itself).",
+"check": "auto:canonical.missing",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-03",
+"kind": "should",
+"text": "Ensure users can experience the same content and complete the same actions on AMP pages as on the canonical pages, where possible.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-04",
+"kind": "should",
+"text": "Use the AMP Test Tool to ensure the page meets Google Search requirements for a valid AMP HTML document.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-05",
+"kind": "should",
+"text": "Use the same structured data markup across both the canonical and AMP pages.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-06",
+"kind": "should",
+"text": "Make sure your robots.txt file doesn't block your AMP page.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-08",
+"kind": "should",
+"text": "Follow the guidelines for hreflang for language and regional URLs.",
+"check": "auto:hreflang.invalid",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-09",
+"kind": "should",
+"text": "If customizing your CMS to generate AMP, follow these guidelines in addition to creating a basic AMP page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-10",
+"kind": "should",
+"text": "If generating AMP alongside a canonical non-AMP page, we recommend URL schemes like /myarticle/amp or /myarticle.amp.html.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-11",
+"kind": "should",
+"text": "Develop a structured data markup template based on the requirements for the type of content you publish.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-13",
+"kind": "should",
+"text": "Verify that your structured data parses correctly using the Rich Results Test.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-14",
+"kind": "should",
+"text": "Verify your complete AMP setup using the AMP Test Tool.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-ENHANCE-AMP-16",
+"kind": "should",
+"text": "Follow the Google Search guidelines for AMP pages.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/enhance-amp"
+},
+{
+"id": "G-REMOVE-AMP-03",
+"kind": "should",
+"text": "To remove AMP and non-AMP pages: delete both versions from your server or CMS, then use the Remove outdated content tool with both URLs.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/remove-amp"
+},
+{
+"id": "G-REMOVE-AMP-06",
+"kind": "must_not",
+"text": "Don't remove AMP content by deleting the content in the file: empty documents missing all markup are invalid, and Google continues to serve the oldest valid version.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/amp/remove-amp"
+},
+{
+"id": "G-REMOVE-AMP-07",
+"kind": "should",
+"text": "To remove only the AMP version: remove the rel=\"amphtml\" link from the canonical non-AMP page.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/amp/remove-amp"
+},
+{
+"id": "G-REMOVE-AMP-08",
+"kind": "should",
+"text": "Configure your server to return HTTP 301 or 302 for the removed AMP page.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/amp/remove-amp"
+},
+{
+"id": "G-REMOVE-AMP-09",
+"kind": "should",
+"text": "Configure a redirect from the removed AMP page to the canonical non-AMP page.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/amp/remove-amp"
+},
+{
+"id": "G-REMOVE-AMP-15",
+"kind": "should",
+"text": "If your CMS-hosted site doesn't redirect users to the canonical non-AMP page after AMP is disabled, contact your CMS provider.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/amp/remove-amp"
+},
+{
+"id": "G-VALIDATE-AMP-01",
+"kind": "should",
+"text": "Use the AMP Test Tool to ensure your AMP content is valid.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/validate-amp"
+},
+{
+"id": "G-VALIDATE-AMP-02",
+"kind": "should",
+"text": "For applicable AMP content types, use the Rich Results Test to verify structured data parses properly.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/validate-amp"
+},
+{
+"id": "G-VALIDATE-AMP-05",
+"kind": "should",
+"text": "If your AMP page doesn't appear in Search: make your page discoverable by linking your pages.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/validate-amp"
+},
+{
+"id": "G-VALIDATE-AMP-06",
+"kind": "should",
+"text": "If your AMP page doesn't appear in Search: add rel=\"amphtml\" to the canonical page.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/amp/validate-amp"
+},
+{
+"id": "G-VALIDATE-AMP-07",
+"kind": "should",
+"text": "If your AMP page doesn't appear in Search: add rel=\"amphtml\" to other non-AMP pages (for example, mobile).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/validate-amp"
+},
+{
+"id": "G-VALIDATE-AMP-08",
+"kind": "should",
+"text": "If your AMP page doesn't appear in Search: add rel=\"canonical\" to the AMP page.",
+"check": "auto:canonical.missing",
+"severity": "high",
+"page": "search/docs/crawling-indexing/amp/validate-amp"
+},
+{
+"id": "G-VALIDATE-AMP-09",
+"kind": "should",
+"text": "If your AMP page doesn't appear in Search: follow the Google Search guidelines for AMP pages.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/amp/validate-amp"
+},
+{
+"id": "G-VALIDATE-AMP-10",
+"kind": "should",
+"text": "If your AMP page doesn't appear in Search: edit robots.txt to allow Googlebot to crawl the canonical page, AMP page, and links in structured data (if applicable).",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/amp/validate-amp"
+},
+{
+"id": "G-VALIDATE-AMP-11",
+"kind": "should",
+"text": "If your AMP page doesn't appear in Search: remove all robots meta tags and X-Robots-Tag HTTP headers from your canonical and AMP content.",
+"check": "auto:meta.noindex",
+"severity": "high",
+"page": "search/docs/crawling-indexing/amp/validate-amp"
+},
+{
+"id": "G-VALIDATE-AMP-12",
+"kind": "should",
+"text": "If your AMP page doesn't appear in Search: ensure structured data follows the structured data guidelines for your page and feature type.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/amp/validate-amp"
+},
+{
+"id": "G-ASK-GOOGLE-TO-RECRAWL-07",
+"kind": "should",
+"text": "If you have large numbers of URLs, submit a sitemap (helpful for new sites and site moves; can include alternate language, video, image, and news metadata).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/ask-google-to-recrawl"
+},
+{
+"id": "G-BLOCK-INDEXING-02",
+"kind": "must",
+"text": "For noindex to be effective, the page or resource must not be blocked by robots.txt and must be accessible to the crawler; otherwise it can still appear in results.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/block-indexing"
+},
+{
+"id": "G-BLOCK-INDEXING-07",
+"kind": "should",
+"text": "To prevent all search engines that support noindex from indexing a page, place <meta name=\"robots\" content=\"noindex\"> in the <head>; use name=\"googlebot\" to target only Google web crawlers.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/block-indexing"
+},
+{
+"id": "G-BLOCK-INDEXING-12",
+"kind": "must",
+"text": "To let Google see noindex on a page blocked by robots.txt, edit robots.txt to unblock it.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/block-indexing"
+},
+{
+"id": "G-BLOCK-INDEXING-13",
+"kind": "should",
+"text": "Make sure the noindex rule is visible to Googlebot; test with the URL Inspection tool.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/block-indexing"
+},
+{
+"id": "G-CANONICALIZATION-06",
+"kind": "should",
+"text": "For regional variants in the same language at different URLs, use both canonicalization and hreflang.",
+"check": "auto:hreflang.invalid",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/canonicalization"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-05",
+"kind": "must_not",
+"text": "Don't use the robots.txt file for canonicalization; Google may still index disallowed URLs without their content.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-07",
+"kind": "must_not",
+"text": "Don't specify different URLs as canonical for the same page using different techniques (e.g. one URL in a sitemap and another in rel=\"canonical\").",
+"check": "auto:canonical.multiple",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-08",
+"kind": "must_not",
+"text": "Don't specify a URL fragment as canonical; Google generally doesn't support URL fragments.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-09",
+"kind": "should",
+"text": "Do include a rel=\"canonical\" link on the canonical page itself (self-referential canonical).",
+"check": "auto:canonical.missing",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-10",
+"kind": "should_not",
+"text": "We don't recommend noindex to prevent selection of a canonical within a single site, as it completely blocks the page from Search; rel=\"canonical\" is preferred.",
+"check": "auto:meta.noindex",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-11",
+"kind": "should",
+"text": "If using hreflang, specify a canonical page in the same language, or the best possible substitute language.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-12",
+"kind": "should",
+"text": "When linking within your site, link to the canonical URL rather than a duplicate URL.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-13",
+"kind": "should",
+"text": "With client-side rendering, specify the canonical URL in the HTML source and make sure JavaScript doesn't change it; if you can't, leave it out of the source and set it only with JavaScript.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-16",
+"kind": "should",
+"text": "Use permanent redirects as a canonical method only when deprecating a duplicate page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-17",
+"kind": "should",
+"text": "If a variant is an AMP page, follow the AMP guidelines to indicate the canonical page and AMP variant.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-19",
+"kind": "should",
+"text": "Choose one of link element or HTTP header; using both is supported but more error prone.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-20",
+"kind": "should",
+"text": "Add <link rel=\"canonical\"> pointing to the canonical page in the <head> of duplicate pages (and the same self-referential element on the canonical page).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-21",
+"kind": "should",
+"text": "If the canonical page has a mobile variant on a separate URL, add a rel=\"alternate\" link element with media pointing to the mobile version.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-22",
+"kind": "should",
+"text": "Add any hreflang or other elements appropriate for the page.",
+"check": "auto:hreflang.invalid",
+"severity": "low",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-23",
+"kind": "should",
+"text": "Use absolute paths rather than relative paths with rel=\"canonical\"; relative paths are supported but not recommended.",
+"check": "auto:canonical.relative",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-24",
+"kind": "must",
+"text": "The rel=\"canonical\" link element is only accepted in the <head>; make sure at least the <head> section is valid HTML.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-25",
+"kind": "should",
+"text": "If you add rel=\"canonical\" with JavaScript, inject the canonical link element properly.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-28",
+"kind": "should",
+"text": "Use absolute URLs in the rel=\"canonical\" HTTP header.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-29",
+"kind": "should",
+"text": "Pick a canonical URL for each page and submit them in a sitemap; all listed pages are suggested as canonicals and Google decides which are duplicates.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-31",
+"kind": "should",
+"text": "Use redirects to get rid of existing duplicate pages; for the quickest effect use HTTP (server-side) redirects.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-32",
+"kind": "should",
+"text": "Pick one of the URL variants (e.g. /home, home subdomain, www) as canonical and redirect the others to it.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-36",
+"kind": "avoid",
+"text": "Avoid bad TLS/SSL certificates and HTTPS-to-HTTP redirects; they cause Google to prefer HTTP very strongly, and HSTS cannot override this.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-37",
+"kind": "must_not",
+"text": "Don't include the HTTP version of pages in your sitemap or hreflang annotations rather than the HTTPS version.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-38",
+"kind": "avoid",
+"text": "Don't implement the SSL/TLS certificate for the wrong host variant; it must match your complete site URL or be a wildcard certificate.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-40",
+"kind": "should",
+"text": "Google encourages you to use the canonicalization methods, although none of them are required.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-42",
+"kind": "must",
+"text": "The SSL/TLS certificate must match your complete site URL, or be a wildcard certificate that can be used for multiple subdomains on a domain.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONSOLIDATE-DUPLICATE-URLS-43",
+"kind": "should",
+"text": "Use the appropriate link annotations to specify alternate versions of a page, e.g. link rel=\"alternate\" hreflang for language and country annotations (not rel=\"canonical\").",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/consolidate-duplicate-urls"
+},
+{
+"id": "G-CONTROL-WHAT-YOU-SHARE-07",
+"kind": "must",
+"text": "If you have confidential or private content on your site, you need to password protect it to ensure only authorized users can access it. This also prevents it from appearing in Google Search, or eventually removes it from search results.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/control-what-you-share"
+},
+{
+"id": "G-DYNAMIC-RENDERING-01",
+"kind": "should_not",
+"text": "Dynamic rendering was a workaround and not a long-term solution for problems with JavaScript-generated content in search engines; it is not a recommended solution because it creates additional complexities and resource requirements.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/dynamic-rendering"
+},
+{
+"id": "G-DYNAMIC-RENDERING-02",
+"kind": "should",
+"text": "Use server-side rendering, static rendering, or hydration as a solution instead of dynamic rendering.",
+"check": "auto:render.client_side",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/dynamic-rendering"
+},
+{
+"id": "G-DYNAMIC-RENDERING-06",
+"kind": "should",
+"text": "With dynamic rendering, serve similar content to users and crawlers: Googlebot generally doesn't consider dynamic rendering cloaking as long as it produces similar content.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/javascript/dynamic-rendering"
+},
+{
+"id": "G-DYNAMIC-RENDERING-08",
+"kind": "should_not",
+"text": "Don't use dynamic rendering to serve completely different content to users and crawlers (for example a page about cats to users and about dogs to crawlers); this can be considered cloaking.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/javascript/dynamic-rendering"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-04",
+"kind": "should",
+"text": "Optionally, collect and audit JavaScript errors encountered by users, including Googlebot, to identify issues that may affect how content is rendered. Some error types, such as parse errors, cannot be logged with a global error handler.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-05",
+"kind": "should",
+"text": "Make sure to prevent soft 404 errors, especially in single-page applications: redirect to a URL where the server responds with a 404 status code, or add or change the robots meta tag to noindex.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-07",
+"kind": "should",
+"text": "Expect Googlebot to decline user permission requests; provide a way for users to access your content without being forced to grant a permission (for example camera access).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-08",
+"kind": "must_not",
+"text": "Don't use URL fragments to load different content; the AJAX-crawling scheme has been deprecated since 2015, so you can't rely on fragments to work with Googlebot.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-09",
+"kind": "should",
+"text": "Use the History API to load different content based on the URL in a SPA.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-10",
+"kind": "must_not",
+"text": "Don't rely on data persistence to serve content: WRS does not retain state across page loads (Local Storage, Session Storage and HTTP Cookies are cleared across page loads).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-11",
+"kind": "should",
+"text": "Use content fingerprinting (e.g. main.2bb85551.js) to avoid caching issues: Googlebot caches aggressively and WRS may ignore caching headers, leading to outdated JavaScript or CSS.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-12",
+"kind": "should",
+"text": "Ensure your application uses feature detection for all critical APIs it needs and provide a fallback behavior or polyfill where applicable (for example, Googlebot doesn't support WebGL).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-13",
+"kind": "should",
+"text": "Make sure your content works with HTTP connections: Googlebot does not support other connection types such as WebSockets or WebRTC; provide an HTTP fallback and use robust error handling and feature detection.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-14",
+"kind": "should",
+"text": "Make sure web components render as expected: check with the Rich Results Test or URL Inspection Tool that the rendered HTML has all content you expect. WRS flattens the light DOM and shadow DOM.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-15",
+"kind": "should",
+"text": "If web components don't use the <slot> mechanism for light DOM content, consult the component's documentation or use another web component.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-16",
+"kind": "should",
+"text": "If you use a JavaScript-based paywall, make sure it only provides the full content once the subscription status is confirmed; including full content in the server response and hiding it with JavaScript isn't a reliable way to limit access.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-FIX-SEARCH-JAVASCRIPT-19",
+"kind": "should_not",
+"text": "If you output JavaScript errors into the page for debugging, you probably don't want to show such errors to users or have them indexed by Googlebot.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/javascript/fix-search-javascript"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-09",
+"kind": "should",
+"text": "Server-side or pre-rendering is still a great idea because it makes your website faster for users and crawlers, and not all bots can run JavaScript.",
+"check": "auto:render.client_side",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-10",
+"kind": "should",
+"text": "Use unique, descriptive <title> elements and meta descriptions.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-12",
+"kind": "should_not",
+"text": "If you set the canonical URL with JavaScript, don't change it to something other than the URL specified as canonical in the original HTML.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-13",
+"kind": "should",
+"text": "The best way to set the canonical URL is HTML; if you have to use JavaScript, always set the same value as in the original HTML.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-15",
+"kind": "should",
+"text": "Make sure your code is compatible with Google: Google has limitations regarding which APIs and JavaScript features it supports.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-16",
+"kind": "should",
+"text": "Use differential serving and polyfills if you feature-detect a missing browser API you need.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-17",
+"kind": "should",
+"text": "Since some browser features cannot be polyfilled, check the polyfill documentation for potential limitations.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-18",
+"kind": "should",
+"text": "Use a meaningful HTTP status code to tell Googlebot if a page can't be crawled or indexed, like 404 for a page not found or 401 for pages behind a login.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-20",
+"kind": "should",
+"text": "To avoid soft 404 errors with client-side rendering and routing, either use a JavaScript redirect to a URL for which the server responds with 404 (for example /not-found), or add <meta name=\"robots\" content=\"noindex\"> to error pages using JavaScript.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-22",
+"kind": "should",
+"text": "For single-page applications with client-side routing, use the History API to implement routing between views.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-23",
+"kind": "must_not",
+"text": "Don't use fragments to load different page content (e.g. href=\"#/products\"): Googlebot can't reliably resolve these URLs.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-24",
+"kind": "should_not",
+"text": "Google doesn't recommend using JavaScript to inject a rel=\"canonical\" link tag, though it is possible and Google Search picks up the injected canonical when rendering.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-25",
+"kind": "should",
+"text": "When injecting rel=\"canonical\" with JavaScript, make sure it is the only rel=\"canonical\" link tag on the page; don't create multiple tags or change an existing one. Conflicting or multiple tags may lead to unexpected results.",
+"check": "auto:canonical.multiple",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-28",
+"kind": "must_not",
+"text": "If you want the page indexed, don't use a noindex tag in the original page code.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-29",
+"kind": "should",
+"text": "Use content fingerprinting (filename contains a content fingerprint, like main.2bb85551.js) for long-lived caching, as Googlebot caches aggressively and WRS may ignore caching headers and use outdated JavaScript or CSS.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-31",
+"kind": "should",
+"text": "Test your JavaScript-generated structured data implementation to avoid issues.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-33",
+"kind": "should",
+"text": "Use a Slot element to make sure both light DOM and shadow DOM content is displayed in the rendered HTML.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-JAVASCRIPT-SEO-BASICS-34",
+"kind": "should",
+"text": "Use lazy-loading to only load images when the user is about to see them, implemented in a search-friendly way (follow the lazy-loading guidelines).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/javascript-seo-basics"
+},
+{
+"id": "G-LAZY-LOADING-02",
+"kind": "should",
+"text": "Make sure your lazy-loading implementation loads all relevant content whenever it is visible in the viewport (e.g. browser built-in lazy-loading, IntersectionObserver with polyfill, or a library that loads data when it enters the viewport).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/lazy-loading"
+},
+{
+"id": "G-LAZY-LOADING-03",
+"kind": "should_not",
+"text": "Don't rely on user actions such as scrolling or clicking to load content: Google Search does not interact with your page.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/lazy-loading"
+},
+{
+"id": "G-LAZY-LOADING-04",
+"kind": "must_not",
+"text": "Don't add lazy-loading to content that is likely to be immediately visible when a user opens a page.",
+"check": "auto:cwv.lcp",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/lazy-loading"
+},
+{
+"id": "G-LAZY-LOADING-05",
+"kind": "should",
+"text": "Test your lazy-loading implementation.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/lazy-loading"
+},
+{
+"id": "G-LAZY-LOADING-06",
+"kind": "should",
+"text": "For indexable infinite scroll, support paginated loading: give each chunk its own persistent, unique URL.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/lazy-loading"
+},
+{
+"id": "G-LAZY-LOADING-07",
+"kind": "should",
+"text": "Ensure the content shown on each URL remains the same every time it's loaded (for example, use absolute page numbers such as ?page=12).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/lazy-loading"
+},
+{
+"id": "G-LAZY-LOADING-08",
+"kind": "avoid",
+"text": "Avoid relative elements like ?date=yesterday in paginated URLs.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/lazy-loading"
+},
+{
+"id": "G-LAZY-LOADING-09",
+"kind": "should",
+"text": "Link sequentially to the individual URLs so search engines can discover the URLs in a paginated set.",
+"check": "auto:links.not_crawlable",
+"severity": "high",
+"page": "search/docs/crawling-indexing/javascript/lazy-loading"
+},
+{
+"id": "G-LAZY-LOADING-10",
+"kind": "should",
+"text": "When a new chunk is loaded on scroll and becomes the primary visible element, update the displayed URL using the History API.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/lazy-loading"
+},
+{
+"id": "G-LAZY-LOADING-11",
+"kind": "should",
+"text": "Use the URL Inspection Tool to check that content is in the rendered HTML; image and video URLs should appear in the src attribute of <img> or <video> elements there.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/javascript/lazy-loading"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-02",
+"kind": "should",
+"text": "A mobile version isn't required for inclusion in Google's Search results, but it is very strongly recommended.",
+"check": "auto:html.viewport",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-03",
+"kind": "should",
+"text": "Create a mobile-friendly website using one of three configurations: responsive design, dynamic serving, or separate URLs.",
+"check": "auto:html.viewport",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-04",
+"kind": "should",
+"text": "Google recommends Responsive Web Design (same HTML on the same URL regardless of device) because it's the easiest pattern to implement and maintain.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-08",
+"kind": "should",
+"text": "Make sure Google can access and render your mobile page content and resources.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-09",
+"kind": "should",
+"text": "Use the same robots meta tags on the mobile and desktop site; a different tag (especially noindex or nofollow) on mobile may cause Google to fail to crawl and index the page.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-10",
+"kind": "must_not",
+"text": "Don't lazy-load primary content upon user interaction (swiping, clicking, typing); Google won't load it. Make sure Google can see lazy-loaded content.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-11",
+"kind": "should",
+"text": "Let Google crawl your resources: don't block URLs you want crawled (including mobile-specific resource URLs) with disallow rules.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-12",
+"kind": "should",
+"text": "Make sure your mobile site contains the same content as your desktop site; primary content should be equivalent, since indexing comes from the mobile site.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-15",
+"kind": "should",
+"text": "Use the same clear and meaningful headings on the mobile site as on the desktop site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-16",
+"kind": "should",
+"text": "If you have structured data, make sure it's present and the same on both the mobile and desktop versions.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-17",
+"kind": "should",
+"text": "If you have to prioritize which structured data types to add to your mobile site, start with Breadcrumb, Product, and VideoObject.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-18",
+"kind": "should",
+"text": "Use correct URLs in structured data: update URLs on the mobile versions to the mobile URLs.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-20",
+"kind": "should",
+"text": "Make sure the title element and meta description are equivalent across both versions of your site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-21",
+"kind": "should",
+"text": "Don't let ads harm your mobile page ranking: follow the Better Ads Standard on mobile (for example, ads at the top can take up too much room).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-22",
+"kind": "should",
+"text": "Provide high quality images; don't use images that are too small or low resolution on the mobile site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-23",
+"kind": "should_not",
+"text": "Use a supported image format and tag; don't use unsupported formats or tags (Google supports SVG images but can't index a .jpg in the <image> tag inside an inline SVG).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-24",
+"kind": "should_not",
+"text": "Don't use image URLs that change every time the page loads.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-25",
+"kind": "should",
+"text": "Make sure the mobile site has the same alt text for images as the desktop site and use descriptive alt text.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-26",
+"kind": "should",
+"text": "Use the same titles, captions, filenames, and text relevant to images on the mobile site as on the desktop site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-27",
+"kind": "should",
+"text": "To avoid temporary image traffic loss, use the same image URLs across both desktop and mobile versions.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-28",
+"kind": "should_not",
+"text": "Don't use video URLs that change every time the page loads.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-29",
+"kind": "should",
+"text": "Use a supported video format and put videos in supported tags (<video>, <embed>, or <object>).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-30",
+"kind": "should",
+"text": "Use the same video structured data on both the mobile and desktop site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-31",
+"kind": "should",
+"text": "Place the video in an easy to find position on the mobile page; requiring users to scroll down too much might harm its ranking.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-32",
+"kind": "should",
+"text": "Separate URLs: make sure the error page status is the same on desktop and mobile; if desktop serves content and mobile serves an error page, the page will be missing from the index.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-33",
+"kind": "should",
+"text": "Separate URLs: make sure your mobile version doesn't have URL fragments (#); fragment URLs are mostly not indexable and would be missing from the index.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-34",
+"kind": "should",
+"text": "Separate URLs: ensure desktop pages with different content have equivalent mobile versions; if different URLs redirect to the same URL (e.g. the home page) on mobile, all these pages will be missing from the index.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-36",
+"kind": "must",
+"text": "Separate URLs with rel=hreflang: link mobile and desktop URLs separately; mobile hreflang must point to mobile URLs and desktop hreflang to desktop URLs.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-37",
+"kind": "should",
+"text": "Ensure your mobile site has enough capacity to handle a potential increase in crawl rate.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-38",
+"kind": "should",
+"text": "Verify your robots.txt rules work as intended for both versions; in most cases use the same rules for mobile and desktop. Verify that robots meta tags also work as intended on both versions.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-39",
+"kind": "should",
+"text": "Use correct rel=canonical and rel=alternate link elements: the desktop URL is always the canonical and the mobile version is its alternate; the mobile page's rel=canonical points to the desktop URL.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-40",
+"kind": "should",
+"text": "The desktop page includes a self-referencing rel=canonical and a rel=\"alternate\" media=\"only screen and (max-width: 640px)\" link pointing to the mobile URL.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-43",
+"kind": "should",
+"text": "Make sure images on the mobile site follow the image best practices.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-44",
+"kind": "should",
+"text": "Make sure videos on the mobile site follow the video best practices.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-45",
+"kind": "should",
+"text": "Use the URL Inspection tool to check that the content is visible on the rendered page (how Google sees your page).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-46",
+"kind": "must_not",
+"text": "Don't use the noindex or nofollow tag on the mobile page (otherwise Google won't index the page, or crawl and index its images, under mobile-first indexing).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing"
+},
+{
+"id": "G-BUILD-SITEMAP-05",
+"kind": "must",
+"text": "All supported formats limit a single sitemap to 50MB (uncompressed) or 50,000 URLs. If you have a larger file or more URLs, you must break your sitemap into multiple sitemaps.",
+"check": "auto:sitemap.limits",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-08",
+"kind": "must",
+"text": "The sitemap file must be UTF-8 encoded.",
+"check": "auto:sitemap.xml_invalid",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-10",
+"kind": "should",
+"text": "We recommend posting your sitemaps at the site root, so they can affect all files on the site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-11",
+"kind": "should",
+"text": "Use fully-qualified, absolute URLs in your sitemaps (not relative URLs such as /mypage.html). Google will attempt to crawl your URLs exactly as listed.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-12",
+"kind": "should",
+"text": "Include in your sitemap the URLs that you want to see in Google's search results (Google generally shows the canonical URLs, which you can influence with sitemaps).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-13",
+"kind": "should",
+"text": "If you have different URLs for mobile and desktop versions of a page, we recommend pointing to only one version in a sitemap; if you point to both, annotate your URLs to indicate the desktop and mobile versions.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-14",
+"kind": "must",
+"text": "As with all XML files, all tag values in XML sitemaps must be entity escaped.",
+"check": "auto:sitemap.xml_invalid",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-17",
+"kind": "must",
+"text": "The <lastmod> value must use W3C Datetime format, as specified by the Sitemaps protocol. You can omit the time portion (defaults to midnight UTC), but if you include a time, you must also specify a time zone offset or the date is treated as invalid.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-18",
+"kind": "should",
+"text": "The <lastmod> value should reflect the date and time of the last significant update to the page. An update to the main content, the structured data, or links on the page is generally considered significant; an update to the copyright date is not.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-23",
+"kind": "must",
+"text": "As with all XML files, all tag values in RSS, mRSS, and Atom sitemaps must be entity escaped.",
+"check": "auto:sitemap.xml_invalid",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-24",
+"kind": "should",
+"text": "A text sitemap contains one URL per line.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-25",
+"kind": "must_not",
+"text": "Don't put anything other than URLs in the text sitemap file.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-26",
+"kind": "must",
+"text": "You can name the text sitemap file anything you want, provided it has a .txt extension (for instance, sitemap.txt).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-27",
+"kind": "should",
+"text": "Include the canonical URL you prefer in the sitemap instead of all URLs that lead to the same content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-28",
+"kind": "should",
+"text": "For sitemaps with less than a few dozen URLs you can create the sitemap manually; with more than a few dozen URLs, automatically generate it (or let your CMS generate it).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-29",
+"kind": "must",
+"text": "A manually created sitemap file can be named anything as long as the characters are allowed in a URL.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-30",
+"kind": "avoid",
+"text": "Avoid word processors that can convert straight quotes into curly quotes and cause XML parsing errors (or turn off curly quotes).",
+"check": "auto:sitemap.xml_invalid",
+"severity": "low",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-31",
+"kind": "should",
+"text": "The best way to generate a large sitemap is to have your website software generate it for you.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-33",
+"kind": "must",
+"text": "If the sitemap becomes too large, you must split it into smaller sitemaps.",
+"check": "auto:sitemap.limits",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-40",
+"kind": "should",
+"text": "For cross-submission with robots.txt, create one or more sitemaps for each individual site and include in each sitemap file only URLs from that particular site.",
+"check": "auto:sitemap.cross_host",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-41",
+"kind": "should",
+"text": "Upload all cross-submitted sitemaps to a single site you have control over.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-BUILD-SITEMAP-42",
+"kind": "should",
+"text": "For each individual site, make sure that its robots.txt file references the sitemap for that individual site.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/build-sitemap"
+},
+{
+"id": "G-COMBINE-SITEMAP-EXTENSIONS-01",
+"kind": "must",
+"text": "For each sitemap extension you use, specify the respective namespace with the xmlns attribute of the urlset tag.",
+"check": "auto:sitemap.xml_invalid",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/combine-sitemap-extensions"
+},
+{
+"id": "G-COMBINE-SITEMAP-EXTENSIONS-03",
+"kind": "should",
+"text": "Follow the implementation details from the documentation of each sitemap extension you use (image, news, video, hreflang).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/combine-sitemap-extensions"
+},
+{
+"id": "G-COMBINE-SITEMAP-EXTENSIONS-04",
+"kind": "should",
+"text": "To combine extensions, add the tags from the extensions you're using, one after the other, to the appropriate <url> tag.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/combine-sitemap-extensions"
+},
+{
+"id": "G-COMBINE-SITEMAP-EXTENSIONS-06",
+"kind": "should",
+"text": "Keep in mind the general sitemap best practices, especially the file size limits: combining sitemap extensions increases the file size of your sitemap significantly.",
+"check": "auto:sitemap.limits",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/combine-sitemap-extensions"
+},
+{
+"id": "G-NEWS-SITEMAP-02",
+"kind": "should",
+"text": "General sitemap best practices also apply to news sitemaps.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-03",
+"kind": "should",
+"text": "Update your news sitemap with fresh articles as they're published. Google News crawls news sitemaps as often as it crawls the rest of your site.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-04",
+"kind": "must_not",
+"text": "Don't create a new sitemap with each update.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-05",
+"kind": "should",
+"text": "Only include recent URLs for articles created in the last two days; once older than two days, either remove those URLs from the news sitemap or remove the <news:news> metadata from them.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-07",
+"kind": "must",
+"text": "Required tags: <news:news>, <news:publication>, <news:name>, <news:language>, <news:publication_date>, <news:title> (namespace http://www.google.com/schemas/sitemap-news/0.9).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-08",
+"kind": "must",
+"text": "Each url tag can have only one news:news tag.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-09",
+"kind": "must",
+"text": "A sitemap may have up to 1,000 news:news tags; if there are more, split your sitemap into several smaller sitemaps.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-10",
+"kind": "must",
+"text": "Each <news:news> parent tag may only have one <news:publication> tag.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-11",
+"kind": "must",
+"text": "<news:name> must exactly match the publication name as it appears on your articles on news.google.com, omitting anything in parentheses.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-12",
+"kind": "must",
+"text": "<news:language> is the language of your publication: an ISO 639 language code (two or three letters). Exception: zh-cn for Simplified Chinese, zh-tw for Traditional Chinese.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-13",
+"kind": "must",
+"text": "<news:publication_date> is in W3C format: YYYY-MM-DD, YYYY-MM-DDThh:mmTZD, YYYY-MM-DDThh:mm:ssTZD or YYYY-MM-DDThh:mm:ss.sTZD.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-14",
+"kind": "must",
+"text": "Specify the original date and time when the article was first published on your site; don't specify the time when you added the article to your sitemap.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-15",
+"kind": "should",
+"text": "In <news:title> include the title of the article as it appears on your site (Google may shorten it for space reasons).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-16",
+"kind": "must_not",
+"text": "Don't include the author name, publication name, or publication date in the <news:title> tag.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-NEWS-SITEMAP-17",
+"kind": "should",
+"text": "If you are a news publisher, use news sitemaps to tell Google about your news articles and additional information about them.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/sitemaps/news-sitemap"
+},
+{
+"id": "G-OVERVIEW-06",
+"kind": "should",
+"text": "To keep a page out of Google Search, block indexing with noindex.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/sitemaps/overview"
+},
+{
+"id": "G-OVERVIEW-07",
+"kind": "should",
+"text": "You might need a sitemap if your site is large, is new with few external links, or has a lot of rich media content (video, images) or is shown in Google News; in most cases your site will benefit from having a sitemap.",
+"check": "auto:robots.no_sitemap",
+"severity": "low",
+"page": "search/docs/crawling-indexing/sitemaps/overview"
+},
+{
+"id": "G-SPECIAL-TAGS-02",
+"kind": "should",
+"text": "Use the description meta tag to provide a short description of the page; in some situations it is used in the snippet shown in search results.",
+"check": "auto:meta.description_missing",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/special-tags"
+},
+{
+"id": "G-SPECIAL-TAGS-10",
+"kind": "must",
+"text": "The values of the name and content attributes of google-site-verification must match exactly what is provided to you (including upper and lower case).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/special-tags"
+},
+{
+"id": "G-SPECIAL-TAGS-11",
+"kind": "should",
+"text": "Surround the value of the content attribute in the http-equiv Content-Type meta tag with quotes, otherwise the charset attribute may be interpreted incorrectly.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/special-tags"
+},
+{
+"id": "G-SPECIAL-TAGS-12",
+"kind": "should",
+"text": "We recommend using Unicode/UTF-8 where possible.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/special-tags"
+},
+{
+"id": "G-SPECIAL-TAGS-13",
+"kind": "should",
+"text": "Meta refresh is not supported by all browsers and can be confusing to the user; we recommend using a server-side 301 redirect instead.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/special-tags"
+},
+{
+"id": "G-SPECIAL-TAGS-19",
+"kind": "must",
+"text": "To ensure machine readability, the head section must be valid HTML, with all parent tags closed accordingly.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/special-tags"
+},
+{
+"id": "G-SPECIAL-TAGS-22",
+"kind": "avoid",
+"text": "We recommend that you avoid using JavaScript to inject or change meta tags whenever possible; if you must, test your implementations thoroughly.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/special-tags"
+},
+{
+"id": "G-URL-STRUCTURE-01",
+"kind": "must",
+"text": "Use a crawlable URL structure that meets Google's requirements; otherwise Google Search will likely crawl your site inefficiently (extremely high crawl rates, or not at all).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-02",
+"kind": "must",
+"text": "Follow IETF STD 66: characters defined by the standard as reserved must be percent encoded.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-03",
+"kind": "must_not",
+"text": "Don't use URL fragments to change the content of a page (Google Search generally doesn't support fragments); if using JavaScript to change content, use the History API.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-04",
+"kind": "must",
+"text": "Use an equal sign (=) to separate key-value pairs and an ampersand (&) to add additional parameters; for multiple values of one key use a character that doesn't conflict with IETF STD 66, such as a comma. Don't use colons/brackets or commas/double commas instead.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-05",
+"kind": "should",
+"text": "Create a simple URL structure, organizing content so URLs are constructed logically and intelligibly to humans.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-06",
+"kind": "should",
+"text": "When possible, use readable words rather than long ID numbers in URLs.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-07",
+"kind": "should",
+"text": "Use words in your audience's language in the URL (and, if applicable, transliterated words).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-08",
+"kind": "should",
+"text": "Use percent encoding in links' href attributes as necessary: unreserved ASCII characters may be left unencoded; characters in the non-ASCII range should be percent encoded.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-09",
+"kind": "should",
+"text": "We recommend separating words in your URLs, when possible, with hyphens (-) instead of underscores (_) and not joining words together; for historical reasons we don't recommend underscores.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-10",
+"kind": "should",
+"text": "Whenever possible, shorten URLs by trimming parameters that don't change the content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-11",
+"kind": "should",
+"text": "URLs are case sensitive (/APPLE and /apple are distinct); if your server treats upper and lower case the same, convert all text to the same case.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-12",
+"kind": "should",
+"text": "For multi-regional sites, consider a URL structure that makes geotargeting easy (country-specific domain, or country-specific subdirectory with a gTLD).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-13",
+"kind": "avoid",
+"text": "Avoid overly complex URLs, especially with multiple parameters, that create unnecessarily high numbers of URLs pointing to identical or similar content (Googlebot may consume more bandwidth or be unable to index all content).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-14",
+"kind": "avoid",
+"text": "Additive filtering of item sets explodes the number of URLs; Googlebot only needs a small number of lists from which it can reach each item page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-15",
+"kind": "avoid",
+"text": "Wherever possible, avoid session IDs in URLs and consider using cookies instead (irrelevant referral, sorting and session parameters create many URLs).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-16",
+"kind": "should",
+"text": "Consider using robots.txt to block Googlebot's access to these problematic URLs.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-17",
+"kind": "should",
+"text": "If your site has an infinite calendar, add a nofollow attribute to links to dynamically created future calendar pages.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-18",
+"kind": "should",
+"text": "Use root-relative URLs in links instead of parent-relative ones, which can create infinite spaces if the server doesn't return the right status for nonexistent pages.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-19",
+"kind": "should",
+"text": "Consider blocking dynamic URLs with robots.txt, such as search result URLs or URLs that can create infinite spaces (calendars, ordering and filtering functions).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-URL-STRUCTURE-20",
+"kind": "should",
+"text": "If your site has faceted navigation, manage crawling of faceted navigation URLs.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing/url-structure"
+},
+{
+"id": "G-VALID-PAGE-METADATA-01",
+"kind": "should",
+"text": "Use valid HTML for page metadata so Google can use it as documented; errors in markup can cause problems with how metadata is used.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/valid-page-metadata"
+},
+{
+"id": "G-VALID-PAGE-METADATA-03",
+"kind": "must",
+"text": "The <head> element must only contain: title, meta, link, script, style, base, noscript, template.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/valid-page-metadata"
+},
+{
+"id": "G-VALID-PAGE-METADATA-04",
+"kind": "should_not",
+"text": "Don't use invalid elements such as iframe or img in <head>; if you must, place them after the elements you want Google to see (Google assumes the end of <head> at the first invalid element).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/crawling-indexing/valid-page-metadata"
+},
+{
+"id": "G-DEBUG-08",
+"kind": "should",
+"text": "On an access error in a Google testing tool: check that the page isn't protected by robots.txt and doesn't require a login.",
+"check": "manual",
+"severity": "low",
+"page": "search/help/debug"
+},
+{
+"id": "G-DEBUG-09",
+"kind": "should",
+"text": "Try accessing the page from outside your firewall, on another computer, or using Chrome in Incognito mode.",
+"check": "auto:http.status",
+"severity": "low",
+"page": "search/help/debug"
+}
+]

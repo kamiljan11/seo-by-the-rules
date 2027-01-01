@@ -1,0 +1,5642 @@
+[
+{
+"id": "G-CAROUSEL-01",
+"kind": "must",
+"text": "To be eligible for a host carousel rich result, add ItemList structured data in combination with a supported feature: Course list, Movie, Recipe, or Restaurant.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-04",
+"kind": "must",
+"text": "Add the required properties, and the required properties for the specific content type the carousel is about (Course, Movie, Recipe, Restaurant). You must include the required properties for your content to be eligible for display as a rich result.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-05",
+"kind": "should",
+"text": "Make sure pages with structured data are accessible to Google and not blocked by robots.txt, the noindex tag, or login requirements.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-06",
+"kind": "should",
+"text": "To keep Google informed of future changes, submit a sitemap.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-07",
+"kind": "must",
+"text": "On a summary page, each ListItem has only three properties: @type (ListItem), position and url (page with full details about that item).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-08",
+"kind": "must",
+"text": "Each detail page must contain valid structured data for the supported content type the list is about.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-09",
+"kind": "must",
+"text": "Follow Search Essentials and general structured data guidelines to be eligible for a carousel rich result.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-10",
+"kind": "must",
+"text": "All items in the list must be of the same type; don't mix different types.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-11",
+"kind": "must",
+"text": "Carousel structured data must be complete and contain all the items listed on the page.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-12",
+"kind": "must",
+"text": "The text visible to the user must be similar to the information in the structured data on the page.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-14",
+"kind": "should",
+"text": "Validate your code with the Rich Results Test; on summary pages verify it yourself, including validating each URL in the list.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-15",
+"kind": "must",
+"text": "itemListElement must contain two or more ListItem elements.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-16",
+"kind": "must",
+"text": "Include the required ItemList property itemListElement (ListItem list).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-17",
+"kind": "must",
+"text": "On a summary page, all URLs in the list must point to different pages on the same domain.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-18",
+"kind": "must",
+"text": "On an all-in-one page, all URLs must point to an anchor on the page hosting the list structured data.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-19",
+"kind": "must",
+"text": "Summary page ListItem required properties: position (Integer, 1-based) and url (canonical URL of the item detail page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-20",
+"kind": "must",
+"text": "All URLs in the list must be unique and live on the same domain (same domain or sub/super domain as the current page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-21",
+"kind": "must",
+"text": "All-in-one ListItem required: item (Thing) with item.name, item.url and all other properties required for that data type.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-22",
+"kind": "must",
+"text": "item.name is the string name shown as the item's title in the carousel.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-24",
+"kind": "must",
+"text": "item.url must be the fully-qualified URL of the current page plus an anchor, with a matching HTML anchor (<a>, name or id) near the user-visible text.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-25",
+"kind": "must",
+"text": "All-in-one ListItem required: position (Integer, 1-based).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-28",
+"kind": "should",
+"text": "Deploy a few pages that include your structured data and use the URL Inspection tool to test how Google sees them; if the page looks okay, ask Google to recrawl your URLs.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-31",
+"kind": "should",
+"text": "Add the recommended properties for the specific content type the carousel is about (Course, Movie, Recipe, Restaurant).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-CAROUSEL-32",
+"kind": "should",
+"text": "In the summary page pattern, the summary page has a short description of each item, and each description points to a separate details page focused entirely on one item.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/carousel"
+},
+{
+"id": "G-EVENT-03",
+"kind": "must",
+"text": "You must include the required properties for your content to be eligible for display in enhanced search results.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-04",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-05",
+"kind": "should",
+"text": "Consider also fixing any non-critical issues flagged by the Rich Results Test; they can help improve the quality of your structured data (not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-07",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-09",
+"kind": "should",
+"text": "To keep Google informed of future changes, we recommend that you submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-11",
+"kind": "must",
+"text": "Follow the technical, content and date/time guidelines, Search Essentials and general structured data guidelines; violations may lead to manual action (fix, then submit for reconsideration).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-12",
+"kind": "must",
+"text": "The target page must contain structured data items from event types on schema.org.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-13",
+"kind": "must",
+"text": "Each event MUST have a unique URL (a leaf page) and markup on that URL.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-14",
+"kind": "should",
+"text": "The event experience only supports pages focusing on a single event; add markup to event posting pages instead of pages listing schedules or multiple events.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-15",
+"kind": "must",
+"text": "If an event runs over several days, specify both the start and end dates.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-16",
+"kind": "must",
+"text": "If there are several performances on different days with individual tickets, add a separate Event element for each performance.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-17",
+"kind": "must",
+"text": "Each event must accurately describe the event name, start date, and location.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-18",
+"kind": "must_not",
+"text": "Don't promote non-event products or services (e.g. trip packages) as events.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-19",
+"kind": "must_not",
+"text": "Don't add short-term discounts or purchase opportunities (e.g. \"Concert — buy your tickets now\", \"50% off until Saturday\").",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-20",
+"kind": "must_not",
+"text": "Don't mark business hours as events.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-21",
+"kind": "must_not",
+"text": "Don't mark coupons or vouchers as events.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-22",
+"kind": "must",
+"text": "Events must be bookable to the general public; events requiring membership or invitation before buying a ticket or attending are ineligible.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-23",
+"kind": "must_not",
+"text": "Spectator events where primary participants and audience are minors and that occur on school premises aren't eligible.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-24",
+"kind": "must",
+"text": "Events must take place in a physical location; virtual experiences with no real-world component are not supported.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-25",
+"kind": "must",
+"text": "Specify the timezone by including the UTC or GMT offset (accounting for daylight saving time).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-27",
+"kind": "should",
+"text": "For multi-day events indicate both the start and end date.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-28",
+"kind": "must_not",
+"text": "Don't indicate the time if you don't know it (no 00:00:00 / 23:59:59 placeholders).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-29",
+"kind": "should",
+"text": "If the event starts at a specific time, include the time with the appropriate UTC offset (e.g. 2019-07-20T17:00:00-07:00).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-30",
+"kind": "must_not",
+"text": "If the event is all day, don't specify a granular hour; e.g. use the same date as startDate and endDate.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-31",
+"kind": "must_not",
+"text": "If the start hour isn't known, don't specify a granular hour.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-33",
+"kind": "must",
+"text": "Required: location (Place) with location.address and location.name.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-34",
+"kind": "must",
+"text": "Required: location.address (PostalAddress), the venue's detailed street address.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-35",
+"kind": "should",
+"text": "If the event spans several streets, define the starting location and give full details in description.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-36",
+"kind": "should",
+"text": "If there is no well-defined location, use the city name or most representative location.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-37",
+"kind": "should",
+"text": "If the event happens at multiple locations at the same time, create different events for each location.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-38",
+"kind": "must",
+"text": "Required: name (Text), the full title of the event.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-39",
+"kind": "must_not",
+"text": "DO NOT put the name of the event location in name; use location.name.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-40",
+"kind": "must_not",
+"text": "Don't use the type of event as the name (e.g. \"Concert\").",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-41",
+"kind": "must_not",
+"text": "Don't include extraneous information like URLs, prices or performers in name; use the appropriate properties.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-42",
+"kind": "should",
+"text": "Highlight a unique aspect of the event in the title.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-43",
+"kind": "must_not",
+"text": "Don't add short-term promotions to name (e.g. \"buy your tickets now\").",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-44",
+"kind": "must",
+"text": "Required: startDate (ISO-8601) following the date and time guidelines.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-45",
+"kind": "should",
+"text": "Add both date and time in startDate so users can find events that fit their schedule.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-46",
+"kind": "should",
+"text": "Recommended: description, clear and concise, describing all details of the event.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-47",
+"kind": "should",
+"text": "Focus the description on event details, not your site's features.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-48",
+"kind": "must_not",
+"text": "Don't repeat facts like date and location in description; put them in the respective properties.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-50",
+"kind": "should",
+"text": "Recommended: endDate (ISO-8601, same format as startDate, date and time).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-51",
+"kind": "should",
+"text": "Recommended: eventStatus (EventCancelled, EventPostponed, EventRescheduled, EventScheduled; multiple statuses allowed).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-53",
+"kind": "must_not",
+"text": "When the event status changes, DON'T remove startDate; it is required to identify the unique event.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-54",
+"kind": "must_not",
+"text": "Don't remove or change other properties: for cancelled events keep all other values (startDate, location) as before and only update eventStatus to EventCancelled.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-55",
+"kind": "must_not",
+"text": "Don't remove or change other properties: for postponed events (new date unknown) keep the original startDate and other properties and set eventStatus to EventPostponed; once the date is known change to EventRescheduled and update startDate and endDate.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-56",
+"kind": "should",
+"text": "For rescheduled events update startDate and endDate with the new dates; optionally mark EventRescheduled and add previousStartDate.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-57",
+"kind": "should",
+"text": "Recommended: image (repeated ImageObject or URL) of the event or tour, image or logo.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-58",
+"kind": "should",
+"text": "We recommend that event images are 1920px wide (minimum width 720px).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-59",
+"kind": "must",
+"text": "Image URLs must be crawlable and indexable.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-60",
+"kind": "must",
+"text": "Images must represent the marked up content.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-61",
+"kind": "must",
+"text": "Images must be in a file format supported by Google Images.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-62",
+"kind": "should",
+"text": "Provide multiple high-resolution images (minimum 50K pixels width × height) with aspect ratios 16x9, 4x3 and 1x1.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-63",
+"kind": "should",
+"text": "Recommended: location.name, the detailed venue name (only for events at a physical location).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-64",
+"kind": "must_not",
+"text": "DO NOT put the title of the event in location.name; use name.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-65",
+"kind": "must_not",
+"text": "Don't include a city name in location.name unless it is a city-wide event.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-66",
+"kind": "must",
+"text": "location.name must be the venue name.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-67",
+"kind": "should",
+"text": "Recommended: offers (Offer), one for each ticket type.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-68",
+"kind": "should",
+"text": "Recommended: offers.availability: InStock, SoldOut or PreOrder.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-70",
+"kind": "should",
+"text": "Recommended: offers.price, the lowest available ticket price including service charges and fees; update it as prices change or tickets sell out.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-71",
+"kind": "should",
+"text": "If the event is available without payment, fees or service charges, set price to 0.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-72",
+"kind": "should",
+"text": "Recommended: offers.priceCurrency (3-letter ISO 4217).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-73",
+"kind": "should",
+"text": "Recommended: offers.validFrom (ISO-8601), when tickets go on sale (only required on date-restricted offers).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-74",
+"kind": "should",
+"text": "Recommended: offers.url, a page providing the ability to buy tickets.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-75",
+"kind": "must",
+"text": "offers.url must lead to a landing page that clearly and predominantly offers buying a ticket to that specific event to any member of the general public.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-76",
+"kind": "must",
+"text": "offers.url must be a link a user could click from the web page that contains the event.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-77",
+"kind": "must",
+"text": "offers.url must be crawlable by Googlebot (not blocked by robots.txt).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-78",
+"kind": "should",
+"text": "Recommended: organizer (Organization or Person) hosting the event.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-79",
+"kind": "should",
+"text": "If you include organizer, add organizer.name and organizer.url (the host domain URL).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-80",
+"kind": "should",
+"text": "Recommended: performer (PerformingGroup or Person, one per performer).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-81",
+"kind": "should",
+"text": "Recommended: performer.name.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-82",
+"kind": "should",
+"text": "Recommended: previousStartDate for rescheduled events (may be repeated if rescheduled multiple times).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-83",
+"kind": "must",
+"text": "If you add previousStartDate, you must also set eventStatus to EventRescheduled; don't use other event statuses.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-84",
+"kind": "must",
+"text": "For rescheduled events startDate must only be used for the newly scheduled start date.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-93",
+"kind": "should",
+"text": "Make sure the structured data includes values for eventLocation, addressLocality, or addressRegion (depending on the location; not all location properties are applicable) so Google can match a real location.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-94",
+"kind": "should",
+"text": "To appear as a ticket purchase option, include offers.url meeting the URL requirements, then ask Google to recrawl and submit for (re)evaluation.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-95",
+"kind": "should",
+"text": "Specify the correct local time offset; if unable to fill in the offset, don't offset the time (e.g. 2019-08-15T19:00:00).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-96",
+"kind": "should",
+"text": "Make sure start/end time is accurate; don't set midnight for day-long events or unannounced start hours — specify only the day.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-100",
+"kind": "should",
+"text": "If structured data may have an error, check the list of structured data errors and the Unparsable structured data report; review the guidelines again to identify non-compliant content.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-105",
+"kind": "must",
+"text": "Event rich results only support pages focusing on a single event: markup on pages listing schedules or multiple events is not eligible.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-106",
+"kind": "must",
+"text": "If image is given, it must be at least 720px wide.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-107",
+"kind": "must",
+"text": "If an offer is date-restricted, offers.validFrom is required.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-108",
+"kind": "should",
+"text": "If the Rich Results Test shows \"false\" for the event location in the Google Search Preview Tool, make sure the location is a real location.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-109",
+"kind": "must_not",
+"text": "If you don't know the name of the location, don't use location.name.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-EVENT-110",
+"kind": "should",
+"text": "Check that location.name uses the location name, or leave it blank if the venue has no name (a common issue is putting the event name there).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/event"
+},
+{
+"id": "G-FACTCHECK-03",
+"kind": "must",
+"text": "Add the required properties. You must include the required properties for your content to be eligible for display as a rich result.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-04",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-05",
+"kind": "should",
+"text": "Consider also fixing any non-critical issues flagged by the Rich Results Test; they can help improve the quality of your structured data (not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-07",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-09",
+"kind": "should",
+"text": "To keep Google informed of future changes, we recommend that you submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-11",
+"kind": "must",
+"text": "Your site must have several pages marked with ClaimReview structured data.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-12",
+"kind": "must",
+"text": "You must follow all structured data guidelines and Search Essentials.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-13",
+"kind": "must_not",
+"text": "There must not be any mismatch between structured data and page content.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-14",
+"kind": "must",
+"text": "You must meet the standards for accountability, transparency, readability and site misrepresentation in the Google News General Guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-15",
+"kind": "must",
+"text": "You must have a corrections policy or a mechanism for users to report errors.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-16",
+"kind": "must_not",
+"text": "Websites for political entities (campaigns, parties, elected officials) aren't eligible.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-17",
+"kind": "must",
+"text": "Readers must be able to easily identify the claims and checks in the article body and understand what was checked and what conclusions were reached.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-18",
+"kind": "must",
+"text": "Clearly attribute the specific claim to a distinct origin separate from your website (another website, public statement, social media or other traceable source).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-19",
+"kind": "must",
+"text": "Your fact check analysis must be traceable and transparent about sources and methods, with citations and references to primary sources.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-20",
+"kind": "must",
+"text": "For the single fact check rich result, a page must have only one ClaimReview element.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-21",
+"kind": "must",
+"text": "The page hosting ClaimReview must have at least a brief summary of the fact check and evaluation, if not the full text.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-22",
+"kind": "must",
+"text": "A specific ClaimReview must only be on one page on your site (except variations of the same page, e.g. mobile and desktop).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-23",
+"kind": "must",
+"text": "If your site aggregates fact-check articles, all articles must meet the criteria and you must provide an open, public list of all fact-check websites you aggregate.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-24",
+"kind": "must",
+"text": "Required structured data types for fact checks: ClaimReview, Claim, Rating.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-25",
+"kind": "must",
+"text": "ClaimReview required: claimReviewed (Text), a short summary of the claim.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-26",
+"kind": "should",
+"text": "Try to keep claimReviewed under 75 characters to minimize wrapping on mobile.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-27",
+"kind": "must_not",
+"text": "Don't include the rating in claimReviewed; use reviewRating.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-28",
+"kind": "must",
+"text": "ClaimReview required: reviewRating (Rating), supporting numeric and textual assessment.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-30",
+"kind": "must",
+"text": "Document your rating scheme; at minimum have a number-to-text rating system for all fact checks with numeric scores (e.g. 1 False ... 5 True).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-31",
+"kind": "must",
+"text": "ClaimReview required: url, link to the page hosting the full fact check article.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-32",
+"kind": "must",
+"text": "The url domain must be the same as, or a subdomain of, the page hosting the ClaimReview; redirects or shortened URLs are not resolved and will not work.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-33",
+"kind": "should",
+"text": "ClaimReview recommended: author (Organization or Person), the publisher of the fact check article, not of the claim.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-34",
+"kind": "must",
+"text": "The fact check author must be an organization or person and have at least one of name or url.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-35",
+"kind": "should",
+"text": "Follow author markup best practices for the author.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-36",
+"kind": "should",
+"text": "ClaimReview recommended: itemReviewed (Claim). Earlier markup with CreativeWork as itemReviewed is still supported.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-37",
+"kind": "should",
+"text": "Claim recommended: appearance (URL or CreativeWork) in which the claim appears.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-38",
+"kind": "should",
+"text": "We recommend adding either appearance or firstAppearance; no need for both.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-39",
+"kind": "should",
+"text": "Claim recommended: author (Organization or Person) of the claim, not of the fact check.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-40",
+"kind": "must_not",
+"text": "Don't include the Claim author property if the claim doesn't have an author.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-41",
+"kind": "must",
+"text": "If you add Claim author, define name (required).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-42",
+"kind": "should",
+"text": "Claim author recommended: sameAs (home page or definitive URL such as Wikipedia/Wikidata) indicating the party making the claim; repeat appearance or author for multiple publishers or parties.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-43",
+"kind": "should",
+"text": "Claim recommended: datePublished (when the claim was made or entered public discourse).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-44",
+"kind": "should",
+"text": "Claim recommended: firstAppearance, a CreativeWork in which the claim first appears.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-45",
+"kind": "must",
+"text": "Rating required: alternateName, a short human-readable truthfulness rating shown in results (e.g. \"True\", \"Mostly true\").",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-46",
+"kind": "should",
+"text": "If alternateName is a longer sentence, the beginning should express the meaning in case of truncation.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-47",
+"kind": "should",
+"text": "Rating recommended: bestRating, numeric best value; must be greater than worstRating and evaluable as a number.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-48",
+"kind": "should",
+"text": "Rating recommended: name (used when alternateName is missing), but we recommend alternateName instead.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-49",
+"kind": "should",
+"text": "Rating recommended: ratingValue (Number), a numeric rating of the claim; integers recommended.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-50",
+"kind": "should",
+"text": "Rating recommended: worstRating, numeric; must be less than bestRating, evaluable as a number, minimum value 1.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-64",
+"kind": "must",
+"text": "If bestRating is given, it must be greater than worstRating and evaluable as a number.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-65",
+"kind": "must",
+"text": "ratingValue must be numeric (evaluable as a number) and within worstRating..bestRating.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-FACTCHECK-66",
+"kind": "must",
+"text": "If worstRating is given, it must be less than bestRating, evaluable as a number, minimum value 1.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/factcheck"
+},
+{
+"id": "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-02",
+"kind": "should",
+"text": "If you are a merchant optimizing for all types of shopping results, make sure your server has enough computing resources to handle increased traffic from Google.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/generate-structured-data-with-javascript"
+},
+{
+"id": "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-04",
+"kind": "should",
+"text": "Use GTM variables to extract structured data from the page instead of duplicating information in GTM; duplication increases risk of mismatch with page content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/generate-structured-data-with-javascript"
+},
+{
+"id": "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-08",
+"kind": "should",
+"text": "To make sure Google Search can crawl and index your structured data, test your implementation with the Rich Results Test.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/generate-structured-data-with-javascript"
+},
+{
+"id": "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-11",
+"kind": "should",
+"text": "If errors or warnings appear, check syntax and missing properties, make sure all properties are added, and check the guide on fixing search-related JavaScript problems.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/generate-structured-data-with-javascript"
+},
+{
+"id": "G-INTRO-STRUCTURED-DATA-04",
+"kind": "must_not",
+"text": "Don't create blank or empty pages just to hold structured data.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/intro-structured-data"
+},
+{
+"id": "G-INTRO-STRUCTURED-DATA-05",
+"kind": "must_not",
+"text": "Don't add structured data about information not visible to the user, even if accurate.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/intro-structured-data"
+},
+{
+"id": "G-INTRO-STRUCTURED-DATA-08",
+"kind": "should",
+"text": "Check structured data with the Rich Results Test during development and the Rich result status reports after deployment (pages may break due to templating or serving issues).",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/intro-structured-data"
+},
+{
+"id": "G-INTRO-STRUCTURED-DATA-09",
+"kind": "must",
+"text": "You must include all required properties for an object to be eligible for enhanced display.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/intro-structured-data"
+},
+{
+"id": "G-INTRO-STRUCTURED-DATA-10",
+"kind": "should",
+"text": "Supply fewer but complete and accurate recommended properties rather than every possible one with incomplete, badly-formed or inaccurate data.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/intro-structured-data"
+},
+{
+"id": "G-INTRO-STRUCTURED-DATA-13",
+"kind": "should",
+"text": "Google recommends JSON-LD if your site setup allows it (easiest to implement and maintain at scale).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/intro-structured-data"
+},
+{
+"id": "G-INTRO-STRUCTURED-DATA-15",
+"kind": "must",
+"text": "Follow the general structured data guidelines and type-specific guidelines; otherwise structured data might be ineligible for rich results.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/intro-structured-data"
+},
+{
+"id": "G-JOB-POSTING-02",
+"kind": "should",
+"text": "If your site provides reviews about other employers, add EmployerAggregateRating structured data.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-03",
+"kind": "should",
+"text": "Ensure that Googlebot can crawl your site efficiently.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-04",
+"kind": "should",
+"text": "If you have several copies of the same job posting under different URLs, use canonical URLs on each copy.",
+"check": "auto:canonical.missing",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-05",
+"kind": "must",
+"text": "Add the required properties (required for content to be eligible for display in the job experience).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-06",
+"kind": "should",
+"text": "Follow the technical guidelines and job posting content policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-07",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-09",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-12",
+"kind": "should",
+"text": "Still submit a sitemap for coverage of your entire site; Google recrawls pages whose lastmod is newer than the last crawl.",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-13",
+"kind": "must",
+"text": "Jobs no longer open for applications must be expired; failure to take timely action may result in a manual action.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-14",
+"kind": "must",
+"text": "Remove an expired job by: a past validThrough, removing the page (404 or 410), or removing the JobPosting structured data.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-16",
+"kind": "should",
+"text": "We encourage adding structured data to work from home jobs.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-18",
+"kind": "must",
+"text": "For work from home jobs, at least one country is required in applicantLocationRequirements.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-20",
+"kind": "must",
+"text": "If jobLocation is used, addressCountry must be specified.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-23",
+"kind": "must",
+"text": "Put structured data on the most detailed leaf page possible, describing a single job.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-24",
+"kind": "must_not",
+"text": "Don't add structured data to pages presenting a list of jobs (e.g. search result pages).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-25",
+"kind": "must",
+"text": "Add a JobPosting for each job posting to advertise; the data must be on the same page as the job description readable in the browser.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-26",
+"kind": "must",
+"text": "Most properties must only occur once on the page unless the description says they can be added more than once.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-27",
+"kind": "must",
+"text": "If using sitemaps for job URLs, follow the general sitemap guidelines.",
+"check": "auto:sitemap.xml_invalid",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-28",
+"kind": "must",
+"text": "Make sure Googlebot can access sitemap URLs (not behind a firewall or disallowed by robots.txt).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-29",
+"kind": "must",
+"text": "Use accurate <lastmod>/<pubDate>/<updated> values: the last time the content at the URL changed.",
+"check": "auto:sitemap.no_lastmod",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-30",
+"kind": "must_not",
+"text": "Don't include search results pages, list pages or other dynamic pages in the sitemap.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-31",
+"kind": "must",
+"text": "Sitemap URLs must include the canonical page for each job posting.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-33",
+"kind": "must_not",
+"text": "Only use JobPosting markup on pages with a single job posting; not allowed on any other page, including pages listing no job.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-34",
+"kind": "must_not",
+"text": "Job postings with incomplete job descriptions aren't allowed.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-35",
+"kind": "must_not",
+"text": "Don't impersonate a person or organization, deceive, defraud or mislead, falsely imply affiliation or endorsement, or use multiple accounts to evade policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-36",
+"kind": "must_not",
+"text": "Don't represent the employer in a way that is inaccurate, unrealistic or untruthful.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-37",
+"kind": "must_not",
+"text": "No fake or non-existent jobs, including postings whose primary purpose is collecting applicant information rather than employing.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-38",
+"kind": "must_not",
+"text": "No keyword stuffing in job titles, description or other details.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-39",
+"kind": "must_not",
+"text": "Don't provide false location data.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-40",
+"kind": "must_not",
+"text": "No job postings on behalf of an organization without authorization.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-41",
+"kind": "must_not",
+"text": "No obscene, profane or offensive language.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-42",
+"kind": "must_not",
+"text": "No promotional content disguised as a job posting (e.g. affiliate programs by third parties).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-44",
+"kind": "must_not",
+"text": "Expired job postings are not allowed; ideally remove them, otherwise validThrough must be populated and in the past.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-45",
+"kind": "must_not",
+"text": "Postings without a way to apply aren't allowed, including ads for events such as career fair invitations.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-46",
+"kind": "must_not",
+"text": "Postings requiring login to view the job description aren't allowed; users must be able to see the job posting details without the need to login.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-47",
+"kind": "must",
+"text": "Resume collection may be solicited for open positions only; solicitations collecting candidate data without hiring may be removed.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-48",
+"kind": "must",
+"text": "Job postings must describe the open position, include needed qualifications and other relevant information.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-49",
+"kind": "must_not",
+"text": "Postings where the applicant offers to perform a job aren't allowed.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-50",
+"kind": "must_not",
+"text": "Postings requiring payment from applicants aren't allowed.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-51",
+"kind": "must_not",
+"text": "Don't spam the page with obstructive text and images, excessive and distracting ads, or content adding no value to the posting.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-52",
+"kind": "must_not",
+"text": "No grammatically incorrect content: use proper capitalization, avoid all caps, only widely understood acronyms or abbreviations.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-53",
+"kind": "must",
+"text": "Required: datePosted (ISO 8601), original date the employer posted the job.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-54",
+"kind": "must",
+"text": "Required: description — full description of the job in HTML.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-55",
+"kind": "must",
+"text": "The description must completely represent the job (responsibilities, qualifications, skills, working hours, education and experience requirements) and can't be the same as the title.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-56",
+"kind": "must",
+"text": "Format the description in HTML.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-57",
+"kind": "must",
+"text": "At minimum add paragraph breaks using <br>, <p> or \\n.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-59",
+"kind": "must",
+"text": "Required: hiringOrganization (Organization).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-60",
+"kind": "must",
+"text": "hiringOrganization must be the company name, not the specific hiring location.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-61",
+"kind": "must",
+"text": "For anonymous hiring, use \"confidential\" as hiringOrganization.name.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-63",
+"kind": "must",
+"text": "For JobPosting, the logo width/height ratio must be between 0.75 and 2.5; follow the logo image guidelines and Company logo guidelines.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-64",
+"kind": "must",
+"text": "Required: jobLocation (Place), physical location(s) where the employee reports to work, not where the job was posted (not required for 100% remote jobs with applicantLocationRequirements).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-65",
+"kind": "should",
+"text": "jobLocation: the physical location(s) where the employee will report to work; include as many properties of the address (streetAddress, addressLocality, addressRegion, postalCode, addressCountry) as possible: the more properties you provide, the higher quality the job posting is to users.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-66",
+"kind": "should",
+"text": "For multiple locations add multiple jobLocation properties in an array; Google chooses the best one by query.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-67",
+"kind": "must",
+"text": "For 100% remote jobs you must use jobLocationType.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-68",
+"kind": "must",
+"text": "Required: title (Text), the title of the job (not of the posting).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-69",
+"kind": "must_not",
+"text": "title must be the job title only: don't include job codes, addresses, dates, salaries or company names.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-70",
+"kind": "should",
+"text": "Provide concise, readable titles.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-71",
+"kind": "must_not",
+"text": "Don't overuse special characters such as ! and *; abuse may be considered Spammy Structured Markup (numbers, / and - are acceptable).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-72",
+"kind": "must_not",
+"text": "Don't use name instead of title; they aren't interchangeable.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-73",
+"kind": "must_not",
+"text": "Third-party job sites shouldn't modify the job title to follow the guidelines; provide it as received from the employer.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-74",
+"kind": "should",
+"text": "Recommended: applicantLocationRequirements (AdministrativeArea), the geographic location(s) in which employees may be located to be eligible for the Work from home job.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-75",
+"kind": "must",
+"text": "For applicantLocationRequirements the job description must clearly state that applicants may be located in certain geographic areas.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-76",
+"kind": "must",
+"text": "applicantLocationRequirements is required if applicants may be in one or more geographic locations and the job is 100% remote.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-77",
+"kind": "should",
+"text": "Recommended: baseSalary (MonetaryAmount), the actual base salary provided by the employer (not an estimate).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-78",
+"kind": "must_not",
+"text": "Only employers can provide baseSalary.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-79",
+"kind": "must",
+"text": "For unitText use one of the case-sensitive values HOUR, DAY, WEEK, MONTH, YEAR.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-80",
+"kind": "should",
+"text": "For a salary range define minValue and maxValue instead of a single value.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-81",
+"kind": "should",
+"text": "Recommended: directApply (Boolean), whether the URL enables direct application.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-82",
+"kind": "must",
+"text": "Direct apply is defined by the actions required from the user to apply: a short, simple application process on your page without unnecessary intermediate steps. Not direct apply: having to click apply and provide information more than once, or sign in more than once. Instructions to apply (email, phone, physical address, or scheduling an interview) must be for directly contacting the actual company hiring for the job, or their representative.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-83",
+"kind": "should",
+"text": "Recommended: employmentType with case-sensitive values FULL_TIME, PART_TIME, CONTRACTOR, TEMPORARY, INTERN, VOLUNTEER, PER_DIEM, OTHER; multiple allowed.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-84",
+"kind": "should",
+"text": "Recommended: identifier (PropertyValue), the hiring organization's unique identifier for the job.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-85",
+"kind": "must",
+"text": "Set jobLocationType to TELECOMMUTE for jobs where the employee may or must work remotely 100% of the time.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-86",
+"kind": "must",
+"text": "When using jobLocationType, the job description must clearly state the job is 100% remote; the property is required if the job is 100% remote.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-87",
+"kind": "must_not",
+"text": "Don't mark TELECOMMUTE on jobs with occasional or negotiable work-from-home or other arrangements not 100% remote.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-88",
+"kind": "must",
+"text": "TELECOMMUTE jobs must specify at least one country from which applicants may work, via applicantLocationRequirements (preferred) or the country of a jobLocation (if there is a physical option).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-90",
+"kind": "must",
+"text": "validThrough (ISO 8601) is required for job postings that have an expiration date.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-91",
+"kind": "must_not",
+"text": "If a posting never expires or expiry is unknown, don't include validThrough.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-92",
+"kind": "must",
+"text": "If the job is filled before expiration, remove the job posting.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-94",
+"kind": "should",
+"text": "Recommended (beta): educationRequirements (EducationalOccupationalCredential or Text), repeatable in an array; use \"no requirements\" if none.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-95",
+"kind": "must_not",
+"text": "If you don't know the education requirements, don't add educationRequirements.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-96",
+"kind": "should",
+"text": "educationRequirements.credentialCategory: high school, associate degree, bachelor degree, professional certificate, or postgraduate degree (closest equivalent).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-97",
+"kind": "should",
+"text": "Continue to describe education requirements in description.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-98",
+"kind": "should",
+"text": "Recommended (beta): experienceRequirements (OccupationalExperienceRequirements or Text); \"no requirements\" if none.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-99",
+"kind": "should",
+"text": "experienceRequirements.monthsOfExperience: minimum months required; for alternatives use the minimum, for cumulative requirements the number fulfilling all.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-100",
+"kind": "must",
+"text": "If experienceInPlaceOfEducation is true you must include both experienceRequirements and educationRequirements.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-104",
+"kind": "must",
+"text": "Structured data must only be on a job posting page (single job, not a search results page); after removing from listing pages, submit for reconsideration.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-105",
+"kind": "must",
+"text": "Structured data must match the page content; all information in the markup (e.g. salary, title) must be visible on the job page.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-107",
+"kind": "should_not",
+"text": "The apply option flow must not direct to an expired job posting page.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-108",
+"kind": "must",
+"text": "Make sure there is a way for users to apply for the job on the page.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-109",
+"kind": "should",
+"text": "Fix a wrong logo by specifying hiringOrganization.logo (ratio 0.75–2.5) or suggesting a knowledge panel change.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-110",
+"kind": "should",
+"text": "Make sure the structured data includes values for jobLocation, addressLocality or addressRegion (depending on the location, not all location properties are applicable); we recommend including as many location properties as possible.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-117",
+"kind": "should",
+"text": "Also add the recommended properties to add more information about the job posting.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-118",
+"kind": "should",
+"text": "Google still supports TELECOMMUTE as an additionalProperty of jobLocation, but use the new jobLocationType schema where possible.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-122",
+"kind": "should",
+"text": "Work from home scenarios: home only with geographic restrictions and no office: use applicantLocationRequirements and jobLocationType; physical work site or home: use jobLocation and jobLocationType; physical location or home only in certain areas: use jobLocation, jobLocationType and applicantLocationRequirements.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-128",
+"kind": "must",
+"text": "If employmentType is given, it must use the case-sensitive values FULL_TIME, PART_TIME, CONTRACTOR, TEMPORARY, INTERN, VOLUNTEER, PER_DIEM, OTHER.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-129",
+"kind": "must",
+"text": "If educationRequirements.credentialCategory is given, it must use one of: high school, associate degree, bachelor degree, professional certificate, postgraduate degree (closest equivalent).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-JOB-POSTING-130",
+"kind": "should",
+"text": "In addition to adding experienceRequirements, continue to describe the experience requirements in the description property.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/job-posting"
+},
+{
+"id": "G-LOYALTY-PROGRAM-03",
+"kind": "must",
+"text": "Specify loyalty benefits (prices, points) for individual products separately with UnitPriceSpecification under Offer (see merchant listings).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-05",
+"kind": "must",
+"text": "You must include the required properties for your structured data to be eligible for usage in Google Search.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-06",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-07",
+"kind": "should",
+"text": "Consider also fixing any non-critical issues flagged by the Rich Results Test; they can help improve the quality of your structured data (not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-09",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-11",
+"kind": "should",
+"text": "To keep Google informed of future changes, we recommend that you submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-12",
+"kind": "must",
+"text": "Follow the general structured data guidelines, Search Essentials and technical guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-13",
+"kind": "must",
+"text": "Nest MemberProgram under Organization on the page where you specify the administrative details and policies of your business.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-15",
+"kind": "must",
+"text": "MemberProgram required: description (Text), describing the primary benefits for members.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-16",
+"kind": "must",
+"text": "MemberProgram required: hasTiers (repeated MemberProgramTier); a loyalty program must have at least one tier.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-17",
+"kind": "must",
+"text": "MemberProgram required: name (Text).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-18",
+"kind": "should",
+"text": "MemberProgram recommended: url where a shopper can sign up.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-19",
+"kind": "must_not",
+"text": "Don't provide multiple URLs for MemberProgram url.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-21",
+"kind": "must",
+"text": "MemberProgramTier required: hasTierBenefit (repeated TierBenefitEnumeration: TierBenefitLoyaltyPoints or TierBenefitLoyaltyPrice; short names supported).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-22",
+"kind": "must",
+"text": "With TierBenefitLoyaltyPoints also specify membershipPointsEarned.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-23",
+"kind": "must",
+"text": "MemberProgramTier required: name (Text).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-24",
+"kind": "should",
+"text": "MemberProgramTier recommended: hasTierRequirement (CreditCard, MonetaryAmount minimum spend, UnitPriceSpecification periodic fee, or Text).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-26",
+"kind": "should",
+"text": "For a non-free tier, specify a hasTierRequirement value of the type representing the requirement.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-27",
+"kind": "should",
+"text": "MemberProgramTier recommended: membershipPointsEarned (QuantitativeValue), points earned per currency unit spent.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-28",
+"kind": "should",
+"text": "MemberProgramTier recommended: url where a shopper can sign up for this tier.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-LOYALTY-PROGRAM-29",
+"kind": "must_not",
+"text": "Don't provide multiple URLs for MemberProgramTier url.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/loyalty-program"
+},
+{
+"id": "G-ORGANIZATION-03",
+"kind": "should",
+"text": "There are no required properties; add as many recommended properties that apply to your web page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-04",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-05",
+"kind": "should",
+"text": "Consider also fixing any non-critical issues flagged by the Rich Results Test; they can help improve the quality of your structured data (not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-07",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-09",
+"kind": "should",
+"text": "To keep Google informed of future changes, we recommend that you submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-10",
+"kind": "must",
+"text": "Follow the technical guidelines, Search Essentials and general structured data guidelines; violations may lead to manual action (fix, then submit for reconsideration).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-11",
+"kind": "should",
+"text": "Place this information on your home page or a single page describing your organization (e.g. about us); not needed on every page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-12",
+"kind": "should",
+"text": "Use the most specific schema.org subtype of Organization that matches (e.g. OnlineStore rather than OnlineBusiness for ecommerce).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-13",
+"kind": "should",
+"text": "For a local business (restaurant, physical store) use the most specific LocalBusiness subtype(s) and follow the Local business required and recommended fields too.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-14",
+"kind": "should",
+"text": "Focus on properties useful to users: name or alternateName, real-world presence (address or telephone) and online presence (url or logo).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-15",
+"kind": "should",
+"text": "Recommended: address (PostalAddress, physical or mailing) with all properties that apply; multiple addresses allowed.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-16",
+"kind": "should",
+"text": "Recommended: address.addressCountry (two-letter ISO 3166-1 alpha-2).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-17",
+"kind": "should",
+"text": "Recommended: address.addressLocality, addressRegion, postalCode, streetAddress.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-18",
+"kind": "should",
+"text": "Recommended: alternateName, another common name.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-19",
+"kind": "should",
+"text": "Recommended: contactPoint with all support methods available to users.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-20",
+"kind": "should",
+"text": "Recommended: contactPoint.email.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-21",
+"kind": "should",
+"text": "Recommended: contactPoint.telephone.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-22",
+"kind": "should",
+"text": "Include the country code and area code in contactPoint.telephone.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-23",
+"kind": "should",
+"text": "With a LocalBusiness type, specify a primary email and phone at the LocalBusiness level before using contactPoint for multiple methods.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-24",
+"kind": "should",
+"text": "Recommended: description, detailed description of the organization.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-25",
+"kind": "should",
+"text": "Recommended: duns (encouraged instead: iso6523Code with prefix 0060:).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-26",
+"kind": "should",
+"text": "Recommended: email.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-27",
+"kind": "should",
+"text": "Recommended: foundingDate (ISO 8601).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-28",
+"kind": "should",
+"text": "Recommended: globalLocationNumber (GS1 GLN).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-29",
+"kind": "should",
+"text": "Recommended: hasMerchantReturnPolicy (MerchantReturnPolicy).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-30",
+"kind": "should",
+"text": "Use return policy under merchant listing markup if you don't provide one for the Organization or some products need overrides.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-31",
+"kind": "should",
+"text": "Recommended: hasMemberProgram (MemberProgram).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-32",
+"kind": "should",
+"text": "Recommended: hasShippingService (ShippingService).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-33",
+"kind": "should",
+"text": "Use shipping policy under merchant listing markup if you don't provide one for the Organization or some products need overrides.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-34",
+"kind": "should",
+"text": "Recommended: iso6523Code (ICD 0060 DUNS, 0088 GLN, 0199 LEI).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-35",
+"kind": "should",
+"text": "Separate the ICD and identifier in iso6523Code with a colon.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-36",
+"kind": "should",
+"text": "Recommended: legalName if different from name.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-37",
+"kind": "should",
+"text": "Recommended: leiCode (ISO 17442); iso6523Code with prefix 0199: is encouraged instead.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-38",
+"kind": "should",
+"text": "Recommended: logo (URL or ImageObject).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-39",
+"kind": "must",
+"text": "Logo image must be at least 112x112px.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-40",
+"kind": "must",
+"text": "Logo image URL must be crawlable and indexable.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-41",
+"kind": "must",
+"text": "Logo file format must be supported by Google Images.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-42",
+"kind": "must",
+"text": "Make sure the logo looks as intended on a purely white background.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-43",
+"kind": "must",
+"text": "If logo uses ImageObject, it must have a valid contentUrl or url following the same guidelines.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-44",
+"kind": "should",
+"text": "Recommended: naics code.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-45",
+"kind": "should",
+"text": "Recommended: name of your organization.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-46",
+"kind": "should",
+"text": "Use the same name and alternateName that you use for your site name.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-47",
+"kind": "should",
+"text": "Recommended: numberOfEmployees (QuantitativeValue, value or minValue/maxValue).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-48",
+"kind": "should",
+"text": "Recommended: sameAs, pages on other websites about your organization (multiple allowed).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-49",
+"kind": "should",
+"text": "Recommended: taxID.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-50",
+"kind": "should",
+"text": "taxID must match the country provided in the address field.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-51",
+"kind": "should",
+"text": "Recommended: telephone, primary customer contact number.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-52",
+"kind": "should",
+"text": "Include the country code and area code in telephone.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-53",
+"kind": "should",
+"text": "Recommended: url of the organization website (helps Google uniquely identify it).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-ORGANIZATION-54",
+"kind": "should",
+"text": "Recommended: vatID (an important trust signal).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/organization"
+},
+{
+"id": "G-PAYWALLED-CONTENT-03",
+"kind": "must",
+"text": "You must follow the general structured data guidelines and technical guidelines for your page to be eligible to appear in search results.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-06",
+"kind": "must_not",
+"text": "Don't nest content sections.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-07",
+"kind": "must",
+"text": "Only use .class selectors for the cssSelector property.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-08",
+"kind": "must",
+"text": "If you don't want the content to be accessible to the browser at the time of serving, choose a paywall implementation that doesn't supply the paywalled content to the browser.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-09",
+"kind": "should",
+"text": "If you use a client-side JavaScript solution to implement paywalled content, check Google's guidance on using JavaScript to implement paywalled content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-10",
+"kind": "should",
+"text": "If you offer any subscription-based access to your website content, or if users must register for access to any content you want to be indexed, add paywalled content structured data (class name around paywalled sections plus JSON-LD).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-11",
+"kind": "should",
+"text": "Follow the markup steps for all versions of your page (including AMP and non-AMP).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-12",
+"kind": "should",
+"text": "Add a class name around each paywalled section of your page; the cssSelector references that class name.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-13",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-14",
+"kind": "should",
+"text": "If you have multiple paywalled sections on a page, add the class names as an array (hasPart array of WebPageElement, each with its cssSelector).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-16",
+"kind": "must",
+"text": "You must include the required properties for Google to understand that your article has paywalled content. Required property: isAccessibleForFree (Boolean): whether the article is accessible to everyone or behind a paywall (or requires subscription or registration). Set it to false to specify that the section is behind a paywall.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-17",
+"kind": "should",
+"text": "Recommended properties: hasPart.cssSelector (CSS selector referencing the class name of the paywalled section), hasPart.@type set to WebPageElement, and hasPart.isAccessibleForFree set to False for the paywalled section.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-18",
+"kind": "should",
+"text": "If you have an AMP page with paywalled content, use amp-subscriptions where appropriate.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-19",
+"kind": "should",
+"text": "Make sure that your AMP authorization endpoint grants access to content to the appropriate bots from Google and others (differs per publisher).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-20",
+"kind": "should",
+"text": "Ensure that your bot access policy is the same for AMP and non-AMP pages, otherwise content mismatch errors can appear in Search Console.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-22",
+"kind": "should",
+"text": "If you want Google to crawl and index your content, including the paywalled sections, make sure Googlebot, and Googlebot-News if applicable, can access your page.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-24",
+"kind": "should",
+"text": "To exclude certain sections of your content from appearing in search result snippets, use the data-nosnippet HTML attribute.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PAYWALLED-CONTENT-31",
+"kind": "should",
+"text": "Review the guidelines again to identify if your content isn't compliant: the problem can be caused by spammy content or spammy markup usage, which the Rich Results Test can't identify.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/paywalled-content"
+},
+{
+"id": "G-PRODUCT-02",
+"kind": "should",
+"text": "Use Product snippet markup for product pages where people can't directly purchase the product (more options for review information, such as pros and cons on an editorial product review page).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product"
+},
+{
+"id": "G-PRODUCT-03",
+"kind": "should",
+"text": "Use Merchant listing markup for pages where customers can purchase products from you (more options for detailed product information such as apparel sizing, shipping details and return policy).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product"
+},
+{
+"id": "G-PRODUCT-06",
+"kind": "should",
+"text": "If you offer variants of your products, add product variant structured data to help Google understand which products are variations of the same parent product (supported by product snippets and merchant listings).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product"
+},
+{
+"id": "G-PRODUCT-07",
+"kind": "should",
+"text": "In addition to structured data for individual products, add structured data defining your ecommerce business policies, nested under Organization markup: merchant return policy and loyalty program.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product"
+},
+{
+"id": "G-PRODUCT-08",
+"kind": "should",
+"text": "Provide as much rich product information as available, without concern for the exact experiences that will use it; search result enhancements are shown at the discretion of each experience and may change.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product"
+},
+{
+"id": "G-PRODUCT-13",
+"kind": "should",
+"text": "Enhance product rich results by providing customer reviews and ratings.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product"
+},
+{
+"id": "G-PRODUCT-14",
+"kind": "should",
+"text": "Product snippets and merchant listings each have their own enhancements: review both when deciding which markup makes sense in the context of your site.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/product"
+},
+{
+"id": "G-PRODUCT-15",
+"kind": "should",
+"text": "Identify pros and cons in your product review description so they can be highlighted in search results.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product"
+},
+{
+"id": "G-PRODUCT-16",
+"kind": "should",
+"text": "Share shipping costs, especially free shipping, so shoppers understand the total cost.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product"
+},
+{
+"id": "G-PRODUCT-17",
+"kind": "should",
+"text": "Provide availability data to help customers know when you have a product in stock.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product"
+},
+{
+"id": "G-PRODUCT-18",
+"kind": "should",
+"text": "Share return information, such as your return policy, fees involved in returns, and how many days customers have to return a product.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product"
+},
+{
+"id": "G-PRODUCT-VARIANTS-01",
+"kind": "should",
+"text": "To help Google understand which products are variations of the same parent product, use the ProductGroup class with variesBy, hasVariant and productGroupID to group variants, in addition to Product structured data.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-04",
+"kind": "must",
+"text": "Add the required properties (based on the format you're using, learn where to insert structured data on the page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-05",
+"kind": "must",
+"text": "Follow the guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-06",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-07",
+"kind": "should",
+"text": "Consider also fixing non-critical issues flagged by the Rich Results Test (they can improve quality; not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-09",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-12",
+"kind": "should",
+"text": "To keep Google informed of future changes, submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-13",
+"kind": "should",
+"text": "Nesting variants under the top-level ProductGroup using hasVariant is recommended: it's the most compact and natural representation of a product group and its variants (common properties at ProductGroup level, variant-specific titles and descriptions at Product level).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-15",
+"kind": "must",
+"text": "On multi-page sites the full ProductGroup definition needs to be repeated on each variant page (no ProductGroup defined on only one page and referenced from another).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-17",
+"kind": "should",
+"text": "On multi-page sites, include in each page's ProductGroup a variant with only the url property linking to the variants on other pages, which helps Google find your variants.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-18",
+"kind": "must",
+"text": "For product variant markup to be eligible you must follow the general structured data guidelines, Search Essentials, technical guidelines, and free listings guidelines (for merchant listing experiences).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-19",
+"kind": "must",
+"text": "Each variant must have a unique ID in its structured data markup (e.g. sku or gtin properties).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-20",
+"kind": "must",
+"text": "Each product group must have a unique ID, specified with inProductGroupWithID in variant Product properties or productGroupID in ProductGroup.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-21",
+"kind": "must",
+"text": "Add Product structured data in addition to the product variant properties, following the required properties for merchant listings (or product snippets).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-22",
+"kind": "must",
+"text": "For single-page sites, there must be only one distinct canonical URL for the overall ProductGroup that all variants belong to (typically the base URL without a variant pre-selected). This doesn't apply to multi-page sites.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-23",
+"kind": "must",
+"text": "For multi-page sites, each page must have full and self-contained markup for the entities defined on that page (off-page entities shouldn't be necessary to understand it).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-24",
+"kind": "must",
+"text": "The site must be able to preselect each variant directly with a distinct URL (using URL query parameters), showing the right image, price and availability and allowing the user to add the variant to the cart.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-25",
+"kind": "should",
+"text": "If you're a merchant optimizing for all types of shopping results, put Product structured data in the initial HTML for best results.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-27",
+"kind": "must",
+"text": "If you use JavaScript to generate Product markup, make sure your server has enough computing resources to handle increased traffic from Google.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-28",
+"kind": "must",
+"text": "You must include the required properties for your structured data to be eligible for usage in Google Search.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-30",
+"kind": "must",
+"text": "Required ProductGroup property: name (Text), e.g. \"Wool winter coat\"; the name of the variants in each Product item should be more specific (based on the variant-identifying properties).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-31",
+"kind": "should",
+"text": "Recommended ProductGroup property aggregateRating (AggregateRating): representative of all variants, following the Review snippet guidelines and the list of required and recommended AggregateRating properties.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-32",
+"kind": "should",
+"text": "Recommended ProductGroup properties brand (Brand) and brand.name (Text): same across all variants; if added at ProductGroup level, no need to add again at Product level.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-33",
+"kind": "should",
+"text": "Recommended ProductGroup property description (Text or TextObject); also add a description for each variant at Product level, more specific and ideally using words that identify the variant (color, size, material).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-34",
+"kind": "must",
+"text": "If you sell products considered adult-oriented according to Google's adult-oriented content policy, you must label them with hasAdultConsideration.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-37",
+"kind": "should",
+"text": "Recommended ProductGroup property hasVariant (nested variant Product items); alternatively a variant Product can reference its parent using isVariantOf.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-38",
+"kind": "must",
+"text": "productGroupID (parent sku) must be provided for the ProductGroup or via inProductGroupWithID on variants; if provided for both, they must match. The parent sku specified with productGroupID on the ProductGroup doesn't need to be repeated under the Product properties using inProductGroupWithID.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-39",
+"kind": "should",
+"text": "Recommended ProductGroup property review (Review): a nested review following the Review snippet guidelines and the list of required and recommended review properties.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-40",
+"kind": "should",
+"text": "Recommended ProductGroup property url (URL, without variant selectors): for single-page websites only.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-41",
+"kind": "must_not",
+"text": "Don't use the ProductGroup url property for multi-page websites.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-42",
+"kind": "should",
+"text": "Recommended property variesBy (DefinedTerm): reference variant-identifying properties by full Schema.org URL; supported: color, size, suggestedAge, suggestedGender, material, pattern.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-49",
+"kind": "must",
+"text": "If a ProductGroup description is given, make sure that the variant description is more specific.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PRODUCT-VARIANTS-50",
+"kind": "must",
+"text": "If variesBy is given, reference the variant-identifying properties through their full Schema.org URL (for example, https://schema.org/color).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/product-variants"
+},
+{
+"id": "G-PROFILE-PAGE-03",
+"kind": "must",
+"text": "Add the required properties (based on the format you're using, learn where to insert structured data on the page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-04",
+"kind": "must",
+"text": "Follow the guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-05",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-06",
+"kind": "should",
+"text": "Consider also fixing non-critical issues flagged by the Rich Results Test (they can improve quality; not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-08",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-11",
+"kind": "should",
+"text": "To keep Google informed of future changes, submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-12",
+"kind": "must",
+"text": "To be eligible you must follow the general structured data guidelines, Search Essentials, content guidelines and technical guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-13",
+"kind": "must",
+"text": "The primary focus of the page must be a single person or organization that is affiliated with the overall website. Valid: forum or social user profile page, author page on a news site, \"About Me\" page on a blog, employee page on a company website. Invalid: a store's main home page, an organization review site.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-15",
+"kind": "must",
+"text": "You must include the required properties for your structured data to be eligible for display in search results.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-17",
+"kind": "must",
+"text": "Required ProfilePage property: mainEntity (Person or Organization), the person or organization this profile page is about.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-18",
+"kind": "should",
+"text": "Use the correct type (Person or Organization) if known; otherwise default to Person (e.g. unknown type of account).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-19",
+"kind": "should",
+"text": "Recommended ProfilePage property dateCreated (DateTime, ISO 8601): when the profile was created.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-20",
+"kind": "should",
+"text": "Recommended ProfilePage property dateModified (DateTime, ISO 8601): when information in the profile was modified; ideally only human-edited changes (adding extra outlinks to places the profile is referenced isn't a modification).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-21",
+"kind": "must",
+"text": "Required Person/Organization property: name (Text); if name isn't available, alternateName can fulfill this requirement.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-22",
+"kind": "should",
+"text": "Use name for real names (and alternateName for social media handles); name can hold a handle only if that's the only way the person is identified on your site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-23",
+"kind": "should",
+"text": "Recommended property agentInteractionStatistic (InteractionCounter): statistics about the profile entity's own behavior; recognized interactionTypes: FollowAction (accounts followed), LikeAction (likes given), WriteAction (posts), ShareAction (reshares).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-24",
+"kind": "should",
+"text": "Recommended property alternateName (Text): an alternate public identifier, e.g. a social media handle.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-25",
+"kind": "should",
+"text": "Recommended property description (Text): the user's byline or applicable credential.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-26",
+"kind": "should",
+"text": "Recommended property identifier (Text): any unique identifier used within your site (e.g. internal database ID).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-27",
+"kind": "should",
+"text": "Recommended property image (URL or ImageObject): profile image of the creator.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-28",
+"kind": "must_not",
+"text": "If there are no images, don't include a default image, icon, or placeholder image in the image field.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-29",
+"kind": "must",
+"text": "Image URLs must be crawlable and indexable (check with the URL Inspection tool).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-30",
+"kind": "must",
+"text": "Images must represent the marked up content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-31",
+"kind": "must",
+"text": "Images must be in a file format supported by Google Images.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-32",
+"kind": "should",
+"text": "For best results provide multiple high-resolution images (minimum 50K pixels when multiplying width and height) with aspect ratios 16x9, 4x3 and 1x1.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-33",
+"kind": "should",
+"text": "Recommended property interactionStatistic (InteractionCounter): statistics applied to the profile entity; recognized interactionTypes: FollowAction (followers), LikeAction (likes of this entity), BefriendAction (bi-directional relationship).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-34",
+"kind": "must_not",
+"text": "In interactionStatistic only include stats about the platform the profile page is hosted on (don't reference followers elsewhere).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-PROFILE-PAGE-35",
+"kind": "should",
+"text": "Recommended property sameAs (URL): other external profiles or home pages for the profile.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/profile-page"
+},
+{
+"id": "G-RECIPE-01",
+"kind": "must",
+"text": "Add the required properties (based on the format you're using, learn where to insert structured data on the page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-02",
+"kind": "must",
+"text": "Follow the guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-03",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-04",
+"kind": "should",
+"text": "Consider also fixing non-critical issues flagged by the Rich Results Test (they can improve quality; not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-06",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-09",
+"kind": "should",
+"text": "To keep Google informed of future changes, submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-11",
+"kind": "must",
+"text": "You must follow the general structured data guidelines for your markup to be eligible to appear in Search results.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-13",
+"kind": "must",
+"text": "Use Recipe structured data for content about preparing a particular dish (e.g. \"facial scrub\" or \"party ideas\" are not valid dish names).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-14",
+"kind": "must",
+"text": "For recipes to appear in a carousel or grid, provide ItemList structured data summarizing the recipes (separately or together with recipe structured data).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-15",
+"kind": "must",
+"text": "For a carousel or grid, your site must have a summary page listing all the recipes in the collection, to which users are properly directed from Search results.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-16",
+"kind": "must",
+"text": "You must include the required properties for your content to be eligible for display as a rich result.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-18",
+"kind": "must",
+"text": "Required Recipe property: image (URL or ImageObject): image of the completed dish.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-19",
+"kind": "must",
+"text": "Image URLs must be crawlable and indexable (check with the URL Inspection tool).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-20",
+"kind": "must",
+"text": "Images must represent the marked up content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-21",
+"kind": "must",
+"text": "Images must be in a file format supported by Google Images.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-22",
+"kind": "should",
+"text": "For best results provide multiple high-resolution images (minimum 50K pixels when multiplying width and height) with aspect ratios 16x9, 4x3 and 1x1.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-24",
+"kind": "must",
+"text": "Required Recipe property: name (Text): the name of the dish.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-25",
+"kind": "should",
+"text": "Recommended property aggregateRating (AggregateRating), following the Review snippet guidelines and AggregateRating properties.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-26",
+"kind": "must",
+"text": "If the Recipe structured data contains a single review, the reviewer's name must be a valid person or organization (not e.g. \"50% off ingredients\").",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-27",
+"kind": "should",
+"text": "Recommended property author (Person or Organization): consider following author markup best practices.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-28",
+"kind": "should",
+"text": "Recommended property cookTime (Duration, ISO 8601); always use in combination with prepTime.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-29",
+"kind": "should",
+"text": "Recommended property datePublished (Date, ISO 8601).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-30",
+"kind": "should",
+"text": "Recommended property description (Text): a short summary of the dish.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-31",
+"kind": "should",
+"text": "Recommended property keywords (Text): other terms such as season, holiday or descriptors.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-32",
+"kind": "must",
+"text": "Separate multiple entries in a keywords list with commas.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-33",
+"kind": "must_not",
+"text": "Don't use a keywords tag that's actually a recipeCategory or recipeCuisine.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-34",
+"kind": "should",
+"text": "Recommended property nutrition.calories (Energy): calories in each serving.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-35",
+"kind": "must",
+"text": "If nutrition.calories is defined, recipeYield must be defined with the number of servings.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-36",
+"kind": "should",
+"text": "Recommended property prepTime (Duration, ISO 8601); always use in combination with cookTime.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-37",
+"kind": "should",
+"text": "Recommended property recipeCategory (Text): type of meal or course, e.g. \"dinner\".",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-38",
+"kind": "should",
+"text": "Recommended property recipeCuisine (Text): region associated with the recipe.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-39",
+"kind": "should",
+"text": "Recommended property recipeIngredient (Text): ingredients used in the recipe.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-40",
+"kind": "must",
+"text": "Include only the ingredient text necessary for making the recipe.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-41",
+"kind": "must_not",
+"text": "Don't include unnecessary information in ingredients, such as a definition of the ingredient.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-42",
+"kind": "should",
+"text": "Recommended property recipeInstructions (HowToStep, HowToSection or Text): the steps to make the dish; we recommend HowToStep, with HowToSection to group steps when the recipe has sections (only if it has multiple sections).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-44",
+"kind": "must_not",
+"text": "Don't include metadata that belongs elsewhere in instructions: use author, recipeCuisine, recipeCategory and keywords.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-45",
+"kind": "must_not",
+"text": "Include only text on how to make the dish; don't include text such as \"Directions\", \"Watch the video\", \"Step 1\" (specify those outside structured data).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-46",
+"kind": "should",
+"text": "Recommended property recipeYield (Text or Integer): number of servings as just a number; other units may be given as additional yields.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-47",
+"kind": "must",
+"text": "recipeYield is required if you specify any nutritional information per serving (such as nutrition.calories).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-48",
+"kind": "should",
+"text": "Recommended property totalTime (Duration, ISO 8601); use totalTime or a combination of both cookTime and prepTime.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-49",
+"kind": "should",
+"text": "Recommended property video (VideoObject): video depicting the steps, with required and recommended Video properties.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-50",
+"kind": "should",
+"text": "Start by splitting recipe instructions into HowToStep; only add HowToSection if you need to additionally specify sections of steps.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-51",
+"kind": "should",
+"text": "Specify HowToSection directly within recipeInstructions or as itemListElement of another HowToSection.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-52",
+"kind": "must_not",
+"text": "Don't use HowToSection to define different recipes for the same dish; use multiple Recipe objects instead.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-53",
+"kind": "must",
+"text": "Required HowToSection properties: itemListElement (HowToStep list and/or sub-sections) and name (Text, section name).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-54",
+"kind": "should",
+"text": "Specify HowToStep directly within recipeInstructions or as itemListElement of a HowToSection.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-55",
+"kind": "must",
+"text": "Required HowToStep properties: itemListElement (HowToDirection or HowToTip; optional if text is used) or text (full instruction text; optional if itemListElement is used).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-56",
+"kind": "must_not",
+"text": "In HowToStep text include only instructional text, not \"Directions\", \"Watch the video\", \"Step 1\".",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-57",
+"kind": "should",
+"text": "Recommended HowToStep property image (ImageObject or URL); image URLs must be crawlable and indexable and represent the marked up content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-58",
+"kind": "must",
+"text": "HowToStep images must be in .jpg, .png or .gif format.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-59",
+"kind": "should",
+"text": "Recommended HowToStep property name (Text): word or short phrase summarizing the step.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-60",
+"kind": "must_not",
+"text": "Don't use non-descriptive text (\"Step 1: [text]\") or other step numbers (\"1. [text]\") in HowToStep name.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-61",
+"kind": "should",
+"text": "Recommended HowToStep properties url (direct link to the step, e.g. anchor fragment) and video (VideoObject or Clip, with their required and recommended properties).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-63",
+"kind": "must",
+"text": "Required HowToDirection/HowToTip property: text (Text).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-64",
+"kind": "must",
+"text": "To be eligible for a host carousel, add ItemList with required itemListElement (ListItem).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-65",
+"kind": "must",
+"text": "Required ListItem properties: ListItem.position (Integer, ordinal position) and ListItem.url (canonical URL of the item page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-66",
+"kind": "must",
+"text": "Every ItemList item must have a unique URL.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-78",
+"kind": "must",
+"text": "If cookTime or prepTime is given, it must always be used in combination with the other (cookTime with prepTime).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RECIPE-79",
+"kind": "must",
+"text": "If a HowToStep image is given, image URLs must be crawlable and indexable and images must represent the marked up content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/recipe"
+},
+{
+"id": "G-RETURN-POLICY-03",
+"kind": "should",
+"text": "To override the standard policy for a specific product, specify MerchantReturnPolicy under the Offer type.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-05",
+"kind": "must",
+"text": "Add the required properties (based on the format you're using, learn where to insert structured data on the page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-06",
+"kind": "must",
+"text": "Follow the guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-07",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-08",
+"kind": "should",
+"text": "Consider also fixing non-critical issues flagged by the Rich Results Test (they can improve quality; not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-10",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-13",
+"kind": "should",
+"text": "To keep Google informed of future changes, submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-14",
+"kind": "must",
+"text": "To be eligible you must follow the general structured data guidelines, Search Essentials and technical guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-15",
+"kind": "should",
+"text": "Place return information on a single page that describes your business return policy (no need to include it on every page); include MerchantReturnPolicy under the Organization type.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-16",
+"kind": "must",
+"text": "For a non-standard return policy for a specific product, specify MerchantReturnPolicy under Offer (only a subset of organization-level properties is supported).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-17",
+"kind": "must",
+"text": "You must include the required properties for your structured data to be eligible for usage in Google Search.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-19",
+"kind": "must",
+"text": "Required, Option A: applicableCountry (ISO 3166-1 alpha-2 code(s) of the country where the product is sold and returned from, up to 50) and returnPolicyCategory (MerchantReturnFiniteReturnWindow, MerchantReturnNotPermitted or MerchantReturnUnlimitedWindow). Otherwise use Option B.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-20",
+"kind": "must",
+"text": "If you use MerchantReturnFiniteReturnWindow, merchantReturnDays is required.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-21",
+"kind": "must",
+"text": "Required, Option B (alternative to Option A): merchantReturnLink (URL of a page describing the return policy; own or third-party returns service).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-22",
+"kind": "should",
+"text": "Recommended when returnPolicyCategory is finite or unlimited window: merchantReturnDays (Integer, days from delivery date; required only for MerchantReturnFiniteReturnWindow).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-23",
+"kind": "should",
+"text": "Recommended property returnFees: FreeReturn, ReturnFeesCustomerResponsibility or ReturnShippingFees.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-24",
+"kind": "must_not",
+"text": "With returnFees FreeReturn or ReturnFeesCustomerResponsibility, don't include returnShippingFeesAmount.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-25",
+"kind": "must",
+"text": "With returnFees ReturnShippingFees, specify the (non-zero) fee using returnShippingFeesAmount.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-26",
+"kind": "should",
+"text": "Recommended property returnMethod: ReturnAtKiosk, ReturnByMail and/or ReturnInStore.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-27",
+"kind": "must",
+"text": "returnShippingFeesAmount (MonetaryAmount) must be specified only when returnFees equals ReturnShippingFees.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-28",
+"kind": "should",
+"text": "Recommended property customerRemorseReturnFees (fee type for customer remorse returns; values as returnFees).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-29",
+"kind": "should",
+"text": "Recommended property customerRemorseReturnLabelSource (values as returnLabelSource).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-30",
+"kind": "should",
+"text": "Recommended property customerRemorseReturnShippingFeesAmount (required only if the consumer pays a non-zero shipping fee).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-31",
+"kind": "should",
+"text": "Recommended property itemCondition (conditions accepted for return, multiple allowed): DamagedCondition, NewCondition, RefurbishedCondition, UsedCondition.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-32",
+"kind": "should",
+"text": "Recommended property itemDefectReturnFees (values as returnFees).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-33",
+"kind": "should",
+"text": "Recommended property itemDefectReturnLabelSource (values as returnLabelSource).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-34",
+"kind": "should",
+"text": "Recommended property itemDefectReturnShippingFeesAmount (required only if the consumer pays a non-zero shipping fee).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-35",
+"kind": "should",
+"text": "Recommended property refundType: ExchangeRefund, FullRefund, StoreCreditRefund.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-36",
+"kind": "should",
+"text": "Recommended property restockingFee: Number for a percentage of the price paid, or MonetaryAmount for a fixed amount.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-37",
+"kind": "should",
+"text": "Recommended property returnLabelSource: ReturnLabelCustomerResponsibility, ReturnLabelDownloadAndPrint or ReturnLabelInBox.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-38",
+"kind": "should",
+"text": "Recommended property returnPolicyCountry (ISO 3166-1 alpha-2, up to 50 countries): country the product has to be sent to for returns (can differ from where it was shipped).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-39",
+"kind": "must",
+"text": "To define seasonal overrides for organization-level policies, required: returnPolicySeasonalOverride (MerchantReturnPolicySeasonalOverride; multiple allowed as an array).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-40",
+"kind": "must",
+"text": "Required: returnPolicySeasonalOverride.returnPolicyCategory (finite, not permitted or unlimited window); with finite window merchantReturnDays is required.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-41",
+"kind": "should",
+"text": "Recommended: returnPolicySeasonalOverride.startDate, endDate (Date or DateTime) and merchantReturnDays (required only for finite window).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-51",
+"kind": "should",
+"text": "The customerRemorse*, itemCondition, itemDefect*, refundType, restockingFee, returnLabelSource and returnPolicyCountry properties are additionally recommended if returnPolicyCategory is set to MerchantReturnFiniteReturnWindow or MerchantReturnUnlimitedWindow.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-52",
+"kind": "must",
+"text": "Include the MerchantReturnPolicy structured data type under the Organization structured data type.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-53",
+"kind": "must",
+"text": "customerRemorseReturnShippingFeesAmount is required if the consumer has to pay a non-zero shipping fee to return a product due to customer remorse.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-RETURN-POLICY-54",
+"kind": "must",
+"text": "itemDefectReturnShippingFeesAmount is required if the consumer has to pay a non-zero shipping fee to return a product due to defect.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/return-policy"
+},
+{
+"id": "G-REVIEW-SNIPPET-04",
+"kind": "should",
+"text": "If your site provides reviews about other employers, use EmployerAggregateRating structured data.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-05",
+"kind": "must",
+"text": "Add the required properties (based on the format you're using, learn where to insert structured data on the page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-06",
+"kind": "must",
+"text": "Follow the guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-07",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-08",
+"kind": "should",
+"text": "Consider also fixing non-critical issues flagged by the Rich Results Test (they can improve quality; not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-10",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-13",
+"kind": "should",
+"text": "To keep Google informed of future changes, submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-15",
+"kind": "must",
+"text": "For aggregate reviews you must supply the average rating for the rich snippet to display.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-16",
+"kind": "must",
+"text": "Your content must follow the technical guidelines, Search Essentials and general structured data guidelines to be eligible to appear as a rich result.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-18",
+"kind": "must",
+"text": "Mark up an aggregate evaluation of an item by many people with schema.org/AggregateRating.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-19",
+"kind": "must",
+"text": "Refer clearly to a specific product or service by nesting the review within markup of another type (e.g. Book, Recipe) or by using a type as value of itemReviewed.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-20",
+"kind": "must",
+"text": "Review content you mark up must be readily available to users on the marked-up page: users must see the review text and rating, and the aggregate rating if you use AggregateRating.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-21",
+"kind": "should",
+"text": "Only accept ratings accompanied by a review comment and author's name (not required).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-22",
+"kind": "must",
+"text": "Provide review information about a specific item, not about a category or a list of items.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-23",
+"kind": "must",
+"text": "If you include multiple individual reviews, also include an aggregate rating of the individual reviews.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-24",
+"kind": "must_not",
+"text": "Don't aggregate reviews or ratings from other websites.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-25",
+"kind": "must_not",
+"text": "Don't include fake or undisclosed incentivized reviews on your page or in structured data: reviews not based on genuine experience, or written for a benefit (money, discounts, vouchers, free products) without clear and prominent disclosure.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-26",
+"kind": "must_not",
+"text": "Pages using LocalBusiness or any Organization structured data are ineligible for the star review feature if the reviewed entity controls the reviews about itself (e.g. own site markup or embedded third-party widget such as Google or Facebook reviews).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-27",
+"kind": "must",
+"text": "For a local business or organization review snippet, ratings must be sourced directly from users.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-28",
+"kind": "must_not",
+"text": "Don't rely on human editors to create, curate, or compile ratings information for local businesses.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-29",
+"kind": "must",
+"text": "You must include the required properties for your structured data to display in search results.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-31",
+"kind": "must",
+"text": "Required Review property: author (Person or Organization); the reviewer's name must be a valid name (not e.g. \"50% off until Saturday\").",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-32",
+"kind": "must",
+"text": "The author field must be shorter than 100 characters; if longer, the page isn't eligible for an author-based review snippet.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-33",
+"kind": "should",
+"text": "Consider following the author markup best practices.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-34",
+"kind": "must",
+"text": "Required (if not a nested Review): itemReviewed. Valid types: Book, Course, CreativeWorkSeason, CreativeWorkSeries, Episode, Event, Game, HowTo, LocalBusiness, MediaObject, Movie, MusicPlaylist, MusicRecording, Organization, Product, Recipe, SoftwareApplication.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-35",
+"kind": "must",
+"text": "If the review is nested into another type using the review property, omit itemReviewed (the parent item is assumed reviewed).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-36",
+"kind": "must",
+"text": "Required: itemReviewed.name, or the parent item name in a nested review (name of the thing being reviewed).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-37",
+"kind": "must",
+"text": "Required Review property: reviewRating (Rating, or a subtype such as AggregateRating).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-38",
+"kind": "must",
+"text": "Required: reviewRating.ratingValue (Number or Text): number, fraction or percentage (4, 60%, 6 / 10).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-39",
+"kind": "must",
+"text": "The default scale for numbers is 5-point (1 lowest, 5 highest); if another scale is intended, use bestRating and worstRating. Fractions and percentages imply their scale.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-40",
+"kind": "must",
+"text": "For decimal numbers use a dot, not a comma (4.4 not 4,4); in Microdata and RDFa you can use content attributes to override the visible content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-41",
+"kind": "should",
+"text": "Recommended Review property datePublished (ISO 8601 date).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-42",
+"kind": "should",
+"text": "Recommended reviewRating.bestRating (Number); if omitted, 5 is assumed.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-43",
+"kind": "should",
+"text": "Recommended reviewRating.worstRating (Number); if omitted, 1 is assumed.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-44",
+"kind": "must",
+"text": "Required AggregateRating property (if not nested): itemReviewed; when nested via aggregateRating, omit itemReviewed. Valid types: Book, Course, CreativeWorkSeason, CreativeWorkSeries, Episode, Event, Game, HowTo, LocalBusiness, MediaObject, Movie, MusicPlaylist, MusicRecording, Organization, Product, Recipe, SoftwareApplication.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-45",
+"kind": "must",
+"text": "Required: itemReviewed.name, or the parent item name in a nested aggregate rating.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-46",
+"kind": "must",
+"text": "Required: at least one of ratingCount (total ratings for the item on your site) or reviewCount (number of people who provided a review, with or without a rating).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-47",
+"kind": "must",
+"text": "Required AggregateRating property: ratingValue (average rating; number, fraction or percentage).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-48",
+"kind": "must",
+"text": "For AggregateRating numbers the default scale is 5-point (1 lowest, 5 highest); if another scale is intended, use bestRating and worstRating.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-49",
+"kind": "must",
+"text": "For decimal ratingValue use a dot instead of a comma (4.4 instead of 4,4).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-50",
+"kind": "should",
+"text": "Recommended AggregateRating property bestRating; if omitted, 5 is assumed.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-51",
+"kind": "should",
+"text": "Recommended AggregateRating property worstRating; if omitted, 1 is assumed.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-REVIEW-SNIPPET-59",
+"kind": "should",
+"text": "Review the guidelines again if your content isn't compliant: problems can be caused by spammy content or spammy markup usage, which the Rich Results Test can't identify.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/review-snippet"
+},
+{
+"id": "G-SD-POLICIES-01",
+"kind": "must_not",
+"text": "To be eligible for rich result appearance, structured data shouldn't violate the Content policies for Google Search (which include the spam policies).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-02",
+"kind": "must",
+"text": "The general structured data guidelines must be followed in order to be eligible for appearance as a rich result.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-06",
+"kind": "must",
+"text": "To be eligible for rich results, mark up pages using one of three supported formats: JSON-LD (recommended), Microdata, or RDFa.",
+"check": "auto:schema.none",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-07",
+"kind": "must_not",
+"text": "Don't block your structured data pages to Googlebot using robots.txt.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-08",
+"kind": "must_not",
+"text": "Don't block your structured data pages using noindex or any other access control methods.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-10",
+"kind": "must",
+"text": "Follow the spam policies for Google web search.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-11",
+"kind": "must",
+"text": "Provide up-to-date information; Google won't show a rich result for time-sensitive content that is no longer relevant.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-12",
+"kind": "must",
+"text": "Provide original content that you or your users have generated.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-13",
+"kind": "must_not",
+"text": "Don't mark up content that is not visible to readers of the page (e.g. if JSON-LD describes a performer, the HTML body must describe that same performer).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-14",
+"kind": "must_not",
+"text": "Don't mark up irrelevant or misleading content, such as fake reviews or content unrelated to the focus of a page.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-15",
+"kind": "must_not",
+"text": "Don't use structured data to deceive or mislead users.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-16",
+"kind": "must_not",
+"text": "Don't impersonate any person or organization, or misrepresent your ownership, affiliation, or primary purpose.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-17",
+"kind": "must",
+"text": "Content in structured data must also follow the additional content guidelines or policies documented in the specific feature guide (e.g. job posting content policies).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-18",
+"kind": "must",
+"text": "Structured data must be a true representation of the page content (irrelevant examples: live sports broadcasts labeled as local events; woodworking instructions labeled as recipes).",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-19",
+"kind": "must",
+"text": "Specify all required properties listed in the documentation for your rich result type; items missing required properties are not eligible for rich results.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-20",
+"kind": "should",
+"text": "Provide recommended properties: the more you provide, the higher quality the result is to users; rich result ranking takes extra information into consideration.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-21",
+"kind": "must_not",
+"text": "Don't provide reviews or ratings that are not by actual users; this may result in manual action.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-22",
+"kind": "must",
+"text": "Put the structured data on the page that it describes, unless specified otherwise by the documentation.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-23",
+"kind": "should",
+"text": "If you have duplicate pages for the same content, place the same structured data on all page duplicates, not just on the canonical page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-24",
+"kind": "should",
+"text": "Use the most specific applicable type and property names defined by schema.org for your markup.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-25",
+"kind": "must",
+"text": "Follow all additional guidelines given in the documentation for your specific rich result type.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-26",
+"kind": "must",
+"text": "An image specified as a structured data property must be relevant to the page it's on.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-27",
+"kind": "must",
+"text": "All image URLs specified in structured data must be crawlable and indexable, otherwise Google Search can't find and display them.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-29",
+"kind": "should",
+"text": "If items are more helpful when linked together (e.g. a recipe and a video), use @id in both items to specify that the video is about the recipe on the page; otherwise Google may not know it can show the video as a Recipe rich result.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-30",
+"kind": "should",
+"text": "Include the main type of structured data that reflects the main focus of the page (e.g. Recipe in addition to Video and Review on a recipe page), so the page is eligible for multiple search appearances.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-31",
+"kind": "should",
+"text": "Make sure all structured data items are complete and represent the visible content: e.g. if you include multiple reviews, include all reviews visible to people on the page.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SD-POLICIES-34",
+"kind": "should",
+"text": "JSON-LD is the recommended structured data format (other supported formats: Microdata, RDFa).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/sd-policies"
+},
+{
+"id": "G-SOFTWARE-APP-03",
+"kind": "must",
+"text": "Add the required properties (based on the format you're using, learn where to insert structured data on the page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-04",
+"kind": "must",
+"text": "Follow the guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-05",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-06",
+"kind": "should",
+"text": "Consider also fixing non-critical issues flagged by the Rich Results Test (they can improve quality; not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-08",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-11",
+"kind": "should",
+"text": "To keep Google informed of future changes, submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-12",
+"kind": "must",
+"text": "You must follow Search Essentials and the general structured data guidelines for your app to be eligible to appear as a rich result.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-14",
+"kind": "must",
+"text": "You must include the required properties for your content to be eligible for display as a rich result.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-16",
+"kind": "must",
+"text": "Required property: name (Text): the name of the app.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-17",
+"kind": "must",
+"text": "Required property: offers.price (Offer): an offer to sell the app (developers may indicate marketplaces that carry it; marketplaces indicate the price for a specific app instance); if available without payment, set offers.price to 0.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-18",
+"kind": "should",
+"text": "If the app has a price greater than 0, also include offers.priceCurrency (otherwise Google will try to find the right currency).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-19",
+"kind": "must",
+"text": "Required rating or review: include one of aggregateRating (average review score, following Review snippet guidelines) or review (a single review).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-20",
+"kind": "should",
+"text": "Recommended property applicationCategory (Text); the value must be a supported app type: GameApplication, SocialNetworkingApplication, TravelApplication, ShoppingApplication, SportsApplication, LifestyleApplication, BusinessApplication, DesignApplication, DeveloperApplication, DriverApplication, EducationalApplication, HealthApplication, FinanceApplication, SecurityApplication, BrowserApplication, CommunicationApplication, DesktopEnhancementApplication, EntertainmentApplication, MultimediaApplication, HomeApplication, UtilitiesApplication, ReferenceApplication.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-21",
+"kind": "should",
+"text": "Recommended property operatingSystem (Text): operating system(s) required to use the app, e.g. Windows 7, OSX 10.6, Android 1.6.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-24",
+"kind": "must",
+"text": "To be eligible for a rich result, co-type VideoGame with another type, e.g. [\"VideoGame\", \"MobileApplication\"].",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-27",
+"kind": "should",
+"text": "Review the guidelines again if your content isn't compliant: problems can be caused by spammy content or spammy markup usage, which the Rich Results Test can't identify.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-SOFTWARE-APP-31",
+"kind": "must",
+"text": "If applicationCategory is given, its value must be a supported app type.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/software-app"
+},
+{
+"id": "G-VACATION-RENTAL-04",
+"kind": "must",
+"text": "Add the required properties (based on the format you're using, learn where to insert structured data on the page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-05",
+"kind": "must",
+"text": "Follow the guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-06",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-07",
+"kind": "should",
+"text": "Consider also fixing non-critical issues flagged by the Rich Results Test (they can improve quality; not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-09",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-12",
+"kind": "should",
+"text": "To keep Google informed of future changes, submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-13",
+"kind": "must",
+"text": "You must follow Vacation Rental Policies, Search Essentials and general structured data guidelines for the data to be eligible for use in Google Search.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-15",
+"kind": "must",
+"text": "You must include the required properties for your structured data to be eligible for display.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-17",
+"kind": "must",
+"text": "Required: containsPlace (Accommodation): a listing must contain one Accommodation marking up beds, occupancy, number of rooms and amenityFeature.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-18",
+"kind": "must",
+"text": "Required: containsPlace.occupancy (QuantitativeValue, maximum number of guests) and containsPlace.occupancy.value (Integer).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-19",
+"kind": "must",
+"text": "Required: identifier (Text): unique identifier for the property.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-20",
+"kind": "must",
+"text": "The identifier must be independent of listing content (e.g. doesn't change when the owner updates name or bedrooms).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-21",
+"kind": "must",
+"text": "The same identifier must be used for the same listing in different languages.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-22",
+"kind": "must",
+"text": "Required: image (repeated URL): minimum of 8 photos, at least 1 each of bedroom, bathroom and common area.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-23",
+"kind": "must",
+"text": "Images must follow the Property listing image requirements.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-24",
+"kind": "must",
+"text": "Required: latitude (or geo.latitude) and longitude (or geo.longitude) with precision of at least 5 decimal places.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-25",
+"kind": "must",
+"text": "Required: name (Text): the name of the vacation rental listing.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-26",
+"kind": "should",
+"text": "Recommended additionalType (type of listing): suggested values Apartment, Bungalow, Cabin, Chalet, Cottage, Gite, HolidayVillageRental, House, Villa, VacationRental.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-27",
+"kind": "should",
+"text": "Recommended address (PostalAddress): full physical location with street address, city, state or region, postal code and unit/apartment number if applicable.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-28",
+"kind": "should_not",
+"text": "Don't use P.O. boxes or other mailing-only addresses as the address (not considered full, physical addresses).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-29",
+"kind": "should",
+"text": "Recommended address sub-properties: addressCountry (ISO 3166-1 alpha-2), addressLocality (city), addressRegion (state, region or province), postalCode, streetAddress (including unit/apartment number).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-30",
+"kind": "should",
+"text": "Recommended aggregateRating (AggregateRating), following review snippet guidelines and aggregate rating properties.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-31",
+"kind": "should",
+"text": "Recommended brand (Brand): the brand ID associated with the property (see Hotel Center documentation).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-32",
+"kind": "should",
+"text": "Recommended checkinTime (earliest check-in) and checkoutTime (latest time per the page: \"someone may check into\"), in ISO 8601 format, e.g. 14:30:00+08:00.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-33",
+"kind": "should",
+"text": "Recommended containsPlace.additionalType: EntirePlace, PrivateRoom or SharedRoom.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-34",
+"kind": "should",
+"text": "Recommended containsPlace.amenityFeature (repeated LocationFeatureSpecification with name and value).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-35",
+"kind": "must",
+"text": "Boolean amenityFeature names must be in English even for non-English listings: ac, airportShuttle, balcony, beachAccess, childFriendly, crib, elevator, fireplace, freeBreakfast, gymFitnessEquipment, heating, hotTub, instantBookable, ironingBoard, kitchen, microwave, outdoorGrill, ovenStove, patio, petsAllowed, pool, privateBeachAccess, selfCheckinCheckout, smokingAllowed, tv, washerDryer, wheelchairAccessible, wifi.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-37",
+"kind": "must",
+"text": "Non-boolean amenityFeature name and value must be in English even for non-English listings: internetType (Free, Paid, None), parkingType (Free, Paid, None), poolType (Indoor, Outdoor, None; only English strings).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-38",
+"kind": "should",
+"text": "amenityFeature licenseNum: the license number (tourist or business) required to be shown in certain regions; may repeat, add the licensing authority as context if multiple (e.g. \"Paris: 123456ABC\").",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-39",
+"kind": "should",
+"text": "Recommended containsPlace.bed (repeated BedDetails) with numberOfBeds (Integer) and typeOfBed (e.g. CaliforniaKing, King, Queen, Full, Double, SemiDouble, Single).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-40",
+"kind": "should",
+"text": "Recommended containsPlace.floorSize (QuantitativeValue); it must use unitCode FTK or SQFT (square feet), MTK or SQM (square meters).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-41",
+"kind": "should",
+"text": "Recommended containsPlace.numberOfBathroomsTotal: follow RESO real estate conventions, simple sum of bathrooms (two full and one half = 2.5).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-42",
+"kind": "should",
+"text": "Recommended containsPlace.numberOfBedrooms and containsPlace.numberOfRooms (Integer totals).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-43",
+"kind": "should",
+"text": "Recommended description (Text): description of the property.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-44",
+"kind": "should",
+"text": "Recommended knowsLanguage (repeated Text): languages the host speaks as IETF BCP 47 codes, e.g. en-US, fr-FR.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-45",
+"kind": "should",
+"text": "Recommended review (repeated Review): user reviews following review snippet guidelines and review properties.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-46",
+"kind": "must",
+"text": "For vacation rentals review.datePublished is a required field.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-47",
+"kind": "must",
+"text": "review.contentReferenceTime (start date of the author's stay) is required for vacation listings located in France.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-59",
+"kind": "must",
+"text": "If containsPlace.floorSize is given, its unitCode must be FTK or SQFT (square feet), MTK or SQM (square meters).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-60",
+"kind": "must",
+"text": "In regions that require it, the license number (licenseNum) must be shown.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VACATION-RENTAL-61",
+"kind": "must",
+"text": "If containsPlace.additionalType is given, it must be one of EntirePlace, PrivateRoom or SharedRoom.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/vacation-rental"
+},
+{
+"id": "G-VIDEO-02",
+"kind": "should",
+"text": "Add video structured data to your watch pages to make it easier for Google to find your video.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-04",
+"kind": "must",
+"text": "For the LIVE badge, follow the LIVE badge guidelines and use the Indexing API so Google crawls your page at the right time.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-10",
+"kind": "must",
+"text": "Add the required properties (based on the format you're using, learn where to insert structured data on the page).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-11",
+"kind": "must",
+"text": "Follow the guidelines.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-12",
+"kind": "should",
+"text": "Validate your code using the Rich Results Test and fix any critical errors.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-13",
+"kind": "should",
+"text": "Consider also fixing non-critical issues flagged by the Rich Results Test (they can improve quality; not necessary to be eligible for rich results).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-15",
+"kind": "should",
+"text": "Be sure the page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements.",
+"check": "auto:meta.noindex",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-18",
+"kind": "should",
+"text": "To keep Google informed of future changes, submit a sitemap (can be automated with the Search Console Sitemap API).",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-19",
+"kind": "must",
+"text": "To be eligible you must follow Search Essentials, general structured data guidelines and video indexing requirements.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-21",
+"kind": "should",
+"text": "Also check the Livestream guidelines, Clip and SeekToAction guidelines and best practices for marking timestamps on YouTube if they apply.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-22",
+"kind": "must_not",
+"text": "Don't use vulgar or potentially offensive language in BroadcastEvent structured data.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-23",
+"kind": "must",
+"text": "Call the Indexing API when the video goes live, when it has stopped streaming and the markup is updated with endDate, and whenever the markup changes and Google needs to be notified.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-31",
+"kind": "must",
+"text": "For Clip or SeekToAction, the video must be able to deep link into a point other than the start in the video URL (e.g. ?t=30).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-32",
+"kind": "must",
+"text": "VideoObject structured data must be added to a page where users can watch the video.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-33",
+"kind": "must",
+"text": "The total video duration must be a minimum of 30 seconds (Clip and SeekToAction).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-34",
+"kind": "must",
+"text": "The video must include the required VideoObject properties (Clip and SeekToAction).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-35",
+"kind": "must",
+"text": "For Clip structured data, no two clips on the same video defined on the same page may share a start time.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-36",
+"kind": "must",
+"text": "For SeekToAction, Google must be able to fetch your video content files.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-37",
+"kind": "must",
+"text": "You must include the required VideoObject properties for your markup to be eligible for usage in Google Search.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-39",
+"kind": "must",
+"text": "If you don't include the required VideoObject properties, Google may not be able to extract any information about the video.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-40",
+"kind": "must",
+"text": "Required property: name (Text): the title of the video.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-41",
+"kind": "must",
+"text": "Use unique text in the name property for each video on your site.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-42",
+"kind": "must",
+"text": "Required property: thumbnailUrl (repeated URL) to the video's unique thumbnail image; follow the thumbnail image guidelines.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-43",
+"kind": "must",
+"text": "Required property: uploadDate (DateTime, ISO 8601): date and time the video was first published.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-44",
+"kind": "should",
+"text": "Provide timezone information in uploadDate; otherwise Googlebot's timezone is used.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-45",
+"kind": "should",
+"text": "Recommended: contentUrl (URL of the video file's actual content bytes in a supported file type), the most effective way for Google to fetch video content; if not available, provide embedUrl as an alternative.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-46",
+"kind": "must_not",
+"text": "Don't set contentUrl to the page where the video lives; it must be the URL of the video file bytes.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-47",
+"kind": "should",
+"text": "Follow the video best practices for contentUrl and embedUrl.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-49",
+"kind": "should",
+"text": "Recommended property creator (or author) (Person or Organization): who created or published the video.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-50",
+"kind": "must",
+"text": "If a person or organization is specified, provide either creator.name (author.name) or alternateName.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-51",
+"kind": "should",
+"text": "Recommended property creator.url (author.url): a web page uniquely identifying the creator (profile page or homepage).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-52",
+"kind": "should",
+"text": "Recommended property description (Text); HTML tags are ignored.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-53",
+"kind": "must",
+"text": "Use unique text in the description property for each video on your site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-54",
+"kind": "should",
+"text": "Recommended property duration (ISO 8601, e.g. PT00H30M5S).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-55",
+"kind": "should",
+"text": "Recommended property embedUrl: URL of a player for the specific video (usually the src of an <embed>).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-56",
+"kind": "must_not",
+"text": "Don't set embedUrl to the page where the video lives; it must be the URL of the video player itself.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-57",
+"kind": "should",
+"text": "Recommended property expires (ISO 8601 DateTime, with timezone): when the video will no longer be available.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-58",
+"kind": "must_not",
+"text": "Don't supply expires if your video does not expire.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-59",
+"kind": "should",
+"text": "Recommended property hasPart: nest the required Clip properties if the video has important segments.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-60",
+"kind": "should",
+"text": "Recommended property ineligibleRegion (ISO 3166-1 two- or three-letter country codes; multiple values allowed); if not specified, the video is assumed allowed everywhere.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-61",
+"kind": "should",
+"text": "Recommended property regionsAllowed (ISO 3166-1 codes); use either ineligibleRegion or regionsAllowed, whichever makes sense.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-62",
+"kind": "should",
+"text": "Recommended property interactionStatistic (InteractionCounter) with interactionType WatchAction, LikeAction, CommentAction or ShareAction, and userInteractionCount (Integer).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-63",
+"kind": "should",
+"text": "Use interactionStatistic rather than interactionCount (interactionCount is still supported).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-64",
+"kind": "should",
+"text": "Recommended property publication: nest BroadcastEvent properties if the video is live and should be eligible for the LIVE badge.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-65",
+"kind": "must",
+"text": "For the LIVE badge, required: publication (BroadcastEvent, list or single instance).",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-66",
+"kind": "must",
+"text": "Required for LIVE badge: publication.endDate (ISO 8601) once the video has finished; if the expected end is unknown before the stream starts, provide an approximate endDate.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-68",
+"kind": "must",
+"text": "Required for LIVE badge: publication.isLiveBroadcast set to true if the video is, has been or will be streamed live.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-69",
+"kind": "must",
+"text": "Required for LIVE badge: publication.startDate (ISO 8601): when the livestream starts or is expected to start.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-70",
+"kind": "must",
+"text": "Clip properties are required if you want Google to show your timestamps and labels instead of automatic segments: name (descriptive title), startOffset (seconds from beginning) and url.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-71",
+"kind": "must",
+"text": "The Clip url must point to the same URL path as the video with additional query parameters specifying the time.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-72",
+"kind": "should",
+"text": "Recommended Clip property endOffset (seconds from the beginning).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-73",
+"kind": "must",
+"text": "For SeekToAction, required: potentialAction (SeekToAction) with potentialAction.startOffset-input and potentialAction.target.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-74",
+"kind": "should",
+"text": "If you prefer to identify key moments yourself, use Clip markup instead of SeekToAction.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-75",
+"kind": "must",
+"text": "potentialAction.startOffset-input must be \"required name=seek_to_second_number\".",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+},
+{
+"id": "G-VIDEO-76",
+"kind": "must",
+"text": "potentialAction.target: URL of the page containing the VideoObject with the timestamp replaced by the placeholder {seek_to_second_number}.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/appearance/structured-data/video"
+}
+]

@@ -1,0 +1,1921 @@
+{
+ "packet": "D",
+ "questions": [
+  {
+   "id": "Q-D-BOTS-01",
+   "topic": "bots",
+   "scope": "owner",
+   "when": "feature:bot-verification",
+   "ask": "If you block or allow bots by identity: is a request treated as Google's only after reverse DNS or an IP-range match (Google's ranges under /crawling/ipranges, rate-limited-proxy-*.google.com for special crawlers such as Storebot-Google, which may ignore robots.txt), never by user-agent alone? Fail: WAF rule blocking or trusting 'Googlebot' by UA string only.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-CHANGELOG-01",
+    "G-GOOGLEBOT-17"
+   ]
+  },
+  {
+   "id": "Q-D-BOTS-02",
+   "topic": "bots",
+   "scope": "owner",
+   "when": "feature:bot-verification",
+   "ask": "Do hardcoded Google strings and URLs in your code/rules match current values: APIs-Google user agent with the semicolon after 'APIs-Google', 'Google-GeminiNotebook' (not only the old NotebookLM one), IP range files under /crawling/ipranges (not /search/apis/ipranges)? Fail: any old value only.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-CHANGELOG-03",
+    "G-CHANGELOG-04",
+    "G-CHANGELOG-05"
+   ]
+  },
+  {
+   "id": "Q-D-BOTS-03",
+   "topic": "bots",
+   "scope": "owner",
+   "when": "feature:bot-verification",
+   "ask": "If you verify Google agents with Web Bot Auth: unsigned requests fall back to IP, reverse DNS and user agent; keys come from https://agent.bot.goog/.well-known/http-message-signatures-directory, cached per Cache-Control, removed keys deleted; Signature checked against Signature-Input (RFC 9421, label g); signature expiry checked separately. Fail if any is missing.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-WEB-BOT-AUTH-01",
+    "G-WEB-BOT-AUTH-04",
+    "G-WEB-BOT-AUTH-06",
+    "G-WEB-BOT-AUTH-07",
+    "G-WEB-BOT-AUTH-09",
+    "G-WEB-BOT-AUTH-10",
+    "G-WEB-BOT-AUTH-12"
+   ]
+  },
+  {
+   "id": "Q-D-FACET-01",
+   "topic": "facet",
+   "scope": "site",
+   "when": "feature:faceted-navigation",
+   "ask": "Open filter URLs. If filtered pages need no indexing, is their crawling blocked (robots.txt or fragments)? If they should be indexable: parameters joined with '&' (not , ; []), path filters always in one order without duplicates. Fail example: /shoes;red;red crawlable.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-FACETED-NAVIGATION-02",
+    "G-FACETED-NAVIGATION-03",
+    "G-FACETED-NAVIGATION-09",
+    "G-FACETED-NAVIGATION-10"
+   ]
+  },
+  {
+   "id": "Q-D-FACET-02",
+   "topic": "facet",
+   "scope": "site",
+   "when": "feature:faceted-navigation",
+   "ask": "Request a filter combination with no results, a duplicated/nonsense filter and a page number past the end: each must return HTTP 404 at that same URL (an SPA that cannot must follow SPA 404 practice). Fail: 200 'no results', or a redirect to a common not-found page.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-FACETED-NAVIGATION-11",
+    "G-FACETED-NAVIGATION-12"
+   ]
+  },
+  {
+   "id": "Q-D-FACET-03",
+   "topic": "facet",
+   "scope": "site",
+   "when": "feature:faceted-navigation",
+   "ask": "If links to filtered results use rel=\"nofollow\" to limit crawling: does every <a> pointing to that exact URL carry it, across menus, sidebars and chips? Fail: the same filter URL linked once with and once without nofollow.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-FACETED-NAVIGATION-13"
+   ]
+  },
+  {
+   "id": "Q-D-ROBOTS-01",
+   "topic": "robots",
+   "scope": "site",
+   "when": "feature:custom-robots-rules",
+   "ask": "Fetch /robots.txt: it must be one plain-text UTF-8 file named exactly robots.txt at the root of each host/protocol it governs (not in a subfolder, not a second copy), lines ended by LF/CR/CRLF, no word-processor artefacts such as curly quotes or rich-text markup.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-CREATE-ROBOTS-TXT-03",
+    "G-CREATE-ROBOTS-TXT-04",
+    "G-CREATE-ROBOTS-TXT-05",
+    "G-CREATE-ROBOTS-TXT-06",
+    "G-CREATE-ROBOTS-TXT-07",
+    "G-CREATE-ROBOTS-TXT-11",
+    "G-ROBOTS-TXT-SPEC-03",
+    "G-ROBOTS-TXT-SPEC-27",
+    "G-ROBOTS-TXT-SPEC-28",
+    "G-SUBMIT-UPDATED-ROBOTS-TXT-03",
+    "G-SUBMIT-UPDATED-ROBOTS-TXT-04",
+    "G-SUBMIT-UPDATED-ROBOTS-TXT-05"
+   ]
+  },
+  {
+   "id": "Q-D-ROBOTS-02",
+   "topic": "robots",
+   "scope": "site",
+   "when": "feature:custom-robots-rules",
+   "ask": "Parse robots.txt: rules sit in groups starting with User-agent (one or more), one rule per line, each group has at least one Allow/Disallow; paths start with '/', directories end with '/', single pages use the full name as in the browser; non-ASCII paths percent-encoded; no stray text. Fail: 'Disallow: admin'.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CREATE-ROBOTS-TXT-12",
+    "G-CREATE-ROBOTS-TXT-16",
+    "G-CREATE-ROBOTS-TXT-18",
+    "G-CREATE-ROBOTS-TXT-19",
+    "G-ROBOTS-TXT-SPEC-35",
+    "G-ROBOTS-TXT-SPEC-39",
+    "G-USEFUL-ROBOTS-TXT-RULES-04",
+    "G-CHANGELOG-08",
+    "G-INTRO-12"
+   ]
+  },
+  {
+   "id": "Q-D-ROBOTS-03",
+   "topic": "robots",
+   "scope": "site",
+   "when": "feature:custom-robots-rules",
+   "ask": "Do the robots.txt groups hit the intended crawlers? 'User-agent: *' does not cover AdsBot crawlers, so any rule meant for them (including a full 'Disallow: /') must name them explicitly. Fail: owner intends to block all or AdsBot and only '*' is listed.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CREATE-ROBOTS-TXT-17",
+    "G-USEFUL-ROBOTS-TXT-RULES-02"
+   ]
+  },
+  {
+   "id": "Q-D-ROBOTS-04",
+   "topic": "robots",
+   "scope": "site",
+   "when": "feature:custom-robots-rules",
+   "ask": "Is every 'Sitemap:' line in robots.txt a fully qualified URL (protocol + host) of a sitemap or sitemap index, on the exact scheme/www variant that resolves? Fail: 'Sitemap: /sitemap.xml'.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CREATE-ROBOTS-TXT-22",
+    "G-ROBOTS-TXT-SPEC-46"
+   ]
+  },
+  {
+   "id": "Q-D-ROBOTS-05",
+   "topic": "robots",
+   "scope": "site",
+   "when": "feature:custom-robots-rules",
+   "ask": "Is robots.txt misused to hide things? Fail: Disallow lines meant to keep pages or PDFs out of Google (URL can still be indexed from links), or to protect private content (e.g. /admin-files/, /clients/, /invoices/ reachable without login). Private content needs authentication; hiding from results needs noindex or removal.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-INTRO-04",
+    "G-INTRO-16",
+    "G-USEFUL-ROBOTS-TXT-RULES-05",
+    "G-REMOVE-INFORMATION-07"
+   ]
+  },
+  {
+   "id": "Q-D-REMOVE-01",
+   "topic": "remove",
+   "scope": "site",
+   "when": "feature:remove-content",
+   "ask": "For content that must not be in Google: is it removed or updated (safest), password-protected, or served with noindex (meta or X-Robots-Tag), for every URL variant (letter case, parameters, alternate paths)? Request variants. Fail: one variant still serves it with 200 and indexable, or robots.txt is the only block.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-REMOVE-INFORMATION-02",
+    "G-REMOVE-INFORMATION-04",
+    "G-INTRO-02",
+    "G-INTRO-11",
+    "G-INTRO-14"
+   ]
+  },
+  {
+   "id": "Q-D-ROBOTSMETA-01",
+   "topic": "robotsmeta",
+   "scope": "site",
+   "when": "feature:pdf-files",
+   "ask": "For PDFs, videos or images that must not be indexed: is the response header X-Robots-Tag: noindex set (HEAD request on the file)? Fail: a file meant to be hidden returns no X-Robots-Tag, or the intent was expressed only in an HTML meta tag or robots.txt.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-ROBOTS-META-TAG-09"
+   ]
+  },
+  {
+   "id": "Q-D-ROBOTSMETA-02",
+   "topic": "robotsmeta",
+   "scope": "site",
+   "when": "feature:custom-robots-rules",
+   "ask": "Check robots meta and snippet controls: different rules for different crawlers use separate meta tags; partial snippet exclusion uses data-nosnippet (not page-wide nosnippet); to limit rich-result use of data, the structured data types/values themselves are changed. Fail: one tag trying to address several crawlers.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-ROBOTS-META-TAG-07",
+    "G-ROBOTS-META-TAG-19",
+    "G-ROBOTS-META-TAG-41"
+   ]
+  },
+  {
+   "id": "Q-D-ROBOTSMETA-03",
+   "topic": "robotsmeta",
+   "scope": "page",
+   "when": "feature:custom-robots-rules",
+   "ask": "If data-nosnippet is used: only on div, span or section (custom elements wrapped in one), every such element properly closed (an unclosed div hides all that follows), and present from the start: not added to or removed from existing nodes by JavaScript; JS-created elements carry it on insertion. Compare raw and rendered HTML.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-ROBOTS-META-TAG-36",
+    "G-ROBOTS-META-TAG-37",
+    "G-ROBOTS-META-TAG-38",
+    "G-ROBOTS-META-TAG-39"
+   ]
+  },
+  {
+   "id": "Q-D-AMP-01",
+   "topic": "amp",
+   "scope": "site",
+   "when": "feature:amp",
+   "ask": "If the owner does not want Google to use large thumbnails for AMP pages and their canonical articles in Search/Discover: is max-image-preview set to standard or none on them? Pass if large previews are wanted; fail if they are unwanted and the value is large or unset.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-ROBOTS-META-TAG-26"
+   ]
+  },
+  {
+   "id": "Q-D-CRAWL-01",
+   "topic": "crawl",
+   "scope": "site",
+   "when": "feature:large-site",
+   "ask": "Is the URL inventory managed: duplicates consolidated, and unimportant URLs that cannot be merged (sort orders, infinite-scroll copies, action pages) disallowed in robots.txt? Crawl a sample of internal links: fail if many crawlable parameter or duplicate URLs show the same content.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CRAWL-BUDGET-12",
+    "G-CRAWL-BUDGET-13",
+    "G-CRAWL-BUDGET-14",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-03",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-10",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-16",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-37",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-64"
+   ]
+  },
+  {
+   "id": "Q-D-CRAWL-02",
+   "topic": "crawl",
+   "scope": "site",
+   "when": "feature:large-site",
+   "ask": "Does the site expose crawl traps: faceted or sort/filter parameters, session IDs, duplicates, soft 404s, hacked pages, infinite calendars/proxies, spam or thin pages, cart and action URLs, infinite scroll? Infinite spaces and proxies must be disallowed in robots.txt. Fail: any such set is crawlable from internal links.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-33",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-36"
+   ]
+  },
+  {
+   "id": "Q-D-CRAWL-03",
+   "topic": "crawl",
+   "scope": "owner",
+   "when": "feature:large-site",
+   "ask": "Is crawl budget handled only by lasting means? Fail if the owner uses noindex to save crawl budget, adds/removes robots.txt blocks to shift it temporarily, rotates sitemaps or hides them, or resubmits an unchanged sitemap several times a day.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-CRAWL-BUDGET-15",
+    "G-CRAWL-BUDGET-16",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-20",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-39",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-40"
+   ]
+  },
+  {
+   "id": "Q-D-CRAWL-04",
+   "topic": "crawl",
+   "scope": "site",
+   "when": "feature:large-site",
+   "ask": "Request a few pages and assets twice, the second time with If-Modified-Since / If-None-Match: unchanged content should return 304. Also check a shared image or script is referenced by the same URL on all pages (no per-page cache busting). Fail: always 200, or different URLs for one file.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CRAWL-BUDGET-24",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-38"
+   ]
+  },
+  {
+   "id": "Q-D-SPEED-01",
+   "topic": "speed",
+   "scope": "site",
+   "when": "feature:large-site",
+   "ask": "Measure response time and rendering of main page types: pass if the server answers quickly and pages, including their images and scripts, load without very large or slow resources. Fail example: multi-second TTFB, multi-MB images or render-blocking bundles that delay the content.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CRAWL-BUDGET-22",
+    "G-CRAWL-BUDGET-23",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-04",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-25",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-27"
+   ]
+  },
+  {
+   "id": "Q-D-CRAWL-05",
+   "topic": "crawl",
+   "scope": "owner",
+   "when": "feature:troubleshooting",
+   "ask": "Is there enough serving capacity? Look at Crawl Stats and server logs: no rise in 5xx/timeouts under Googlebot load; if Google crawls at the capacity limit while important URLs stay uncrawled or stale, was capacity raised (for a month) to see whether crawling rises? Availability errors investigated.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-CRAWL-BUDGET-25",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-05",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-11"
+   ]
+  },
+  {
+   "id": "Q-D-CRAWL-06",
+   "topic": "crawl",
+   "scope": "site",
+   "when": "feature:troubleshooting",
+   "ask": "Do allowed URLs redirect to URLs disallowed by robots.txt (same or other domain, e.g. a blocked login page)? Follow each redirect hop and test it against that host's robots.txt. Fail: any hop or destination of a page that should be indexed is blocked.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-09"
+   ]
+  },
+  {
+   "id": "Q-D-CRAWL-07",
+   "topic": "crawl",
+   "scope": "owner",
+   "when": "feature:troubleshooting",
+   "ask": "For overload or past overcrawling: were only temporary 503/429 used (never 401/403 or other 4xx to limit rate), and removed as soon as the crawl rate fell, never for more than 2 days (longer drops URLs and can slow crawling permanently)? Pass if it never happened and no such rule exists.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-53",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-54",
+    "G-HTTP-STATUS-CODES-16",
+    "G-ROBOTS-TXT-SPEC-18"
+   ]
+  },
+  {
+   "id": "Q-D-STATUS-01",
+   "topic": "status",
+   "scope": "site",
+   "when": "feature:remove-content",
+   "ask": "Request URLs of removed pages: permanently gone ones without a similar replacement return 404 or 410; moved or replaced ones (incl. common mistyped URLs) 301 to the equivalent page. Fail: redirect to the home page, a placeholder or 'not found' text with status 200, or robots.txt blocking the removed URL.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CRAWL-BUDGET-17",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-34",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-43",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-47",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-48",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-51"
+   ]
+  },
+  {
+   "id": "Q-D-STATUS-02",
+   "topic": "status",
+   "scope": "owner",
+   "when": "feature:troubleshooting",
+   "ask": "For reported 404s and soft 404s: was each checked first (removed by mistake or moved?), inspected with URL Inspection for rendered content and status code (blank render = blocked, slow or failing resources), and fixed according to whether the page is gone, moved or still exists? Soft 404s in Page Indexing eliminated.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-CRAWL-BUDGET-18",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-42",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-52",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-61",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-62"
+   ]
+  },
+  {
+   "id": "Q-D-STATUS-03",
+   "topic": "status",
+   "scope": "site",
+   "when": "feature:troubleshooting",
+   "ask": "Open a nonexistent URL: does the custom 404 page say clearly in friendly words that the page was not found, use the site's look and navigation, link to the home page and popular pages (search box optional) and offer a way to report a broken link? Fail: bare server error page.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-49"
+   ]
+  },
+  {
+   "id": "Q-D-CRAWL-08",
+   "topic": "crawl",
+   "scope": "owner",
+   "when": "feature:troubleshooting",
+   "ask": "Has Security Issues in Search Console been checked, and every hacked page fixed or removed? Fail: an open security issue or unexplained injected URLs.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-35"
+   ]
+  },
+  {
+   "id": "Q-D-CRAWL-09",
+   "topic": "crawl",
+   "scope": "site",
+   "when": "feature:news",
+   "ask": "The site publishes news: is there a News sitemap listing the recent articles (check robots.txt and /sitemap*.xml for the news namespace)? Fail: news content with no news sitemap.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-14"
+   ]
+  },
+  {
+   "id": "Q-D-CRAWL-10",
+   "topic": "crawl",
+   "scope": "site",
+   "when": "feature:separate-mobile-urls",
+   "ask": "Compare internal links of the mobile and desktop HTML of the same pages: the mobile version has the same set of links, or the missing ones are all in a sitemap. Fail: mobile menu or footer drops pages that are in no sitemap.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-18"
+   ]
+  },
+  {
+   "id": "Q-D-DNS-01",
+   "topic": "dns",
+   "scope": "owner",
+   "when": "feature:troubleshooting",
+   "ask": "For DNS or network crawl errors: do firewall/DoS rules and logs show no Google IP blocked (web and DNS), DNS allowed over both UDP and TCP, A/CNAME records and all name servers pointing to the right hosts, and own DNS server healthy and not overloaded?",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-DNS-NETWORK-ERRORS-04",
+    "G-DNS-NETWORK-ERRORS-07",
+    "G-DNS-NETWORK-ERRORS-08",
+    "G-DNS-NETWORK-ERRORS-09",
+    "G-DNS-NETWORK-ERRORS-10",
+    "G-DNS-NETWORK-ERRORS-12"
+   ]
+  },
+  {
+   "id": "Q-D-DNS-02",
+   "topic": "dns",
+   "scope": "owner",
+   "when": "feature:troubleshooting",
+   "ask": "If timeouts or connection resets occur: was network traffic analysed (tcpdump, Wireshark, or host logs) to find the failing network component or server module? Pass if there are none.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-DNS-NETWORK-ERRORS-05"
+   ]
+  },
+  {
+   "id": "Q-D-REDIRECT-01",
+   "topic": "redirect",
+   "scope": "site",
+   "when": "feature:redirects",
+   "ask": "Does each redirect's status code match its meaning (301/308 permanent, 302/307 temporary, 303 after a POST)? Check the chain headers. Fail: a permanent move served as 302.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-HTTP-STATUS-CODES-13"
+   ]
+  },
+  {
+   "id": "Q-D-ADNET-01",
+   "topic": "adnet",
+   "scope": "owner",
+   "when": "feature:ad-network-and-translation",
+   "ask": "You run an ad network: open a publisher page through translate.goog: ads must render and attribute correctly; if you key on the publisher URL, the proxy URL is converted back to the original URL first. Fail: blank ads or attribution to *.translate.goog.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-AD-NETWORK-AND-TRANSLATION-01",
+    "G-AD-NETWORK-AND-TRANSLATION-03",
+    "G-TRANSLATED-RESULTS-05"
+   ]
+  },
+  {
+   "id": "Q-D-ADNET-02",
+   "topic": "adnet",
+   "scope": "owner",
+   "when": "feature:ad-network-and-translation",
+   "ask": "Review the URL decoder: strip .translate.goog; split _x_tr_enc by ','; prepend _x_tr_hp; drop leading '1-' if 1 listed, '0-' if 0 listed (IDN); regex \\b-\\b to '.', then '--' to '-'; IDN gets xn--; rebuild URL dropping _x_tr_*, keeping path, fragment, other parameters. Unit tests match Google's table.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-AD-NETWORK-AND-TRANSLATION-04",
+    "G-AD-NETWORK-AND-TRANSLATION-05",
+    "G-AD-NETWORK-AND-TRANSLATION-06",
+    "G-AD-NETWORK-AND-TRANSLATION-07"
+   ]
+  },
+  {
+   "id": "Q-D-PACKAGE-01",
+   "topic": "package",
+   "scope": "owner",
+   "when": "feature:package-tracking",
+   "ask": "Does the tracking API have near-zero downtime, mean response within 700 ms and p95 within 1,000 ms, and return CurrentStatus (status, date/time it became valid, error states)? Check monitoring and a sample response.",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-PACKAGE-TRACKING-03",
+    "G-PACKAGE-TRACKING-04"
+   ]
+  },
+  {
+   "id": "Q-D-PACKAGE-02",
+   "topic": "package",
+   "scope": "owner",
+   "when": "feature:package-tracking",
+   "ask": "Inspect a sample API response: it must contain no personal data and no geographical information about the recipient or sender (name, phone, email, address, city). Fail: any such field.",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-PACKAGE-TRACKING-07",
+    "G-PACKAGE-TRACKING-08"
+   ]
+  },
+  {
+   "id": "Q-D-PACKAGE-03",
+   "topic": "package",
+   "scope": "owner",
+   "when": "feature:package-tracking",
+   "ask": "Does the API also send the recommended fields: DeliveredDate, PromisedDate, TrackingNumber, TrackingURL, SupportPhoneNumbers per region, TransitEvents (day, time, city, state, country), CreateDate, PickupDate, TimestampEvent, LocationEvent, CanReschedule?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-PACKAGE-TRACKING-05",
+    "G-PACKAGE-TRACKING-06"
+   ]
+  },
+  {
+   "id": "Q-D-CAROUSEL-01",
+   "topic": "carousel",
+   "scope": "site",
+   "when": "feature:ecosystem-carousel",
+   "ask": "The site wants to appear in structured data (host) carousels: do the listed pages carry the required structured data markup (JSON-LD ItemList with its items)? Fail: no markup.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-OVERVIEW-REGIONAL-DIFFERENCES-04"
+   ]
+  },
+  {
+   "id": "Q-D-CANON-01",
+   "topic": "canon",
+   "scope": "site",
+   "when": "feature:troubleshooting",
+   "ask": "If Google picked an unexpected canonical: inspect HTML, headers and server config for wrong rel=canonical from CMS/plugins, unwanted 3xx targets and missing localization annotations (report plugin bugs to the vendor). Fail: any of these points to a wrong URL.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-CANONICALIZATION-TROUBLESHOOTING-04",
+    "G-CANONICALIZATION-TROUBLESHOOTING-09"
+   ]
+  },
+  {
+   "id": "Q-D-CANON-02",
+   "topic": "canon",
+   "scope": "site",
+   "when": "feature:troubleshooting",
+   "ask": "Are pages Google clustered together clearly different in main content? Compare the pairs. If they are localized near-copies for different users, do they follow localized-site guidance (hreflang)? Fail: near-identical pages expected to rank separately, or no annotations.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-CANONICALIZATION-TROUBLESHOOTING-05",
+    "G-CANONICALIZATION-TROUBLESHOOTING-08"
+   ]
+  },
+  {
+   "id": "Q-D-CANON-03",
+   "topic": "canon",
+   "scope": "owner",
+   "when": "feature:troubleshooting",
+   "ask": "Is an unrelated site's soft 404 or error page being chosen as canonical for yours (identical empty/error response)? Check URL Inspection; if so, has the hosting provider been contacted? Pass if not observed.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-CANONICALIZATION-TROUBLESHOOTING-11"
+   ]
+  },
+  {
+   "id": "Q-D-CANON-04",
+   "topic": "canon",
+   "scope": "owner",
+   "when": "feature:third-party-content",
+   "ask": "If partners syndicate your content: do they block indexing of their copies (noindex), rather than relying only on rel=canonical to you? Open a few syndicated copies. Fail: indexable copy with only a canonical tag.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-CANONICALIZATION-TROUBLESHOOTING-13"
+   ]
+  },
+  {
+   "id": "Q-D-PAUSE-01",
+   "topic": "pause",
+   "scope": "site",
+   "when": "feature:pause-business",
+   "ask": "During a temporary closure (selling again in weeks or months): does the site stay online with only functionality limited (cart/checkout off, non-essential products unbuyable), region restrictions done by limiting function not blocking access, and out-of-stock pages kept and marked so (not removed via Removals tool)?",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PAUSE-ONLINE-BUSINESS-01",
+    "G-PAUSE-ONLINE-BUSINESS-02",
+    "G-PAUSE-ONLINE-BUSINESS-03",
+    "G-PAUSE-ONLINE-BUSINESS-10",
+    "G-PAUSE-ONLINE-BUSINESS-27",
+    "G-PAUSE-ONLINE-BUSINESS-28",
+    "G-PAUSE-ONLINE-BUSINESS-32",
+    "G-PAUSE-ONLINE-BUSINESS-33"
+   ]
+  },
+  {
+   "id": "Q-D-PAUSE-02",
+   "topic": "pause",
+   "scope": "site",
+   "when": "feature:pause-business",
+   "ask": "During the pause: is there a banner or popup on all pages, incl. landing pages, stating status, delays, shipping, pick-up/delivery options, following Google's popup guidance (not covering content)? Is structured data updated to real availability/cancelled events, and Local Business opening hours changed?",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PAUSE-ONLINE-BUSINESS-04",
+    "G-PAUSE-ONLINE-BUSINESS-06",
+    "G-PAUSE-ONLINE-BUSINESS-07"
+   ]
+  },
+  {
+   "id": "Q-D-PAUSE-03",
+   "topic": "pause",
+   "scope": "site",
+   "when": "feature:pause-business",
+   "ask": "If the whole site must be off: only for a few days at most, with an error page returning 503 (1-2 days); for longer, an indexable placeholder home page with 200. Fail: 403/404/410, noindex meta or X-Robots-Tag, or weeks of 503.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-PAUSE-ONLINE-BUSINESS-11",
+    "G-PAUSE-ONLINE-BUSINESS-13",
+    "G-PAUSE-ONLINE-BUSINESS-14",
+    "G-PAUSE-ONLINE-BUSINESS-24"
+   ]
+  },
+  {
+   "id": "Q-D-PAUSE-04",
+   "topic": "pause",
+   "scope": "site",
+   "when": "feature:pause-business",
+   "ask": "If a 503 page is used: was 503 confirmed (curl or similar), is a Retry-After header sent, is the page static with inline CSS and base64 images, and does it give a return/update date, links for more information and a customer service contact?",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-PAUSE-ONLINE-BUSINESS-18",
+    "G-PAUSE-ONLINE-BUSINESS-19",
+    "G-PAUSE-ONLINE-BUSINESS-20",
+    "G-PAUSE-ONLINE-BUSINESS-21",
+    "G-PAUSE-ONLINE-BUSINESS-22"
+   ]
+  },
+  {
+   "id": "Q-D-MOVE-01",
+   "topic": "move",
+   "scope": "owner",
+   "when": "feature:site-move",
+   "ask": "Before switching hosting: was a copy tested on the new server (all interactions, pages, images, forms, PDF downloads), ideally on an IP-restricted and/or temporary public hostname such as beta.example.com so browsers and Googlebot access could be tried?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-SITE-MOVE-NO-URL-CHANGES-03",
+    "G-SITE-MOVE-NO-URL-CHANGES-04",
+    "G-SITE-MOVE-NO-URL-CHANGES-05",
+    "G-SITE-MOVE-NO-URL-CHANGES-06"
+   ]
+  },
+  {
+   "id": "Q-D-MOVE-02",
+   "topic": "move",
+   "scope": "site",
+   "when": "feature:site-move",
+   "ask": "Temporary and new hosts: does the public test hostname send noindex (meta or header), and after the move are all temporary robots.txt blocks and noindex tags/headers removed from the live site? Fail: test host indexable, or live pages still noindex/disallowed.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SITE-MOVE-NO-URL-CHANGES-07",
+    "G-SITE-MOVE-NO-URL-CHANGES-12",
+    "G-SITE-MOVE-WITH-URL-CHANGES-38",
+    "G-SITE-MOVE-WITH-URL-CHANGES-51"
+   ]
+  },
+  {
+   "id": "Q-D-MOVE-03",
+   "topic": "move",
+   "scope": "owner",
+   "when": "feature:site-move",
+   "ask": "On the new infrastructure: does no firewall or DoS protection block Googlebot from reaching DNS or web servers, and is capacity sufficient for a temporary rise in crawling and traffic (host warned for very large sites)?",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-SITE-MOVE-NO-URL-CHANGES-09",
+    "G-SITE-MOVE-WITH-URL-CHANGES-23",
+    "G-SITE-MOVE-WITH-URL-CHANGES-55"
+   ]
+  },
+  {
+   "id": "Q-D-MOVE-04",
+   "topic": "move",
+   "scope": "site",
+   "when": "feature:site-move",
+   "ask": "Will Search Console verification survive the move: the current verification file, meta tag or Analytics tag (new token if the URL changes) is present on the new copy? Check the home page and verification file URL.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SITE-MOVE-NO-URL-CHANGES-11",
+    "G-SITE-MOVE-WITH-URL-CHANGES-16"
+   ]
+  },
+  {
+   "id": "Q-D-MOVE-05",
+   "topic": "move",
+   "scope": "owner",
+   "when": "feature:site-move",
+   "ask": "Is the move planned in safe steps: one change at a time (domain first, then design/CMS), HTTP to HTTPS done per HTTPS practice with traffic watched on both, small/medium sites moved all at once, large sites optionally a representative-enough section first (stable, not event-driven)?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-SITE-MOVE-WITH-URL-CHANGES-02",
+    "G-SITE-MOVE-WITH-URL-CHANGES-03",
+    "G-SITE-MOVE-WITH-URL-CHANGES-04",
+    "G-SITE-MOVE-WITH-URL-CHANGES-32"
+   ]
+  },
+  {
+   "id": "Q-D-MOVE-06",
+   "topic": "move",
+   "scope": "owner",
+   "when": "feature:site-move",
+   "ask": "Is there a stored map of every old URL (from sitemaps, logs/analytics, Search Console links, CMS) to its new destination, incl. images, videos, PDFs, JS and CSS, with content imported into the new CMS and a new-URL sitemap and list of linking sites saved? A plain domain wildcard redirect needs no list.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-SITE-MOVE-WITH-URL-CHANGES-10",
+    "G-SITE-MOVE-WITH-URL-CHANGES-11",
+    "G-SITE-MOVE-WITH-URL-CHANGES-24",
+    "G-SITE-MOVE-WITH-URL-CHANGES-25",
+    "G-SITE-MOVE-WITH-URL-CHANGES-26",
+    "G-SITE-MOVE-WITH-URL-CHANGES-30",
+    "G-SITE-MOVE-WITH-URL-CHANGES-59"
+   ]
+  },
+  {
+   "id": "Q-D-MOVE-07",
+   "topic": "move",
+   "scope": "site",
+   "when": "feature:site-move",
+   "ask": "Request old URLs: each 301/308 server-side (client-side only if impossible) straight to its matching new page, ideally one hop, at most 3 and fewer than 5; no mass redirect to the home page; deleted content returns 404/410; no redirect targets a missing page. Fail on any.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SITE-MOVE-WITH-URL-CHANGES-14",
+    "G-SITE-MOVE-WITH-URL-CHANGES-31",
+    "G-SITE-MOVE-WITH-URL-CHANGES-33",
+    "G-SITE-MOVE-WITH-URL-CHANGES-34",
+    "G-SITE-MOVE-WITH-URL-CHANGES-36",
+    "G-SITE-MOVE-WITH-URL-CHANGES-53"
+   ]
+  },
+  {
+   "id": "Q-D-MOVE-08",
+   "topic": "move",
+   "scope": "site",
+   "when": "feature:site-move",
+   "ask": "Crawl the new site: canonical on each page is its own new URL, hreflang uses new URLs, internal links and sitemaps contain no old URLs.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SITE-MOVE-WITH-URL-CHANGES-27",
+    "G-SITE-MOVE-WITH-URL-CHANGES-28",
+    "G-SITE-MOVE-WITH-URL-CHANGES-29",
+    "G-SITE-MOVE-WITH-URL-CHANGES-37",
+    "G-SITE-MOVE-WITH-URL-CHANGES-56"
+   ]
+  },
+  {
+   "id": "Q-D-MOVE-09",
+   "topic": "move",
+   "scope": "site",
+   "when": "feature:site-move",
+   "ask": "Is robots.txt on the new site what it should be (only intended blocks; if no robots.txt, it returns 404), prepared together with the list of noindex tags to remove at launch, and checked on the HTTPS host, with missing pages examined by URL Inspection?",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SITE-MOVE-WITH-URL-CHANGES-13",
+    "G-SITE-MOVE-WITH-URL-CHANGES-52",
+    "G-SITE-MOVE-WITH-URL-CHANGES-57"
+   ]
+  },
+  {
+   "id": "Q-D-MOVE-10",
+   "topic": "move",
+   "scope": "owner",
+   "when": "feature:site-move",
+   "ask": "Were the redirects switched on once the mapping was final, tested (URL Inspection or scripts), and will they stay at least 1 year (preferably indefinitely)?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-SITE-MOVE-WITH-URL-CHANGES-35",
+    "G-SITE-MOVE-WITH-URL-CHANGES-39",
+    "G-SITE-MOVE-WITH-URL-CHANGES-42"
+   ]
+  },
+  {
+   "id": "Q-D-MOVE-11",
+   "topic": "move",
+   "scope": "owner",
+   "when": "feature:site-move",
+   "ask": "After the move: are links updated to new URLs - your internal links, high-volume external links (site owners asked, most visited first), social profiles and ad campaigns? Check the profiles linked from the site. Fail: links that still rely on redirects.",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-SITE-MOVE-WITH-URL-CHANGES-43",
+    "G-SITE-MOVE-WITH-URL-CHANGES-46"
+   ]
+  },
+  {
+   "id": "Q-D-SITEMAP-01",
+   "topic": "sitemap",
+   "scope": "site",
+   "when": "feature:large-site",
+   "ask": "If a sitemap index exists, open it: <sitemapindex> root in namespace http://www.sitemaps.org/schemas/sitemap/0.9, only <sitemap> children each with <loc>; lists only sitemaps (no nested index), all in the index's directory or below; valid XML, UTF-8, same limits as sitemaps.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LARGE-SITEMAPS-03",
+    "G-LARGE-SITEMAPS-05",
+    "G-LARGE-SITEMAPS-07",
+    "G-LARGE-SITEMAPS-08"
+   ]
+  },
+  {
+   "id": "Q-D-SITEMAP-02",
+   "topic": "sitemap",
+   "scope": "site",
+   "when": "feature:large-site",
+   "ask": "Check <lastmod> values in the sitemap index and sitemaps: W3C Datetime format (date only is fine); any value with a time has a timezone offset. Fail: '2024-01-05 10:00'.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-LARGE-SITEMAPS-11"
+   ]
+  },
+  {
+   "id": "Q-D-TEST-01",
+   "topic": "test",
+   "scope": "site",
+   "when": "feature:website-testing",
+   "ask": "During A/B tests, does Googlebot get the same URLs and variants as users (no user-agent/IP logic, no robots.txt split; only links or redirects)? Test script and server rules must not branch on bot UA.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-WEBSITE-TESTING-02"
+   ]
+  },
+  {
+   "id": "Q-D-TEST-02",
+   "topic": "test",
+   "scope": "site",
+   "when": "feature:website-testing",
+   "ask": "For test variation URLs: rel=canonical to the original (not noindex), redirects to variants are 302 not 301, and once the experiment ends the winner is published and all alternate URLs, test scripts and markup removed. Fail: leftover testing scripts or URLs of a finished test.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-WEBSITE-TESTING-05",
+    "G-WEBSITE-TESTING-06",
+    "G-WEBSITE-TESTING-08"
+   ]
+  },
+  {
+   "id": "Q-D-PERF-01",
+   "topic": "perf",
+   "scope": "owner",
+   "when": "feature:monitoring",
+   "ask": "From Search Console data: are queries worth pursuing acted on - pages created or improved for low-position high-CTR queries and other valuable ones, rich-result markup considered where CTR is low at top position, synonyms/related terms researched (Keyword Planner, Trends), unwanted query terms reduced?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-BUBBLE-CHART-ANALYSIS-07",
+    "G-BUBBLE-CHART-ANALYSIS-10",
+    "G-BUBBLE-CHART-ANALYSIS-11",
+    "G-BUBBLE-CHART-ANALYSIS-13",
+    "G-BUBBLE-CHART-ANALYSIS-16"
+   ]
+  },
+  {
+   "id": "Q-D-PERF-02",
+   "topic": "perf",
+   "scope": "owner",
+   "when": "feature:monitoring",
+   "ask": "For queries answered on the results page (hours, address, phone): did the owner check queries and URLs and decide the goal - store visits (fine as is) or site visits (then titles and descriptions say what more the page offers)?",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-BUBBLE-CHART-ANALYSIS-12"
+   ]
+  },
+  {
+   "id": "Q-D-META-01",
+   "topic": "meta",
+   "scope": "page",
+   "when": "always",
+   "ask": "Read <title>, meta description and image alt texts of the sampled pages: each is specific to that page, descriptive and accurate. Fail: 'Home', one description reused for different topics, alt='image1' or alt text that does not match the picture.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-BUBBLE-CHART-ANALYSIS-14"
+   ]
+  },
+  {
+   "id": "Q-D-HEADINGS-01",
+   "topic": "headings",
+   "scope": "page",
+   "when": "always",
+   "ask": "Do headings mark the important text and give a clear hierarchy (a main heading for the topic, subheadings for sections)? Fail: long content with no headings, headings used only for styling, or bold/large divs standing in for them.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-BUBBLE-CHART-ANALYSIS-15"
+   ]
+  },
+  {
+   "id": "Q-D-TRENDS-01",
+   "topic": "trends",
+   "scope": "page",
+   "when": "feature:article",
+   "ask": "Do the topics fit the business, audience and the author's first-hand expertise, rather than chasing whatever trends? Fail example: a plumber's blog posting celebrity news because it is popular.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-TRENDS-START-01",
+    "G-TRENDS-START-02",
+    "G-TRENDS-START-12"
+   ]
+  },
+  {
+   "id": "Q-D-TRENDS-02",
+   "topic": "trends",
+   "scope": "owner",
+   "when": "feature:article",
+   "ask": "Are chosen search terms applied with normal SEO basics, and seasonal content planned and published ahead of the demand peak (check dates of seasonal pieces)? Fail: a Christmas guide published after Christmas.",
+   "evidence": "owner",
+   "severity": "low",
+   "rules": [
+    "G-TRENDS-START-14",
+    "G-TRENDS-START-15"
+   ]
+  },
+  {
+   "id": "Q-D-TRAFFIC-01",
+   "topic": "traffic",
+   "scope": "owner",
+   "when": "feature:traffic-drop",
+   "ask": "For a large drop in position: was the whole site self-assessed for helpful, reliable, people-first content, not only the pages that dropped?",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-DEBUGGING-SEARCH-TRAFFIC-DROPS-06"
+   ]
+  },
+  {
+   "id": "Q-D-TRAFFIC-02",
+   "topic": "traffic",
+   "scope": "owner",
+   "when": "feature:traffic-drop",
+   "ask": "If a spam violation is suspected as the cause of a drop: were the spam policies reviewed against the site and the Manual Actions report checked? Fail: not checked, or an open manual action.",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-DEBUGGING-SEARCH-TRAFFIC-DROPS-14"
+   ]
+  },
+  {
+   "id": "Q-D-ANALYTICS-01",
+   "topic": "analytics",
+   "scope": "site",
+   "when": "feature:monitoring",
+   "ask": "Is the Analytics tag present on every page template (view source of each page type, incl. 404, blog, checkout)? Fail: any page without the tag while others have it.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-GOOGLE-ANALYTICS-SEARCH-CONSOLE-15"
+   ]
+  },
+  {
+   "id": "Q-D-ANALYTICS-02",
+   "topic": "analytics",
+   "scope": "owner",
+   "when": "feature:monitoring",
+   "ask": "Is Google traffic recorded as such: no custom channel rules, referral exclusions or filters reclassifying it, googsrc not stripped by redirects or config before the tag fires, and (if tracked) a segment for landing URL parameter googsrc=ai-uk?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-IDENTIFY-GOOGLE-SEARCH-TRAFFIC-06",
+    "G-IDENTIFY-GOOGLE-SEARCH-TRAFFIC-11",
+    "G-IDENTIFY-GOOGLE-SEARCH-TRAFFIC-12"
+   ]
+  },
+  {
+   "id": "Q-D-ABUSE-01",
+   "topic": "abuse",
+   "scope": "site",
+   "when": "feature:ugc",
+   "ask": "Where users can post or sign up: is there a published abuse policy shown to users (e.g. at sign-up), a way for trusted users to report spam, and human verification (reCAPTCHA or similar) on sign-up forms?",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PREVENT-ABUSE-03",
+    "G-PREVENT-ABUSE-04",
+    "G-PREVENT-ABUSE-12"
+   ]
+  },
+  {
+   "id": "Q-D-ABUSE-02",
+   "topic": "abuse",
+   "scope": "site",
+   "when": "feature:ugc",
+   "ask": "Inspect user content from new or untrusted accounts: links carry rel=\"ugc\" or \"nofollow\", and posts from users without reputation are noindex until earned. Fail: a fresh account's post is indexable with followed links.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PREVENT-ABUSE-06",
+    "G-PREVENT-ABUSE-07"
+   ]
+  },
+  {
+   "id": "Q-D-ABUSE-03",
+   "topic": "abuse",
+   "scope": "site",
+   "when": "feature:ugc",
+   "ask": "For shareable pages, generated outputs or tool results meant for direct sharing, not search: are they noindex (meta or X-Robots-Tag) or disallowed by default? Open a sample share URL. Fail: indexable by default without the owner having decided they belong in search.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PREVENT-ABUSE-08",
+    "G-PREVENT-ABUSE-09"
+   ]
+  },
+  {
+   "id": "Q-D-ABUSE-04",
+   "topic": "abuse",
+   "scope": "owner",
+   "when": "feature:ugc",
+   "ask": "Is abuse handled operationally: signup/interaction logs analysed for spam patterns, suspicious items manually moderated, spam accounts easy to remove and ban (IP/firewall), alerts for spikes of new public pages or few users creating most indexable URLs, and simple sanity checks (odd geography, language)?",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-PREVENT-ABUSE-05",
+    "G-PREVENT-ABUSE-10",
+    "G-PREVENT-ABUSE-11",
+    "G-PREVENT-ABUSE-15",
+    "G-PREVENT-ABUSE-19"
+   ]
+  },
+  {
+   "id": "Q-D-ABUSE-05",
+   "topic": "abuse",
+   "scope": "owner",
+   "when": "feature:ugc",
+   "ask": "Is the property monitored for spam, phishing and malware: unexpected redirects, many ad blocks, spam keywords, large encoded JavaScript (site: searches or Google Alerts), and URLs tested with the Safe Browsing API?",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-PREVENT-ABUSE-16",
+    "G-PREVENT-ABUSE-18"
+   ]
+  },
+  {
+   "id": "Q-D-SECURITY-01",
+   "topic": "security",
+   "scope": "owner",
+   "when": "always",
+   "ask": "Is the software stack maintained: list of all software, plug-ins and versions kept, updates and OS patches applied (also by the host), third-party apps and ad providers only reputable ones with support contacts, and periodic site: checks for pages you did not create? Fail: visibly outdated CMS/library.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-PREVENT-MALWARE-01",
+    "G-PREVENT-MALWARE-05",
+    "G-PREVENT-MALWARE-10",
+    "G-PREVENT-MALWARE-18"
+   ]
+  },
+  {
+   "id": "Q-D-SECURITY-02",
+   "topic": "security",
+   "scope": "owner",
+   "when": "always",
+   "ask": "Is the server hardened: configuration and permissions checked (no open directories), XSS and SQL injection tested, SSH/SFTP instead of FTP/telnet, logs protected (moved from default location), access-control files backed up only temporarily? A managed host/platform covering this counts as pass.",
+   "evidence": "owner",
+   "severity": "high",
+   "rules": [
+    "G-PREVENT-MALWARE-08",
+    "G-PREVENT-MALWARE-09",
+    "G-PREVENT-MALWARE-12",
+    "G-PREVENT-MALWARE-13",
+    "G-PREVENT-MALWARE-14",
+    "G-PREVENT-MALWARE-15"
+   ]
+  },
+  {
+   "id": "Q-D-DECEPTION-01",
+   "topic": "deception",
+   "scope": "page",
+   "when": "always",
+   "ask": "Look at pages, popups and embedded third-party resources: nothing tricks visitors into giving passwords/personal data or calling/downloading by posing as a browser, OS, bank, government or the site itself (fake login, fake 'update your browser'). Fail on any.",
+   "evidence": "absence",
+   "severity": "blocker",
+   "rules": [
+    "G-SOCIAL-ENGINEERING-03",
+    "G-SOCIAL-ENGINEERING-04",
+    "G-SOCIAL-ENGINEERING-08",
+    "G-SOCIAL-ENGINEERING-13",
+    "G-SOCIAL-ENGINEERING-18",
+    "G-SOCIAL-ENGINEERING-20"
+   ],
+   "hint": "your (computer|pc|device|browser|flash player) (is )?(infected|out[- ]of[- ]date|outdated|at risk)|update your (browser|flash)|virus(es)? (detected|found)|call (microsoft|apple|tech) support"
+  },
+  {
+   "id": "Q-D-DECEPTION-02",
+   "topic": "deception",
+   "scope": "page",
+   "when": "feature:ads",
+   "ask": "Inspect ads: none claims the device or software is out of date, claims to come from a developer, or looks like page UI (e.g. a 'Download', 'Play' or 'Continue' button among real controls). Fail on any such ad.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-SOCIAL-ENGINEERING-05",
+    "G-SOCIAL-ENGINEERING-14"
+   ]
+  },
+  {
+   "id": "Q-D-THIRDPARTY-01",
+   "topic": "thirdparty",
+   "scope": "site",
+   "when": "feature:third-party-content",
+   "ask": "Where a third party runs part of the site or you act for another party (payments, donations, support): each such page clearly shows the third party's brand (e.g. at the top), states the relationship with a more-info link wherever your branding appears, and third-party service guidelines are followed.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-SOCIAL-ENGINEERING-06",
+    "G-SOCIAL-ENGINEERING-23",
+    "G-SOCIAL-ENGINEERING-25",
+    "G-SOCIAL-ENGINEERING-26",
+    "G-SOCIAL-ENGINEERING-27"
+   ]
+  },
+  {
+   "id": "Q-D-THIRDPARTY-02",
+   "topic": "thirdparty",
+   "scope": "site",
+   "when": "feature:login-wall",
+   "ask": "For login and similar basic support services: is an industry standard used (e.g. OAuth with a known provider) or a well-established library/platform, rather than improvised handling that asks users for another service's password?",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-SOCIAL-ENGINEERING-28"
+   ]
+  },
+  {
+   "id": "Q-D-SECURITY-03",
+   "topic": "security",
+   "scope": "owner",
+   "when": "feature:security-incident",
+   "ask": "If flagged by Safe Browsing: were the violating practices removed, ownership verified in Search Console with no unknown owners, rules now followed, then a review requested in Security Issues (app warnings: appeal)? Compliance must stay stable: flipping back marks a Repeat Offender.",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-SOCIAL-ENGINEERING-15",
+    "G-MALWARE-05",
+    "G-SAFE-BROWSING-REPEAT-OFFENDERS-02"
+   ]
+  },
+  {
+   "id": "Q-D-SOFTWARE-01",
+   "topic": "software",
+   "scope": "page",
+   "when": "feature:app",
+   "ask": "On download pages and ads for your software: purpose, data collection, injected ads and browser/system changes are stated plainly; download is intentional after an accurate ad naming the software (no bare 'Download'/'Play', no mimicking the publisher); no scare or false claims; 'free' cleaners need no payment.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MALWARE-07",
+    "G-MALWARE-08",
+    "G-MALWARE-09",
+    "G-MALWARE-10",
+    "G-MALWARE-13",
+    "G-MALWARE-14",
+    "G-MALWARE-24"
+   ]
+  },
+  {
+   "id": "Q-D-SOFTWARE-02",
+   "topic": "software",
+   "scope": "page",
+   "when": "feature:app",
+   "ask": "No unauthorized company or government logos, endorsements or look-alike branding/design that could be confused with another brand or app.",
+   "evidence": "quote",
+   "severity": "blocker",
+   "rules": [
+    "G-MALWARE-12",
+    "G-MALWARE-38"
+   ]
+  },
+  {
+   "id": "Q-D-SOFTWARE-03",
+   "topic": "software",
+   "scope": "owner",
+   "when": "feature:app",
+   "ask": "Install flow: user reviews and approves significant options; bundled components easy to skip (no hidden or faint options), disclosed in the main UI and all compliant; no extra app downloads without consent; advertised features all exist; binary does no harm to browsing; app does not mimic OS prompts.",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-MALWARE-11",
+    "G-MALWARE-20",
+    "G-MALWARE-27",
+    "G-MALWARE-40",
+    "G-MALWARE-41",
+    "G-MALWARE-43",
+    "G-MALWARE-46",
+    "G-MALWARE-47"
+   ]
+  },
+  {
+   "id": "Q-D-SOFTWARE-04",
+   "topic": "software",
+   "scope": "owner",
+   "when": "feature:app",
+   "ask": "Browser/system changes: search, start and new tab pages only via Chrome Settings Override / Google Settings API; extensions from the Web Store, disabled by default, single purpose, official install flow; no DLL injection, proxies, LSP or patched UI; OS/browser alerts, dialogs, controls and reset not suppressed.",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-MALWARE-15",
+    "G-MALWARE-16",
+    "G-MALWARE-21",
+    "G-MALWARE-22",
+    "G-MALWARE-23",
+    "G-MALWARE-28",
+    "G-MALWARE-29",
+    "G-MALWARE-30",
+    "G-MALWARE-32",
+    "G-MALWARE-48"
+   ]
+  },
+  {
+   "id": "Q-D-SOFTWARE-05",
+   "topic": "software",
+   "scope": "owner",
+   "when": "feature:app",
+   "ask": "Uninstall: easy to find, clearly labelled, non-threatening, removes all components including extensions (with instructions to disable and delete them), restores settings; app never removes or replaces other apps or shortcuts unless that is its stated purpose.",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-MALWARE-25",
+    "G-MALWARE-26",
+    "G-MALWARE-31",
+    "G-MALWARE-42"
+   ]
+  },
+  {
+   "id": "Q-D-SOFTWARE-06",
+   "topic": "software",
+   "scope": "owner",
+   "when": "feature:app",
+   "ask": "Data and security: private data sent only for app functions, disclosed, consented before collection (accounts, contacts, apps, files), encrypted (HTTPS), nothing beyond published use (Play apps disclose per Play policy); no root CA install or TLS interception (except expert debugging tools).",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-MALWARE-18",
+    "G-MALWARE-19",
+    "G-MALWARE-34",
+    "G-MALWARE-35",
+    "G-MALWARE-36",
+    "G-MALWARE-37"
+   ]
+  },
+  {
+   "id": "Q-D-SOFTWARE-07",
+   "topic": "software",
+   "scope": "owner",
+   "when": "feature:app",
+   "ask": "Does the software and site comply overall with the Unwanted Software Policy, no interference with other apps or device use, no ads/content outside the app without informed consent and clear source attribution, and Play apps meeting Developer Program Policies and Distribution Agreement?",
+   "evidence": "owner",
+   "severity": "blocker",
+   "rules": [
+    "G-MALWARE-06",
+    "G-MALWARE-39",
+    "G-MALWARE-44"
+   ]
+  },
+  {
+   "id": "Q-D-SOFTWARE-08",
+   "topic": "software",
+   "scope": "owner",
+   "when": "feature:app",
+   "ask": "Is the distributed binary code-signed with a valid certificate from a code-signing authority showing the publisher? Check the download's signature. (Unsigned alone is not flagged.)",
+   "evidence": "owner",
+   "severity": "medium",
+   "rules": [
+    "G-MALWARE-17"
+   ]
+  },
+  {
+   "id": "Q-D-SHOPURL-01",
+   "topic": "shopurl",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Browse the shop: one URL per content (few alternatives), consistent letter case, descriptive paths (/product/black-t-shirt-white-collar, not /product/3243), parameters as ?key=value, no parameter repeated (?type=candy,sweet, not ?type=candy&type=sweet).",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-05",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-06",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-08",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-09",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-10"
+   ]
+  },
+  {
+   "id": "Q-D-SHOPURL-02",
+   "topic": "shopurl",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Internal links, sitemap and canonical use the same persistent URL (e.g. ?page=1 always or never), with no session IDs, tracking codes or relative values (location=nearby, time=last-week, current time). Fail: any such parameter in an internal link.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-11",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-15"
+   ]
+  },
+  {
+   "id": "Q-D-SHOPURL-03",
+   "topic": "shopurl",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Every indexable page has a self-referencing rel=canonical (except variant/duplicate URLs pointing to their main URL), and those canonical URLs are in the sitemap.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-16",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-17"
+   ]
+  },
+  {
+   "id": "Q-D-VARIANTS-01",
+   "topic": "variants",
+   "scope": "site",
+   "when": "feature:product-variants",
+   "ask": "Select a size/colour: each variant has its own URL (path segment or ?color=green); with optional parameters the canonical is the URL without them; variant pages with own URLs point rel=canonical to the canonical product URL. Fail: variant switches with no URL change.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-12",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-13",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-14",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-18"
+   ]
+  },
+  {
+   "id": "Q-D-SHOPNAV-01",
+   "topic": "shopnav",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Following only <a href> links from the menu: categories, subcategories and every product to be indexed are reachable; navigation does not rely on JavaScript click handlers on other elements; products not linkable are in a sitemap or Merchant Center feed. Fail: products found only via search box.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--02",
+    "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--03",
+    "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--06",
+    "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--07",
+    "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--08",
+    "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--12",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-19",
+    "G-TROUBLESHOOT-CRAWLING-ERRORS-17",
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-07"
+   ]
+  },
+  {
+   "id": "Q-D-SHOPNAV-02",
+   "topic": "shopnav",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Are best-selling products linked from the home page or other content such as blog posts and newsletters?",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--10"
+   ]
+  },
+  {
+   "id": "Q-D-SHOP-01",
+   "topic": "shop",
+   "scope": "page",
+   "when": "feature:ecommerce",
+   "ask": "Read category and product pages: useful, original content and informative product descriptions using words shoppers search for, category descriptions covering broader queries. Fail: empty categories text everywhere, or one-line or manufacturer-only descriptions.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--11",
+    "G-WHERE-ECOMMERCE-DATA-CAN-APPEAR-ON-GOO-12"
+   ]
+  },
+  {
+   "id": "Q-D-SHOP-02",
+   "topic": "shop",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Are return and shipping policies (incl. discounts by order size) clearly stated and customer support contact points easy to find? Check product pages, footer, checkout.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-WHERE-ECOMMERCE-DATA-CAN-APPEAR-ON-GOO-15"
+   ]
+  },
+  {
+   "id": "Q-D-SHOP-03",
+   "topic": "shop",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Do product pages (and other page types) carry structured data (Product with offers; BreadcrumbList etc.) that reflects each page's purpose and site structure? Fail: product pages with none where the platform allows it.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--04",
+    "G-SHARE-YOUR-PRODUCT-DATA-WITH-GOOGLE-01"
+   ]
+  },
+  {
+   "id": "Q-D-SHOP-04",
+   "topic": "shop",
+   "scope": "page",
+   "when": "feature:ecommerce",
+   "ask": "Are product images prepared per Google image practice (real <img> with src, descriptive filename and alt, sharp, supported format)? Are customer ratings/reviews accepted or deliberately declined?",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-WHERE-ECOMMERCE-DATA-CAN-APPEAR-ON-GOO-02",
+    "G-WHERE-ECOMMERCE-DATA-CAN-APPEAR-ON-GOO-11"
+   ]
+  },
+  {
+   "id": "Q-D-SHOP-05",
+   "topic": "shop",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "Request an empty category: it should be noindex or, if the site drops empty categories from search and browse, return 404. Fail: indexable 200 page with 'no products' linked in the menu.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-21",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-22"
+   ]
+  },
+  {
+   "id": "Q-D-LAUNCH-01",
+   "topic": "launch",
+   "scope": "site",
+   "when": "feature:ecommerce",
+   "ask": "If verified with Merchant Center or launching: site indexed, products purchasable and add-to-cart working (never disabled to stop purchases). If not yet launched: visitors are told clearly they cannot buy, optionally with the launch date on each page.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-HOW-TO-LAUNCH-AN-ECOMMERCE-WEBSITE-04",
+    "G-HOW-TO-LAUNCH-AN-ECOMMERCE-WEBSITE-16",
+    "G-HOW-TO-LAUNCH-AN-ECOMMERCE-WEBSITE-17",
+    "G-HOW-TO-LAUNCH-AN-ECOMMERCE-WEBSITE-19"
+   ]
+  },
+  {
+   "id": "Q-D-PAGINATION-01",
+   "topic": "pagination",
+   "scope": "site",
+   "when": "feature:pagination",
+   "ask": "Can a crawler reach all items of lists, search results, reviews and comments? Each page has its own URL (?page=n, not #fragment) and links to the next with <a href> (also behind 'load more' or infinite scroll, incl. with JavaScript). Fail: items only appear after a click or scroll with no URL.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-01",
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-03",
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-06",
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-08",
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-11",
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-13",
+    "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-07"
+   ]
+  },
+  {
+   "id": "Q-D-PAGINATION-02",
+   "topic": "pagination",
+   "scope": "site",
+   "when": "feature:pagination",
+   "ask": "Check canonicals of page 2, 3 of a list: each points to itself, never to page 1.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-12"
+   ]
+  },
+  {
+   "id": "Q-D-PAGINATION-03",
+   "topic": "pagination",
+   "scope": "site",
+   "when": "feature:pagination",
+   "ask": "Do paginated pages link back to the first page, and is the next page preloaded, prefetched or preconnected where useful? Pass if linked back; preload is optional.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-09",
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-14"
+   ]
+  },
+  {
+   "id": "Q-D-PAGINATION-04",
+   "topic": "pagination",
+   "scope": "site",
+   "when": "feature:pagination",
+   "ask": "Open sort and filter variants (?order=price): they are noindex or disallowed in robots.txt, while distinct non-paginated pages have distinct titles (pages within one sequence may share a title). Fail: indexable sort duplicates, or different categories with one title.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-16",
+    "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-17"
+   ]
+  },
+  {
+   "id": "Q-D-REVIEW-01",
+   "topic": "review",
+   "scope": "page",
+   "when": "feature:reviews-content",
+   "ask": "Does the review show expert, first-hand knowledge with evidence (own photos, video, audio, links) and quantitative measurements, going beyond manufacturer claims on key design choices? Fail: rewritten spec sheet with stock images.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-WRITE-HIGH-QUALITY-REVIEWS-02",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-03",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-04",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-10"
+   ]
+  },
+  {
+   "id": "Q-D-REVIEW-02",
+   "topic": "review",
+   "scope": "page",
+   "when": "feature:reviews-content",
+   "ask": "Does it help decide: benefits and drawbacks from own research, what differs from competitors and predecessors, comparable options or best use cases, the key decision factors rated? Fail: praise only, no alternatives.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-WRITE-HIGH-QUALITY-REVIEWS-05",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-06",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-07",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-08",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-09"
+   ]
+  },
+  {
+   "id": "Q-D-REVIEW-03",
+   "topic": "review",
+   "scope": "page",
+   "when": "feature:reviews-content",
+   "ask": "'Best' picks and ranked lists: each says why it is best with first-hand evidence, and the list has enough substance to stand alone even if separate full reviews exist. Fail: bare 'Top 10' with one line and a buy link each.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-WRITE-HIGH-QUALITY-REVIEWS-13",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-14"
+   ]
+  },
+  {
+   "id": "Q-D-REVIEW-04",
+   "topic": "review",
+   "scope": "page",
+   "when": "feature:reviews-content",
+   "ask": "Judged from the reader's view: is it original and useful whatever its length, with links to other helpful resources and ideally several sellers? Fail: padded text or only one shop link and nothing else.",
+   "evidence": "quote",
+   "severity": "low",
+   "rules": [
+    "G-WRITE-HIGH-QUALITY-REVIEWS-01",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-11",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-12",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-16"
+   ]
+  },
+  {
+   "id": "Q-D-AFFILIATE-01",
+   "topic": "affiliate",
+   "scope": "page",
+   "when": "feature:affiliate",
+   "ask": "Check outgoing links earning money (affiliate IDs, partner redirects, product links): each has rel=\"sponsored\" or \"nofollow\", and affiliate pages follow Google's affiliate guidance (added value of their own, not copied merchant text).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-WHERE-ECOMMERCE-DATA-CAN-APPEAR-ON-GOO-10",
+    "G-WRITE-HIGH-QUALITY-REVIEWS-15"
+   ]
+  },
+  {
+   "id": "Q-D-EXPLICIT-01",
+   "topic": "explicit",
+   "scope": "page",
+   "when": "feature:explicit",
+   "ask": "Check rating meta tags: <meta name=\"rating\" content=\"adult\"> (or family_friendly 'no') appears only on sexually explicit pages (family_friendly no also graphic violence). Fail: tag sitewide on ordinary pages.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-TROUBLESHOOTING-07",
+    "G-TROUBLESHOOTING-09"
+   ]
+  },
+  {
+   "id": "Q-D-EXPLICIT-02",
+   "topic": "explicit",
+   "scope": "site",
+   "when": "feature:explicit",
+   "ask": "Can Googlebot reach content without an age gate (content in the HTML behind the overlay, mandatory interstitial guidelines followed; confirm with Search Console Live test)? Fail: gate redirects or removes content for the bot.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-TROUBLESHOOTING-12",
+    "G-TROUBLESHOOTING-13"
+   ]
+  },
+  {
+   "id": "Q-D-EXPLICIT-03",
+   "topic": "explicit",
+   "scope": "site",
+   "when": "feature:explicit",
+   "ask": "Is explicit material kept from tainting the rest: large explicit sections on a separate domain or subdomain, and user uploads/comments moderated against explicit content? If filtering occurs, were the common mistakes checked and fixed?",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-TROUBLESHOOTING-11",
+    "G-TROUBLESHOOTING-14",
+    "G-TROUBLESHOOTING-19"
+   ]
+  },
+  {
+   "id": "Q-D-HREFLANG-01",
+   "topic": "hreflang",
+   "scope": "site",
+   "when": "feature:multilingual",
+   "ask": "Does each language/region version have its own URL (not cookie/browser-setting switching) and is Google told of the variants by hreflang (link tags, header or sitemap) - needed also when only the template is translated or for regional variants of one language? Fail: no annotations.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-INTERNATIONAL-01",
+    "G-LOCALIZED-VERSIONS-01",
+    "G-LOCALIZED-VERSIONS-03",
+    "G-LOCALIZED-VERSIONS-45",
+    "G-MANAGING-MULTI-REGIONAL-SITES-02",
+    "G-MANAGING-MULTI-REGIONAL-SITES-03",
+    "G-MANAGING-MULTI-REGIONAL-SITES-05",
+    "G-MANAGING-MULTI-REGIONAL-SITES-19",
+    "G-MANAGING-MULTI-REGIONAL-SITES-27"
+   ]
+  },
+  {
+   "id": "Q-D-HREFLANG-02",
+   "topic": "hreflang",
+   "scope": "site",
+   "when": "feature:multilingual",
+   "ask": "Compare hreflang sets across versions: each page lists itself and every other version, the sets are identical, links are reciprocal (also new languages with the original), and hrefs are absolute https:// URLs, not /path or //host.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LOCALIZED-VERSIONS-08",
+    "G-LOCALIZED-VERSIONS-09",
+    "G-LOCALIZED-VERSIONS-12",
+    "G-LOCALIZED-VERSIONS-14",
+    "G-LOCALIZED-VERSIONS-17",
+    "G-LOCALIZED-VERSIONS-41"
+   ]
+  },
+  {
+   "id": "Q-D-HREFLANG-03",
+   "topic": "hreflang",
+   "scope": "site",
+   "when": "feature:multilingual",
+   "ask": "Check every hreflang value: ISO 639-1 language, optional ISO 3166-1 alpha-2 region; no region alone ('be'), no es-419, EU, UN or UK; audiences mapped explicitly (not implied by /de/ or subdomain). Several same-language locales should also have a generic language URL (e.g. en).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LOCALIZED-VERSIONS-11",
+    "G-LOCALIZED-VERSIONS-20",
+    "G-LOCALIZED-VERSIONS-32",
+    "G-LOCALIZED-VERSIONS-33",
+    "G-LOCALIZED-VERSIONS-35",
+    "G-LOCALIZED-VERSIONS-42",
+    "G-LOCALIZED-VERSIONS-43"
+   ]
+  },
+  {
+   "id": "Q-D-HREFLANG-04",
+   "topic": "hreflang",
+   "scope": "site",
+   "when": "feature:multilingual",
+   "ask": "HTML method: hreflang <link>s sit inside a valid <head> (check rendered DOM), one attribute set each (no media combined). Header method (PDFs): each URL in < >, fully qualified, rel=\"alternate\" + hreflang, comma-separated, all versions incl. itself, same header on every version.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LOCALIZED-VERSIONS-18",
+    "G-LOCALIZED-VERSIONS-19",
+    "G-LOCALIZED-VERSIONS-22",
+    "G-LOCALIZED-VERSIONS-23"
+   ]
+  },
+  {
+   "id": "Q-D-HREFLANG-05",
+   "topic": "hreflang",
+   "scope": "site",
+   "when": "feature:multilingual",
+   "ask": "Sitemap hreflang, if used: xmlns:xhtml=\"http://www.w3.org/1999/xhtml\", one <url> with <loc> per URL, each with xhtml:link rel=\"alternate\" hreflang for all versions incl. itself; sitemap follows general rules and sits in a directory above all URLs it lists.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LOCALIZED-VERSIONS-25",
+    "G-LOCALIZED-VERSIONS-26",
+    "G-LOCALIZED-VERSIONS-27",
+    "G-LOCALIZED-VERSIONS-28",
+    "G-LOCALIZED-VERSIONS-30",
+    "G-LOCALIZED-VERSIONS-31"
+   ]
+  },
+  {
+   "id": "Q-D-LOCALE-01",
+   "topic": "locale",
+   "scope": "page",
+   "when": "feature:multilingual",
+   "ask": "Each page uses one language for content and navigation, no side-by-side translations; not just menus translated around the same main text. Fail: mixed-language page, or many URLs differing only in boilerplate language.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MANAGING-MULTI-REGIONAL-SITES-07",
+    "G-MANAGING-MULTI-REGIONAL-SITES-08",
+    "G-MANAGING-MULTI-REGIONAL-SITES-09"
+   ]
+  },
+  {
+   "id": "Q-D-LOCALE-02",
+   "topic": "locale",
+   "scope": "site",
+   "when": "feature:multilingual",
+   "ask": "Visit with another browser language: no forced redirect between language/country versions; visible links let users switch (on all pages for region/language).",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-MANAGING-MULTI-REGIONAL-SITES-11",
+    "G-MANAGING-MULTI-REGIONAL-SITES-12",
+    "G-MANAGING-MULTI-REGIONAL-SITES-17"
+   ]
+  },
+  {
+   "id": "Q-D-LOCALE-03",
+   "topic": "locale",
+   "scope": "site",
+   "when": "feature:geo-variants",
+   "ask": "Targeting and URL structure: locale-specific URLs (ccTLD, subdomain or folder; ?loc=de not recommended) with a country target set explicitly if a gTLD aims at one country; non-ASCII URLs UTF-8 and properly escaped.",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MANAGING-MULTI-REGIONAL-SITES-14",
+    "G-MANAGING-MULTI-REGIONAL-SITES-16",
+    "G-MANAGING-MULTI-REGIONAL-SITES-20",
+    "G-MANAGING-MULTI-REGIONAL-SITES-22",
+    "G-MANAGING-MULTI-REGIONAL-SITES-30"
+   ]
+  },
+  {
+   "id": "Q-D-LOCALE-04",
+   "topic": "locale",
+   "scope": "site",
+   "when": "feature:geo-variants",
+   "ask": "Duplicate content in one language on several URLs (example.de/ and example.com/de/): is a preferred version chosen with rel=canonical plus hreflang?",
+   "evidence": "quote",
+   "severity": "medium",
+   "rules": [
+    "G-MANAGING-MULTI-REGIONAL-SITES-29"
+   ]
+  },
+  {
+   "id": "Q-D-LOCALE-05",
+   "topic": "locale",
+   "scope": "site",
+   "when": "feature:geo-variants",
+   "ask": "Is content served by URL rather than adapted by IP or presumed location (separate locale URLs with hreflang)? A Googlebot IP is treated like any user from that country, and robots.txt/robots meta rules are the same in every locale.",
+   "evidence": "quote",
+   "severity": "high",
+   "rules": [
+    "G-LOCALE-ADAPTIVE-PAGES-03",
+    "G-LOCALE-ADAPTIVE-PAGES-05",
+    "G-LOCALE-ADAPTIVE-PAGES-08",
+    "G-MANAGING-MULTI-REGIONAL-SITES-18"
+   ]
+  }
+ ],
+ "scripted": {
+  "G-LARGE-SITEMAPS-01": [
+   "sitemap.limits"
+  ],
+  "G-LARGE-SITEMAPS-09": [
+   "sitemap.limits"
+  ],
+  "G-LARGE-SITEMAPS-04": [
+   "sitemap.cross_host"
+  ],
+  "G-CRAWL-BUDGET-19": [
+   "sitemap.page_missing",
+   "sitemap.bad_url"
+  ],
+  "G-CRAWL-BUDGET-20": [
+   "sitemap.no_lastmod"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-15": [
+   "sitemap.no_lastmod"
+  ],
+  "G-CRAWL-BUDGET-21": [
+   "http.redirect_chain",
+   "redirect.chain"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-26": [
+   "http.redirect_chain",
+   "redirect.chain"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-07": [
+   "sitemap.page_missing"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-22": [
+   "sitemap.bad_url"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-46": [
+   "sitemap.bad_url"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-08": [
+   "robots.googlebot_blocked",
+   "robots.blocks_page"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-50": [
+   "site.soft_404",
+   "site.no_404"
+  ],
+  "G-CREATE-ROBOTS-TXT-25": [
+   "robots.unreachable",
+   "robots.5xx"
+  ],
+  "G-PAUSE-ONLINE-BUSINESS-17": [
+   "robots.5xx"
+  ],
+  "G-PAUSE-ONLINE-BUSINESS-26": [
+   "robots.5xx"
+  ],
+  "G-PAUSE-ONLINE-BUSINESS-23": [
+   "robots.googlebot_blocked"
+  ],
+  "G-ROBOTS-META-TAG-02": [
+   "robots.noindex_blocked"
+  ],
+  "G-ROBOTS-META-TAG-44": [
+   "robots.noindex_blocked"
+  ],
+  "G-ROBOTS-META-TAG-04": [
+   "meta.in_body"
+  ],
+  "G-INTRO-09": [
+   "robots.blocks_assets"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-24": [
+   "robots.blocks_assets"
+  ],
+  "G-LOCALIZED-VERSIONS-15": [
+   "hreflang.no_xdefault"
+  ],
+  "G-LOCALIZED-VERSIONS-38": [
+   "hreflang.no_xdefault"
+  ],
+  "G-LOCALIZED-VERSIONS-40": [
+   "hreflang.no_xdefault"
+  ],
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-20": [
+   "links.generic_text",
+   "links.empty_text"
+  ],
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-23": [
+   "links.generic_text",
+   "links.empty_text"
+  ],
+  "G-SEARCH-CONSOLE-START-12": [
+   "cwv.lcp",
+   "cwv.cls",
+   "cwv.inp"
+  ],
+  "G-SITE-MOVE-WITH-URL-CHANGES-12": [
+   "http.no_https",
+   "http.error"
+  ]
+ },
+ "na": {}
+}

@@ -1,0 +1,5012 @@
+{
+ "3DModel": {
+  "page": "search/docs/appearance/structured-data/merchant-listing",
+  "subtypes": [],
+  "nested_in": [
+   "Product"
+  ],
+  "required": {
+   "encoding": {
+    "rules": [
+     "G-MERCHANT-LISTING-78"
+    ],
+    "expect": "type:MediaObject"
+   },
+   "encoding.contentUrl": {
+    "rules": [
+     "G-MERCHANT-LISTING-79"
+    ],
+    "expect": "url"
+   }
+  },
+  "recommended": {},
+  "values": [
+   {
+    "prop": "encoding.contentUrl",
+    "test": "regex:(?i)\\.(gltf|glb)(\\?.*)?$",
+    "rules": [
+     "G-MERCHANT-LISTING-79"
+    ],
+    "severity": "high"
+   }
+  ]
+ },
+ "AggregateOffer": {
+  "page": "search/docs/appearance/structured-data/product-snippet",
+  "subtypes": [],
+  "nested_in": [
+   "Product",
+   "Event"
+  ],
+  "required": {
+   "lowPrice": {
+    "rules": [
+     "G-PRODUCT-SNIPPET-48"
+    ],
+    "expect": "number"
+   },
+   "priceCurrency": {
+    "rules": [
+     "G-PRODUCT-SNIPPET-48"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "highPrice": {
+    "rules": [
+     "G-PRODUCT-SNIPPET-49"
+    ],
+    "expect": "number"
+   },
+   "offerCount": {
+    "rules": [
+     "G-PRODUCT-SNIPPET-49"
+    ],
+    "expect": "integer"
+   }
+  },
+  "values": [
+   {
+    "prop": "priceCurrency",
+    "test": "currency",
+    "rules": [
+     "G-PRODUCT-SNIPPET-48"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "lowPrice",
+    "test": "regex:^\\d+(\\.\\d+)?$",
+    "rules": [
+     "G-PRODUCT-SNIPPET-48"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "AggregateRating": {
+  "page": "search/docs/appearance/structured-data/review-snippet",
+  "subtypes": [
+   "EmployerAggregateRating"
+  ],
+  "nested_in": [
+   "LocalBusiness",
+   "Product",
+   "Event",
+   "Movie"
+  ],
+  "required": {
+   "ratingValue": {
+    "rules": [
+     "G-CAROUSELS-BETA-37",
+     "G-REVIEW-SNIPPET-05",
+     "G-REVIEW-SNIPPET-29",
+     "G-REVIEW-SNIPPET-47"
+    ],
+    "expect": "any"
+   }
+  },
+  "recommended": {
+   "bestRating": {
+    "rules": [
+     "G-CAROUSELS-BETA-37",
+     "G-REVIEW-SNIPPET-50"
+    ],
+    "expect": "number"
+   },
+   "worstRating": {
+    "rules": [
+     "G-REVIEW-SNIPPET-51"
+    ],
+    "expect": "number"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "ratingCount",
+     "reviewCount"
+    ],
+    "rules": [
+     "G-REVIEW-SNIPPET-05",
+     "G-REVIEW-SNIPPET-29",
+     "G-REVIEW-SNIPPET-46",
+     "G-CAROUSELS-BETA-37"
+    ],
+    "level": "required"
+   }
+  ],
+  "values": [
+   {
+    "prop": "ratingValue",
+    "test": "regex:^[^,]*$",
+    "rules": [
+     "G-CAROUSELS-BETA-39"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "ratingCount",
+    "test": "regex:^\\s*\\d+(\\.\\d+)?\\s*$",
+    "rules": [
+     "G-CAROUSELS-BETA-37"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "ratingValue",
+    "test": "regex:^\\s*-?\\d+(\\.\\d+)?\\s*(%|/\\s*\\d+(\\.\\d+)?)?\\s*$",
+    "rules": [
+     "G-REVIEW-SNIPPET-47",
+     "G-REVIEW-SNIPPET-49"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "Article": {
+  "page": "search/docs/appearance/structured-data/article",
+  "subtypes": [
+   "NewsArticle",
+   "BlogPosting"
+  ],
+  "nested_in": [],
+  "required": {},
+  "recommended": {
+   "author": {
+    "rules": [
+     "G-ARTICLE-02",
+     "G-ARTICLE-11"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "author.name": {
+    "rules": [
+     "G-ARTICLE-12"
+    ],
+    "expect": "text"
+   },
+   "datePublished": {
+    "rules": [
+     "G-ARTICLE-14"
+    ],
+    "expect": "datetime"
+   },
+   "dateModified": {
+    "rules": [
+     "G-ARTICLE-15"
+    ],
+    "expect": "datetime"
+   },
+   "headline": {
+    "rules": [
+     "G-ARTICLE-17"
+    ],
+    "expect": "text"
+   },
+   "image": {
+    "rules": [
+     "G-ARTICLE-02"
+    ],
+    "expect": "image"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "author.url",
+     "author.sameAs"
+    ],
+    "rules": [
+     "G-ARTICLE-12",
+     "G-ARTICLE-25"
+    ],
+    "level": "recommended"
+   }
+  ],
+  "values": [
+   {
+    "prop": "datePublished",
+    "test": "iso8601",
+    "rules": [
+     "G-ARTICLE-14",
+     "G-ARTICLE-15"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "dateModified",
+    "test": "iso8601",
+    "rules": [
+     "G-ARTICLE-14",
+     "G-ARTICLE-15"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "datePublished",
+    "test": "regex:(Z|[+-]\\d{2}:?\\d{2})$",
+    "rules": [
+     "G-ARTICLE-16"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "dateModified",
+    "test": "regex:(Z|[+-]\\d{2}:?\\d{2})$",
+    "rules": [
+     "G-ARTICLE-16"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "Book": {
+  "page": "search/docs/appearance/structured-data/book",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {},
+  "recommended": {
+   "author.sameAs": {
+    "rules": [
+     "G-BOOK-59"
+    ],
+    "expect": "url"
+   }
+  }
+ },
+ "BreadcrumbList": {
+  "page": "search/docs/appearance/structured-data/breadcrumb",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "itemListElement": {
+    "rules": [
+     "G-BREADCRUMB-02",
+     "G-BREADCRUMB-12"
+    ],
+    "expect": "type:ListItem"
+   },
+   "itemListElement.position": {
+    "rules": [
+     "G-BREADCRUMB-15"
+    ],
+    "expect": "integer"
+   }
+  },
+  "recommended": {},
+  "one_of": [
+   {
+    "props": [
+     "itemListElement.name",
+     "itemListElement.item.name"
+    ],
+    "rules": [
+     "G-BREADCRUMB-14"
+    ],
+    "level": "required"
+   }
+  ]
+ },
+ "BroadcastEvent": {
+  "page": "search/docs/appearance/structured-data/video",
+  "subtypes": [],
+  "nested_in": [
+   "VideoObject"
+  ],
+  "required": {
+   "isLiveBroadcast": {
+    "rules": [
+     "G-VIDEO-68"
+    ],
+    "expect": "boolean"
+   },
+   "startDate": {
+    "rules": [
+     "G-VIDEO-69"
+    ],
+    "expect": "datetime"
+   }
+  },
+  "recommended": {},
+  "one_of": [],
+  "values": [
+   {
+    "prop": "startDate",
+    "test": "iso8601",
+    "rules": [
+     "G-VIDEO-69"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "endDate",
+    "test": "iso8601",
+    "rules": [
+     "G-VIDEO-69"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "Certification": {
+  "page": "search/docs/appearance/structured-data/merchant-listing",
+  "subtypes": [],
+  "nested_in": [
+   "Product"
+  ],
+  "required": {
+   "issuedBy": {
+    "rules": [
+     "G-MERCHANT-LISTING-124"
+    ],
+    "expect": "type:Organization"
+   },
+   "issuedBy.name": {
+    "rules": [
+     "G-MERCHANT-LISTING-124"
+    ],
+    "expect": "enum:EC,European_Commission,ADEME,BMWK"
+   },
+   "name": {
+    "rules": [
+     "G-MERCHANT-LISTING-125"
+    ],
+    "expect": "enum:EPREL,Vehicle_CO2_Class,Vehicle_CO2_Class_Discharged_Battery"
+   }
+  },
+  "recommended": {
+   "certificationIdentification": {
+    "rules": [
+     "G-MERCHANT-LISTING-126"
+    ],
+    "expect": "text"
+   },
+   "certificationRating": {
+    "rules": [
+     "G-MERCHANT-LISTING-128"
+    ],
+    "expect": "type:Rating"
+   }
+  },
+  "values": [
+   {
+    "prop": "issuedBy.name",
+    "test": "enum:EC,European_Commission,ADEME,BMWK",
+    "rules": [
+     "G-MERCHANT-LISTING-124"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "name",
+    "test": "enum:EPREL,Vehicle_CO2_Class,Vehicle_CO2_Class_Discharged_Battery",
+    "rules": [
+     "G-MERCHANT-LISTING-125"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "ClaimReview": {
+  "page": "search/docs/appearance/structured-data/factcheck",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "claimReviewed": {
+    "rules": [
+     "G-FACTCHECK-03",
+     "G-FACTCHECK-25"
+    ],
+    "expect": "text"
+   },
+   "reviewRating": {
+    "rules": [
+     "G-FACTCHECK-03",
+     "G-FACTCHECK-24",
+     "G-FACTCHECK-28"
+    ],
+    "expect": "type:Rating"
+   },
+   "reviewRating.alternateName": {
+    "rules": [
+     "G-FACTCHECK-03",
+     "G-FACTCHECK-45"
+    ],
+    "expect": "text"
+   },
+   "url": {
+    "rules": [
+     "G-FACTCHECK-03",
+     "G-FACTCHECK-31"
+    ],
+    "expect": "url"
+   }
+  },
+  "recommended": {
+   "author": {
+    "rules": [
+     "G-FACTCHECK-33"
+    ],
+    "expect": "type:Organization,Person"
+   },
+   "itemReviewed": {
+    "rules": [
+     "G-FACTCHECK-36"
+    ],
+    "expect": "type:Claim,CreativeWork"
+   },
+   "itemReviewed.datePublished": {
+    "rules": [
+     "G-FACTCHECK-43"
+    ],
+    "expect": "date"
+   }
+  },
+  "one_of": [],
+  "values": [
+   {
+    "prop": "url",
+    "test": "absolute_url",
+    "rules": [
+     "G-FACTCHECK-31"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "claimReviewed",
+    "test": "max_len:75",
+    "rules": [
+     "G-FACTCHECK-26"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "Clip": {
+  "page": "search/docs/appearance/structured-data/video",
+  "subtypes": [],
+  "nested_in": [
+   "VideoObject",
+   "HowToStep"
+  ],
+  "required": {
+   "name": {
+    "rules": [
+     "G-VIDEO-70"
+    ],
+    "expect": "text"
+   },
+   "startOffset": {
+    "rules": [
+     "G-VIDEO-70"
+    ],
+    "expect": "number"
+   },
+   "url": {
+    "rules": [
+     "G-VIDEO-70"
+    ],
+    "expect": "url"
+   }
+  },
+  "recommended": {
+   "endOffset": {
+    "rules": [
+     "G-VIDEO-72"
+    ],
+    "expect": "number"
+   }
+  },
+  "one_of": [],
+  "values": []
+ },
+ "Course": {
+  "page": "search/docs/appearance/structured-data/course",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "name": {
+    "rules": [
+     "G-COURSE-02",
+     "G-COURSE-17",
+     "G-COURSE-23"
+    ],
+    "expect": "text"
+   },
+   "description": {
+    "rules": [
+     "G-COURSE-02",
+     "G-COURSE-22"
+    ],
+    "expect": "text"
+   },
+   "provider": {
+    "rules": [
+     "G-COURSE-17",
+     "G-COURSE-24"
+    ],
+    "expect": "type:Organization"
+   }
+  },
+  "recommended": {},
+  "values": [
+   {
+    "prop": "description",
+    "test": "max_len:60",
+    "rules": [
+     "G-COURSE-22"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "DataDownload": {
+  "page": "search/docs/appearance/structured-data/dataset",
+  "subtypes": [],
+  "nested_in": [
+   "Dataset"
+  ],
+  "required": {},
+  "recommended": {
+   "encodingFormat": {
+    "rules": [
+     "G-DATASET-61"
+    ],
+    "expect": "text"
+   }
+  }
+ },
+ "Dataset": {
+  "page": "search/docs/appearance/structured-data/dataset",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "name": {
+    "rules": [
+     "G-DATASET-02",
+     "G-DATASET-32",
+     "G-DATASET-42"
+    ],
+    "expect": "text"
+   },
+   "description": {
+    "rules": [
+     "G-DATASET-02",
+     "G-DATASET-27",
+     "G-DATASET-42"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "alternateName": {
+    "rules": [
+     "G-DATASET-34"
+    ],
+    "expect": "text"
+   },
+   "creator": {
+    "rules": [
+     "G-DATASET-35"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "citation": {
+    "rules": [
+     "G-DATASET-37"
+    ],
+    "expect": "any"
+   },
+   "funder": {
+    "rules": [
+     "G-DATASET-40"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "identifier": {
+    "rules": [
+     "G-DATASET-43"
+    ],
+    "expect": "any"
+   },
+   "isAccessibleForFree": {
+    "rules": [
+     "G-DATASET-44"
+    ],
+    "expect": "boolean"
+   },
+   "keywords": {
+    "rules": [
+     "G-DATASET-45"
+    ],
+    "expect": "any"
+   },
+   "license": {
+    "rules": [
+     "G-DATASET-46"
+    ],
+    "expect": "any"
+   },
+   "measurementTechnique": {
+    "rules": [
+     "G-DATASET-48"
+    ],
+    "expect": "any"
+   },
+   "sameAs": {
+    "rules": [
+     "G-DATASET-49"
+    ],
+    "expect": "url"
+   },
+   "spatialCoverage": {
+    "rules": [
+     "G-DATASET-50"
+    ],
+    "expect": "any"
+   },
+   "temporalCoverage": {
+    "rules": [
+     "G-DATASET-53"
+    ],
+    "expect": "text"
+   },
+   "variableMeasured": {
+    "rules": [
+     "G-DATASET-55"
+    ],
+    "expect": "any"
+   },
+   "version": {
+    "rules": [
+     "G-DATASET-56"
+    ],
+    "expect": "any"
+   },
+   "url": {
+    "rules": [
+     "G-DATASET-57"
+    ],
+    "expect": "url"
+   },
+   "includedInDataCatalog": {
+    "rules": [
+     "G-DATASET-58"
+    ],
+    "expect": "any"
+   },
+   "distribution": {
+    "rules": [
+     "G-DATASET-60"
+    ],
+    "expect": "type:DataDownload"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "hasPart",
+     "isPartOf"
+    ],
+    "rules": [
+     "G-DATASET-41"
+    ],
+    "level": "recommended"
+   }
+  ],
+  "values": [
+   {
+    "prop": "description",
+    "test": "regex:(?s)^.{50,5000}$",
+    "rules": [
+     "G-DATASET-28"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "name",
+    "test": "max_len:5000",
+    "rules": [
+     "G-DATASET-21"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "description",
+    "test": "max_len:5000",
+    "rules": [
+     "G-DATASET-21"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "alternateName",
+    "test": "max_len:5000",
+    "rules": [
+     "G-DATASET-21"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "keywords",
+    "test": "max_len:5000",
+    "rules": [
+     "G-DATASET-21"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "DefinedRegion": {
+  "page": "search/docs/appearance/structured-data/merchant-listing",
+  "subtypes": [],
+  "nested_in": [
+   "OfferShippingDetails",
+   "ShippingConditions"
+  ],
+  "required": {
+   "addressCountry": {
+    "rules": [
+     "G-MERCHANT-LISTING-142",
+     "G-SHIPPING-POLICY-43"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {},
+  "one_of": [
+   {
+    "props": [
+     "addressRegion",
+     "postalCode"
+    ],
+    "rules": [
+     "G-MERCHANT-LISTING-143",
+     "G-SHIPPING-POLICY-44"
+    ],
+    "level": "recommended"
+   }
+  ],
+  "values": [
+   {
+    "prop": "addressCountry",
+    "test": "country",
+    "rules": [
+     "G-MERCHANT-LISTING-142",
+     "G-SHIPPING-POLICY-43"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "addressRegion",
+    "test": "regex:^[A-Z0-9]{2,3}$",
+    "rules": [
+     "G-SHIPPING-POLICY-44",
+     "G-SHIPPING-POLICY-70"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "DiscussionForumPosting": {
+  "page": "search/docs/appearance/structured-data/discussion-forum",
+  "subtypes": [
+   "SocialMediaPosting"
+  ],
+  "nested_in": [],
+  "required": {
+   "author": {
+    "rules": [
+     "G-DISCUSSION-FORUM-10",
+     "G-DISCUSSION-FORUM-25"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "author.name": {
+    "rules": [
+     "G-DISCUSSION-FORUM-27"
+    ],
+    "expect": "text"
+   },
+   "datePublished": {
+    "rules": [
+     "G-DISCUSSION-FORUM-28"
+    ],
+    "expect": "datetime"
+   },
+   "comment.author": {
+    "rules": [
+     "G-DISCUSSION-FORUM-50"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "comment.datePublished": {
+    "rules": [
+     "G-DISCUSSION-FORUM-51"
+    ],
+    "expect": "datetime"
+   }
+  },
+  "recommended": {
+   "comment": {
+    "rules": [
+     "G-DISCUSSION-FORUM-31"
+    ],
+    "expect": "type:Comment"
+   },
+   "commentCount": {
+    "rules": [
+     "G-DISCUSSION-FORUM-33"
+    ],
+    "expect": "integer"
+   },
+   "dateModified": {
+    "rules": [
+     "G-DISCUSSION-FORUM-35"
+    ],
+    "expect": "datetime"
+   },
+   "headline": {
+    "rules": [
+     "G-DISCUSSION-FORUM-38"
+    ],
+    "expect": "text"
+   },
+   "image": {
+    "rules": [
+     "G-DISCUSSION-FORUM-41"
+    ],
+    "expect": "image"
+   },
+   "interactionStatistic": {
+    "rules": [
+     "G-DISCUSSION-FORUM-44"
+    ],
+    "expect": "type:InteractionCounter"
+   },
+   "isPartOf": {
+    "rules": [
+     "G-DISCUSSION-FORUM-45"
+    ],
+    "expect": "any"
+   },
+   "sharedContent": {
+    "rules": [
+     "G-DISCUSSION-FORUM-46"
+    ],
+    "expect": "any"
+   },
+   "text": {
+    "rules": [
+     "G-DISCUSSION-FORUM-47"
+    ],
+    "expect": "text"
+   },
+   "video": {
+    "rules": [
+     "G-DISCUSSION-FORUM-49"
+    ],
+    "expect": "any"
+   },
+   "comment.commentCount": {
+    "rules": [
+     "G-DISCUSSION-FORUM-55"
+    ],
+    "expect": "integer"
+   },
+   "comment.dateModified": {
+    "rules": [
+     "G-DISCUSSION-FORUM-57"
+    ],
+    "expect": "datetime"
+   },
+   "comment.image": {
+    "rules": [
+     "G-DISCUSSION-FORUM-59"
+    ],
+    "expect": "image"
+   },
+   "comment.interactionStatistic": {
+    "rules": [
+     "G-DISCUSSION-FORUM-61"
+    ],
+    "expect": "type:InteractionCounter"
+   },
+   "comment.sharedContent": {
+    "rules": [
+     "G-DISCUSSION-FORUM-62"
+    ],
+    "expect": "any"
+   },
+   "comment.url": {
+    "rules": [
+     "G-DISCUSSION-FORUM-63"
+    ],
+    "expect": "url"
+   },
+   "comment.video": {
+    "rules": [
+     "G-DISCUSSION-FORUM-65"
+    ],
+    "expect": "any"
+   }
+  },
+  "values": [
+   {
+    "prop": "datePublished",
+    "test": "iso8601",
+    "rules": [
+     "G-DISCUSSION-FORUM-28"
+    ],
+    "severity": "high"
+   }
+  ]
+ },
+ "EmployerAggregateRating": {
+  "page": "search/docs/appearance/structured-data/employer-rating",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "itemReviewed": {
+    "rules": [
+     "G-EMPLOYER-RATING-04",
+     "G-EMPLOYER-RATING-18"
+    ],
+    "expect": "type:Organization"
+   },
+   "ratingValue": {
+    "rules": [
+     "G-EMPLOYER-RATING-04",
+     "G-EMPLOYER-RATING-20"
+    ],
+    "expect": "any"
+   }
+  },
+  "recommended": {
+   "bestRating": {
+    "rules": [
+     "G-EMPLOYER-RATING-22"
+    ],
+    "expect": "number"
+   },
+   "worstRating": {
+    "rules": [
+     "G-EMPLOYER-RATING-23"
+    ],
+    "expect": "number"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "ratingCount",
+     "reviewCount"
+    ],
+    "rules": [
+     "G-EMPLOYER-RATING-19"
+    ],
+    "level": "required"
+   }
+  ]
+ },
+ "Event": {
+  "page": "search/docs/appearance/structured-data/event",
+  "subtypes": [
+   "BusinessEvent",
+   "ChildrensEvent",
+   "ComedyEvent",
+   "CourseInstance",
+   "DanceEvent",
+   "DeliveryEvent",
+   "EducationEvent",
+   "ExhibitionEvent",
+   "Festival",
+   "FoodEvent",
+   "LiteraryEvent",
+   "MusicEvent",
+   "PublicationEvent",
+   "SaleEvent",
+   "ScreeningEvent",
+   "SocialEvent",
+   "SportsEvent",
+   "TheaterEvent",
+   "VisualArtsEvent"
+  ],
+  "nested_in": [],
+  "required": {
+   "name": {
+    "rules": [
+     "G-EVENT-03",
+     "G-EVENT-38"
+    ],
+    "expect": "text"
+   },
+   "startDate": {
+    "rules": [
+     "G-EVENT-03",
+     "G-EVENT-44"
+    ],
+    "expect": "date"
+   },
+   "location": {
+    "rules": [
+     "G-EVENT-03",
+     "G-EVENT-33"
+    ],
+    "expect": "type:Place"
+   },
+   "location.address": {
+    "rules": [
+     "G-EVENT-03",
+     "G-EVENT-33",
+     "G-EVENT-34"
+    ],
+    "expect": "any"
+   }
+  },
+  "recommended": {
+   "offers": {
+    "rules": [
+     "G-CAROUSELS-BETA-47"
+    ],
+    "expect": "type:Offer,AggregateOffer"
+   },
+   "description": {
+    "rules": [
+     "G-EVENT-46"
+    ],
+    "expect": "text"
+   },
+   "endDate": {
+    "rules": [
+     "G-EVENT-50"
+    ],
+    "expect": "date"
+   },
+   "eventStatus": {
+    "rules": [
+     "G-EVENT-51"
+    ],
+    "expect": "any"
+   },
+   "image": {
+    "rules": [
+     "G-EVENT-57"
+    ],
+    "expect": "image"
+   },
+   "location.name": {
+    "rules": [
+     "G-EVENT-63"
+    ],
+    "expect": "text"
+   },
+   "offers.availability": {
+    "rules": [
+     "G-EVENT-68"
+    ],
+    "expect": "any"
+   },
+   "offers.priceCurrency": {
+    "rules": [
+     "G-EVENT-72"
+    ],
+    "expect": "text"
+   },
+   "offers.validFrom": {
+    "rules": [
+     "G-EVENT-73"
+    ],
+    "expect": "date"
+   },
+   "offers.url": {
+    "rules": [
+     "G-EVENT-74"
+    ],
+    "expect": "url"
+   },
+   "organizer": {
+    "rules": [
+     "G-EVENT-78"
+    ],
+    "expect": "type:Organization,Person"
+   },
+   "organizer.name": {
+    "rules": [
+     "G-EVENT-79"
+    ],
+    "expect": "text"
+   },
+   "organizer.url": {
+    "rules": [
+     "G-EVENT-79"
+    ],
+    "expect": "url"
+   },
+   "performer": {
+    "rules": [
+     "G-EVENT-80"
+    ],
+    "expect": "type:PerformingGroup,Person"
+   },
+   "performer.name": {
+    "rules": [
+     "G-EVENT-81"
+    ],
+    "expect": "text"
+   }
+  },
+  "values": [
+   {
+    "prop": "startDate",
+    "test": "iso8601",
+    "rules": [
+     "G-EVENT-44"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "endDate",
+    "test": "iso8601",
+    "rules": [
+     "G-EVENT-50"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "eventStatus",
+    "test": "enum:EventCancelled,EventPostponed,EventRescheduled,EventScheduled",
+    "rules": [
+     "G-EVENT-51"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "offers.availability",
+    "test": "enum:InStock,SoldOut,PreOrder",
+    "rules": [
+     "G-EVENT-68"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "offers.priceCurrency",
+    "test": "currency",
+    "rules": [
+     "G-EVENT-72"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "offers.validFrom",
+    "test": "iso8601",
+    "rules": [
+     "G-EVENT-73"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "HowToDirection": {
+  "page": "search/docs/appearance/structured-data/recipe",
+  "subtypes": [],
+  "nested_in": [
+   "HowToStep"
+  ],
+  "required": {
+   "text": {
+    "rules": [
+     "G-RECIPE-63"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {},
+  "one_of": [],
+  "values": []
+ },
+ "HowToSection": {
+  "page": "search/docs/appearance/structured-data/recipe",
+  "subtypes": [],
+  "nested_in": [
+   "Recipe"
+  ],
+  "required": {
+   "itemListElement": {
+    "rules": [
+     "G-RECIPE-53"
+    ],
+    "expect": "any"
+   },
+   "name": {
+    "rules": [
+     "G-RECIPE-53"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {},
+  "one_of": [],
+  "values": []
+ },
+ "HowToStep": {
+  "page": "search/docs/appearance/structured-data/recipe",
+  "subtypes": [],
+  "nested_in": [
+   "Recipe",
+   "HowToSection"
+  ],
+  "required": {},
+  "recommended": {
+   "name": {
+    "rules": [
+     "G-RECIPE-59"
+    ],
+    "expect": "text"
+   },
+   "url": {
+    "rules": [
+     "G-RECIPE-61"
+    ],
+    "expect": "url"
+   },
+   "video": {
+    "rules": [
+     "G-RECIPE-61"
+    ],
+    "expect": "type:VideoObject,Clip"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "text",
+     "itemListElement"
+    ],
+    "rules": [
+     "G-RECIPE-55"
+    ],
+    "level": "required"
+   }
+  ],
+  "values": []
+ },
+ "HowToTip": {
+  "page": "search/docs/appearance/structured-data/recipe",
+  "subtypes": [],
+  "nested_in": [
+   "HowToStep"
+  ],
+  "required": {
+   "text": {
+    "rules": [
+     "G-RECIPE-63"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {},
+  "one_of": [],
+  "values": []
+ },
+ "ImageObject": {
+  "page": "search/docs/appearance/structured-data/image-license-metadata",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {},
+  "recommended": {
+   "acquireLicensePage": {
+    "rules": [
+     "G-IMAGE-LICENSE-METADATA-24"
+    ],
+    "expect": "url"
+   },
+   "creator": {
+    "rules": [
+     "G-IMAGE-LICENSE-METADATA-25"
+    ],
+    "expect": "type:Organization,Person"
+   },
+   "creator.name": {
+    "rules": [
+     "G-IMAGE-LICENSE-METADATA-26"
+    ],
+    "expect": "text"
+   },
+   "creditText": {
+    "rules": [
+     "G-IMAGE-LICENSE-METADATA-27"
+    ],
+    "expect": "text"
+   },
+   "copyrightNotice": {
+    "rules": [
+     "G-IMAGE-LICENSE-METADATA-28"
+    ],
+    "expect": "text"
+   },
+   "license": {
+    "rules": [
+     "G-IMAGE-LICENSE-METADATA-29"
+    ],
+    "expect": "url"
+   }
+  },
+  "applies_if": [
+   "license",
+   "acquireLicensePage",
+   "creator",
+   "creditText",
+   "copyrightNotice"
+  ]
+ },
+ "InteractionCounter": {
+  "page": "search/docs/appearance/structured-data/discussion-forum",
+  "subtypes": [],
+  "nested_in": [
+   "DiscussionForumPosting",
+   "Comment"
+  ],
+  "required": {
+   "userInteractionCount": {
+    "rules": [
+     "G-DISCUSSION-FORUM-66"
+    ],
+    "expect": "integer"
+   },
+   "interactionType": {
+    "rules": [
+     "G-DISCUSSION-FORUM-67"
+    ],
+    "expect": "any"
+   }
+  },
+  "recommended": {},
+  "values": [
+   {
+    "prop": "interactionType",
+    "test": "regex:(Like|Dislike|View|Comment|Reply|Share)Action$",
+    "rules": [
+     "G-DISCUSSION-FORUM-44",
+     "G-DISCUSSION-FORUM-61"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "ItemList": {
+  "page": "search/docs/appearance/structured-data/carousel",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "itemListElement": {
+    "rules": [
+     "G-CAROUSEL-04",
+     "G-CAROUSEL-16",
+     "G-RECIPE-64"
+    ],
+    "expect": "any"
+   }
+  },
+  "recommended": {},
+  "one_of": [],
+  "values": []
+ },
+ "JobPosting": {
+  "page": "search/docs/appearance/structured-data/job-posting",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "datePosted": {
+    "rules": [
+     "G-JOB-POSTING-05",
+     "G-JOB-POSTING-53"
+    ],
+    "expect": "date"
+   },
+   "description": {
+    "rules": [
+     "G-JOB-POSTING-05",
+     "G-JOB-POSTING-54"
+    ],
+    "expect": "text"
+   },
+   "hiringOrganization": {
+    "rules": [
+     "G-JOB-POSTING-05",
+     "G-JOB-POSTING-59"
+    ],
+    "expect": "type:Organization"
+   },
+   "title": {
+    "rules": [
+     "G-JOB-POSTING-05"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "jobLocation.address.streetAddress": {
+    "rules": [
+     "G-JOB-POSTING-65"
+    ],
+    "expect": "text"
+   },
+   "jobLocation.address.addressLocality": {
+    "rules": [
+     "G-JOB-POSTING-65"
+    ],
+    "expect": "text"
+   },
+   "jobLocation.address.addressRegion": {
+    "rules": [
+     "G-JOB-POSTING-65"
+    ],
+    "expect": "text"
+   },
+   "jobLocation.address.postalCode": {
+    "rules": [
+     "G-JOB-POSTING-65"
+    ],
+    "expect": "text"
+   },
+   "jobLocation.address.addressCountry": {
+    "rules": [
+     "G-JOB-POSTING-65"
+    ],
+    "expect": "text"
+   },
+   "baseSalary": {
+    "rules": [
+     "G-JOB-POSTING-77",
+     "G-JOB-POSTING-117"
+    ],
+    "expect": "any"
+   },
+   "directApply": {
+    "rules": [
+     "G-JOB-POSTING-81",
+     "G-JOB-POSTING-117"
+    ],
+    "expect": "boolean"
+   },
+   "employmentType": {
+    "rules": [
+     "G-JOB-POSTING-83",
+     "G-JOB-POSTING-117"
+    ],
+    "expect": "any"
+   },
+   "identifier": {
+    "rules": [
+     "G-JOB-POSTING-84",
+     "G-JOB-POSTING-117"
+    ],
+    "expect": "any"
+   },
+   "educationRequirements": {
+    "rules": [
+     "G-JOB-POSTING-94",
+     "G-JOB-POSTING-117"
+    ],
+    "expect": "any"
+   },
+   "experienceRequirements": {
+    "rules": [
+     "G-JOB-POSTING-98",
+     "G-JOB-POSTING-117"
+    ],
+    "expect": "any"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "jobLocation",
+     "jobLocationType"
+    ],
+    "rules": [
+     "G-JOB-POSTING-05",
+     "G-JOB-POSTING-64"
+    ],
+    "level": "required"
+   },
+   {
+    "props": [
+     "jobLocation.address.addressLocality",
+     "jobLocation.address.addressRegion"
+    ],
+    "rules": [
+     "G-JOB-POSTING-110"
+    ],
+    "level": "recommended"
+   }
+  ],
+  "values": [
+   {
+    "prop": "datePosted",
+    "test": "iso8601",
+    "rules": [
+     "G-JOB-POSTING-53"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "validThrough",
+    "test": "iso8601",
+    "rules": [
+     "G-JOB-POSTING-53"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "baseSalary.value.unitText",
+    "test": "regex:^(HOUR|DAY|WEEK|MONTH|YEAR)$",
+    "rules": [
+     "G-JOB-POSTING-79"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "employmentType",
+    "test": "enum:FULL_TIME,PART_TIME,CONTRACTOR,TEMPORARY,INTERN,VOLUNTEER,PER_DIEM,OTHER",
+    "rules": [
+     "G-JOB-POSTING-83",
+     "G-JOB-POSTING-128"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "educationRequirements.credentialCategory",
+    "test": "enum:high school,associate degree,bachelor degree,professional certificate,postgraduate degree",
+    "rules": [
+     "G-JOB-POSTING-96",
+     "G-JOB-POSTING-129"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "LocalBusiness": {
+  "page": "search/docs/appearance/structured-data/local-business",
+  "subtypes": [
+   "Restaurant",
+   "Store",
+   "LodgingBusiness",
+   "Hotel",
+   "FoodEstablishment",
+   "HealthAndBeautyBusiness",
+   "DaySpa",
+   "HealthClub",
+   "ProfessionalService",
+   "AutomotiveBusiness",
+   "MedicalBusiness",
+   "Dentist"
+  ],
+  "nested_in": [],
+  "required": {
+   "name": {
+    "rules": [
+     "G-LOCAL-BUSINESS-02",
+     "G-LOCAL-BUSINESS-24"
+    ],
+    "expect": "text"
+   },
+   "address": {
+    "rules": [
+     "G-LOCAL-BUSINESS-02",
+     "G-LOCAL-BUSINESS-22"
+    ],
+    "expect": "type:PostalAddress"
+   }
+  },
+  "recommended": {
+   "address.streetAddress": {
+    "rules": [
+     "G-LOCAL-BUSINESS-23",
+     "G-LOCAL-BUSINESS-52"
+    ],
+    "expect": "text"
+   },
+   "address.addressLocality": {
+    "rules": [
+     "G-LOCAL-BUSINESS-23",
+     "G-LOCAL-BUSINESS-52"
+    ],
+    "expect": "text"
+   },
+   "address.addressRegion": {
+    "rules": [
+     "G-LOCAL-BUSINESS-23",
+     "G-LOCAL-BUSINESS-52"
+    ],
+    "expect": "text"
+   },
+   "address.postalCode": {
+    "rules": [
+     "G-LOCAL-BUSINESS-23",
+     "G-LOCAL-BUSINESS-52"
+    ],
+    "expect": "text"
+   },
+   "address.addressCountry": {
+    "rules": [
+     "G-LOCAL-BUSINESS-23",
+     "G-LOCAL-BUSINESS-52"
+    ],
+    "expect": "text"
+   },
+   "department": {
+    "rules": [
+     "G-LOCAL-BUSINESS-26"
+    ],
+    "expect": "type:LocalBusiness"
+   },
+   "geo": {
+    "rules": [
+     "G-LOCAL-BUSINESS-29"
+    ],
+    "expect": "type:GeoCoordinates"
+   },
+   "geo.latitude": {
+    "rules": [
+     "G-LOCAL-BUSINESS-30"
+    ],
+    "expect": "number"
+   },
+   "geo.longitude": {
+    "rules": [
+     "G-LOCAL-BUSINESS-30"
+    ],
+    "expect": "number"
+   },
+   "openingHoursSpecification": {
+    "rules": [
+     "G-LOCAL-BUSINESS-33"
+    ],
+    "expect": "type:OpeningHoursSpecification"
+   },
+   "openingHoursSpecification.opens": {
+    "rules": [
+     "G-LOCAL-BUSINESS-34"
+    ],
+    "expect": "text"
+   },
+   "openingHoursSpecification.closes": {
+    "rules": [
+     "G-LOCAL-BUSINESS-34"
+    ],
+    "expect": "text"
+   },
+   "openingHoursSpecification.dayOfWeek": {
+    "rules": [
+     "G-LOCAL-BUSINESS-35"
+    ],
+    "expect": "any"
+   },
+   "openingHoursSpecification.validFrom": {
+    "rules": [
+     "G-LOCAL-BUSINESS-36"
+    ],
+    "expect": "date"
+   },
+   "openingHoursSpecification.validThrough": {
+    "rules": [
+     "G-LOCAL-BUSINESS-36"
+    ],
+    "expect": "date"
+   },
+   "priceRange": {
+    "rules": [
+     "G-LOCAL-BUSINESS-37"
+    ],
+    "expect": "text"
+   },
+   "telephone": {
+    "rules": [
+     "G-LOCAL-BUSINESS-41"
+    ],
+    "expect": "text"
+   },
+   "url": {
+    "rules": [
+     "G-LOCAL-BUSINESS-43"
+    ],
+    "expect": "url"
+   }
+  },
+  "values": [
+   {
+    "prop": "geo.latitude",
+    "test": "regex:^-?\\d+\\.\\d{5,}$",
+    "rules": [
+     "G-LOCAL-BUSINESS-31"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "geo.longitude",
+    "test": "regex:^-?\\d+\\.\\d{5,}$",
+    "rules": [
+     "G-LOCAL-BUSINESS-31"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "openingHoursSpecification.opens",
+    "test": "regex:^\\d{2}:\\d{2}(:\\d{2})?",
+    "rules": [
+     "G-LOCAL-BUSINESS-34"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "openingHoursSpecification.closes",
+    "test": "regex:^\\d{2}:\\d{2}(:\\d{2})?",
+    "rules": [
+     "G-LOCAL-BUSINESS-34"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "priceRange",
+    "test": "max_len:99",
+    "rules": [
+     "G-LOCAL-BUSINESS-38"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "telephone",
+    "test": "regex:^\\s*\\+",
+    "rules": [
+     "G-LOCAL-BUSINESS-42"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "url",
+    "test": "absolute_url",
+    "rules": [
+     "G-LOCAL-BUSINESS-43"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "LodgingBusiness": {
+  "page": "search/docs/appearance/structured-data/carousels-beta",
+  "subtypes": [
+   "Hotel",
+   "VacationRental"
+  ],
+  "nested_in": [],
+  "required": {},
+  "recommended": {
+   "amenityFeature": {
+    "rules": [
+     "G-CAROUSELS-BETA-40"
+    ],
+    "expect": "type:LocationFeatureSpecification"
+   }
+  }
+ },
+ "MathSolver": {
+  "page": "search/docs/appearance/structured-data/math-solvers",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "potentialAction": {
+    "rules": [
+     "G-MATH-SOLVERS-02",
+     "G-MATH-SOLVERS-20",
+     "G-MATH-SOLVERS-34"
+    ],
+    "expect": "type:SolveMathAction"
+   },
+   "potentialAction.mathExpression-input": {
+    "rules": [
+     "G-MATH-SOLVERS-21"
+    ],
+    "expect": "text"
+   },
+   "url": {
+    "rules": [
+     "G-MATH-SOLVERS-23"
+    ],
+    "expect": "url"
+   },
+   "usageInfo": {
+    "rules": [
+     "G-MATH-SOLVERS-24"
+    ],
+    "expect": "url"
+   },
+   "potentialAction.target": {
+    "rules": [
+     "G-MATH-SOLVERS-25"
+    ],
+    "expect": "any"
+   },
+   "learningResourceType": {
+    "rules": [
+     "G-MATH-SOLVERS-30"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "inLanguage": {
+    "rules": [
+     "G-MATH-SOLVERS-26"
+    ],
+    "expect": "any"
+   },
+   "potentialAction.eduQuestionType": {
+    "rules": [
+     "G-MATH-SOLVERS-28"
+    ],
+    "expect": "any"
+   }
+  },
+  "values": [
+   {
+    "prop": "learningResourceType",
+    "test": "regex:(?i)math ?solver",
+    "rules": [
+     "G-MATH-SOLVERS-30"
+    ],
+    "severity": "high"
+   }
+  ]
+ },
+ "MemberProgram": {
+  "page": "search/docs/appearance/structured-data/loyalty-program",
+  "subtypes": [],
+  "nested_in": [
+   "Organization"
+  ],
+  "required": {
+   "description": {
+    "rules": [
+     "G-LOYALTY-PROGRAM-05",
+     "G-LOYALTY-PROGRAM-15"
+    ],
+    "expect": "text"
+   },
+   "hasTiers": {
+    "rules": [
+     "G-LOYALTY-PROGRAM-05",
+     "G-LOYALTY-PROGRAM-16"
+    ],
+    "expect": "type:MemberProgramTier"
+   },
+   "name": {
+    "rules": [
+     "G-LOYALTY-PROGRAM-05",
+     "G-LOYALTY-PROGRAM-17"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "url": {
+    "rules": [
+     "G-LOYALTY-PROGRAM-18"
+    ],
+    "expect": "url"
+   }
+  },
+  "one_of": [],
+  "values": []
+ },
+ "MemberProgramTier": {
+  "page": "search/docs/appearance/structured-data/loyalty-program",
+  "subtypes": [],
+  "nested_in": [
+   "MemberProgram"
+  ],
+  "required": {
+   "hasTierBenefit": {
+    "rules": [
+     "G-LOYALTY-PROGRAM-05",
+     "G-LOYALTY-PROGRAM-21"
+    ],
+    "expect": "any"
+   },
+   "name": {
+    "rules": [
+     "G-LOYALTY-PROGRAM-05",
+     "G-LOYALTY-PROGRAM-23"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "hasTierRequirement": {
+    "rules": [
+     "G-LOYALTY-PROGRAM-24"
+    ],
+    "expect": "any"
+   },
+   "membershipPointsEarned": {
+    "rules": [
+     "G-LOYALTY-PROGRAM-27"
+    ],
+    "expect": "any"
+   },
+   "url": {
+    "rules": [
+     "G-LOYALTY-PROGRAM-28"
+    ],
+    "expect": "url"
+   }
+  },
+  "one_of": [],
+  "values": [
+   {
+    "prop": "hasTierBenefit",
+    "test": "enum:TierBenefitLoyaltyPoints,TierBenefitLoyaltyPrice",
+    "rules": [
+     "G-LOYALTY-PROGRAM-21"
+    ],
+    "severity": "high"
+   }
+  ]
+ },
+ "MerchantReturnPolicy": {
+  "page": "search/docs/appearance/structured-data/return-policy",
+  "subtypes": [],
+  "nested_in": [
+   "Offer",
+   "Organization"
+  ],
+  "required": {},
+  "recommended": {
+   "returnPolicyCategory": {
+    "rules": [
+     "G-MERCHANT-LISTING-153"
+    ],
+    "expect": "text"
+   },
+   "merchantReturnDays": {
+    "rules": [
+     "G-MERCHANT-LISTING-155"
+    ],
+    "expect": "integer"
+   },
+   "returnFees": {
+    "rules": [
+     "G-MERCHANT-LISTING-156",
+     "G-RETURN-POLICY-23"
+    ],
+    "expect": "any"
+   },
+   "returnMethod": {
+    "rules": [
+     "G-MERCHANT-LISTING-159",
+     "G-RETURN-POLICY-26"
+    ],
+    "expect": "any"
+   },
+   "returnShippingFeesAmount": {
+    "rules": [
+     "G-MERCHANT-LISTING-160"
+    ],
+    "expect": "any"
+   },
+   "customerRemorseReturnFees": {
+    "rules": [
+     "G-RETURN-POLICY-28"
+    ],
+    "expect": "any"
+   },
+   "customerRemorseReturnLabelSource": {
+    "rules": [
+     "G-RETURN-POLICY-29"
+    ],
+    "expect": "any"
+   },
+   "itemCondition": {
+    "rules": [
+     "G-RETURN-POLICY-31"
+    ],
+    "expect": "any"
+   },
+   "itemDefectReturnFees": {
+    "rules": [
+     "G-RETURN-POLICY-32"
+    ],
+    "expect": "any"
+   },
+   "itemDefectReturnLabelSource": {
+    "rules": [
+     "G-RETURN-POLICY-33"
+    ],
+    "expect": "any"
+   },
+   "refundType": {
+    "rules": [
+     "G-RETURN-POLICY-35"
+    ],
+    "expect": "any"
+   },
+   "returnLabelSource": {
+    "rules": [
+     "G-RETURN-POLICY-37"
+    ],
+    "expect": "any"
+   },
+   "restockingFee": {
+    "rules": [
+     "G-RETURN-POLICY-36"
+    ],
+    "expect": "any"
+   },
+   "returnPolicyCountry": {
+    "rules": [
+     "G-RETURN-POLICY-38"
+    ],
+    "expect": "text"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "applicableCountry",
+     "merchantReturnLink"
+    ],
+    "rules": [
+     "G-RETURN-POLICY-05",
+     "G-RETURN-POLICY-17",
+     "G-RETURN-POLICY-21",
+     "G-MERCHANT-LISTING-152"
+    ],
+    "level": "required"
+   }
+  ],
+  "values": [
+   {
+    "prop": "applicableCountry",
+    "test": "country",
+    "rules": [
+     "G-MERCHANT-LISTING-152",
+     "G-RETURN-POLICY-17"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "returnPolicyCategory",
+    "test": "enum:MerchantReturnFiniteReturnWindow,MerchantReturnNotPermitted,MerchantReturnUnlimitedWindow",
+    "rules": [
+     "G-MERCHANT-LISTING-153",
+     "G-RETURN-POLICY-17"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "returnFees",
+    "test": "enum:FreeReturn,ReturnFeesCustomerResponsibility,ReturnShippingFees",
+    "rules": [
+     "G-MERCHANT-LISTING-156",
+     "G-RETURN-POLICY-23"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "returnMethod",
+    "test": "enum:ReturnAtKiosk,ReturnByMail,ReturnInStore",
+    "rules": [
+     "G-MERCHANT-LISTING-159",
+     "G-RETURN-POLICY-26"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "customerRemorseReturnFees",
+    "test": "enum:FreeReturn,ReturnFeesCustomerResponsibility,ReturnShippingFees",
+    "rules": [
+     "G-RETURN-POLICY-28"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "customerRemorseReturnLabelSource",
+    "test": "enum:ReturnLabelCustomerResponsibility,ReturnLabelDownloadAndPrint,ReturnLabelInBox",
+    "rules": [
+     "G-RETURN-POLICY-29"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "itemCondition",
+    "test": "enum:DamagedCondition,NewCondition,RefurbishedCondition,UsedCondition",
+    "rules": [
+     "G-RETURN-POLICY-31"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "itemDefectReturnFees",
+    "test": "enum:FreeReturn,ReturnFeesCustomerResponsibility,ReturnShippingFees",
+    "rules": [
+     "G-RETURN-POLICY-32"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "itemDefectReturnLabelSource",
+    "test": "enum:ReturnLabelCustomerResponsibility,ReturnLabelDownloadAndPrint,ReturnLabelInBox",
+    "rules": [
+     "G-RETURN-POLICY-33"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "refundType",
+    "test": "enum:ExchangeRefund,FullRefund,StoreCreditRefund",
+    "rules": [
+     "G-RETURN-POLICY-35"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "returnLabelSource",
+    "test": "enum:ReturnLabelCustomerResponsibility,ReturnLabelDownloadAndPrint,ReturnLabelInBox",
+    "rules": [
+     "G-RETURN-POLICY-37"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "returnPolicyCountry",
+    "test": "country",
+    "rules": [
+     "G-RETURN-POLICY-38"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "merchantReturnLink",
+    "test": "absolute_url",
+    "rules": [
+     "G-RETURN-POLICY-21"
+    ],
+    "severity": "high"
+   }
+  ]
+ },
+ "MerchantReturnPolicySeasonalOverride": {
+  "page": "search/docs/appearance/structured-data/return-policy",
+  "subtypes": [],
+  "nested_in": [
+   "MerchantReturnPolicy"
+  ],
+  "required": {},
+  "recommended": {
+   "startDate": {
+    "rules": [
+     "G-RETURN-POLICY-41"
+    ],
+    "expect": "date"
+   },
+   "endDate": {
+    "rules": [
+     "G-RETURN-POLICY-41"
+    ],
+    "expect": "date"
+   }
+  },
+  "one_of": [],
+  "values": [
+   {
+    "prop": "startDate",
+    "test": "iso8601",
+    "rules": [
+     "G-RETURN-POLICY-41"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "endDate",
+    "test": "iso8601",
+    "rules": [
+     "G-RETURN-POLICY-41"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "Movie": {
+  "page": "search/docs/appearance/structured-data/movie",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "name": {
+    "rules": [
+     "G-MOVIE-03",
+     "G-MOVIE-18"
+    ],
+    "expect": "text"
+   },
+   "image": {
+    "rules": [
+     "G-MOVIE-03",
+     "G-MOVIE-13"
+    ],
+    "expect": "image"
+   }
+  },
+  "recommended": {
+   "aggregateRating": {
+    "rules": [
+     "G-MOVIE-19"
+    ],
+    "expect": "type:AggregateRating"
+   },
+   "dateCreated": {
+    "rules": [
+     "G-MOVIE-20"
+    ],
+    "expect": "date"
+   },
+   "director": {
+    "rules": [
+     "G-MOVIE-21"
+    ],
+    "expect": "type:Person"
+   },
+   "review": {
+    "rules": [
+     "G-MOVIE-22"
+    ],
+    "expect": "type:Review"
+   }
+  }
+ },
+ "Offer": {
+  "page": "search/docs/appearance/structured-data/merchant-listing",
+  "subtypes": [],
+  "nested_in": [
+   "Product",
+   "Event"
+  ],
+  "required": {},
+  "recommended": {
+   "priceCurrency": {
+    "rules": [
+     "G-PRODUCT-SNIPPET-42"
+    ],
+    "expect": "text"
+   },
+   "availability": {
+    "rules": [
+     "G-MERCHANT-LISTING-84",
+     "G-PRODUCT-SNIPPET-41"
+    ],
+    "expect": "text"
+   },
+   "itemCondition": {
+    "rules": [
+     "G-MERCHANT-LISTING-89"
+    ],
+    "expect": "text"
+   },
+   "priceValidUntil": {
+    "rules": [
+     "G-MERCHANT-LISTING-91",
+     "G-PRODUCT-SNIPPET-43"
+    ],
+    "expect": "date"
+   },
+   "url": {
+    "rules": [
+     "G-MERCHANT-LISTING-96"
+    ],
+    "expect": "url"
+   },
+   "validFrom": {
+    "rules": [
+     "G-MERCHANT-LISTING-98"
+    ],
+    "expect": "datetime"
+   },
+   "validThrough": {
+    "rules": [
+     "G-MERCHANT-LISTING-98"
+    ],
+    "expect": "datetime"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "price",
+     "priceSpecification.price"
+    ],
+    "rules": [
+     "G-MERCHANT-LISTING-80",
+     "G-PRODUCT-SNIPPET-39"
+    ],
+    "level": "required"
+   }
+  ],
+  "values": [
+   {
+    "prop": "priceCurrency",
+    "test": "currency",
+    "rules": [
+     "G-PRODUCT-SNIPPET-42"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "priceSpecification.priceCurrency",
+    "test": "currency",
+    "rules": [
+     "G-PRODUCT-SNIPPET-42"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "price",
+    "test": "regex:^\\d+(\\.\\d+)?$",
+    "rules": [
+     "G-PRODUCT-SNIPPET-39"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "availability",
+    "test": "regex:^(https?://schema\\.org/)?(BackOrder|Discontinued|InStock|InStoreOnly|LimitedAvailability|OnlineOnly|OutOfStock|PreOrder|PreSale|SoldOut)$",
+    "rules": [
+     "G-MERCHANT-LISTING-84",
+     "G-PRODUCT-SNIPPET-41"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "itemCondition",
+    "test": "regex:^(https?://schema\\.org/)?(New|Refurbished|Used)Condition$",
+    "rules": [
+     "G-MERCHANT-LISTING-89"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "priceValidUntil",
+    "test": "iso8601",
+    "rules": [
+     "G-MERCHANT-LISTING-91",
+     "G-PRODUCT-SNIPPET-43"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "OfferShippingDetails": {
+  "page": "search/docs/appearance/structured-data/merchant-listing",
+  "subtypes": [],
+  "nested_in": [
+   "Offer"
+  ],
+  "required": {
+   "deliveryTime": {
+    "rules": [
+     "G-MERCHANT-LISTING-133"
+    ],
+    "expect": "type:ShippingDeliveryTime"
+   },
+   "shippingDestination": {
+    "rules": [
+     "G-MERCHANT-LISTING-135"
+    ],
+    "expect": "type:DefinedRegion"
+   },
+   "shippingDestination.addressCountry": {
+    "rules": [
+     "G-MERCHANT-LISTING-135"
+    ],
+    "expect": "text"
+   },
+   "shippingRate": {
+    "rules": [
+     "G-MERCHANT-LISTING-136"
+    ],
+    "expect": "type:MonetaryAmount"
+   },
+   "shippingRate.currency": {
+    "rules": [
+     "G-MERCHANT-LISTING-136"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {},
+  "one_of": [
+   {
+    "props": [
+     "shippingRate.value",
+     "shippingRate.maxValue"
+    ],
+    "rules": [
+     "G-MERCHANT-LISTING-136"
+    ],
+    "level": "required"
+   }
+  ],
+  "values": [
+   {
+    "prop": "shippingRate.value",
+    "test": "regex:^\\d+(\\.\\d+)?$",
+    "rules": [
+     "G-MERCHANT-LISTING-139"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "shippingRate.maxValue",
+    "test": "regex:^\\d+(\\.\\d+)?$",
+    "rules": [
+     "G-MERCHANT-LISTING-139"
+    ],
+    "severity": "medium"
+   }
+  ],
+  "skip_if": [
+   "hasShippingService"
+  ]
+ },
+ "Organization": {
+  "page": "search/docs/appearance/structured-data/organization",
+  "subtypes": [
+   "OnlineBusiness",
+   "OnlineStore",
+   "Corporation",
+   "NewsMediaOrganization",
+   "EducationalOrganization",
+   "NGO",
+   "LocalBusiness"
+  ],
+  "nested_in": [],
+  "required": {},
+  "recommended": {
+   "address": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-15"
+    ],
+    "expect": "any"
+   },
+   "address.addressCountry": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-16"
+    ],
+    "expect": "text"
+   },
+   "address.addressLocality": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-17"
+    ],
+    "expect": "text"
+   },
+   "address.addressRegion": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-17"
+    ],
+    "expect": "text"
+   },
+   "address.postalCode": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-17"
+    ],
+    "expect": "text"
+   },
+   "address.streetAddress": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-17"
+    ],
+    "expect": "text"
+   },
+   "alternateName": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-18"
+    ],
+    "expect": "text"
+   },
+   "contactPoint.email": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-20"
+    ],
+    "expect": "text"
+   },
+   "contactPoint.telephone": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-21"
+    ],
+    "expect": "text"
+   },
+   "description": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-24"
+    ],
+    "expect": "text"
+   },
+   "duns": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-25"
+    ],
+    "expect": "text"
+   },
+   "email": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-26"
+    ],
+    "expect": "text"
+   },
+   "foundingDate": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-27"
+    ],
+    "expect": "date"
+   },
+   "globalLocationNumber": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-28"
+    ],
+    "expect": "text"
+   },
+   "hasMerchantReturnPolicy": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-29"
+    ],
+    "expect": "type:MerchantReturnPolicy"
+   },
+   "hasMemberProgram": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-31"
+    ],
+    "expect": "type:MemberProgram"
+   },
+   "hasShippingService": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-32"
+    ],
+    "expect": "type:ShippingService"
+   },
+   "iso6523Code": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-34"
+    ],
+    "expect": "text"
+   },
+   "legalName": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-36"
+    ],
+    "expect": "text"
+   },
+   "leiCode": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-37"
+    ],
+    "expect": "text"
+   },
+   "logo": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-38"
+    ],
+    "expect": "image"
+   },
+   "naics": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-44"
+    ],
+    "expect": "text"
+   },
+   "name": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-45"
+    ],
+    "expect": "text"
+   },
+   "numberOfEmployees": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-47"
+    ],
+    "expect": "any"
+   },
+   "sameAs": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-48"
+    ],
+    "expect": "url"
+   },
+   "taxID": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-49"
+    ],
+    "expect": "text"
+   },
+   "telephone": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-51"
+    ],
+    "expect": "text"
+   },
+   "url": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-53"
+    ],
+    "expect": "url"
+   },
+   "vatID": {
+    "rules": [
+     "G-ORGANIZATION-03",
+     "G-ORGANIZATION-54"
+    ],
+    "expect": "text"
+   }
+  },
+  "one_of": [],
+  "values": [
+   {
+    "prop": "address.addressCountry",
+    "test": "country",
+    "rules": [
+     "G-ORGANIZATION-16"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "contactPoint.telephone",
+    "test": "regex:^\\+",
+    "rules": [
+     "G-ORGANIZATION-22"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "telephone",
+    "test": "regex:^\\+",
+    "rules": [
+     "G-ORGANIZATION-52"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "iso6523Code",
+    "test": "regex:^\\d{4}:.+",
+    "rules": [
+     "G-ORGANIZATION-35"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "foundingDate",
+    "test": "iso8601",
+    "rules": [
+     "G-ORGANIZATION-27"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "url",
+    "test": "absolute_url",
+    "rules": [
+     "G-ORGANIZATION-53"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "PeopleAudience": {
+  "page": "search/docs/appearance/structured-data/merchant-listing",
+  "subtypes": [],
+  "nested_in": [
+   "Product"
+  ],
+  "required": {},
+  "recommended": {
+   "suggestedGender": {
+    "rules": [
+     "G-MERCHANT-LISTING-120"
+    ],
+    "expect": "text"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "suggestedMaxAge",
+     "suggestedAge.maxValue"
+    ],
+    "rules": [
+     "G-MERCHANT-LISTING-122"
+    ],
+    "level": "recommended"
+   },
+   {
+    "props": [
+     "suggestedMinAge",
+     "suggestedAge.minValue"
+    ],
+    "rules": [
+     "G-MERCHANT-LISTING-123"
+    ],
+    "level": "recommended"
+   }
+  ],
+  "values": [
+   {
+    "prop": "suggestedGender",
+    "test": "regex:(?i)^(https?://schema\\.org/(Male|Female)|Unisex)$",
+    "rules": [
+     "G-MERCHANT-LISTING-121",
+     "G-MERCHANT-LISTING-172"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "Product": {
+  "page": "search/docs/appearance/structured-data/product-snippet",
+  "subtypes": [
+   "ProductGroup",
+   "Car"
+  ],
+  "nested_in": [],
+  "required": {
+   "name": {
+    "rules": [
+     "G-MERCHANT-LISTING-03",
+     "G-MERCHANT-LISTING-39",
+     "G-PRODUCT-SNIPPET-03",
+     "G-PRODUCT-SNIPPET-23",
+     "G-PRODUCT-SNIPPET-25"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "aggregateRating": {
+    "rules": [
+     "G-MERCHANT-LISTING-47",
+     "G-PRODUCT-SNIPPET-28"
+    ],
+    "expect": "type:AggregateRating"
+   },
+   "review": {
+    "rules": [
+     "G-MERCHANT-LISTING-70",
+     "G-PRODUCT-SNIPPET-31"
+    ],
+    "expect": "type:Review"
+   },
+   "offers": {
+    "rules": [
+     "G-PRODUCT-SNIPPET-29",
+     "G-CAROUSELS-BETA-44"
+    ],
+    "expect": "type:Offer,AggregateOffer"
+   },
+   "audience": {
+    "rules": [
+     "G-MERCHANT-LISTING-48"
+    ],
+    "expect": "type:PeopleAudience"
+   },
+   "brand.name": {
+    "rules": [
+     "G-MERCHANT-LISTING-49"
+    ],
+    "expect": "text"
+   },
+   "category": {
+    "rules": [
+     "G-MERCHANT-LISTING-51"
+    ],
+    "expect": "any"
+   },
+   "color": {
+    "rules": [
+     "G-MERCHANT-LISTING-55"
+    ],
+    "expect": "text"
+   },
+   "description": {
+    "rules": [
+     "G-MERCHANT-LISTING-56"
+    ],
+    "expect": "text"
+   },
+   "material": {
+    "rules": [
+     "G-MERCHANT-LISTING-67"
+    ],
+    "expect": "text"
+   },
+   "mpn": {
+    "rules": [
+     "G-MERCHANT-LISTING-68"
+    ],
+    "expect": "text"
+   },
+   "pattern": {
+    "rules": [
+     "G-MERCHANT-LISTING-69"
+    ],
+    "expect": "text"
+   },
+   "hasCertification": {
+    "rules": [
+     "G-MERCHANT-LISTING-63"
+    ],
+    "expect": "type:Certification"
+   },
+   "inProductGroupWithID": {
+    "rules": [
+     "G-MERCHANT-LISTING-65"
+    ],
+    "expect": "text"
+   },
+   "isVariantOf": {
+    "rules": [
+     "G-MERCHANT-LISTING-66"
+    ],
+    "expect": "type:ProductGroup"
+   },
+   "size": {
+    "rules": [
+     "G-MERCHANT-LISTING-72"
+    ],
+    "expect": "any"
+   },
+   "sku": {
+    "rules": [
+     "G-MERCHANT-LISTING-73"
+    ],
+    "expect": "text"
+   },
+   "subjectOf": {
+    "rules": [
+     "G-MERCHANT-LISTING-77"
+    ],
+    "expect": "type:3DModel"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "review",
+     "aggregateRating",
+     "offers"
+    ],
+    "rules": [
+     "G-PRODUCT-SNIPPET-26"
+    ],
+    "level": "required"
+   },
+   {
+    "props": [
+     "gtin",
+     "gtin8",
+     "gtin12",
+     "gtin13",
+     "gtin14",
+     "isbn"
+    ],
+    "rules": [
+     "G-MERCHANT-LISTING-57"
+    ],
+    "level": "recommended"
+   }
+  ],
+  "values": [
+   {
+    "prop": "audience",
+    "test": "regex:.*PeopleAudience.*",
+    "rules": [
+     "G-MERCHANT-LISTING-181"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "category",
+    "test": "max_len:750",
+    "rules": [
+     "G-MERCHANT-LISTING-52"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "gtin",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-MERCHANT-LISTING-59"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "gtin8",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-MERCHANT-LISTING-59"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "gtin12",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-MERCHANT-LISTING-59"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "gtin13",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-MERCHANT-LISTING-59"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "gtin14",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-MERCHANT-LISTING-59"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "sku",
+    "test": "regex:^\\S+$",
+    "rules": [
+     "G-MERCHANT-LISTING-74",
+     "G-MERCHANT-LISTING-75"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "sku",
+    "test": "regex:^[\\x00-\\x7F]*$",
+    "rules": [
+     "G-MERCHANT-LISTING-76"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "ProductGroup": {
+  "page": "search/docs/appearance/structured-data/product-variants",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "name": {
+    "rules": [
+     "G-PRODUCT-VARIANTS-04",
+     "G-PRODUCT-VARIANTS-28",
+     "G-PRODUCT-VARIANTS-30"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "aggregateRating": {
+    "rules": [
+     "G-PRODUCT-VARIANTS-31"
+    ],
+    "expect": "type:AggregateRating"
+   },
+   "brand": {
+    "rules": [
+     "G-PRODUCT-VARIANTS-32"
+    ],
+    "expect": "type:Brand"
+   },
+   "brand.name": {
+    "rules": [
+     "G-PRODUCT-VARIANTS-32"
+    ],
+    "expect": "text"
+   },
+   "review": {
+    "rules": [
+     "G-PRODUCT-VARIANTS-39"
+    ],
+    "expect": "type:Review"
+   },
+   "variesBy": {
+    "rules": [
+     "G-PRODUCT-VARIANTS-42"
+    ],
+    "expect": "any"
+   }
+  },
+  "one_of": [],
+  "values": [
+   {
+    "prop": "variesBy",
+    "test": "regex:^https?://schema\\.org/(color|size|suggestedAge|suggestedGender|material|pattern)$",
+    "rules": [
+     "G-PRODUCT-VARIANTS-42",
+     "G-PRODUCT-VARIANTS-50"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "ProfilePage": {
+  "page": "search/docs/appearance/structured-data/profile-page",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "mainEntity": {
+    "rules": [
+     "G-PROFILE-PAGE-03",
+     "G-PROFILE-PAGE-15",
+     "G-PROFILE-PAGE-17"
+    ],
+    "expect": "type:Person,Organization"
+   }
+  },
+  "recommended": {
+   "dateCreated": {
+    "rules": [
+     "G-PROFILE-PAGE-19"
+    ],
+    "expect": "datetime"
+   },
+   "mainEntity.agentInteractionStatistic": {
+    "rules": [
+     "G-PROFILE-PAGE-23"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.alternateName": {
+    "rules": [
+     "G-PROFILE-PAGE-24"
+    ],
+    "expect": "text"
+   },
+   "mainEntity.description": {
+    "rules": [
+     "G-PROFILE-PAGE-25"
+    ],
+    "expect": "text"
+   },
+   "mainEntity.identifier": {
+    "rules": [
+     "G-PROFILE-PAGE-26"
+    ],
+    "expect": "text"
+   },
+   "mainEntity.image": {
+    "rules": [
+     "G-PROFILE-PAGE-27"
+    ],
+    "expect": "image"
+   },
+   "mainEntity.interactionStatistic": {
+    "rules": [
+     "G-PROFILE-PAGE-33"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.sameAs": {
+    "rules": [
+     "G-PROFILE-PAGE-35"
+    ],
+    "expect": "url"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "mainEntity.name",
+     "mainEntity.alternateName"
+    ],
+    "rules": [
+     "G-PROFILE-PAGE-03",
+     "G-PROFILE-PAGE-15",
+     "G-PROFILE-PAGE-21"
+    ],
+    "level": "required"
+   }
+  ],
+  "values": [
+   {
+    "prop": "dateCreated",
+    "test": "iso8601",
+    "rules": [
+     "G-PROFILE-PAGE-19"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "mainEntity.agentInteractionStatistic.interactionType",
+    "test": "enum:FollowAction,LikeAction,WriteAction,ShareAction",
+    "rules": [
+     "G-PROFILE-PAGE-23"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "mainEntity.interactionStatistic.interactionType",
+    "test": "enum:FollowAction,LikeAction,BefriendAction",
+    "rules": [
+     "G-PROFILE-PAGE-33"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "QAPage": {
+  "page": "search/docs/appearance/structured-data/qapage",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "mainEntity": {
+    "rules": [
+     "G-QAPAGE-03",
+     "G-QAPAGE-22",
+     "G-QAPAGE-27"
+    ],
+    "expect": "type:Question"
+   },
+   "mainEntity.name": {
+    "rules": [
+     "G-QAPAGE-37"
+    ],
+    "expect": "text"
+   },
+   "mainEntity.answerCount": {
+    "rules": [
+     "G-QAPAGE-30"
+    ],
+    "expect": "integer"
+   },
+   "mainEntity.comment.text": {
+    "rules": [
+     "G-QAPAGE-63"
+    ],
+    "expect": "text"
+   },
+   "mainEntity.acceptedAnswer.text": {
+    "rules": [
+     "G-QAPAGE-51"
+    ],
+    "expect": "text"
+   },
+   "mainEntity.acceptedAnswer.comment.text": {
+    "rules": [
+     "G-QAPAGE-63"
+    ],
+    "expect": "text"
+   },
+   "mainEntity.suggestedAnswer.text": {
+    "rules": [
+     "G-QAPAGE-51"
+    ],
+    "expect": "text"
+   },
+   "mainEntity.suggestedAnswer.comment.text": {
+    "rules": [
+     "G-QAPAGE-63"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "mainEntity.author": {
+    "rules": [
+     "G-QAPAGE-38"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "mainEntity.author.url": {
+    "rules": [
+     "G-QAPAGE-39"
+    ],
+    "expect": "url"
+   },
+   "mainEntity.comment": {
+    "rules": [
+     "G-QAPAGE-40"
+    ],
+    "expect": "type:Comment"
+   },
+   "mainEntity.commentCount": {
+    "rules": [
+     "G-QAPAGE-40"
+    ],
+    "expect": "integer"
+   },
+   "mainEntity.dateModified": {
+    "rules": [
+     "G-QAPAGE-41"
+    ],
+    "expect": "datetime"
+   },
+   "mainEntity.datePublished": {
+    "rules": [
+     "G-QAPAGE-41"
+    ],
+    "expect": "datetime"
+   },
+   "mainEntity.image": {
+    "rules": [
+     "G-QAPAGE-44"
+    ],
+    "expect": "image"
+   },
+   "mainEntity.text": {
+    "rules": [
+     "G-QAPAGE-46"
+    ],
+    "expect": "text"
+   },
+   "mainEntity.video": {
+    "rules": [
+     "G-QAPAGE-48"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.acceptedAnswer.author": {
+    "rules": [
+     "G-QAPAGE-52"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "mainEntity.acceptedAnswer.author.url": {
+    "rules": [
+     "G-QAPAGE-53"
+    ],
+    "expect": "url"
+   },
+   "mainEntity.acceptedAnswer.comment": {
+    "rules": [
+     "G-QAPAGE-54"
+    ],
+    "expect": "type:Comment"
+   },
+   "mainEntity.acceptedAnswer.commentCount": {
+    "rules": [
+     "G-QAPAGE-54"
+    ],
+    "expect": "integer"
+   },
+   "mainEntity.acceptedAnswer.dateModified": {
+    "rules": [
+     "G-QAPAGE-54"
+    ],
+    "expect": "datetime"
+   },
+   "mainEntity.acceptedAnswer.datePublished": {
+    "rules": [
+     "G-QAPAGE-54"
+    ],
+    "expect": "datetime"
+   },
+   "mainEntity.acceptedAnswer.image": {
+    "rules": [
+     "G-QAPAGE-57"
+    ],
+    "expect": "image"
+   },
+   "mainEntity.acceptedAnswer.url": {
+    "rules": [
+     "G-QAPAGE-60"
+    ],
+    "expect": "url"
+   },
+   "mainEntity.acceptedAnswer.video": {
+    "rules": [
+     "G-QAPAGE-61"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.suggestedAnswer.author": {
+    "rules": [
+     "G-QAPAGE-52"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "mainEntity.suggestedAnswer.author.url": {
+    "rules": [
+     "G-QAPAGE-53"
+    ],
+    "expect": "url"
+   },
+   "mainEntity.suggestedAnswer.comment": {
+    "rules": [
+     "G-QAPAGE-54"
+    ],
+    "expect": "type:Comment"
+   },
+   "mainEntity.suggestedAnswer.commentCount": {
+    "rules": [
+     "G-QAPAGE-54"
+    ],
+    "expect": "integer"
+   },
+   "mainEntity.suggestedAnswer.dateModified": {
+    "rules": [
+     "G-QAPAGE-54"
+    ],
+    "expect": "datetime"
+   },
+   "mainEntity.suggestedAnswer.datePublished": {
+    "rules": [
+     "G-QAPAGE-54"
+    ],
+    "expect": "datetime"
+   },
+   "mainEntity.suggestedAnswer.image": {
+    "rules": [
+     "G-QAPAGE-57"
+    ],
+    "expect": "image"
+   },
+   "mainEntity.suggestedAnswer.url": {
+    "rules": [
+     "G-QAPAGE-60"
+    ],
+    "expect": "url"
+   },
+   "mainEntity.suggestedAnswer.video": {
+    "rules": [
+     "G-QAPAGE-61"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.comment.author": {
+    "rules": [
+     "G-QAPAGE-64"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "mainEntity.comment.author.url": {
+    "rules": [
+     "G-QAPAGE-65"
+    ],
+    "expect": "url"
+   },
+   "mainEntity.comment.comment": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.comment.commentCount": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.comment.dateModified": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.comment.datePublished": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.comment.video": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.comment.image": {
+    "rules": [
+     "G-QAPAGE-69"
+    ],
+    "expect": "image"
+   },
+   "mainEntity.acceptedAnswer.comment.author": {
+    "rules": [
+     "G-QAPAGE-64"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "mainEntity.acceptedAnswer.comment.author.url": {
+    "rules": [
+     "G-QAPAGE-65"
+    ],
+    "expect": "url"
+   },
+   "mainEntity.acceptedAnswer.comment.comment": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.acceptedAnswer.comment.commentCount": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.acceptedAnswer.comment.dateModified": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.acceptedAnswer.comment.datePublished": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.acceptedAnswer.comment.video": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.acceptedAnswer.comment.image": {
+    "rules": [
+     "G-QAPAGE-69"
+    ],
+    "expect": "image"
+   },
+   "mainEntity.suggestedAnswer.comment.author": {
+    "rules": [
+     "G-QAPAGE-64"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "mainEntity.suggestedAnswer.comment.author.url": {
+    "rules": [
+     "G-QAPAGE-65"
+    ],
+    "expect": "url"
+   },
+   "mainEntity.suggestedAnswer.comment.comment": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.suggestedAnswer.comment.commentCount": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.suggestedAnswer.comment.dateModified": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.suggestedAnswer.comment.datePublished": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.suggestedAnswer.comment.video": {
+    "rules": [
+     "G-QAPAGE-66"
+    ],
+    "expect": "any"
+   },
+   "mainEntity.suggestedAnswer.comment.image": {
+    "rules": [
+     "G-QAPAGE-69"
+    ],
+    "expect": "image"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "mainEntity.acceptedAnswer",
+     "mainEntity.suggestedAnswer"
+    ],
+    "rules": [
+     "G-QAPAGE-32"
+    ],
+    "level": "required"
+   }
+  ]
+ },
+ "Quiz": {
+  "page": "search/docs/appearance/structured-data/education-qa",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "hasPart": {
+    "rules": [
+     "G-EDUCATION-QA-04",
+     "G-EDUCATION-QA-23"
+    ],
+    "expect": "type:Question"
+   },
+   "hasPart.acceptedAnswer": {
+    "rules": [
+     "G-EDUCATION-QA-29"
+    ],
+    "expect": "type:Answer"
+   },
+   "hasPart.eduQuestionType": {
+    "rules": [
+     "G-EDUCATION-QA-31"
+    ],
+    "expect": "enum:Flashcard"
+   },
+   "hasPart.text": {
+    "rules": [
+     "G-EDUCATION-QA-32"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "about": {
+    "rules": [
+     "G-EDUCATION-QA-24"
+    ],
+    "expect": "any"
+   },
+   "about.name": {
+    "rules": [
+     "G-EDUCATION-QA-25"
+    ],
+    "expect": "text"
+   },
+   "educationalAlignment": {
+    "rules": [
+     "G-EDUCATION-QA-26"
+    ],
+    "expect": "type:AlignmentObject"
+   },
+   "educationalAlignment.targetName": {
+    "rules": [
+     "G-EDUCATION-QA-28"
+    ],
+    "expect": "text"
+   }
+  },
+  "values": [
+   {
+    "prop": "hasPart.eduQuestionType",
+    "test": "enum:Flashcard",
+    "rules": [
+     "G-EDUCATION-QA-31"
+    ],
+    "severity": "high"
+   }
+  ]
+ },
+ "Recipe": {
+  "page": "search/docs/appearance/structured-data/recipe",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "image": {
+    "rules": [
+     "G-RECIPE-01",
+     "G-RECIPE-16",
+     "G-RECIPE-18"
+    ],
+    "expect": "image"
+   },
+   "name": {
+    "rules": [
+     "G-RECIPE-01",
+     "G-RECIPE-16"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "aggregateRating": {
+    "rules": [
+     "G-RECIPE-25"
+    ],
+    "expect": "type:AggregateRating"
+   },
+   "author": {
+    "rules": [
+     "G-RECIPE-27"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "datePublished": {
+    "rules": [
+     "G-RECIPE-29"
+    ],
+    "expect": "date"
+   },
+   "description": {
+    "rules": [
+     "G-RECIPE-30"
+    ],
+    "expect": "text"
+   },
+   "keywords": {
+    "rules": [
+     "G-RECIPE-31"
+    ],
+    "expect": "text"
+   },
+   "nutrition.calories": {
+    "rules": [
+     "G-RECIPE-34"
+    ],
+    "expect": "any"
+   },
+   "recipeCategory": {
+    "rules": [
+     "G-RECIPE-37"
+    ],
+    "expect": "text"
+   },
+   "recipeCuisine": {
+    "rules": [
+     "G-RECIPE-38"
+    ],
+    "expect": "text"
+   },
+   "recipeIngredient": {
+    "rules": [
+     "G-RECIPE-39"
+    ],
+    "expect": "text"
+   },
+   "recipeYield": {
+    "rules": [
+     "G-RECIPE-46"
+    ],
+    "expect": "any"
+   },
+   "video": {
+    "rules": [
+     "G-RECIPE-49"
+    ],
+    "expect": "type:VideoObject"
+   }
+  },
+  "one_of": [],
+  "values": [
+   {
+    "prop": "cookTime",
+    "test": "regex:^P(?=.)(\\d+D)?(T(\\d+H)?(\\d+M)?(\\d+S)?)?$",
+    "rules": [
+     "G-RECIPE-28"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "prepTime",
+    "test": "regex:^P(?=.)(\\d+D)?(T(\\d+H)?(\\d+M)?(\\d+S)?)?$",
+    "rules": [
+     "G-RECIPE-36"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "totalTime",
+    "test": "regex:^P(?=.)(\\d+D)?(T(\\d+H)?(\\d+M)?(\\d+S)?)?$",
+    "rules": [
+     "G-RECIPE-28",
+     "G-RECIPE-36"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "datePublished",
+    "test": "iso8601",
+    "rules": [
+     "G-RECIPE-29"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "Restaurant": {
+  "page": "search/docs/appearance/structured-data/local-business",
+  "subtypes": [],
+  "nested_in": [
+   "ItemList"
+  ],
+  "required": {},
+  "recommended": {
+   "menu": {
+    "rules": [
+     "G-LOCAL-BUSINESS-32"
+    ],
+    "expect": "url"
+   },
+   "servesCuisine": {
+    "rules": [
+     "G-LOCAL-BUSINESS-40",
+     "G-LOCAL-BUSINESS-53",
+     "G-CAROUSELS-BETA-43"
+    ],
+    "expect": "any"
+   }
+  },
+  "values": [
+   {
+    "prop": "menu",
+    "test": "absolute_url",
+    "rules": [
+     "G-LOCAL-BUSINESS-32"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "Review": {
+  "page": "search/docs/appearance/structured-data/review-snippet",
+  "subtypes": [
+   "CriticReview",
+   "UserReview",
+   "EmployerReview"
+  ],
+  "nested_in": [],
+  "required": {
+   "author": {
+    "rules": [
+     "G-REVIEW-SNIPPET-05",
+     "G-REVIEW-SNIPPET-29"
+    ],
+    "expect": "type:Person,Organization"
+   },
+   "reviewRating": {
+    "rules": [
+     "G-REVIEW-SNIPPET-05",
+     "G-REVIEW-SNIPPET-29",
+     "G-REVIEW-SNIPPET-37"
+    ],
+    "expect": "type:Rating"
+   },
+   "reviewRating.ratingValue": {
+    "rules": [
+     "G-REVIEW-SNIPPET-05",
+     "G-REVIEW-SNIPPET-29",
+     "G-REVIEW-SNIPPET-38"
+    ],
+    "expect": "any"
+   }
+  },
+  "recommended": {
+   "datePublished": {
+    "rules": [
+     "G-REVIEW-SNIPPET-41"
+    ],
+    "expect": "date"
+   },
+   "reviewRating.bestRating": {
+    "rules": [
+     "G-REVIEW-SNIPPET-42"
+    ],
+    "expect": "number"
+   },
+   "reviewRating.worstRating": {
+    "rules": [
+     "G-REVIEW-SNIPPET-43"
+    ],
+    "expect": "number"
+   }
+  },
+  "one_of": [],
+  "values": [
+   {
+    "prop": "author.name",
+    "test": "max_len:99",
+    "rules": [
+     "G-REVIEW-SNIPPET-32"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "reviewRating.ratingValue",
+    "test": "regex:^\\s*-?\\d+(\\.\\d+)?\\s*(%|/\\s*\\d+(\\.\\d+)?)?\\s*$",
+    "rules": [
+     "G-REVIEW-SNIPPET-38",
+     "G-REVIEW-SNIPPET-40"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "datePublished",
+    "test": "iso8601",
+    "rules": [
+     "G-REVIEW-SNIPPET-41"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "SeekToAction": {
+  "page": "search/docs/appearance/structured-data/video",
+  "subtypes": [],
+  "nested_in": [
+   "VideoObject"
+  ],
+  "required": {
+   "startOffset-input": {
+    "rules": [
+     "G-VIDEO-73"
+    ],
+    "expect": "text"
+   },
+   "target": {
+    "rules": [
+     "G-VIDEO-73"
+    ],
+    "expect": "url"
+   }
+  },
+  "recommended": {},
+  "one_of": [],
+  "values": [
+   {
+    "prop": "startOffset-input",
+    "test": "regex:^required name=seek_to_second_number$",
+    "rules": [
+     "G-VIDEO-75"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "target",
+    "test": "regex:\\{seek_to_second_number\\}",
+    "rules": [
+     "G-VIDEO-76"
+    ],
+    "severity": "high"
+   }
+  ]
+ },
+ "ServicePeriod": {
+  "page": "search/docs/appearance/structured-data/shipping-policy",
+  "subtypes": [],
+  "nested_in": [
+   "ShippingService",
+   "ShippingConditions"
+  ],
+  "required": {
+   "duration.unitCode": {
+    "rules": [
+     "G-SHIPPING-POLICY-30",
+     "G-SHIPPING-POLICY-48"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "businessDays": {
+    "rules": [
+     "G-SHIPPING-POLICY-27",
+     "G-SHIPPING-POLICY-47"
+    ],
+    "expect": "any"
+   },
+   "duration": {
+    "rules": [
+     "G-SHIPPING-POLICY-27",
+     "G-SHIPPING-POLICY-47"
+    ],
+    "expect": "type:QuantitativeValue"
+   },
+   "cutoffTime": {
+    "rules": [
+     "G-SHIPPING-POLICY-27"
+    ],
+    "expect": "text"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "duration.value",
+     "duration.maxValue"
+    ],
+    "rules": [
+     "G-SHIPPING-POLICY-30",
+     "G-SHIPPING-POLICY-48"
+    ],
+    "level": "required"
+   }
+  ],
+  "values": [
+   {
+    "prop": "duration.value",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-SHIPPING-POLICY-31",
+     "G-SHIPPING-POLICY-49"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "duration.minValue",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-SHIPPING-POLICY-31",
+     "G-SHIPPING-POLICY-49"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "duration.maxValue",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-SHIPPING-POLICY-31",
+     "G-SHIPPING-POLICY-49"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "duration.unitCode",
+    "test": "regex:^(DAY|d)$",
+    "rules": [
+     "G-SHIPPING-POLICY-32",
+     "G-SHIPPING-POLICY-49"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "ShippingConditions": {
+  "page": "search/docs/appearance/structured-data/shipping-policy",
+  "subtypes": [],
+  "nested_in": [
+   "ShippingService"
+  ],
+  "required": {
+   "weight.unitCode": {
+    "rules": [
+     "G-SHIPPING-POLICY-53"
+    ],
+    "expect": "text"
+   },
+   "orderValue.currency": {
+    "rules": [
+     "G-SHIPPING-POLICY-54"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "doesNotShip": {
+    "rules": [
+     "G-SHIPPING-POLICY-35"
+    ],
+    "expect": "boolean"
+   },
+   "numItems": {
+    "rules": [
+     "G-SHIPPING-POLICY-36"
+    ],
+    "expect": "any"
+   },
+   "orderValue": {
+    "rules": [
+     "G-SHIPPING-POLICY-36"
+    ],
+    "expect": "any"
+   },
+   "weight": {
+    "rules": [
+     "G-SHIPPING-POLICY-36"
+    ],
+    "expect": "any"
+   },
+   "shippingDestination": {
+    "rules": [
+     "G-SHIPPING-POLICY-37"
+    ],
+    "expect": "type:DefinedRegion"
+   },
+   "shippingOrigin": {
+    "rules": [
+     "G-SHIPPING-POLICY-37"
+    ],
+    "expect": "type:DefinedRegion"
+   },
+   "seasonalOverride": {
+    "rules": [
+     "G-SHIPPING-POLICY-38"
+    ],
+    "expect": "type:OpeningHoursSpecification"
+   },
+   "shippingRate": {
+    "rules": [
+     "G-SHIPPING-POLICY-39"
+    ],
+    "expect": "type:ShippingRateSettings,MonetaryAmount"
+   },
+   "transitTime": {
+    "rules": [
+     "G-SHIPPING-POLICY-41"
+    ],
+    "expect": "type:ServicePeriod"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "weight.minValue",
+     "weight.maxValue"
+    ],
+    "rules": [
+     "G-SHIPPING-POLICY-51"
+    ],
+    "level": "required"
+   },
+   {
+    "props": [
+     "numItems.minValue",
+     "numItems.maxValue"
+    ],
+    "rules": [
+     "G-SHIPPING-POLICY-51"
+    ],
+    "level": "required"
+   },
+   {
+    "props": [
+     "orderValue.minValue",
+     "orderValue.maxValue"
+    ],
+    "rules": [
+     "G-SHIPPING-POLICY-54"
+    ],
+    "level": "required"
+   },
+   {
+    "props": [
+     "seasonalOverride.validFrom",
+     "seasonalOverride.validThrough"
+    ],
+    "rules": [
+     "G-SHIPPING-POLICY-60"
+    ],
+    "level": "required"
+   }
+  ],
+  "values": [
+   {
+    "prop": "weight.unitCode",
+    "test": "regex:^(LBR|KGM)$",
+    "rules": [
+     "G-SHIPPING-POLICY-53"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "numItems.unitCode",
+    "test": "regex:^H87$",
+    "rules": [
+     "G-SHIPPING-POLICY-53"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "orderValue.currency",
+    "test": "currency",
+    "rules": [
+     "G-SHIPPING-POLICY-54"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "shippingRate.currency",
+    "test": "currency",
+    "rules": [
+     "G-SHIPPING-POLICY-54"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "shippingRate.orderPercentage",
+    "test": "min:0",
+    "rules": [
+     "G-SHIPPING-POLICY-59"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "shippingRate.weightPercentage",
+    "test": "min:0",
+    "rules": [
+     "G-SHIPPING-POLICY-59"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "shippingRate.orderPercentage",
+    "test": "max:1",
+    "rules": [
+     "G-SHIPPING-POLICY-59"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "shippingRate.weightPercentage",
+    "test": "max:1",
+    "rules": [
+     "G-SHIPPING-POLICY-59"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "ShippingDeliveryTime": {
+  "page": "search/docs/appearance/structured-data/merchant-listing",
+  "subtypes": [],
+  "nested_in": [
+   "OfferShippingDetails"
+  ],
+  "required": {
+   "handlingTime.minValue": {
+    "rules": [
+     "G-MERCHANT-LISTING-149"
+    ],
+    "expect": "integer"
+   },
+   "handlingTime.maxValue": {
+    "rules": [
+     "G-MERCHANT-LISTING-149"
+    ],
+    "expect": "integer"
+   },
+   "handlingTime.unitCode": {
+    "rules": [
+     "G-MERCHANT-LISTING-150"
+    ],
+    "expect": "text"
+   },
+   "transitTime.minValue": {
+    "rules": [
+     "G-MERCHANT-LISTING-149"
+    ],
+    "expect": "integer"
+   },
+   "transitTime.maxValue": {
+    "rules": [
+     "G-MERCHANT-LISTING-149"
+    ],
+    "expect": "integer"
+   },
+   "transitTime.unitCode": {
+    "rules": [
+     "G-MERCHANT-LISTING-150"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "handlingTime": {
+    "rules": [
+     "G-MERCHANT-LISTING-147"
+    ],
+    "expect": "type:QuantitativeValue"
+   },
+   "transitTime": {
+    "rules": [
+     "G-MERCHANT-LISTING-148"
+    ],
+    "expect": "type:QuantitativeValue"
+   }
+  },
+  "values": [
+   {
+    "prop": "handlingTime.minValue",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-MERCHANT-LISTING-149"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "handlingTime.maxValue",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-MERCHANT-LISTING-149"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "handlingTime.unitCode",
+    "test": "regex:^(DAY|d)$",
+    "rules": [
+     "G-MERCHANT-LISTING-150"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "transitTime.minValue",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-MERCHANT-LISTING-149"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "transitTime.maxValue",
+    "test": "regex:^\\d+$",
+    "rules": [
+     "G-MERCHANT-LISTING-149"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "transitTime.unitCode",
+    "test": "regex:^(DAY|d)$",
+    "rules": [
+     "G-MERCHANT-LISTING-150"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "ShippingService": {
+  "page": "search/docs/appearance/structured-data/shipping-policy",
+  "subtypes": [],
+  "nested_in": [
+   "Organization"
+  ],
+  "required": {
+   "shippingConditions": {
+    "rules": [
+     "G-SHIPPING-POLICY-05",
+     "G-SHIPPING-POLICY-17",
+     "G-SHIPPING-POLICY-19"
+    ],
+    "expect": "type:ShippingConditions"
+   }
+  },
+  "recommended": {
+   "name": {
+    "rules": [
+     "G-SHIPPING-POLICY-21"
+    ],
+    "expect": "text"
+   },
+   "description": {
+    "rules": [
+     "G-SHIPPING-POLICY-21"
+    ],
+    "expect": "text"
+   },
+   "fulfillmentType": {
+    "rules": [
+     "G-SHIPPING-POLICY-22"
+    ],
+    "expect": "text"
+   },
+   "handlingTime": {
+    "rules": [
+     "G-SHIPPING-POLICY-23"
+    ],
+    "expect": "type:ServicePeriod"
+   },
+   "validForMemberTier": {
+    "rules": [
+     "G-SHIPPING-POLICY-24"
+    ],
+    "expect": "any"
+   }
+  },
+  "values": [
+   {
+    "prop": "fulfillmentType",
+    "test": "regex:FulfillmentType(Delivery|CollectionPoint)$",
+    "rules": [
+     "G-SHIPPING-POLICY-22"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "SizeSpecification": {
+  "page": "search/docs/appearance/structured-data/merchant-listing",
+  "subtypes": [],
+  "nested_in": [
+   "Product"
+  ],
+  "required": {},
+  "recommended": {
+   "name": {
+    "rules": [
+     "G-MERCHANT-LISTING-115"
+    ],
+    "expect": "text"
+   },
+   "sizeGroup": {
+    "rules": [
+     "G-MERCHANT-LISTING-116"
+    ],
+    "expect": "any"
+   },
+   "sizeSystem": {
+    "rules": [
+     "G-MERCHANT-LISTING-118"
+    ],
+    "expect": "text"
+   }
+  }
+ },
+ "SoftwareApplication": {
+  "page": "search/docs/appearance/structured-data/software-app",
+  "subtypes": [
+   "MobileApplication",
+   "WebApplication",
+   "VideoGame"
+  ],
+  "nested_in": [],
+  "required": {
+   "name": {
+    "rules": [
+     "G-SOFTWARE-APP-03",
+     "G-SOFTWARE-APP-14",
+     "G-SOFTWARE-APP-16"
+    ],
+    "expect": "text"
+   },
+   "offers.price": {
+    "rules": [
+     "G-SOFTWARE-APP-03",
+     "G-SOFTWARE-APP-14",
+     "G-SOFTWARE-APP-17"
+    ],
+    "expect": "number"
+   }
+  },
+  "recommended": {
+   "applicationCategory": {
+    "rules": [
+     "G-SOFTWARE-APP-20"
+    ],
+    "expect": "text"
+   },
+   "operatingSystem": {
+    "rules": [
+     "G-SOFTWARE-APP-21"
+    ],
+    "expect": "text"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "aggregateRating",
+     "review"
+    ],
+    "rules": [
+     "G-SOFTWARE-APP-03",
+     "G-SOFTWARE-APP-14",
+     "G-SOFTWARE-APP-19"
+    ],
+    "level": "required"
+   }
+  ],
+  "values": [
+   {
+    "prop": "applicationCategory",
+    "test": "enum:GameApplication,SocialNetworkingApplication,TravelApplication,ShoppingApplication,SportsApplication,LifestyleApplication,BusinessApplication,DesignApplication,DeveloperApplication,DriverApplication,EducationalApplication,HealthApplication,FinanceApplication,SecurityApplication,BrowserApplication,CommunicationApplication,DesktopEnhancementApplication,EntertainmentApplication,MultimediaApplication,HomeApplication,UtilitiesApplication,ReferenceApplication",
+    "rules": [
+     "G-SOFTWARE-APP-20",
+     "G-SOFTWARE-APP-31"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "SpeakableSpecification": {
+  "page": "search/docs/appearance/structured-data/speakable",
+  "subtypes": [],
+  "nested_in": [
+   "WebPage",
+   "Article"
+  ],
+  "required": {},
+  "recommended": {},
+  "one_of": [
+   {
+    "props": [
+     "cssSelector",
+     "xPath"
+    ],
+    "rules": [
+     "G-SPEAKABLE-13",
+     "G-SPEAKABLE-14"
+    ],
+    "level": "required"
+   }
+  ]
+ },
+ "UnitPriceSpecification": {
+  "page": "search/docs/appearance/structured-data/merchant-listing",
+  "subtypes": [],
+  "nested_in": [
+   "Offer"
+  ],
+  "required": {
+   "price": {
+    "rules": [
+     "G-MERCHANT-LISTING-99",
+     "G-PRODUCT-SNIPPET-45"
+    ],
+    "expect": "number"
+   },
+   "priceCurrency": {
+    "rules": [
+     "G-MERCHANT-LISTING-100",
+     "G-PRODUCT-SNIPPET-46"
+    ],
+    "expect": "text"
+   },
+   "referenceQuantity.unitCode": {
+    "rules": [
+     "G-MERCHANT-LISTING-112"
+    ],
+    "expect": "text"
+   },
+   "referenceQuantity.value": {
+    "rules": [
+     "G-MERCHANT-LISTING-113"
+    ],
+    "expect": "number"
+   }
+  },
+  "recommended": {
+   "referenceQuantity": {
+    "rules": [
+     "G-MERCHANT-LISTING-105"
+    ],
+    "expect": "type:QuantitativeValue"
+   },
+   "validFrom": {
+    "rules": [
+     "G-MERCHANT-LISTING-110"
+    ],
+    "expect": "datetime"
+   },
+   "validThrough": {
+    "rules": [
+     "G-MERCHANT-LISTING-110"
+    ],
+    "expect": "datetime"
+   },
+   "referenceQuantity.valueReference": {
+    "rules": [
+     "G-MERCHANT-LISTING-114"
+    ],
+    "expect": "any"
+   }
+  },
+  "values": [
+   {
+    "prop": "priceCurrency",
+    "test": "currency",
+    "rules": [
+     "G-MERCHANT-LISTING-100"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "priceType",
+    "test": "regex:(StrikethroughPrice|ListPrice)$",
+    "rules": [
+     "G-MERCHANT-LISTING-103"
+    ],
+    "severity": "high"
+   }
+  ]
+ },
+ "VacationRental": {
+  "page": "search/docs/appearance/structured-data/vacation-rental",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "containsPlace": {
+    "rules": [
+     "G-VACATION-RENTAL-04",
+     "G-VACATION-RENTAL-15",
+     "G-VACATION-RENTAL-17"
+    ],
+    "expect": "type:Accommodation"
+   },
+   "containsPlace.occupancy": {
+    "rules": [
+     "G-VACATION-RENTAL-04",
+     "G-VACATION-RENTAL-15",
+     "G-VACATION-RENTAL-18"
+    ],
+    "expect": "any"
+   },
+   "containsPlace.occupancy.value": {
+    "rules": [
+     "G-VACATION-RENTAL-04",
+     "G-VACATION-RENTAL-15",
+     "G-VACATION-RENTAL-18"
+    ],
+    "expect": "integer"
+   },
+   "identifier": {
+    "rules": [
+     "G-VACATION-RENTAL-04",
+     "G-VACATION-RENTAL-15",
+     "G-VACATION-RENTAL-19"
+    ],
+    "expect": "text"
+   },
+   "image": {
+    "rules": [
+     "G-VACATION-RENTAL-04",
+     "G-VACATION-RENTAL-15"
+    ],
+    "expect": "image"
+   },
+   "name": {
+    "rules": [
+     "G-VACATION-RENTAL-04",
+     "G-VACATION-RENTAL-15",
+     "G-VACATION-RENTAL-25"
+    ],
+    "expect": "text"
+   }
+  },
+  "recommended": {
+   "additionalType": {
+    "rules": [
+     "G-VACATION-RENTAL-26"
+    ],
+    "expect": "text"
+   },
+   "address": {
+    "rules": [
+     "G-VACATION-RENTAL-27"
+    ],
+    "expect": "type:PostalAddress"
+   },
+   "address.addressCountry": {
+    "rules": [
+     "G-VACATION-RENTAL-29"
+    ],
+    "expect": "text"
+   },
+   "address.addressLocality": {
+    "rules": [
+     "G-VACATION-RENTAL-29"
+    ],
+    "expect": "text"
+   },
+   "address.addressRegion": {
+    "rules": [
+     "G-VACATION-RENTAL-29"
+    ],
+    "expect": "text"
+   },
+   "address.postalCode": {
+    "rules": [
+     "G-VACATION-RENTAL-29"
+    ],
+    "expect": "text"
+   },
+   "address.streetAddress": {
+    "rules": [
+     "G-VACATION-RENTAL-29"
+    ],
+    "expect": "text"
+   },
+   "aggregateRating": {
+    "rules": [
+     "G-VACATION-RENTAL-30"
+    ],
+    "expect": "type:AggregateRating"
+   },
+   "brand": {
+    "rules": [
+     "G-VACATION-RENTAL-31"
+    ],
+    "expect": "type:Brand"
+   },
+   "checkinTime": {
+    "rules": [
+     "G-VACATION-RENTAL-32"
+    ],
+    "expect": "text"
+   },
+   "checkoutTime": {
+    "rules": [
+     "G-VACATION-RENTAL-32"
+    ],
+    "expect": "text"
+   },
+   "containsPlace.additionalType": {
+    "rules": [
+     "G-VACATION-RENTAL-33"
+    ],
+    "expect": "text"
+   },
+   "containsPlace.amenityFeature": {
+    "rules": [
+     "G-VACATION-RENTAL-34"
+    ],
+    "expect": "any"
+   },
+   "containsPlace.bed": {
+    "rules": [
+     "G-VACATION-RENTAL-39"
+    ],
+    "expect": "any"
+   },
+   "containsPlace.bed.numberOfBeds": {
+    "rules": [
+     "G-VACATION-RENTAL-39"
+    ],
+    "expect": "integer"
+   },
+   "containsPlace.bed.typeOfBed": {
+    "rules": [
+     "G-VACATION-RENTAL-39"
+    ],
+    "expect": "text"
+   },
+   "containsPlace.floorSize": {
+    "rules": [
+     "G-VACATION-RENTAL-40"
+    ],
+    "expect": "any"
+   },
+   "containsPlace.numberOfBedrooms": {
+    "rules": [
+     "G-VACATION-RENTAL-42"
+    ],
+    "expect": "integer"
+   },
+   "containsPlace.numberOfRooms": {
+    "rules": [
+     "G-VACATION-RENTAL-42"
+    ],
+    "expect": "integer"
+   },
+   "description": {
+    "rules": [
+     "G-VACATION-RENTAL-43"
+    ],
+    "expect": "text"
+   },
+   "knowsLanguage": {
+    "rules": [
+     "G-VACATION-RENTAL-44"
+    ],
+    "expect": "text"
+   },
+   "review": {
+    "rules": [
+     "G-VACATION-RENTAL-45"
+    ],
+    "expect": "type:Review"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "latitude",
+     "geo.latitude"
+    ],
+    "rules": [
+     "G-VACATION-RENTAL-04",
+     "G-VACATION-RENTAL-15",
+     "G-VACATION-RENTAL-24"
+    ],
+    "level": "required"
+   },
+   {
+    "props": [
+     "longitude",
+     "geo.longitude"
+    ],
+    "rules": [
+     "G-VACATION-RENTAL-04",
+     "G-VACATION-RENTAL-15",
+     "G-VACATION-RENTAL-24"
+    ],
+    "level": "required"
+   }
+  ],
+  "values": [
+   {
+    "prop": "latitude",
+    "test": "regex:^-?\\d+\\.\\d{5,}$",
+    "rules": [
+     "G-VACATION-RENTAL-24"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "geo.latitude",
+    "test": "regex:^-?\\d+\\.\\d{5,}$",
+    "rules": [
+     "G-VACATION-RENTAL-24"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "longitude",
+    "test": "regex:^-?\\d+\\.\\d{5,}$",
+    "rules": [
+     "G-VACATION-RENTAL-24"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "geo.longitude",
+    "test": "regex:^-?\\d+\\.\\d{5,}$",
+    "rules": [
+     "G-VACATION-RENTAL-24"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "address.addressCountry",
+    "test": "country",
+    "rules": [
+     "G-VACATION-RENTAL-29"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "checkinTime",
+    "test": "regex:^\\d{2}:\\d{2}(:\\d{2})?",
+    "rules": [
+     "G-VACATION-RENTAL-32"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "checkoutTime",
+    "test": "regex:^\\d{2}:\\d{2}(:\\d{2})?",
+    "rules": [
+     "G-VACATION-RENTAL-32"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "containsPlace.additionalType",
+    "test": "enum:EntirePlace,PrivateRoom,SharedRoom",
+    "rules": [
+     "G-VACATION-RENTAL-33",
+     "G-VACATION-RENTAL-61"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "containsPlace.floorSize.unitCode",
+    "test": "enum:FTK,SQFT,MTK,SQM",
+    "rules": [
+     "G-VACATION-RENTAL-40",
+     "G-VACATION-RENTAL-59"
+    ],
+    "severity": "medium"
+   },
+   {
+    "prop": "knowsLanguage",
+    "test": "language",
+    "rules": [
+     "G-VACATION-RENTAL-44"
+    ],
+    "severity": "low"
+   }
+  ]
+ },
+ "VideoObject": {
+  "page": "search/docs/appearance/structured-data/video",
+  "subtypes": [],
+  "nested_in": [],
+  "required": {
+   "name": {
+    "rules": [
+     "G-VIDEO-10",
+     "G-VIDEO-37",
+     "G-VIDEO-39",
+     "G-VIDEO-40"
+    ],
+    "expect": "text"
+   },
+   "thumbnailUrl": {
+    "rules": [
+     "G-VIDEO-10",
+     "G-VIDEO-37",
+     "G-VIDEO-39",
+     "G-VIDEO-42"
+    ],
+    "expect": "url"
+   },
+   "uploadDate": {
+    "rules": [
+     "G-VIDEO-10",
+     "G-VIDEO-37",
+     "G-VIDEO-39",
+     "G-VIDEO-43"
+    ],
+    "expect": "datetime"
+   }
+  },
+  "recommended": {
+   "description": {
+    "rules": [
+     "G-VIDEO-52"
+    ],
+    "expect": "text"
+   },
+   "duration": {
+    "rules": [
+     "G-VIDEO-54"
+    ],
+    "expect": "duration"
+   },
+   "embedUrl": {
+    "rules": [
+     "G-VIDEO-55"
+    ],
+    "expect": "url"
+   },
+   "interactionStatistic": {
+    "rules": [
+     "G-VIDEO-62"
+    ],
+    "expect": "any"
+   }
+  },
+  "one_of": [
+   {
+    "props": [
+     "contentUrl",
+     "embedUrl"
+    ],
+    "rules": [
+     "G-VIDEO-45"
+    ],
+    "level": "recommended"
+   },
+   {
+    "props": [
+     "creator",
+     "author"
+    ],
+    "rules": [
+     "G-VIDEO-49"
+    ],
+    "level": "recommended"
+   }
+  ],
+  "values": [
+   {
+    "prop": "uploadDate",
+    "test": "iso8601",
+    "rules": [
+     "G-VIDEO-43"
+    ],
+    "severity": "high"
+   },
+   {
+    "prop": "uploadDate",
+    "test": "regex:(Z|[+-]\\d{2}(:?\\d{2})?)$",
+    "rules": [
+     "G-VIDEO-44"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "expires",
+    "test": "regex:^\\d{4}-\\d{2}-\\d{2}T.*(Z|[+-]\\d{2}(:?\\d{2})?)$",
+    "rules": [
+     "G-VIDEO-57"
+    ],
+    "severity": "low"
+   },
+   {
+    "prop": "duration",
+    "test": "regex:^PT?(\\d+[DHMS]|T)+$",
+    "rules": [
+     "G-VIDEO-54"
+    ],
+    "severity": "medium"
+   }
+  ]
+ },
+ "WebPageElement": {
+  "page": "search/docs/appearance/structured-data/paywalled-content",
+  "subtypes": [],
+  "nested_in": [
+   "CreativeWork",
+   "Article",
+   "NewsArticle",
+   "BlogPosting",
+   "WebPage"
+  ],
+  "required": {},
+  "recommended": {
+   "cssSelector": {
+    "rules": [
+     "G-PAYWALLED-CONTENT-17"
+    ],
+    "expect": "text"
+   },
+   "isAccessibleForFree": {
+    "rules": [
+     "G-PAYWALLED-CONTENT-17"
+    ],
+    "expect": "boolean"
+   }
+  },
+  "one_of": [],
+  "values": [
+   {
+    "prop": "cssSelector",
+    "test": "regex:^\\.[A-Za-z_-][\\w-]*$",
+    "rules": [
+     "G-PAYWALLED-CONTENT-07"
+    ],
+    "severity": "high"
+   }
+  ]
+ }
+}

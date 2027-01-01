@@ -1,0 +1,2268 @@
+{
+ "generated": "2026-12-31",
+ "license": "CC BY 4.0 (code Apache 2.0), Google Developers Site Policies",
+ "pages": {
+  "/search/docs": {
+   "url": "https://developers.google.com/search/docs",
+   "final_url": "https://developers.google.com/search/docs",
+   "status": 200,
+   "error": "",
+   "title": "Documentation to Improve SEO",
+   "last_updated": "2025-02-04",
+   "text_file": "search__docs.txt"
+  },
+  "/search/docs/fundamentals/seo-starter-guide": {
+   "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+   "status": 200,
+   "error": "",
+   "title": "SEO Starter Guide: The Basics",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__fundamentals__seo-starter-guide.txt"
+  },
+  "/search/docs/appearance/structured-data/search-gallery": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
+   "status": 200,
+   "error": "",
+   "title": "Structured Data Markup that Google Search Supports",
+   "last_updated": "2026-10-16",
+   "text_file": "search__docs__appearance__structured-data__search-gallery.txt"
+  },
+  "/search/docs/monitor-debug/debugging-search-traffic-drops": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+   "status": 200,
+   "error": "",
+   "title": "Debug Google Search Traffic Drops",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__monitor-debug__debugging-search-traffic-drops.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/overview-google-crawlers": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers",
+   "status": 200,
+   "error": "",
+   "title": "Google Crawler (User Agent) Overview",
+   "last_updated": "2026-06-12",
+   "text_file": "crawling__docs__crawlers-fetchers__overview-google-crawlers.txt"
+  },
+  "/crawling/docs/robots-txt/robots-txt-spec": {
+   "url": "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec",
+   "final_url": "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec",
+   "status": 200,
+   "error": "",
+   "title": "How Google Interprets the robots.txt Specification",
+   "last_updated": "2026-12-04",
+   "text_file": "crawling__docs__robots-txt__robots-txt-spec.txt"
+  },
+  "/search/docs/essentials": {
+   "url": "https://developers.google.com/search/docs/essentials",
+   "final_url": "https://developers.google.com/search/docs/essentials",
+   "status": 200,
+   "error": "",
+   "title": "Google Search Essentials (formerly Webmaster Guidelines)",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__essentials.txt"
+  },
+  "/search/docs/essentials/technical": {
+   "url": "https://developers.google.com/search/docs/essentials/technical",
+   "final_url": "https://developers.google.com/search/docs/essentials/technical",
+   "status": 200,
+   "error": "",
+   "title": "Google Search Technical Requirements",
+   "last_updated": "2025-12-18",
+   "text_file": "search__docs__essentials__technical.txt"
+  },
+  "/search/docs/essentials/spam-policies": {
+   "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+   "final_url": "https://developers.google.com/search/docs/essentials/spam-policies",
+   "status": 200,
+   "error": "",
+   "title": "Spam Policies for Google Web Search",
+   "last_updated": "2026-11-23",
+   "text_file": "search__docs__essentials__spam-policies.txt"
+  },
+  "/search/docs/fundamentals/how-search-works": {
+   "url": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+   "status": 200,
+   "error": "",
+   "title": "In-Depth Guide to How Google Search Works",
+   "last_updated": "2025-12-18",
+   "text_file": "search__docs__fundamentals__how-search-works.txt"
+  },
+  "/search/docs/fundamentals/creating-helpful-content": {
+   "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+   "status": 200,
+   "error": "",
+   "title": "Creating Helpful, Reliable, People-First Content",
+   "last_updated": "2026-10-05",
+   "text_file": "search__docs__fundamentals__creating-helpful-content.txt"
+  },
+  "/search/docs/fundamentals/ai-optimization-guide": {
+   "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+   "status": 200,
+   "error": "",
+   "title": "Google's Guide to Optimizing for Generative AI Features on Google Search",
+   "last_updated": "2026-12-02",
+   "text_file": "search__docs__fundamentals__ai-optimization-guide.txt"
+  },
+  "/search/docs/fundamentals/using-gen-ai-content": {
+   "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+   "status": 200,
+   "error": "",
+   "title": "Google Search's Guidance on Generative AI Content on Your Website",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__fundamentals__using-gen-ai-content.txt"
+  },
+  "/search/docs/fundamentals/gen-ai-controls": {
+   "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+   "status": 200,
+   "error": "",
+   "title": "Control How Your Content Is Used for Generative AI at Google",
+   "last_updated": "2026-11-24",
+   "text_file": "search__docs__fundamentals__gen-ai-controls.txt"
+  },
+  "/search/docs/fundamentals/gen-ai-attribution-factuality": {
+   "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality",
+   "status": 200,
+   "error": "",
+   "title": "Attribution and Factuality in Search Generative AI Features",
+   "last_updated": "2026-12-10",
+   "text_file": "search__docs__fundamentals__gen-ai-attribution-factuality.txt"
+  },
+  "/search/docs/fundamentals/get-started": {
+   "url": "https://developers.google.com/search/docs/fundamentals/get-started",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/get-started",
+   "status": 200,
+   "error": "",
+   "title": "Technical SEO Techniques and Strategies",
+   "last_updated": "2026-11-27",
+   "text_file": "search__docs__fundamentals__get-started.txt"
+  },
+  "/search/docs/fundamentals/get-started-developers": {
+   "url": "https://developers.google.com/search/docs/fundamentals/get-started-developers",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/get-started-developers",
+   "status": 200,
+   "error": "",
+   "title": "SEO Guide for Web Developers",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__fundamentals__get-started-developers.txt"
+  },
+  "/search/docs/fundamentals/do-i-need-seo": {
+   "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo",
+   "status": 200,
+   "error": "",
+   "title": "Do You Need an SEO? Tips for Hiring an SEO",
+   "last_updated": "2026-06-05",
+   "text_file": "search__docs__fundamentals__do-i-need-seo.txt"
+  },
+  "/search/docs/fundamentals/third-party-seo": {
+   "url": "https://developers.google.com/search/docs/fundamentals/third-party-seo",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/third-party-seo",
+   "status": 200,
+   "error": "",
+   "title": "Google Search's Guidance on Third-Party SEO Tools & Advice",
+   "last_updated": "2026-06-05",
+   "text_file": "search__docs__fundamentals__third-party-seo.txt"
+  },
+  "/search/docs/crawling-indexing": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing",
+   "status": 200,
+   "error": "",
+   "title": "Google Crawling and Indexing",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing.txt"
+  },
+  "/search/docs/crawling-indexing/indexable-file-types": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/indexable-file-types",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/indexable-file-types",
+   "status": 200,
+   "error": "",
+   "title": "File Types Indexable by Google",
+   "last_updated": "2026-02-03",
+   "text_file": "search__docs__crawling-indexing__indexable-file-types.txt"
+  },
+  "/search/docs/crawling-indexing/url-structure": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/url-structure",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/url-structure",
+   "status": 200,
+   "error": "",
+   "title": "URL Structure Best Practices for Google Search",
+   "last_updated": "2026-10-21",
+   "text_file": "search__docs__crawling-indexing__url-structure.txt"
+  },
+  "/search/docs/crawling-indexing/links-crawlable": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable",
+   "status": 200,
+   "error": "",
+   "title": "SEO Link Best Practices for Google",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__links-crawlable.txt"
+  },
+  "/search/docs/crawling-indexing/sitemaps/overview": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+   "status": 200,
+   "error": "",
+   "title": "What Is a Sitemap",
+   "last_updated": "2026-11-27",
+   "text_file": "search__docs__crawling-indexing__sitemaps__overview.txt"
+  },
+  "/search/docs/crawling-indexing/sitemaps/build-sitemap": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+   "status": 200,
+   "error": "",
+   "title": "Build and Submit a Sitemap",
+   "last_updated": "2026-12-07",
+   "text_file": "search__docs__crawling-indexing__sitemaps__build-sitemap.txt"
+  },
+  "/search/docs/crawling-indexing/sitemaps/large-sitemaps": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
+   "status": 200,
+   "error": "",
+   "title": "Manage Your Sitemaps With Sitemap Index Files",
+   "last_updated": "2026-12-07",
+   "text_file": "search__docs__crawling-indexing__sitemaps__large-sitemaps.txt"
+  },
+  "/search/docs/crawling-indexing/sitemaps/image-sitemaps": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps",
+   "status": 200,
+   "error": "",
+   "title": "Image Sitemaps",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__sitemaps__image-sitemaps.txt"
+  },
+  "/search/docs/crawling-indexing/sitemaps/news-sitemap": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap",
+   "status": 200,
+   "error": "",
+   "title": "Create a News Sitemap",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__sitemaps__news-sitemap.txt"
+  },
+  "/search/docs/crawling-indexing/sitemaps/video-sitemaps": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/video-sitemaps",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/video-sitemaps",
+   "status": 200,
+   "error": "",
+   "title": "Video Sitemaps and Examples",
+   "last_updated": "2026-05-20",
+   "text_file": "search__docs__crawling-indexing__sitemaps__video-sitemaps.txt"
+  },
+  "/search/docs/crawling-indexing/sitemaps/combine-sitemap-extensions": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/combine-sitemap-extensions",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/combine-sitemap-extensions",
+   "status": 200,
+   "error": "",
+   "title": "How to Combine Sitemap Extensions",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__sitemaps__combine-sitemap-extensions.txt"
+  },
+  "/search/docs/crawling-indexing/ask-google-to-recrawl": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl",
+   "status": 200,
+   "error": "",
+   "title": "Ask Google to Recrawl Your Website",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__ask-google-to-recrawl.txt"
+  },
+  "/search/docs/crawling-indexing/troubleshoot-crawling-errors": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors",
+   "status": 200,
+   "error": "",
+   "title": "Troubleshoot Google Search Crawling Errors",
+   "last_updated": "2026-12-07",
+   "text_file": "search__docs__crawling-indexing__troubleshoot-crawling-errors.txt"
+  },
+  "/search/docs/crawling-indexing/googlebot": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/googlebot",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/googlebot",
+   "status": 200,
+   "error": "",
+   "title": "What Is Googlebot",
+   "last_updated": "2026-02-03",
+   "text_file": "search__docs__crawling-indexing__googlebot.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/reduce-crawl-rate": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/reduce-crawl-rate",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/reduce-crawl-rate",
+   "status": 200,
+   "error": "",
+   "title": "Reduce Google Crawl Rate",
+   "last_updated": "2026-10-06",
+   "text_file": "crawling__docs__crawlers-fetchers__reduce-crawl-rate.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/verifying-googlebot": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/verifying-googlebot",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests",
+   "status": 200,
+   "error": "",
+   "title": "Verify Requests from Google Crawlers and Fetchers",
+   "last_updated": "2026-11-23",
+   "redirected": true,
+   "text_file": "crawling__docs__crawlers-fetchers__verify-google-requests.txt"
+  },
+  "/search/docs/crawling-indexing/robots/intro": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+   "status": 200,
+   "error": "",
+   "title": "Robots.txt Introduction and Guide",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__robots__intro.txt"
+  },
+  "/search/docs/crawling-indexing/canonicalization": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization",
+   "status": 200,
+   "error": "",
+   "title": "What is URL Canonicalization",
+   "last_updated": "2026-08-20",
+   "text_file": "search__docs__crawling-indexing__canonicalization.txt"
+  },
+  "/search/docs/crawling-indexing/consolidate-duplicate-urls": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+   "status": 200,
+   "error": "",
+   "title": "How to Specify a Canonical with rel=\"canonical\" and Other Methods",
+   "last_updated": "2026-07-10",
+   "text_file": "search__docs__crawling-indexing__consolidate-duplicate-urls.txt"
+  },
+  "/search/docs/crawling-indexing/canonicalization-troubleshooting": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting",
+   "status": 200,
+   "error": "",
+   "title": "Fix Canonicalization Issues",
+   "last_updated": "2026-08-21",
+   "text_file": "search__docs__crawling-indexing__canonicalization-troubleshooting.txt"
+  },
+  "/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing",
+   "status": 200,
+   "error": "",
+   "title": "Mobile-first Indexing Best Practices",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__mobile__mobile-sites-mobile-first-indexing.txt"
+  },
+  "/search/docs/crawling-indexing/amp": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/amp",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/amp",
+   "status": 200,
+   "error": "",
+   "title": "About AMP on Google Search",
+   "last_updated": "2026-07-01",
+   "text_file": "search__docs__crawling-indexing__amp.txt"
+  },
+  "/search/docs/crawling-indexing/amp/enhance-amp": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/amp/enhance-amp",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/amp/enhance-amp",
+   "status": 200,
+   "error": "",
+   "title": "Enhance AMP Content in Google Search",
+   "last_updated": "2026-07-01",
+   "text_file": "search__docs__crawling-indexing__amp__enhance-amp.txt"
+  },
+  "/search/docs/crawling-indexing/amp/validate-amp": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/amp/validate-amp",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/amp/validate-amp",
+   "status": 200,
+   "error": "",
+   "title": "Validate your AMP Pages",
+   "last_updated": "2026-07-01",
+   "text_file": "search__docs__crawling-indexing__amp__validate-amp.txt"
+  },
+  "/search/docs/crawling-indexing/amp/remove-amp": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/amp/remove-amp",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/amp/remove-amp",
+   "status": 200,
+   "error": "",
+   "title": "How To Remove your AMP Pages From Search",
+   "last_updated": "2026-07-01",
+   "text_file": "search__docs__crawling-indexing__amp__remove-amp.txt"
+  },
+  "/search/docs/crawling-indexing/javascript/javascript-seo-basics": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+   "status": 200,
+   "error": "",
+   "title": "Understand JavaScript SEO Basics",
+   "last_updated": "2026-03-04",
+   "text_file": "search__docs__crawling-indexing__javascript__javascript-seo-basics.txt"
+  },
+  "/search/docs/crawling-indexing/javascript/fix-search-javascript": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/fix-search-javascript",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/fix-search-javascript",
+   "status": 200,
+   "error": "",
+   "title": "Fix Search-Related JavaScript Problems",
+   "last_updated": "2025-12-18",
+   "text_file": "search__docs__crawling-indexing__javascript__fix-search-javascript.txt"
+  },
+  "/search/docs/crawling-indexing/javascript/lazy-loading": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading",
+   "status": 200,
+   "error": "",
+   "title": "Fix Lazy-Loaded Website Content",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__javascript__lazy-loading.txt"
+  },
+  "/search/docs/crawling-indexing/javascript/dynamic-rendering": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/dynamic-rendering",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/dynamic-rendering",
+   "status": 200,
+   "error": "",
+   "title": "Dynamic Rendering as a workaround",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__javascript__dynamic-rendering.txt"
+  },
+  "/search/docs/crawling-indexing/valid-page-metadata": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/valid-page-metadata",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/valid-page-metadata",
+   "status": 200,
+   "error": "",
+   "title": "Valid Page Metadata for Google Search",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__valid-page-metadata.txt"
+  },
+  "/search/docs/crawling-indexing/special-tags": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/special-tags",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/special-tags",
+   "status": 200,
+   "error": "",
+   "title": "Meta Tags and Attributes that Google Supports",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__special-tags.txt"
+  },
+  "/search/docs/crawling-indexing/robots-meta-tag": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+   "status": 200,
+   "error": "",
+   "title": "Robots Meta Tags Specifications",
+   "last_updated": "2026-03-24",
+   "text_file": "search__docs__crawling-indexing__robots-meta-tag.txt"
+  },
+  "/search/docs/crawling-indexing/block-indexing": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing",
+   "status": 200,
+   "error": "",
+   "title": "Block Search Indexing with noindex",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__block-indexing.txt"
+  },
+  "/search/docs/crawling-indexing/qualify-outbound-links": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links",
+   "status": 200,
+   "error": "",
+   "title": "Qualify Outbound Links for SEO",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__qualify-outbound-links.txt"
+  },
+  "/search/docs/crawling-indexing/control-what-you-share": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/control-what-you-share",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/control-what-you-share",
+   "status": 200,
+   "error": "",
+   "title": "Control the Content You Share on Search",
+   "last_updated": "2026-10-21",
+   "text_file": "search__docs__crawling-indexing__control-what-you-share.txt"
+  },
+  "/search/docs/crawling-indexing/remove-information": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/remove-information",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/remove-information",
+   "status": 200,
+   "error": "",
+   "title": "Remove Your Site Info from Google",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__remove-information.txt"
+  },
+  "/search/docs/crawling-indexing/prevent-images-on-your-page": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/prevent-images-on-your-page",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/prevent-images-on-your-page",
+   "status": 200,
+   "error": "",
+   "title": "Remove your own site's images from Google Search",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__prevent-images-on-your-page.txt"
+  },
+  "/search/docs/crawling-indexing/keep-redacted-information-out": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/keep-redacted-information-out",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/keep-redacted-information-out",
+   "status": 200,
+   "error": "",
+   "title": "Keep Redacted Information out of Google",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__keep-redacted-information-out.txt"
+  },
+  "/search/docs/crawling-indexing/301-redirects": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+   "status": 200,
+   "error": "",
+   "title": "Redirects and Google Search",
+   "last_updated": "2026-11-16",
+   "text_file": "search__docs__crawling-indexing__301-redirects.txt"
+  },
+  "/search/docs/crawling-indexing/site-move-no-url-changes": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes",
+   "status": 200,
+   "error": "",
+   "title": "Changing Your Web Hosting and SEO",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__site-move-no-url-changes.txt"
+  },
+  "/search/docs/crawling-indexing/site-move-with-url-changes": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+   "status": 200,
+   "error": "",
+   "title": "Site Moves and Migrations",
+   "last_updated": "2026-08-20",
+   "text_file": "search__docs__crawling-indexing__site-move-with-url-changes.txt"
+  },
+  "/search/docs/crawling-indexing/website-testing": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/website-testing",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/website-testing",
+   "status": 200,
+   "error": "",
+   "title": "A/B Testing Best Practices for Search",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__website-testing.txt"
+  },
+  "/search/docs/crawling-indexing/pause-online-business": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/pause-online-business",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/pause-online-business",
+   "status": 200,
+   "error": "",
+   "title": "Temporarily Pause Or Disable Website",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__crawling-indexing__pause-online-business.txt"
+  },
+  "/search/docs/ranking": {
+   "url": "https://developers.google.com/search/docs/ranking",
+   "final_url": "https://developers.google.com/search/docs/ranking",
+   "status": 200,
+   "error": "",
+   "title": "Google Search Ranking Hub",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__ranking.txt"
+  },
+  "/search/docs/ranking/principles-for-ranking-results": {
+   "url": "https://developers.google.com/search/docs/ranking/principles-for-ranking-results",
+   "final_url": "https://developers.google.com/search/docs/ranking/principles-for-ranking-results",
+   "status": 200,
+   "error": "",
+   "title": "Our Principles for Ranking Results",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__ranking__principles-for-ranking-results.txt"
+  },
+  "/search/docs/ranking/ranking-systems-guide": {
+   "url": "https://developers.google.com/search/docs/ranking/ranking-systems-guide",
+   "final_url": "https://developers.google.com/search/docs/ranking/ranking-systems-guide",
+   "status": 200,
+   "error": "",
+   "title": "A Guide to Google Search Ranking Systems",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__ranking__ranking-systems-guide.txt"
+  },
+  "/search/docs/ranking/core-updates": {
+   "url": "https://developers.google.com/search/docs/ranking/core-updates",
+   "final_url": "https://developers.google.com/search/docs/ranking/core-updates",
+   "status": 200,
+   "error": "",
+   "title": "Google Search's Core Updates",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__ranking__core-updates.txt"
+  },
+  "/search/docs/ranking/spam-updates": {
+   "url": "https://developers.google.com/search/docs/ranking/spam-updates",
+   "final_url": "https://developers.google.com/search/docs/ranking/spam-updates",
+   "status": 200,
+   "error": "",
+   "title": "Google Search Spam Updates",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__ranking__spam-updates.txt"
+  },
+  "/search/docs/ranking/reviews-system": {
+   "url": "https://developers.google.com/search/docs/ranking/reviews-system",
+   "final_url": "https://developers.google.com/search/docs/ranking/reviews-system",
+   "status": 200,
+   "error": "",
+   "title": "Google Search's Reviews System",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__ranking__reviews-system.txt"
+  },
+  "/search/docs/ranking/stay-informed": {
+   "url": "https://developers.google.com/search/docs/ranking/stay-informed",
+   "final_url": "https://developers.google.com/search/docs/ranking/stay-informed",
+   "status": 200,
+   "error": "",
+   "title": "How to Stay Informed on Google Search Ranking Updates",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__ranking__stay-informed.txt"
+  },
+  "/search/docs/ranking/submit-feedback": {
+   "url": "https://developers.google.com/search/docs/ranking/submit-feedback",
+   "final_url": "https://developers.google.com/search/docs/ranking/submit-feedback",
+   "status": 200,
+   "error": "",
+   "title": "Submit Feedback About Ranking Changes in Google Search",
+   "last_updated": "2026-12-03",
+   "text_file": "search__docs__ranking__submit-feedback.txt"
+  },
+  "/search/docs/appearance": {
+   "url": "https://developers.google.com/search/docs/appearance",
+   "final_url": "https://developers.google.com/search/docs/appearance",
+   "status": 200,
+   "error": "",
+   "title": "Google Search Appearance",
+   "last_updated": "2026-12-04",
+   "text_file": "search__docs__appearance.txt"
+  },
+  "/search/docs/appearance/publication-dates": {
+   "url": "https://developers.google.com/search/docs/appearance/publication-dates",
+   "final_url": "https://developers.google.com/search/docs/appearance/publication-dates",
+   "status": 200,
+   "error": "",
+   "title": "Add a Byline Date to Google Search Results",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__publication-dates.txt"
+  },
+  "/search/docs/appearance/favicon-in-search": {
+   "url": "https://developers.google.com/search/docs/appearance/favicon-in-search",
+   "final_url": "https://developers.google.com/search/docs/appearance/favicon-in-search",
+   "status": 200,
+   "error": "",
+   "title": "Define Website Favicon for Search Results",
+   "last_updated": "2026-10-27",
+   "text_file": "search__docs__appearance__favicon-in-search.txt"
+  },
+  "/search/docs/appearance/favorites": {
+   "url": "https://developers.google.com/search/docs/appearance/favorites",
+   "final_url": "https://developers.google.com/search/docs/appearance/favorites",
+   "status": 200,
+   "error": "",
+   "title": "Guide to Favorites in Google Search for Web Publishers",
+   "last_updated": "2026-12-04",
+   "text_file": "search__docs__appearance__favorites.txt"
+  },
+  "/search/docs/appearance/featured-snippets": {
+   "url": "https://developers.google.com/search/docs/appearance/featured-snippets",
+   "final_url": "https://developers.google.com/search/docs/appearance/featured-snippets",
+   "status": 200,
+   "error": "",
+   "title": "Featured Snippets and Your Website",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__featured-snippets.txt"
+  },
+  "/search/docs/appearance/flexible-sampling": {
+   "url": "https://developers.google.com/search/docs/appearance/flexible-sampling",
+   "final_url": "https://developers.google.com/search/docs/appearance/flexible-sampling",
+   "status": 200,
+   "error": "",
+   "title": "Flexible Sampling Guidelines",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__flexible-sampling.txt"
+  },
+  "/search/docs/appearance/google-discover": {
+   "url": "https://developers.google.com/search/docs/appearance/google-discover",
+   "final_url": "https://developers.google.com/search/docs/appearance/google-discover",
+   "status": 200,
+   "error": "",
+   "title": "Get on Discover",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__appearance__google-discover.txt"
+  },
+  "/search/docs/appearance/google-images": {
+   "url": "https://developers.google.com/search/docs/appearance/google-images",
+   "final_url": "https://developers.google.com/search/docs/appearance/google-images",
+   "status": 200,
+   "error": "",
+   "title": "Image SEO Best Practices",
+   "last_updated": "2026-03-02",
+   "text_file": "search__docs__appearance__google-images.txt"
+  },
+  "/search/docs/appearance/establish-business-details": {
+   "url": "https://developers.google.com/search/docs/appearance/establish-business-details",
+   "final_url": "https://developers.google.com/search/docs/appearance/establish-business-details",
+   "status": 200,
+   "error": "",
+   "title": "Add Business Details to Google",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__establish-business-details.txt"
+  },
+  "/search/docs/appearance/top-places-list": {
+   "url": "https://developers.google.com/search/docs/appearance/top-places-list",
+   "final_url": "https://developers.google.com/search/docs/appearance/top-places-list",
+   "status": 200,
+   "error": "",
+   "title": "Top Places List Optimization",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__top-places-list.txt"
+  },
+  "/search/docs/appearance/page-experience": {
+   "url": "https://developers.google.com/search/docs/appearance/page-experience",
+   "final_url": "https://developers.google.com/search/docs/appearance/page-experience",
+   "status": 200,
+   "error": "",
+   "title": "Understanding Google Page Experience",
+   "last_updated": "2026-09-22",
+   "text_file": "search__docs__appearance__page-experience.txt"
+  },
+  "/search/docs/appearance/core-web-vitals": {
+   "url": "https://developers.google.com/search/docs/appearance/core-web-vitals",
+   "final_url": "https://developers.google.com/search/docs/appearance/core-web-vitals",
+   "status": 200,
+   "error": "",
+   "title": "Understanding Core Web Vitals and Google search results",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__core-web-vitals.txt"
+  },
+  "/search/docs/appearance/avoid-intrusive-interstitials": {
+   "url": "https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials",
+   "final_url": "https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials",
+   "status": 200,
+   "error": "",
+   "title": "Interstitials and dialogs",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__avoid-intrusive-interstitials.txt"
+  },
+  "/search/docs/appearance/overview-regional-differences": {
+   "url": "https://developers.google.com/search/docs/appearance/overview-regional-differences",
+   "final_url": "https://developers.google.com/search/docs/appearance/overview-regional-differences",
+   "status": 200,
+   "error": "",
+   "title": "Regional differences in Search experience",
+   "last_updated": "2026-12-04",
+   "text_file": "search__docs__appearance__overview-regional-differences.txt"
+  },
+  "/search/docs/appearance/aggregator-feature": {
+   "url": "https://developers.google.com/search/docs/appearance/aggregator-feature",
+   "final_url": "https://developers.google.com/search/docs/appearance/aggregator-feature",
+   "status": 200,
+   "error": "",
+   "title": "Aggregator feature in Google Search",
+   "last_updated": "2026-12-04",
+   "text_file": "search__docs__appearance__aggregator-feature.txt"
+  },
+  "/search/docs/appearance/supplier-feature": {
+   "url": "https://developers.google.com/search/docs/appearance/supplier-feature",
+   "final_url": "https://developers.google.com/search/docs/appearance/supplier-feature",
+   "status": 200,
+   "error": "",
+   "title": "Supplier feature in Google Search",
+   "last_updated": "2026-12-04",
+   "text_file": "search__docs__appearance__supplier-feature.txt"
+  },
+  "/search/docs/appearance/ecosystem-carousel": {
+   "url": "https://developers.google.com/search/docs/appearance/ecosystem-carousel",
+   "final_url": "https://developers.google.com/search/docs/appearance/ecosystem-carousel",
+   "status": 200,
+   "error": "",
+   "title": "Ecosystem Carousel in Google Search",
+   "last_updated": "2026-12-03",
+   "text_file": "search__docs__appearance__ecosystem-carousel.txt"
+  },
+  "/search/docs/appearance/job-sites": {
+   "url": "https://developers.google.com/search/docs/appearance/job-sites",
+   "final_url": "https://developers.google.com/search/docs/appearance/job-sites",
+   "status": 200,
+   "error": "",
+   "title": "Job sites: aggregator carousel and refinement chip",
+   "last_updated": "2026-09-11",
+   "text_file": "search__docs__appearance__job-sites.txt"
+  },
+  "/search/docs/appearance/places-sites": {
+   "url": "https://developers.google.com/search/docs/appearance/places-sites",
+   "final_url": "https://developers.google.com/search/docs/appearance/places-sites",
+   "status": 200,
+   "error": "",
+   "title": "Places sites: aggregator carousel and refinement chip",
+   "last_updated": "2026-09-11",
+   "text_file": "search__docs__appearance__places-sites.txt"
+  },
+  "/search/docs/appearance/south-africa-features": {
+   "url": "https://developers.google.com/search/docs/appearance/south-africa-features",
+   "final_url": "https://developers.google.com/search/docs/appearance/south-africa-features",
+   "status": 200,
+   "error": "",
+   "title": "South African badge and refinement chip in Google Search",
+   "last_updated": "2026-12-02",
+   "text_file": "search__docs__appearance__south-africa-features.txt"
+  },
+  "/search/docs/appearance/structured-data/carousels-beta": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/carousels-beta",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/carousels-beta",
+   "status": 200,
+   "error": "",
+   "title": "Carousels (Beta) Structured Data",
+   "last_updated": "2026-09-11",
+   "text_file": "search__docs__appearance__structured-data__carousels-beta.txt"
+  },
+  "/search/docs/appearance/search-profiles": {
+   "url": "https://developers.google.com/search/docs/appearance/search-profiles",
+   "final_url": "https://developers.google.com/search/docs/appearance/search-profiles",
+   "status": 200,
+   "error": "",
+   "title": "Add a Search Profile Badge to Your Website",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__appearance__search-profiles.txt"
+  },
+  "/search/docs/appearance/site-names": {
+   "url": "https://developers.google.com/search/docs/appearance/site-names",
+   "final_url": "https://developers.google.com/search/docs/appearance/site-names",
+   "status": 200,
+   "error": "",
+   "title": "Site Names in Google Search",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__site-names.txt"
+  },
+  "/search/docs/appearance/sitelinks": {
+   "url": "https://developers.google.com/search/docs/appearance/sitelinks",
+   "final_url": "https://developers.google.com/search/docs/appearance/sitelinks",
+   "status": 200,
+   "error": "",
+   "title": "Learn About What Sitelinks Are",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__sitelinks.txt"
+  },
+  "/search/docs/appearance/snippet": {
+   "url": "https://developers.google.com/search/docs/appearance/snippet",
+   "final_url": "https://developers.google.com/search/docs/appearance/snippet",
+   "status": 200,
+   "error": "",
+   "title": "How to Write Meta Descriptions",
+   "last_updated": "2026-04-20",
+   "text_file": "search__docs__appearance__snippet.txt"
+  },
+  "/search/docs/appearance/structured-data/intro-structured-data": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+   "status": 200,
+   "error": "",
+   "title": "Intro to How Structured Data Markup Works",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__structured-data__intro-structured-data.txt"
+  },
+  "/search/docs/appearance/structured-data/sd-policies": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+   "status": 200,
+   "error": "",
+   "title": "General Structured Data Guidelines",
+   "last_updated": "2026-07-10",
+   "text_file": "search__docs__appearance__structured-data__sd-policies.txt"
+  },
+  "/search/docs/appearance/enriched-search-results": {
+   "url": "https://developers.google.com/search/docs/appearance/enriched-search-results",
+   "final_url": "https://developers.google.com/search/docs/appearance/enriched-search-results",
+   "status": 200,
+   "error": "",
+   "title": "Enriched and Interactive Search Results",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__enriched-search-results.txt"
+  },
+  "/search/docs/appearance/structured-data/generate-structured-data-with-javascript": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/generate-structured-data-with-javascript",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/generate-structured-data-with-javascript",
+   "status": 200,
+   "error": "",
+   "title": "Generate Structured Data with JavaScript",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__structured-data__generate-structured-data-with-javascript.txt"
+  },
+  "/search/docs/appearance/structured-data/article": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/article",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/article",
+   "status": 200,
+   "error": "",
+   "title": "Learn About Article Schema Markup",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__article.txt"
+  },
+  "/search/docs/appearance/structured-data/book": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/book",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/book",
+   "status": 200,
+   "error": "",
+   "title": "Book Schema for Google Search",
+   "last_updated": "2026-11-18",
+   "text_file": "search__docs__appearance__structured-data__book.txt"
+  },
+  "/search/docs/appearance/structured-data/breadcrumb": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb",
+   "status": 200,
+   "error": "",
+   "title": "How To Add Breadcrumb (BreadcrumbList) Markup",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__breadcrumb.txt"
+  },
+  "/search/docs/appearance/structured-data/carousel": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/carousel",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/carousel",
+   "status": 200,
+   "error": "",
+   "title": "Carousel (ItemList) Structured Data",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__carousel.txt"
+  },
+  "/search/docs/appearance/structured-data/course": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/course",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/course",
+   "status": 200,
+   "error": "",
+   "title": "Use Schema for Course List",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__course.txt"
+  },
+  "/search/docs/appearance/structured-data/dataset": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/dataset",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/dataset",
+   "status": 200,
+   "error": "",
+   "title": "Dataset Structured Data",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__dataset.txt"
+  },
+  "/search/docs/appearance/structured-data/discussion-forum": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/discussion-forum",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/discussion-forum",
+   "status": 200,
+   "error": "",
+   "title": "Discussion Forum (DiscussionForumPosting, SocialMediaPosting) Schema Markup",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__discussion-forum.txt"
+  },
+  "/search/docs/appearance/structured-data/education-qa": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/education-qa",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/education-qa",
+   "status": 200,
+   "error": "",
+   "title": "Education Q&A Structured Data",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__education-qa.txt"
+  },
+  "/search/docs/appearance/structured-data/employer-rating": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/employer-rating",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/employer-rating",
+   "status": 200,
+   "error": "",
+   "title": "Employer Rating (EmployerAggregateRating) Structured Data",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__employer-rating.txt"
+  },
+  "/search/docs/appearance/structured-data/event": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/event",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/event",
+   "status": 200,
+   "error": "",
+   "title": "Learn About Google Event Schema Markup",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__event.txt"
+  },
+  "/search/docs/appearance/structured-data/factcheck": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/factcheck",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/factcheck",
+   "status": 200,
+   "error": "",
+   "title": "Fact Check (ClaimReview) Markup for Search",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__factcheck.txt"
+  },
+  "/search/docs/appearance/structured-data/image-license-metadata": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata",
+   "status": 200,
+   "error": "",
+   "title": "Google Images SEO: Image Metadata",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__structured-data__image-license-metadata.txt"
+  },
+  "/search/docs/appearance/structured-data/job-posting": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/job-posting",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/job-posting",
+   "status": 200,
+   "error": "",
+   "title": "Learn About Job Posting Schema Markup",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__job-posting.txt"
+  },
+  "/search/docs/appearance/structured-data/local-business": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+   "status": 200,
+   "error": "",
+   "title": "Local Business (LocalBusiness) Structured Data",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__local-business.txt"
+  },
+  "/search/docs/appearance/structured-data/math-solvers": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/math-solvers",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/math-solvers",
+   "status": 200,
+   "error": "",
+   "title": "Math Solver (MathSolver) Structured Data",
+   "last_updated": "2025-12-18",
+   "text_file": "search__docs__appearance__structured-data__math-solvers.txt"
+  },
+  "/search/docs/appearance/structured-data/movie": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/movie",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/movie",
+   "status": 200,
+   "error": "",
+   "title": "Mark Up Movies with Structured Data",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__movie.txt"
+  },
+  "/search/docs/appearance/structured-data/organization": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/organization",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/organization",
+   "status": 200,
+   "error": "",
+   "title": "Organization Schema Markup",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__organization.txt"
+  },
+  "/search/docs/appearance/structured-data/product": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/product",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/product",
+   "status": 200,
+   "error": "",
+   "title": "Intro to Product Structured Data on Google",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__structured-data__product.txt"
+  },
+  "/search/docs/appearance/structured-data/product-snippet": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet",
+   "status": 200,
+   "error": "",
+   "title": "How To Add Product Snippet Structured Data",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__product-snippet.txt"
+  },
+  "/search/docs/appearance/structured-data/merchant-listing": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing",
+   "status": 200,
+   "error": "",
+   "title": "How To Add Merchant Listing Structured Data",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__merchant-listing.txt"
+  },
+  "/search/docs/appearance/structured-data/product-variants": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+   "status": 200,
+   "error": "",
+   "title": "Product Variant Structured Data (ProductGroup, Product)",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__product-variants.txt"
+  },
+  "/search/docs/appearance/structured-data/loyalty-program": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/loyalty-program",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/loyalty-program",
+   "status": 200,
+   "error": "",
+   "title": "Loyalty Program Structured Data (MemberProgram)",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__loyalty-program.txt"
+  },
+  "/search/docs/appearance/structured-data/return-policy": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/return-policy",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/return-policy",
+   "status": 200,
+   "error": "",
+   "title": "Merchant Return Policy Structured Data (MerchantReturnPolicy)",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__return-policy.txt"
+  },
+  "/search/docs/appearance/structured-data/shipping-policy": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy",
+   "status": 200,
+   "error": "",
+   "title": "Merchant Shipping Policy Structured Data (ShippingService)",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__shipping-policy.txt"
+  },
+  "/search/docs/appearance/structured-data/profile-page": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/profile-page",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/profile-page",
+   "status": 200,
+   "error": "",
+   "title": "Profile Page (ProfilePage) Schema Markup",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__profile-page.txt"
+  },
+  "/search/docs/appearance/structured-data/qapage": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/qapage",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/qapage",
+   "status": 200,
+   "error": "",
+   "title": "Schema for Q&A Pages (QAPage)",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__qapage.txt"
+  },
+  "/search/docs/appearance/structured-data/recipe": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/recipe",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/recipe",
+   "status": 200,
+   "error": "",
+   "title": "Recipe Schema Markup",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__recipe.txt"
+  },
+  "/search/docs/appearance/structured-data/review-snippet": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/review-snippet",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/review-snippet",
+   "status": 200,
+   "error": "",
+   "title": "Review Snippet (Review, AggregateRating) Structured Data",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__review-snippet.txt"
+  },
+  "/search/docs/appearance/structured-data/software-app": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/software-app",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/software-app",
+   "status": 200,
+   "error": "",
+   "title": "Software App (SoftwareApplication) Schema",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__software-app.txt"
+  },
+  "/search/docs/appearance/structured-data/speakable": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/speakable",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/speakable",
+   "status": 200,
+   "error": "",
+   "title": "Speakable (BETA) Schema Markup",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__speakable.txt"
+  },
+  "/search/docs/appearance/structured-data/paywalled-content": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/paywalled-content",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/paywalled-content",
+   "status": 200,
+   "error": "",
+   "title": "Subscription and Paywalled Content Markup",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__paywalled-content.txt"
+  },
+  "/search/docs/appearance/structured-data/vacation-rental": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/vacation-rental",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/vacation-rental",
+   "status": 200,
+   "error": "",
+   "title": "Vacation Rental Schema Markup",
+   "last_updated": "2026-09-08",
+   "text_file": "search__docs__appearance__structured-data__vacation-rental.txt"
+  },
+  "/search/docs/appearance/structured-data/video": {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/video",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/video",
+   "status": 200,
+   "error": "",
+   "title": "Video (VideoObject, Clip, BroadcastEvent) Schema Markup",
+   "last_updated": "2026-09-24",
+   "text_file": "search__docs__appearance__structured-data__video.txt"
+  },
+  "/search/docs/appearance/title-link": {
+   "url": "https://developers.google.com/search/docs/appearance/title-link",
+   "final_url": "https://developers.google.com/search/docs/appearance/title-link",
+   "status": 200,
+   "error": "",
+   "title": "Influencing Title Links in Google Search",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__title-link.txt"
+  },
+  "/search/docs/appearance/translated-results": {
+   "url": "https://developers.google.com/search/docs/appearance/translated-results",
+   "final_url": "https://developers.google.com/search/docs/appearance/translated-results",
+   "status": 200,
+   "error": "",
+   "title": "Translated Google Search Results",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__translated-results.txt"
+  },
+  "/search/docs/appearance/ad-network-and-translation": {
+   "url": "https://developers.google.com/search/docs/appearance/ad-network-and-translation",
+   "final_url": "https://developers.google.com/search/docs/appearance/ad-network-and-translation",
+   "status": 200,
+   "error": "",
+   "title": "Ad Networks & Translation Search Features",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__ad-network-and-translation.txt"
+  },
+  "/search/docs/appearance/video": {
+   "url": "https://developers.google.com/search/docs/appearance/video",
+   "final_url": "https://developers.google.com/search/docs/appearance/video",
+   "status": 200,
+   "error": "",
+   "title": "Video SEO Best Practices",
+   "last_updated": "2025-12-18",
+   "text_file": "search__docs__appearance__video.txt"
+  },
+  "/search/docs/appearance/visual-elements-gallery": {
+   "url": "https://developers.google.com/search/docs/appearance/visual-elements-gallery",
+   "final_url": "https://developers.google.com/search/docs/appearance/visual-elements-gallery",
+   "status": 200,
+   "error": "",
+   "title": "Visual Elements Gallery of Google Search",
+   "last_updated": "2026-02-04",
+   "text_file": "search__docs__appearance__visual-elements-gallery.txt"
+  },
+  "/search/docs/appearance/enable-web-stories": {
+   "url": "https://developers.google.com/search/docs/appearance/enable-web-stories",
+   "final_url": "https://developers.google.com/search/docs/appearance/enable-web-stories",
+   "status": 200,
+   "error": "",
+   "title": "Enable Web Stories on Google",
+   "last_updated": "2026-07-01",
+   "text_file": "search__docs__appearance__enable-web-stories.txt"
+  },
+  "/search/docs/appearance/web-stories-creation-best-practices": {
+   "url": "https://developers.google.com/search/docs/appearance/web-stories-creation-best-practices",
+   "final_url": "https://developers.google.com/search/docs/appearance/web-stories-creation-best-practices",
+   "status": 200,
+   "error": "",
+   "title": "Best Practices for Creating Web Stories",
+   "last_updated": "2026-06-09",
+   "text_file": "search__docs__appearance__web-stories-creation-best-practices.txt"
+  },
+  "/search/docs/appearance/web-stories-content-policy": {
+   "url": "https://developers.google.com/search/docs/appearance/web-stories-content-policy",
+   "final_url": "https://developers.google.com/search/docs/appearance/web-stories-content-policy",
+   "status": 200,
+   "error": "",
+   "title": "Google Web Story Content Policies",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__appearance__web-stories-content-policy.txt"
+  },
+  "/search/docs/appearance/package-tracking": {
+   "url": "https://developers.google.com/search/docs/appearance/package-tracking",
+   "final_url": "https://developers.google.com/search/docs/appearance/package-tracking",
+   "status": 200,
+   "error": "",
+   "title": "Package Tracking on Google",
+   "last_updated": "2026-07-14",
+   "text_file": "search__docs__appearance__package-tracking.txt"
+  },
+  "/search/docs/appearance/ugc-fresh-data-program": {
+   "url": "https://developers.google.com/search/docs/appearance/ugc-fresh-data-program",
+   "final_url": "https://developers.google.com/search/docs/appearance/ugc-fresh-data-program",
+   "status": 200,
+   "error": "",
+   "title": "About the UGC Fresh Data Program",
+   "last_updated": "2026-12-11",
+   "text_file": "search__docs__appearance__ugc-fresh-data-program.txt"
+  },
+  "/search/docs/monitor-debug/search-console-start": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/search-console-start",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/search-console-start",
+   "status": 200,
+   "error": "",
+   "title": "How To Use Search Console",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__monitor-debug__search-console-start.txt"
+  },
+  "/search/docs/monitor-debug/bubble-chart-analysis": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/bubble-chart-analysis",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/bubble-chart-analysis",
+   "status": 200,
+   "error": "",
+   "title": "How to Create a Search Console Bubble Chart",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__monitor-debug__bubble-chart-analysis.txt"
+  },
+  "/search/docs/monitor-debug/google-analytics-search-console": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+   "status": 200,
+   "error": "",
+   "title": "Using Search Console and Google Analytics Data for SEO",
+   "last_updated": "2026-01-07",
+   "text_file": "search__docs__monitor-debug__google-analytics-search-console.txt"
+  },
+  "/search/docs/monitor-debug/analyze-social-video-content": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content",
+   "status": 200,
+   "error": "",
+   "title": "Analyze Social and Video Content in Search Console",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__monitor-debug__analyze-social-video-content.txt"
+  },
+  "/search/docs/monitor-debug/identify-google-search-traffic": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic",
+   "status": 200,
+   "error": "",
+   "title": "Identify Google Search Traffic in Analytics and Logs",
+   "last_updated": "2026-12-01",
+   "text_file": "search__docs__monitor-debug__identify-google-search-traffic.txt"
+  },
+  "/search/docs/monitor-debug/search-operators": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/search-operators",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/search-operators",
+   "status": 200,
+   "error": "",
+   "title": "Debugging with Google Search Operators",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__monitor-debug__search-operators.txt"
+  },
+  "/search/docs/monitor-debug/search-operators/all-search-site": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site",
+   "status": 200,
+   "error": "",
+   "title": "How To Use the Site Search Operator",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__monitor-debug__search-operators__all-search-site.txt"
+  },
+  "/search/docs/monitor-debug/search-operators/image-search": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/search-operators/image-search",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/search-operators/image-search",
+   "status": 200,
+   "error": "",
+   "title": "Google Images Search Operators",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__monitor-debug__search-operators__image-search.txt"
+  },
+  "/search/docs/monitor-debug/security": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/security",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/security",
+   "status": 200,
+   "error": "",
+   "title": "Prevent Abuse on Your Site",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__monitor-debug__security.txt"
+  },
+  "/search/docs/monitor-debug/prevent-abuse": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/prevent-abuse",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/prevent-abuse",
+   "status": 200,
+   "error": "",
+   "title": "Prevent User-Generated Spam on Your Site",
+   "last_updated": "2026-10-26",
+   "text_file": "search__docs__monitor-debug__prevent-abuse.txt"
+  },
+  "/search/docs/monitor-debug/security/malware": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/security/malware",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/security/malware",
+   "status": 200,
+   "error": "",
+   "title": "Malware and Unwanted Software Overview",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__monitor-debug__security__malware.txt"
+  },
+  "/search/docs/monitor-debug/security/prevent-malware": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/security/prevent-malware",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/security/prevent-malware",
+   "status": 200,
+   "error": "",
+   "title": "How To Prevent Malware Infection",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__monitor-debug__security__prevent-malware.txt"
+  },
+  "/search/docs/monitor-debug/security/social-engineering": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/security/social-engineering",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/security/social-engineering",
+   "status": 200,
+   "error": "",
+   "title": "Social Engineering (Phishing and Deceptive Sites)",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__monitor-debug__security__social-engineering.txt"
+  },
+  "/search/docs/monitor-debug/security/safe-browsing-repeat-offenders": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/security/safe-browsing-repeat-offenders",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/security/safe-browsing-repeat-offenders",
+   "status": 200,
+   "error": "",
+   "title": "Google Safe Browsing Repeat Offenders Policy",
+   "last_updated": "2026-11-19",
+   "text_file": "search__docs__monitor-debug__security__safe-browsing-repeat-offenders.txt"
+  },
+  "/search/docs/monitor-debug/trends-start": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/trends-start",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/trends-start",
+   "status": 200,
+   "error": "",
+   "title": "Get started with Google Trends",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__monitor-debug__trends-start.txt"
+  },
+  "/search/docs/specialty/ecommerce": {
+   "url": "https://developers.google.com/search/docs/specialty/ecommerce",
+   "final_url": "https://developers.google.com/search/docs/specialty/ecommerce",
+   "status": 200,
+   "error": "",
+   "title": "SEO Best Practices for Ecommerce Sites",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__ecommerce.txt"
+  },
+  "/search/docs/specialty/ecommerce/where-ecommerce-data-can-appear-on-google": {
+   "url": "https://developers.google.com/search/docs/specialty/ecommerce/where-ecommerce-data-can-appear-on-google",
+   "final_url": "https://developers.google.com/search/docs/specialty/ecommerce/where-ecommerce-data-can-appear-on-google",
+   "status": 200,
+   "error": "",
+   "title": "Ecommerce Product Data and Content on Google",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__ecommerce__where-ecommerce-data-can-appear-on-google.txt"
+  },
+  "/search/docs/specialty/ecommerce/share-your-product-data-with-google": {
+   "url": "https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google",
+   "final_url": "https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google",
+   "status": 200,
+   "error": "",
+   "title": "Share Your Product Data With Google",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__ecommerce__share-your-product-data-with-google.txt"
+  },
+  "/search/docs/specialty/ecommerce/include-structured-data-relevant-to-ecommerce": {
+   "url": "https://developers.google.com/search/docs/specialty/ecommerce/include-structured-data-relevant-to-ecommerce",
+   "final_url": "https://developers.google.com/search/docs/specialty/ecommerce/include-structured-data-relevant-to-ecommerce",
+   "status": 200,
+   "error": "",
+   "title": "Structured Data for Ecommerce Sites",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__ecommerce__include-structured-data-relevant-to-ecommerce.txt"
+  },
+  "/search/docs/specialty/ecommerce/how-to-launch-an-ecommerce-website": {
+   "url": "https://developers.google.com/search/docs/specialty/ecommerce/how-to-launch-an-ecommerce-website",
+   "final_url": "https://developers.google.com/search/docs/specialty/ecommerce/how-to-launch-an-ecommerce-website",
+   "status": 200,
+   "error": "",
+   "title": "How To Launch an Ecommerce Site on Google",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__ecommerce__how-to-launch-an-ecommerce-website.txt"
+  },
+  "/search/docs/specialty/ecommerce/write-high-quality-reviews": {
+   "url": "https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews",
+   "final_url": "https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews",
+   "status": 200,
+   "error": "",
+   "title": "How To Write Reviews",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__ecommerce__write-high-quality-reviews.txt"
+  },
+  "/search/docs/specialty/ecommerce/designing-a-url-structure-for-ecommerce-sites": {
+   "url": "https://developers.google.com/search/docs/specialty/ecommerce/designing-a-url-structure-for-ecommerce-sites",
+   "final_url": "https://developers.google.com/search/docs/specialty/ecommerce/designing-a-url-structure-for-ecommerce-sites",
+   "status": 200,
+   "error": "",
+   "title": "Ecommerce URL Structure Best Practices",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__ecommerce__designing-a-url-structure-for-ecommerce-sites.txt"
+  },
+  "/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure": {
+   "url": "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure",
+   "final_url": "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure",
+   "status": 200,
+   "error": "",
+   "title": "Ecommerce Website Navigation Structure",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__ecommerce__help-google-understand-your-ecommerce-site-structure.txt"
+  },
+  "/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading": {
+   "url": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+   "final_url": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+   "status": 200,
+   "error": "",
+   "title": "Pagination Best Practices for Google",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__ecommerce__pagination-and-incremental-page-loading.txt"
+  },
+  "/search/docs/specialty/international": {
+   "url": "https://developers.google.com/search/docs/specialty/international",
+   "final_url": "https://developers.google.com/search/docs/specialty/international",
+   "status": 200,
+   "error": "",
+   "title": "Overview of International and Multilingual Site Topics",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__international.txt"
+  },
+  "/search/docs/specialty/international/managing-multi-regional-sites": {
+   "url": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+   "final_url": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+   "status": 200,
+   "error": "",
+   "title": "Managing Multi-Regional and Multilingual Sites",
+   "last_updated": "2026-12-07",
+   "text_file": "search__docs__specialty__international__managing-multi-regional-sites.txt"
+  },
+  "/search/docs/specialty/international/localized-versions": {
+   "url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+   "final_url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+   "status": 200,
+   "error": "",
+   "title": "Localized Versions of your Pages",
+   "last_updated": "2026-09-21",
+   "text_file": "search__docs__specialty__international__localized-versions.txt"
+  },
+  "/search/docs/specialty/international/locale-adaptive-pages": {
+   "url": "https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages",
+   "final_url": "https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages",
+   "status": 200,
+   "error": "",
+   "title": "How Google Crawls Locale-Adaptive Pages",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__international__locale-adaptive-pages.txt"
+  },
+  "/search/docs/specialty/explicit/guidelines": {
+   "url": "https://developers.google.com/search/docs/specialty/explicit/guidelines",
+   "final_url": "https://developers.google.com/search/docs/specialty/explicit/guidelines",
+   "status": 200,
+   "error": "",
+   "title": "SEO Guidelines for Explicit Content",
+   "last_updated": "2026-12-09",
+   "text_file": "search__docs__specialty__explicit__guidelines.txt"
+  },
+  "/search/docs/specialty/explicit/troubleshooting": {
+   "url": "https://developers.google.com/search/docs/specialty/explicit/troubleshooting",
+   "final_url": "https://developers.google.com/search/docs/specialty/explicit/troubleshooting",
+   "status": 200,
+   "error": "",
+   "title": "My Site is Incorrectly Flagged as Explicit in Google Search",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__specialty__explicit__troubleshooting.txt"
+  },
+  "/search/docs/fundamentals/get-on-google": {
+   "url": "https://developers.google.com/search/docs/fundamentals/get-on-google",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/get-on-google",
+   "status": 200,
+   "error": "",
+   "title": "How to Get Information on Google",
+   "last_updated": "2025-12-10",
+   "text_file": "search__docs__fundamentals__get-on-google.txt"
+  },
+  "/search/docs/images/text-result.png": {
+   "url": "https://developers.google.com/search/docs/images/text-result.png",
+   "final_url": "https://developers.google.com/search/docs/images/text-result.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__text-result.png.txt"
+  },
+  "/search/docs/images/blank-title-link.png": {
+   "url": "https://developers.google.com/search/docs/images/blank-title-link.png",
+   "final_url": "https://developers.google.com/search/docs/images/blank-title-link.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__blank-title-link.png.txt"
+  },
+  "/search/docs/images/blank-snippet.png": {
+   "url": "https://developers.google.com/search/docs/images/blank-snippet.png",
+   "final_url": "https://developers.google.com/search/docs/images/blank-snippet.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__blank-snippet.png.txt"
+  },
+  "/search/docs/images/organic-traffic-drop-causes-charts.png": {
+   "url": "https://developers.google.com/search/docs/images/organic-traffic-drop-causes-charts.png",
+   "final_url": "https://developers.google.com/search/docs/images/organic-traffic-drop-causes-charts.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__organic-traffic-drop-causes-charts.png.txt"
+  },
+  "/crawling/docs/about-crawling": {
+   "url": "https://developers.google.com/crawling/docs/about-crawling",
+   "final_url": "https://developers.google.com/crawling/docs/about-crawling",
+   "status": 200,
+   "error": "",
+   "title": "Things to Know about Google's Web Crawling",
+   "last_updated": "2026-03-03",
+   "text_file": "crawling__docs__about-crawling.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/verify-google-requests": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests",
+   "status": 200,
+   "error": "",
+   "title": "Verify Requests from Google Crawlers and Fetchers",
+   "last_updated": "2026-11-23",
+   "text_file": "crawling__docs__crawlers-fetchers__verify-google-requests.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/web-bot-auth": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/web-bot-auth",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/web-bot-auth",
+   "status": 200,
+   "error": "",
+   "title": "Google's Guide to Authenticating Requests with Web Bot Auth (Experimental)",
+   "last_updated": "2026-10-13",
+   "text_file": "crawling__docs__crawlers-fetchers__web-bot-auth.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/allow-google-agent": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent",
+   "status": 200,
+   "error": "",
+   "title": "Allow Google-Agent Traffic",
+   "last_updated": "2026-11-17",
+   "text_file": "crawling__docs__crawlers-fetchers__allow-google-agent.txt"
+  },
+  "/crawling/docs/robots-txt/create-robots-txt": {
+   "url": "https://developers.google.com/crawling/docs/robots-txt/create-robots-txt",
+   "final_url": "https://developers.google.com/crawling/docs/robots-txt/create-robots-txt",
+   "status": 200,
+   "error": "",
+   "title": "Create and Submit a robots.txt File",
+   "last_updated": "2025-11-21",
+   "text_file": "crawling__docs__robots-txt__create-robots-txt.txt"
+  },
+  "/crawling/docs/robots-txt/submit-updated-robots-txt": {
+   "url": "https://developers.google.com/crawling/docs/robots-txt/submit-updated-robots-txt",
+   "final_url": "https://developers.google.com/crawling/docs/robots-txt/submit-updated-robots-txt",
+   "status": 200,
+   "error": "",
+   "title": "Updating Your Robots.txt File",
+   "last_updated": "2025-11-21",
+   "text_file": "crawling__docs__robots-txt__submit-updated-robots-txt.txt"
+  },
+  "/crawling/docs/robots-txt/useful-robots-txt-rules": {
+   "url": "https://developers.google.com/crawling/docs/robots-txt/useful-robots-txt-rules",
+   "final_url": "https://developers.google.com/crawling/docs/robots-txt/useful-robots-txt-rules",
+   "status": 200,
+   "error": "",
+   "title": "Useful robots.txt Rules",
+   "last_updated": "2026-06-12",
+   "text_file": "crawling__docs__robots-txt__useful-robots-txt-rules.txt"
+  },
+  "/crawling/docs/crawl-budget": {
+   "url": "https://developers.google.com/crawling/docs/crawl-budget",
+   "final_url": "https://developers.google.com/crawling/docs/crawl-budget",
+   "status": 200,
+   "error": "",
+   "title": "Crawl Budget Management",
+   "last_updated": "2026-07-22",
+   "text_file": "crawling__docs__crawl-budget.txt"
+  },
+  "/crawling/docs/myths-about-crawling": {
+   "url": "https://developers.google.com/crawling/docs/myths-about-crawling",
+   "final_url": "https://developers.google.com/crawling/docs/myths-about-crawling",
+   "status": 200,
+   "error": "",
+   "title": "Myths and facts about crawling",
+   "last_updated": "2025-12-18",
+   "text_file": "crawling__docs__myths-about-crawling.txt"
+  },
+  "/crawling/docs/faceted-navigation": {
+   "url": "https://developers.google.com/crawling/docs/faceted-navigation",
+   "final_url": "https://developers.google.com/crawling/docs/faceted-navigation",
+   "status": 200,
+   "error": "",
+   "title": "Managing crawling of faceted navigation URLs",
+   "last_updated": "2025-12-18",
+   "text_file": "crawling__docs__faceted-navigation.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/google-common-crawlers": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+   "status": 200,
+   "error": "",
+   "title": "Google's common crawlers and user agents",
+   "last_updated": "2026-12-04",
+   "text_file": "crawling__docs__crawlers-fetchers__google-common-crawlers.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/google-special-case-crawlers": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-special-case-crawlers",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-special-case-crawlers",
+   "status": 200,
+   "error": "",
+   "title": "Google Special-Case Crawlers",
+   "last_updated": "2026-12-04",
+   "text_file": "crawling__docs__crawlers-fetchers__google-special-case-crawlers.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers",
+   "status": 200,
+   "error": "",
+   "title": "Google User-Triggered Fetchers",
+   "last_updated": "2026-11-27",
+   "text_file": "crawling__docs__crawlers-fetchers__google-user-triggered-fetchers.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/apis-user-agent": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/apis-user-agent",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/apis-user-agent",
+   "status": 200,
+   "error": "",
+   "title": "APIs-Google User Agent",
+   "last_updated": "2026-11-23",
+   "text_file": "crawling__docs__crawlers-fetchers__apis-user-agent.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/feedfetcher": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/feedfetcher",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/feedfetcher",
+   "status": 200,
+   "error": "",
+   "title": "Google Feedfetcher",
+   "last_updated": "2026-02-11",
+   "text_file": "crawling__docs__crawlers-fetchers__feedfetcher.txt"
+  },
+  "/crawling/docs/google-extended": {
+   "url": "https://developers.google.com/crawling/docs/google-extended",
+   "final_url": "https://developers.google.com/crawling/docs/google-extended",
+   "status": 200,
+   "error": "",
+   "title": "How the Google-Extended Product Token Works",
+   "last_updated": "2026-11-24",
+   "text_file": "crawling__docs__google-extended.txt"
+  },
+  "/crawling/docs/crawlers-fetchers/read-aloud-user-agent": {
+   "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/read-aloud-user-agent",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/read-aloud-user-agent",
+   "status": 200,
+   "error": "",
+   "title": "Google Read Aloud User Agent",
+   "last_updated": "2025-12-02",
+   "text_file": "crawling__docs__crawlers-fetchers__read-aloud-user-agent.txt"
+  },
+  "/crawling/docs/troubleshooting/http-status-codes": {
+   "url": "https://developers.google.com/crawling/docs/troubleshooting/http-status-codes",
+   "final_url": "https://developers.google.com/crawling/docs/troubleshooting/http-status-codes",
+   "status": 200,
+   "error": "",
+   "title": "How HTTP Status Codes Affect Google's Crawlers",
+   "last_updated": "2026-02-04",
+   "text_file": "crawling__docs__troubleshooting__http-status-codes.txt"
+  },
+  "/crawling/docs/troubleshooting/dns-network-errors": {
+   "url": "https://developers.google.com/crawling/docs/troubleshooting/dns-network-errors",
+   "final_url": "https://developers.google.com/crawling/docs/troubleshooting/dns-network-errors",
+   "status": 200,
+   "error": "",
+   "title": "Debug Network and DNS Errors for Google's Crawlers",
+   "last_updated": "2025-12-18",
+   "text_file": "crawling__docs__troubleshooting__dns-network-errors.txt"
+  },
+  "/crawling/docs/changelog": {
+   "url": "https://developers.google.com/crawling/docs/changelog",
+   "final_url": "https://developers.google.com/crawling/docs/changelog",
+   "status": 200,
+   "error": "",
+   "title": "Google's Crawling Documentation Changelog",
+   "last_updated": "2026-12-04",
+   "text_file": "crawling__docs__changelog.txt"
+  },
+  "/search/docs/crawling-indexing/http-network-errors": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/http-network-errors",
+   "final_url": "https://developers.google.com/crawling/docs/troubleshooting/http-status-codes",
+   "status": 200,
+   "error": "",
+   "title": "How HTTP Status Codes Affect Google's Crawlers",
+   "last_updated": "2026-02-04",
+   "redirected": true,
+   "text_file": "crawling__docs__troubleshooting__http-status-codes.txt"
+  },
+  "/search/docs/advanced/guidelines/report-spam": {
+   "url": "https://developers.google.com/search/docs/advanced/guidelines/report-spam",
+   "final_url": "https://developers.google.com/search/help/report-quality-issues",
+   "status": 200,
+   "error": "",
+   "title": "Report Spam, Phishing, or Malware",
+   "last_updated": "2026-04-23",
+   "redirected": true,
+   "text_file": "search__help__report-quality-issues.txt"
+  },
+  "/search/docs/crawling-indexing/overview-google-crawlers": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers",
+   "status": 200,
+   "error": "",
+   "title": "Google Crawler (User Agent) Overview",
+   "last_updated": "2026-06-12",
+   "redirected": true,
+   "text_file": "crawling__docs__crawlers-fetchers__overview-google-crawlers.txt"
+  },
+  "/search/docs/appearance/ai-features": {
+   "url": "https://developers.google.com/search/docs/appearance/ai-features",
+   "final_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+   "status": 200,
+   "error": "",
+   "title": "Google's Guide to Optimizing for Generative AI Features on Google Search",
+   "last_updated": "2026-12-02",
+   "redirected": true,
+   "text_file": "search__docs__fundamentals__ai-optimization-guide.txt"
+  },
+  "/search/docs/crawling-indexing/large-site-managing-crawl-budget": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget",
+   "final_url": "https://developers.google.com/crawling/docs/crawl-budget",
+   "status": 200,
+   "error": "",
+   "title": "Crawl Budget Management",
+   "last_updated": "2026-07-22",
+   "redirected": true,
+   "text_file": "crawling__docs__crawl-budget.txt"
+  },
+  "/search/docs/crawling-indexing/reduce-crawl-rate": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/reduce-crawl-rate",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/reduce-crawl-rate",
+   "status": 200,
+   "error": "",
+   "title": "Reduce Google Crawl Rate",
+   "last_updated": "2026-10-06",
+   "redirected": true,
+   "text_file": "crawling__docs__crawlers-fetchers__reduce-crawl-rate.txt"
+  },
+  "/search/docs/advanced/guidelines/tag-child-directed-treatment": {
+   "url": "https://developers.google.com/search/docs/advanced/guidelines/tag-child-directed-treatment",
+   "final_url": "https://developers.google.com/webmasters/answer/3221080",
+   "status": 200,
+   "error": "",
+   "title": "Tag site for child-directed treatment - Search Console Help",
+   "last_updated": null,
+   "redirected": true,
+   "text_file": "webmasters__answer__3221080.txt"
+  },
+  "/search/docs/crawling-indexing/safesearch": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/safesearch",
+   "final_url": "https://developers.google.com/search/docs/specialty/explicit/guidelines",
+   "status": 200,
+   "error": "",
+   "title": "SEO Guidelines for Explicit Content",
+   "last_updated": "2026-12-09",
+   "redirected": true,
+   "text_file": "search__docs__specialty__explicit__guidelines.txt"
+  },
+  "/search/docs/appearance/search-result-features": {
+   "url": "https://developers.google.com/search/docs/appearance/search-result-features",
+   "final_url": "https://developers.google.com/search/docs/appearance/visual-elements-gallery",
+   "status": 200,
+   "error": "",
+   "title": "Visual Elements Gallery of Google Search",
+   "last_updated": "2026-02-04",
+   "redirected": true,
+   "text_file": "search__docs__appearance__visual-elements-gallery.txt"
+  },
+  "/search/docs/advanced/guidelines/search-console": {
+   "url": "https://developers.google.com/search/docs/advanced/guidelines/search-console",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/search-console-start",
+   "status": 200,
+   "error": "",
+   "title": "How To Use Search Console",
+   "last_updated": "2025-12-10",
+   "redirected": true,
+   "text_file": "search__docs__monitor-debug__search-console-start.txt"
+  },
+  "/search/docs/guides/javascript-seo-basics": {
+   "url": "https://developers.google.com/search/docs/guides/javascript-seo-basics",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+   "status": 200,
+   "error": "",
+   "title": "Understand JavaScript SEO Basics",
+   "last_updated": "2026-03-04",
+   "redirected": true,
+   "text_file": "search__docs__crawling-indexing__javascript__javascript-seo-basics.txt"
+  },
+  "/search/docs/guides/fix-search-javascript": {
+   "url": "https://developers.google.com/search/docs/guides/fix-search-javascript",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/fix-search-javascript",
+   "status": 200,
+   "error": "",
+   "title": "Fix Search-Related JavaScript Problems",
+   "last_updated": "2025-12-18",
+   "redirected": true,
+   "text_file": "search__docs__crawling-indexing__javascript__fix-search-javascript.txt"
+  },
+  "/search/docs/crawling-indexing/robots/create-robots-txt": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/robots/create-robots-txt",
+   "final_url": "https://developers.google.com/crawling/docs/robots-txt/create-robots-txt",
+   "status": 200,
+   "error": "",
+   "title": "Create and Submit a robots.txt File",
+   "last_updated": "2025-11-21",
+   "redirected": true,
+   "text_file": "crawling__docs__robots-txt__create-robots-txt.txt"
+  },
+  "/search/docs/guides/search-gallery": {
+   "url": "https://developers.google.com/search/docs/guides/search-gallery",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
+   "status": 200,
+   "error": "",
+   "title": "Structured Data Markup that Google Search Supports",
+   "last_updated": "2026-10-16",
+   "redirected": true,
+   "text_file": "search__docs__appearance__structured-data__search-gallery.txt"
+  },
+  "/search/docs/crawling-indexing/crawling-managing-faceted-navigation": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation",
+   "final_url": "https://developers.google.com/crawling/docs/faceted-navigation",
+   "status": 200,
+   "error": "",
+   "title": "Managing crawling of faceted navigation URLs",
+   "last_updated": "2025-12-18",
+   "redirected": true,
+   "text_file": "crawling__docs__faceted-navigation.txt"
+  },
+  "/search/docs/crawling-indexing/mobile": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/mobile",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing",
+   "status": 200,
+   "error": "",
+   "title": "Mobile-first Indexing Best Practices",
+   "last_updated": "2025-12-10",
+   "redirected": true,
+   "text_file": "search__docs__crawling-indexing__mobile__mobile-sites-mobile-first-indexing.txt"
+  },
+  "/search/docs/crawling-indexing/verifying-googlebot": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests",
+   "status": 200,
+   "error": "",
+   "title": "Verify Requests from Google Crawlers and Fetchers",
+   "last_updated": "2026-11-23",
+   "redirected": true,
+   "text_file": "crawling__docs__crawlers-fetchers__verify-google-requests.txt"
+  },
+  "/search/docs/crawling-indexing/robots/submit-updated-robots-txt": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/robots/submit-updated-robots-txt",
+   "final_url": "https://developers.google.com/crawling/docs/robots-txt/submit-updated-robots-txt",
+   "status": 200,
+   "error": "",
+   "title": "Updating Your Robots.txt File",
+   "last_updated": "2025-11-21",
+   "redirected": true,
+   "text_file": "crawling__docs__robots-txt__submit-updated-robots-txt.txt"
+  },
+  "/search/docs/guides/sd-policies": {
+   "url": "https://developers.google.com/search/docs/guides/sd-policies",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+   "status": 200,
+   "error": "",
+   "title": "General Structured Data Guidelines",
+   "last_updated": "2026-07-10",
+   "redirected": true,
+   "text_file": "search__docs__appearance__structured-data__sd-policies.txt"
+  },
+  "/search/docs/crawling-indexing/robots/robots_txt": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt",
+   "final_url": "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec",
+   "status": 200,
+   "error": "",
+   "title": "How Google Interprets the robots.txt Specification",
+   "last_updated": "2026-12-04",
+   "redirected": true,
+   "text_file": "crawling__docs__robots-txt__robots-txt-spec.txt"
+  },
+  "/search/docs/guides/enhance-amp": {
+   "url": "https://developers.google.com/search/docs/guides/enhance-amp",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/amp/enhance-amp",
+   "status": 200,
+   "error": "",
+   "title": "Enhance AMP Content in Google Search",
+   "last_updated": "2026-07-01",
+   "redirected": true,
+   "text_file": "search__docs__crawling-indexing__amp__enhance-amp.txt"
+  },
+  "/search/docs/guides/about-amp": {
+   "url": "https://developers.google.com/search/docs/guides/about-amp",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/amp",
+   "status": 200,
+   "error": "",
+   "title": "About AMP on Google Search",
+   "last_updated": "2026-07-01",
+   "redirected": true,
+   "text_file": "search__docs__crawling-indexing__amp.txt"
+  },
+  "/search/docs/guides/debug": {
+   "url": "https://developers.google.com/search/docs/guides/debug",
+   "final_url": "https://developers.google.com/search/help/debug",
+   "status": 200,
+   "error": "",
+   "title": "Debug Your Website Pages",
+   "last_updated": "2025-12-10",
+   "redirected": true,
+   "text_file": "search__help__debug.txt"
+  },
+  "/search/docs/guides/lazy-loading": {
+   "url": "https://developers.google.com/search/docs/guides/lazy-loading",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading",
+   "status": 200,
+   "error": "",
+   "title": "Fix Lazy-Loaded Website Content",
+   "last_updated": "2025-12-10",
+   "redirected": true,
+   "text_file": "search__docs__crawling-indexing__javascript__lazy-loading.txt"
+  },
+  "/search/docs/guides/rendering": {
+   "url": "https://developers.google.com/search/docs/guides/rendering",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/fix-search-javascript",
+   "status": 200,
+   "error": "",
+   "title": "Fix Search-Related JavaScript Problems",
+   "last_updated": "2025-12-18",
+   "redirected": true,
+   "text_file": "search__docs__crawling-indexing__javascript__fix-search-javascript.txt"
+  },
+  "/search/docs/crawling-indexing/read-aloud-user-agent": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/read-aloud-user-agent",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/read-aloud-user-agent",
+   "status": 200,
+   "error": "",
+   "title": "Google Read Aloud User Agent",
+   "last_updated": "2025-12-02",
+   "redirected": true,
+   "text_file": "crawling__docs__crawlers-fetchers__read-aloud-user-agent.txt"
+  },
+  "/search/docs/guides/submit-URLs": {
+   "url": "https://developers.google.com/search/docs/guides/submit-URLs",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl",
+   "status": 200,
+   "error": "",
+   "title": "Ask Google to Recrawl Your Website",
+   "last_updated": "2025-12-10",
+   "redirected": true,
+   "text_file": "search__docs__crawling-indexing__ask-google-to-recrawl.txt"
+  },
+  "/search/docs/guides/reduce-crawl-rate": {
+   "url": "https://developers.google.com/search/docs/guides/reduce-crawl-rate",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/reduce-crawl-rate",
+   "status": 200,
+   "error": "",
+   "title": "Reduce Google Crawl Rate",
+   "last_updated": "2026-10-06",
+   "redirected": true,
+   "text_file": "crawling__docs__crawlers-fetchers__reduce-crawl-rate.txt"
+  },
+  "/search/docs/images/blank-featured-snippet.png": {
+   "url": "https://developers.google.com/search/docs/images/blank-featured-snippet.png",
+   "final_url": "https://developers.google.com/search/docs/images/blank-featured-snippet.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__blank-featured-snippet.png.txt"
+  },
+  "/search/docs/advanced/guidelines/cloaking": {
+   "url": "https://developers.google.com/search/docs/advanced/guidelines/cloaking",
+   "final_url": "https://developers.google.com/search/docs/essentials/spam-policies",
+   "status": 200,
+   "error": "",
+   "title": "Spam Policies for Google Web Search",
+   "last_updated": "2026-11-23",
+   "redirected": true,
+   "text_file": "search__docs__essentials__spam-policies.txt"
+  },
+  "/search/docs/images/blank-site-name.png": {
+   "url": "https://developers.google.com/search/docs/images/blank-site-name.png",
+   "final_url": "https://developers.google.com/search/docs/images/blank-site-name.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__blank-site-name.png.txt"
+  },
+  "/search/docs/images/blank-sitelinks.png": {
+   "url": "https://developers.google.com/search/docs/images/blank-sitelinks.png",
+   "final_url": "https://developers.google.com/search/docs/images/blank-sitelinks.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__blank-sitelinks.png.txt"
+  },
+  "/search/docs/guides/generate-structured-data-with-javascript": {
+   "url": "https://developers.google.com/search/docs/guides/generate-structured-data-with-javascript",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/generate-structured-data-with-javascript",
+   "status": 200,
+   "error": "",
+   "title": "Generate Structured Data with JavaScript",
+   "last_updated": "2025-12-10",
+   "redirected": true,
+   "text_file": "search__docs__appearance__structured-data__generate-structured-data-with-javascript.txt"
+  },
+  "/search/docs/guides/mark-up-listings": {
+   "url": "https://developers.google.com/search/docs/guides/mark-up-listings",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/carousel",
+   "status": 200,
+   "error": "",
+   "title": "Carousel (ItemList) Structured Data",
+   "last_updated": "2026-09-08",
+   "redirected": true,
+   "text_file": "search__docs__appearance__structured-data__carousel.txt"
+  },
+  "/search/docs/images/anatomy-of-search-results-page.png": {
+   "url": "https://developers.google.com/search/docs/images/anatomy-of-search-results-page.png",
+   "final_url": "https://developers.google.com/search/docs/images/anatomy-of-search-results-page.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__anatomy-of-search-results-page.png.txt"
+  },
+  "/search/docs/images/text-result-w-byline.png": {
+   "url": "https://developers.google.com/search/docs/images/text-result-w-byline.png",
+   "final_url": "https://developers.google.com/search/docs/images/text-result-w-byline.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__text-result-w-byline.png.txt"
+  },
+  "/search/docs/images/text-result-image.png": {
+   "url": "https://developers.google.com/search/docs/images/text-result-image.png",
+   "final_url": "https://developers.google.com/search/docs/images/text-result-image.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__text-result-image.png.txt"
+  },
+  "/search/docs/images/rich-attributes.png": {
+   "url": "https://developers.google.com/search/docs/images/rich-attributes.png",
+   "final_url": "https://developers.google.com/search/docs/images/rich-attributes.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__rich-attributes.png.txt"
+  },
+  "/search/docs/images/image-result.png": {
+   "url": "https://developers.google.com/search/docs/images/image-result.png",
+   "final_url": "https://developers.google.com/search/docs/images/image-result.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__image-result.png.txt"
+  },
+  "/search/docs/images/video-result.png": {
+   "url": "https://developers.google.com/search/docs/images/video-result.png",
+   "final_url": "https://developers.google.com/search/docs/images/video-result.png",
+   "status": 200,
+   "error": "",
+   "title": "",
+   "last_updated": null,
+   "text_file": "search__docs__images__video-result.png.txt"
+  },
+  "/search/docs/guides/web-stories-content-policy": {
+   "url": "https://developers.google.com/search/docs/guides/web-stories-content-policy",
+   "final_url": "https://developers.google.com/search/docs/appearance/web-stories-content-policy",
+   "status": 200,
+   "error": "",
+   "title": "Google Web Story Content Policies",
+   "last_updated": "2025-12-10",
+   "redirected": true,
+   "text_file": "search__docs__appearance__web-stories-content-policy.txt"
+  },
+  "/search/docs/guides/web-stories-creation-best-practices": {
+   "url": "https://developers.google.com/search/docs/guides/web-stories-creation-best-practices",
+   "final_url": "https://developers.google.com/search/docs/appearance/web-stories-creation-best-practices",
+   "status": 200,
+   "error": "",
+   "title": "Best Practices for Creating Web Stories",
+   "last_updated": "2026-06-09",
+   "redirected": true,
+   "text_file": "search__docs__appearance__web-stories-creation-best-practices.txt"
+  },
+  "/search/docs/guides/enable-web-stories": {
+   "url": "https://developers.google.com/search/docs/guides/enable-web-stories",
+   "final_url": "https://developers.google.com/search/docs/appearance/enable-web-stories",
+   "status": 200,
+   "error": "",
+   "title": "Enable Web Stories on Google",
+   "last_updated": "2026-07-01",
+   "redirected": true,
+   "text_file": "search__docs__appearance__enable-web-stories.txt"
+  },
+  "/search/docs/monitor-debug/google-trends": {
+   "url": "https://developers.google.com/search/docs/monitor-debug/google-trends",
+   "final_url": "https://developers.google.com/search/docs/monitor-debug/google-trends",
+   "status": 404,
+   "error": "",
+   "title": "404",
+   "last_updated": null
+  },
+  "/search/docs/advanced/guidelines/qualify-outbound-links": {
+   "url": "https://developers.google.com/search/docs/advanced/guidelines/qualify-outbound-links",
+   "final_url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links",
+   "status": 200,
+   "error": "",
+   "title": "Qualify Outbound Links for SEO",
+   "last_updated": "2025-12-10",
+   "redirected": true,
+   "text_file": "search__docs__crawling-indexing__qualify-outbound-links.txt"
+  },
+  "/search/docs/advanced/guidelines/sneaky-redirects": {
+   "url": "https://developers.google.com/search/docs/advanced/guidelines/sneaky-redirects",
+   "final_url": "https://developers.google.com/search/docs/essentials/spam-policies",
+   "status": 200,
+   "error": "",
+   "title": "Spam Policies for Google Web Search",
+   "last_updated": "2026-11-23",
+   "redirected": true,
+   "text_file": "search__docs__essentials__spam-policies.txt"
+  },
+  "/search/docs/advanced/guidelines/paid-links": {
+   "url": "https://developers.google.com/search/docs/advanced/guidelines/paid-links",
+   "final_url": "https://developers.google.com/search/docs/essentials/spam-policies",
+   "status": 200,
+   "error": "",
+   "title": "Spam Policies for Google Web Search",
+   "last_updated": "2026-11-23",
+   "redirected": true,
+   "text_file": "search__docs__essentials__spam-policies.txt"
+  },
+  "/search/docs/guides/intro-structured-data": {
+   "url": "https://developers.google.com/search/docs/guides/intro-structured-data",
+   "final_url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+   "status": 200,
+   "error": "",
+   "title": "Intro to How Structured Data Markup Works",
+   "last_updated": "2025-12-10",
+   "redirected": true,
+   "text_file": "search__docs__appearance__structured-data__intro-structured-data.txt"
+  },
+  "/search/docs/crawling-indexing/google-common-crawlers": {
+   "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+   "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+   "status": 200,
+   "error": "",
+   "title": "Google's common crawlers and user agents",
+   "last_updated": "2026-12-04",
+   "redirected": true,
+   "text_file": "crawling__docs__crawlers-fetchers__google-common-crawlers.txt"
+  },
+  "/search/help/crawling-index-faq": {
+   "url": "https://developers.google.com/search/help/crawling-index-faq",
+   "final_url": "https://developers.google.com/search/help/crawling-index-faq",
+   "status": 200,
+   "error": "",
+   "title": "Google Search crawling and indexing FAQ",
+   "last_updated": "2026-12-07",
+   "text_file": ""
+  }
+ }
+}

@@ -1,0 +1,1162 @@
+[
+{
+"id": "G-MYTHS-ABOUT-CRAWLING-02",
+"kind": "should_not",
+"text": "Don't artificially make pages appear fresh with trivial changes and updated page dates; Search rates content by quality regardless of age.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/myths-about-crawling"
+},
+{
+"id": "G-MYTHS-ABOUT-CRAWLING-08",
+"kind": "should",
+"text": "If you use versioned URLs to indicate new content, only change the URL when the page content has changed meaningfully (versioning unchanged pages wastes crawl resources).",
+"check": "manual",
+"severity": "low",
+"page": "crawling/docs/myths-about-crawling"
+},
+{
+"id": "G-MYTHS-ABOUT-CRAWLING-09",
+"kind": "should",
+"text": "A faster site raises crawl rate; many 5xx errors or connection timeouts slow crawling. Monitor the Crawl Stats report and keep server errors low.",
+"check": "auto:http.status",
+"severity": "medium",
+"page": "crawling/docs/myths-about-crawling"
+},
+{
+"id": "G-MYTHS-ABOUT-CRAWLING-16",
+"kind": "should",
+"text": "It's probably more important to make your site faster for your users than to increase crawl coverage; it's much simpler to help Google crawl the right content than to crawl all your content every time.",
+"check": "manual",
+"severity": "medium",
+"page": "crawling/docs/myths-about-crawling"
+},
+{
+"id": "G-ESTABLISH-BUSINESS-DETAILS-01",
+"kind": "should",
+"text": "Claim your local business (Business Profile) and verify ownership to provide or edit address, contact info, business type and photos, so it can show in Google Maps and knowledge panels.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/establish-business-details"
+},
+{
+"id": "G-ESTABLISH-BUSINESS-DETAILS-02",
+"kind": "should",
+"text": "As the first step to establish your website as an official presence, verify website ownership in Search Console.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/establish-business-details"
+},
+{
+"id": "G-ESTABLISH-BUSINESS-DETAILS-10",
+"kind": "should",
+"text": "Use the Rich Results Test to test your markup.",
+"check": "auto:schema.jsonld_invalid",
+"severity": "low",
+"page": "search/docs/appearance/establish-business-details"
+},
+{
+"id": "G-PAGE-EXPERIENCE-01",
+"kind": "should_not",
+"text": "Don't focus on only one or two aspects of page experience; provide an overall great page experience across many aspects (core ranking systems reward good page experience).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/page-experience"
+},
+{
+"id": "G-PAGE-EXPERIENCE-02",
+"kind": "should",
+"text": "Make sure pages have good Core Web Vitals (LCP).",
+"check": "auto:cwv.lcp",
+"severity": "high",
+"page": "search/docs/appearance/page-experience"
+},
+{
+"id": "G-PAGE-EXPERIENCE-03",
+"kind": "should",
+"text": "Make sure pages have good Core Web Vitals (INP).",
+"check": "auto:cwv.inp",
+"severity": "high",
+"page": "search/docs/appearance/page-experience"
+},
+{
+"id": "G-PAGE-EXPERIENCE-04",
+"kind": "should",
+"text": "Make sure pages have good Core Web Vitals (CLS).",
+"check": "auto:cwv.cls",
+"severity": "high",
+"page": "search/docs/appearance/page-experience"
+},
+{
+"id": "G-PAGE-EXPERIENCE-05",
+"kind": "should",
+"text": "Serve pages in a secure fashion (HTTPS).",
+"check": "auto:http.no_https",
+"severity": "high",
+"page": "search/docs/appearance/page-experience"
+},
+{
+"id": "G-PAGE-EXPERIENCE-06",
+"kind": "should",
+"text": "Make sure content displays well on mobile devices.",
+"check": "auto:html.viewport",
+"severity": "high",
+"page": "search/docs/appearance/page-experience"
+},
+{
+"id": "G-PAGE-EXPERIENCE-07",
+"kind": "avoid",
+"text": "Avoid using an excessive amount of ads that distract from or interfere with the main content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/page-experience"
+},
+{
+"id": "G-PAGE-EXPERIENCE-08",
+"kind": "avoid",
+"text": "Avoid intrusive interstitials.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/page-experience"
+},
+{
+"id": "G-PAGE-EXPERIENCE-09",
+"kind": "should",
+"text": "Design pages so visitors can easily distinguish the main content from other content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/appearance/page-experience"
+},
+{
+"id": "G-VISUAL-ELEMENTS-GALLERY-06",
+"kind": "should",
+"text": "To optimize for a text result image, follow the Image SEO best practices.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/visual-elements-gallery"
+},
+{
+"id": "G-VISUAL-ELEMENTS-GALLERY-08",
+"kind": "should",
+"text": "To optimize your image for image results, follow the image SEO best practices.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/visual-elements-gallery"
+},
+{
+"id": "G-VISUAL-ELEMENTS-GALLERY-09",
+"kind": "should",
+"text": "To optimize your video for video results, follow the video best practices.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/appearance/visual-elements-gallery"
+},
+{
+"id": "G-CRAWLING-INDEXING-01",
+"kind": "should",
+"text": "Consider organizing your content so that URLs are constructed logically and in a manner that is most intelligible to humans.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/crawling-indexing"
+},
+{
+"id": "G-CRAWLING-INDEXING-03",
+"kind": "must",
+"text": "Account for the differences and limitations in how crawlers access and render your content when designing JavaScript pages and applications.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing"
+},
+{
+"id": "G-CRAWLING-INDEXING-04",
+"kind": "should",
+"text": "Tell Google about any duplicate pages on your site (canonicalization) in order to avoid excessive crawling.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/crawling-indexing"
+},
+{
+"id": "G-CRAWLING-INDEXING-06",
+"kind": "should",
+"text": "Sitemaps: tell Google about pages on your site that are new or updated.",
+"check": "auto:robots.no_sitemap",
+"severity": "low",
+"page": "search/docs/crawling-indexing"
+},
+{
+"id": "G-ESSENTIALS-03",
+"kind": "must",
+"text": "A web page must meet the technical requirements, the bare minimum Google Search needs to show it in search results.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials"
+},
+{
+"id": "G-ESSENTIALS-04",
+"kind": "must_not",
+"text": "Don't use behaviors and tactics covered by the spam policies; they can lead to a page or an entire site being ranked lower or completely omitted from Google Search.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials"
+},
+{
+"id": "G-ESSENTIALS-05",
+"kind": "should",
+"text": "Create helpful, reliable, people-first content.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/essentials"
+},
+{
+"id": "G-ESSENTIALS-06",
+"kind": "should",
+"text": "Use words that people would use to look for your content, and place them in prominent locations such as the title, main heading, alt text and link text.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/essentials"
+},
+{
+"id": "G-ESSENTIALS-07",
+"kind": "should",
+"text": "Make your links crawlable so Google can find other pages on your site via the links on your page.",
+"check": "auto:links.not_crawlable",
+"severity": "high",
+"page": "search/docs/essentials"
+},
+{
+"id": "G-ESSENTIALS-09",
+"kind": "should",
+"text": "If you have other content (images, videos, structured data, JavaScript), follow those specific best practices so Google can understand those parts of your page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/essentials"
+},
+{
+"id": "G-ESSENTIALS-10",
+"kind": "should",
+"text": "Enhance how your site appears on Google Search by enabling features that make sense for your site.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/essentials"
+},
+{
+"id": "G-ESSENTIALS-11",
+"kind": "should",
+"text": "If you have content that shouldn't be found in search results, or want to opt out entirely, use the appropriate method for controlling how your content appears in Google Search.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/essentials"
+},
+{
+"id": "G-TECHNICAL-02",
+"kind": "must_not",
+"text": "Googlebot must not be blocked.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/essentials/technical"
+},
+{
+"id": "G-TECHNICAL-03",
+"kind": "must",
+"text": "The page must work: Google receives an HTTP 200 (success) status code.",
+"check": "auto:http.status",
+"severity": "blocker",
+"page": "search/docs/essentials/technical"
+},
+{
+"id": "G-TECHNICAL-04",
+"kind": "must",
+"text": "The page must have indexable content.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/technical"
+},
+{
+"id": "G-TECHNICAL-05",
+"kind": "must",
+"text": "Pages must be accessible to the public: Googlebot won't crawl private pages (e.g. requiring log-in), and pages blocked from indexing by one of the mechanisms won't be indexed.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/technical"
+},
+{
+"id": "G-TECHNICAL-09",
+"kind": "must",
+"text": "Indexable content means the textual content is in a file type Google Search supports and the content doesn't violate spam policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/essentials/technical"
+},
+{
+"id": "G-TECHNICAL-11",
+"kind": "should",
+"text": "To instruct Google not to index a page, use noindex and allow Google to crawl the URL.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/essentials/technical"
+},
+{
+"id": "G-DO-I-NEED-SEO-15",
+"kind": "should_not",
+"text": "You should never have to link to an SEO.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/do-i-need-seo"
+},
+{
+"id": "G-DO-I-NEED-SEO-20",
+"kind": "must_not",
+"text": "At the SEO audit stage, don't grant the SEO write access to Search Console.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/do-i-need-seo"
+},
+{
+"id": "G-DO-I-NEED-SEO-21",
+"kind": "avoid",
+"text": "Avoid SEOs that talk about link popularity schemes or submitting your site to thousands of search engines; these are typically useless and don't affect your ranking, at least not in a positive way.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/do-i-need-seo"
+},
+{
+"id": "G-GET-ON-GOOGLE-03",
+"kind": "should",
+"text": "If your site isn't linked to by other sites, try to get your site linked to by other sites.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-on-google"
+},
+{
+"id": "G-GET-ON-GOOGLE-04",
+"kind": "must_not",
+"text": "Don't pay other sites to link to you; that could be considered a violation of Google's spam policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/fundamentals/get-on-google"
+},
+{
+"id": "G-GET-ON-GOOGLE-07",
+"kind": "should",
+"text": "Remember to use text, not just images or video, on your site.",
+"check": "auto:content.thin_html",
+"severity": "high",
+"page": "search/docs/fundamentals/get-on-google"
+},
+{
+"id": "G-GET-ON-GOOGLE-09",
+"kind": "should",
+"text": "Make sure you can access your site in an incognito window.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/get-on-google"
+},
+{
+"id": "G-GET-ON-GOOGLE-11",
+"kind": "should",
+"text": "Follow the Google Search Essentials to make sure you're fulfilling the site guidelines for appearing on Google.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/get-on-google"
+},
+{
+"id": "G-GET-ON-GOOGLE-12",
+"kind": "should",
+"text": "Make ensuring the best possible user experience your number one priority; think about what makes your site unique, valuable, or engaging, and evaluate your content with the helpful, reliable, people-first self-assessment questions.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/get-on-google"
+},
+{
+"id": "G-GET-ON-GOOGLE-13",
+"kind": "should",
+"text": "Consider claiming your Business Profile to manage how your business information appears across Google, including Search and Maps.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-on-google"
+},
+{
+"id": "G-GET-ON-GOOGLE-14",
+"kind": "should",
+"text": "Make sure your content is optimized to load quickly and display properly on all screen sizes (most searches are done from mobile devices).",
+"check": "auto:html.viewport",
+"severity": "high",
+"page": "search/docs/fundamentals/get-on-google"
+},
+{
+"id": "G-GET-ON-GOOGLE-16",
+"kind": "should",
+"text": "Secure your website's connection with HTTPS.",
+"check": "auto:http.no_https",
+"severity": "high",
+"page": "search/docs/fundamentals/get-on-google"
+},
+{
+"id": "G-GET-ON-GOOGLE-19",
+"kind": "should",
+"text": "Google may miss some sites, especially small ones; wait a while, and try to get linked from other sites.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/get-on-google"
+},
+{
+"id": "G-GET-STARTED-02",
+"kind": "should",
+"text": "Be sure you understand what canonical pages are and how they affect crawling and indexing of your site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-03",
+"kind": "should",
+"text": "Make sure resources (images, CSS files, and so on) and pages Google is meant to crawl are accessible: not blocked by any robots.txt rules and accessible to an anonymous user. Inaccessible pages will not appear in the Page Indexing report, and the URL Inspection tool will show them as not crawled. Blocked resources are shown only at the individual URL level, in the URL Inspection tool.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "blocker",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-06",
+"kind": "should",
+"text": "Use robots.txt rules to prevent crawling, and sitemaps to encourage crawling.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-07",
+"kind": "should",
+"text": "Block crawling of duplicate content on your site, or unimportant resources (such as small, frequently used graphics like icons or logos) that might overload your server with requests.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-08",
+"kind": "must_not",
+"text": "Don't use robots.txt as a mechanism to prevent indexing; use the noindex tag or login requirements.",
+"check": "auto:robots.noindex_rule",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-09",
+"kind": "should",
+"text": "Use sitemaps to tell Google which pages are important and to provide additional information (such as update frequency); they are very important for crawling non-textual content (images, video), rapidly changing content, and pages that might not be discovered through links.",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-11",
+"kind": "should",
+"text": "If your site has multiple languages or targets users in specific locales, read the multi-regional and multi-lingual site guidance.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-12",
+"kind": "should",
+"text": "Use hreflang to tell Google about different language variations of pages on your site.",
+"check": "auto:hreflang.invalid",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-13",
+"kind": "should",
+"text": "If your site adapts page content based on the request locale, read how this can affect Google's crawl of your site.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-14",
+"kind": "should",
+"text": "If you move a page permanently, implement a 301 redirect.",
+"check": "auto:http.temp_redirect",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-15",
+"kind": "should",
+"text": "If the move is only temporary, return 302 to tell Google to continue to crawl your page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-17",
+"kind": "should",
+"text": "When a user requests a page that no longer exists, return a true 404 error, not a soft 404.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-18",
+"kind": "should",
+"text": "When migrating an entire site, implement all the 301 and sitemap changes needed, then tell Google about the move.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-19",
+"kind": "should",
+"text": "Make your links crawlable.",
+"check": "auto:links.not_crawlable",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-20",
+"kind": "should",
+"text": "Use rel=nofollow for paid links, links that require login, or untrusted content (such as user-submitted content) to avoid passing quality signals to them or having their bad quality reflect on you.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-21",
+"kind": "should",
+"text": "If your site is particularly large (hundreds of millions of periodically changing pages, or perhaps tens of millions of frequently changing pages), point Google to the most important pages: list recently updated or most important pages in sitemaps and hide less important pages with robots.txt rules.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-22",
+"kind": "should",
+"text": "Follow Google's recommendations for JavaScript on websites.",
+"check": "auto:render.client_side",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-23",
+"kind": "should",
+"text": "For articles broken into several pages, have prominent, crawlable next and previous links for users to click.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-24",
+"kind": "should",
+"text": "Google can have trouble scrolling through infinite scroll pages; provide a paginated version if you want the page to be crawled.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-25",
+"kind": "should",
+"text": "Block access to URLs that change state (posting comments, creating accounts, adding items to a cart) using robots.txt.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-26",
+"kind": "should",
+"text": "Review the list of file types indexable by Google.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-28",
+"kind": "should",
+"text": "If your site is still HTTP, migrate to HTTPS for your users' security and your own.",
+"check": "auto:http.no_https",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-29",
+"kind": "should",
+"text": "Put key information in text, not graphics; text is the safest way to help Google understand page content.",
+"check": "auto:content.thin_html",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-30",
+"kind": "should",
+"text": "If you use non-text content or want to provide additional guidance, add structured data to your pages (in some cases it enables rich results).",
+"check": "auto:schema.none",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-32",
+"kind": "must",
+"text": "Follow the Search Essentials; some are recommendations, others can lead to a site being removed from the Google index if not followed.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-33",
+"kind": "should",
+"text": "If you host video, follow the video best practices so Google can find, crawl, and show results for your videos.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-34",
+"kind": "should",
+"text": "If you have images, follow the image best practices to get them to appear in Search.",
+"check": "auto:img.no_alt",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-37",
+"kind": "should",
+"text": "If your content is specifically for children, tag your pages or site as child-directed to comply with COPPA.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-38",
+"kind": "should",
+"text": "If your site or pages contain adult-only content, consider tagging it as adult content, which filters it in SafeSearch results.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-40",
+"kind": "should",
+"text": "News sites: create a News sitemap to help Google discover content more quickly.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-41",
+"kind": "should",
+"text": "News sites: be sure to prevent abuse on your site.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-43",
+"kind": "should",
+"text": "Indicate subscription and paywalled content to Google while still enabling crawling.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-45",
+"kind": "should",
+"text": "Consider using AMP or Web Stories for fast-loading content.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-47",
+"kind": "should",
+"text": "Check whether Google supports a Search feature specific to your content type (recipes, events, job postings, and more).",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-48",
+"kind": "should",
+"text": "Make good user experience your site's top goal; a good user experience is a ranking factor.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-49",
+"kind": "should",
+"text": "Google recommends HTTPS rather than HTTP; sites using HTTP can be marked \"not secure\" in Chrome.",
+"check": "auto:http.no_https",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-51",
+"kind": "should",
+"text": "Make your site mobile-friendly; Google uses a mobile crawler as the default crawler for websites.",
+"check": "auto:html.viewport",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-52",
+"kind": "should",
+"text": "Consider implementing appropriate search result features, such as review stars and special result types for events or recipes.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-55",
+"kind": "should",
+"text": "Help Google provide good title links and snippets.",
+"check": "auto:title.missing",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-58",
+"kind": "should",
+"text": "Consider using AMP for fast pages.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/get-started"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-01",
+"kind": "should",
+"text": "Make sure your site is secure, fast, accessible to all, and works on all devices.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-05",
+"kind": "should",
+"text": "Use <a> elements that Google can crawl.",
+"check": "auto:links.not_crawlable",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-06",
+"kind": "should",
+"text": "Ensure all pages on the site can be reached by a link from another findable page.",
+"check": "auto:links.no_internal",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-07",
+"kind": "should",
+"text": "Make sure the referring link includes text, or for images an alt attribute, that is relevant to the target page.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-08",
+"kind": "should",
+"text": "Build and submit a sitemap to help Googlebot crawl your site more intelligently.",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-09",
+"kind": "should",
+"text": "For JavaScript apps that have only one HTML page, make sure each screen or piece of individual content has a URL.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-10",
+"kind": "must",
+"text": "Account for the differences and limitations of how Google runs JavaScript when designing pages and applications so crawlers can access and render your content.",
+"check": "auto:render.client_side",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-11",
+"kind": "should",
+"text": "To have new or updated pages found quickly, submit sitemaps.",
+"check": "auto:robots.no_sitemap",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-13",
+"kind": "should",
+"text": "If you're still having trouble getting a page indexed, check your server logs for errors.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-15",
+"kind": "should",
+"text": "Make sure visual content is expressed in text form (for example, a category page of shirt images should include textual explanation for each image).",
+"check": "auto:content.thin_html",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-16",
+"kind": "should",
+"text": "Make sure every page has a descriptive title.",
+"check": "auto:title.missing",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-17",
+"kind": "should",
+"text": "Make sure every page has a meta description.",
+"check": "auto:meta.description_missing",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-18",
+"kind": "should",
+"text": "Use unique titles and meta descriptions to show how your pages are relevant to users.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-20",
+"kind": "should",
+"text": "Instead of using a plugin, use semantic HTML markup for your content whenever possible.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-21",
+"kind": "should",
+"text": "Make sure your text content is accessible in the DOM; content added via the CSS content property is not part of the DOM and Google Search ignores it at the moment.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-29",
+"kind": "should_not",
+"text": "A robots.txt is not a mechanism for keeping a web page out of Google; use noindex robots rules or password protection.",
+"check": "auto:robots.noindex_rule",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-31",
+"kind": "should",
+"text": "Combining multiple crawling and indexing rules can make some rules counteract others; configure them properly.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-32",
+"kind": "should",
+"text": "If content isn't showing up and you want it to, check that Googlebot can access the page (URL Inspection tool) and test robots.txt for unintentional blocking.",
+"check": "auto:robots.googlebot_blocked",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-GET-STARTED-DEVELOPERS-33",
+"kind": "should",
+"text": "If content isn't showing up, check your HTML for noindex rules in meta tags.",
+"check": "auto:meta.noindex",
+"severity": "high",
+"page": "search/docs/fundamentals/get-started-developers"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-06",
+"kind": "should",
+"text": "If your site doesn't show up, check the technical requirements to make sure nothing technically prevents it from showing in Google Search.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-10",
+"kind": "should",
+"text": "Google should ideally see the page the same way an average user does.",
+"check": "auto:render.client_side",
+"severity": "high",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-11",
+"kind": "must",
+"text": "Google needs access to the same resources as the user's browser; hiding important components (CSS, JavaScript) may mean pages don't show up or rank well.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-12",
+"kind": "should",
+"text": "If pages differ by the user's physical location, make sure you're satisfied with what Google sees from its crawler's location (generally the US).",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-15",
+"kind": "should",
+"text": "Organize your site logically to help search engines and users understand how pages relate; no need to drop everything and reorganize right now.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-16",
+"kind": "should",
+"text": "Include words in the URL that may be useful for users (for example /pets/cats.html); URLs with only random identifiers are less helpful.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-18",
+"kind": "should",
+"text": "If you have more than a few thousand URLs, group topically similar pages in directories to help Google learn how often URLs in each directory change.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-20",
+"kind": "should",
+"text": "Specify a canonical version for your pages if you can; otherwise Google tries to do it automatically.",
+"check": "auto:canonical.missing",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-21",
+"kind": "should",
+"text": "Try to ensure each piece of content on your site is only accessible through one individual URL.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-22",
+"kind": "should",
+"text": "For multiple pages with the same information, redirect non-preferred URLs to the URL that best represents it.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-23",
+"kind": "should",
+"text": "If you can't redirect, use the rel=\"canonical\" link element instead.",
+"check": "auto:canonical.missing",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-24",
+"kind": "should",
+"text": "Write easy-to-read, well organized content: write naturally, keep it well written, easy to follow, and free of spelling and grammatical mistakes.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-25",
+"kind": "should",
+"text": "Break up long content into paragraphs and sections, and provide headings to help users navigate.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-26",
+"kind": "must_not",
+"text": "Don't copy others' content in part or in its entirety; create the content yourself based on what you know about the topic.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-27",
+"kind": "must_not",
+"text": "Don't just rehash what others already published.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-28",
+"kind": "should",
+"text": "Check previously published content and update it as needed, or delete it if it's no longer relevant.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-29",
+"kind": "should",
+"text": "Be sure your content is helpful, reliable, and people-first; for example, provide expert or experienced sources to help people understand expertise.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-30",
+"kind": "should",
+"text": "Think about words users might search for (experts and newcomers may use different terms) and write with your readers in mind.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-32",
+"kind": "must_not",
+"text": "Don't let ads become overly distracting or prevent users from reading your content, for example ads or interstitial pages that make the website difficult to use.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-33",
+"kind": "should",
+"text": "Link to relevant resources on your site and other sites; most new pages Google finds are discovered through links.",
+"check": "auto:links.no_internal",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-34",
+"kind": "should",
+"text": "Write good link (anchor) text so users and search engines can understand what linked pages contain before visiting.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-35",
+"kind": "should",
+"text": "When linking to pages outside your control, make sure you trust the resource.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-36",
+"kind": "should",
+"text": "If you can't trust the content and still want to link, add nofollow or a similar annotation to the link.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-37",
+"kind": "should",
+"text": "If you accept user-generated content (forum posts, comments), make sure every user-posted link automatically gets nofollow or a similar annotation from your CMS.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-40",
+"kind": "should",
+"text": "Write a good title: unique to the page, clear and concise, and accurately describing the page contents.",
+"check": "auto:title.missing",
+"severity": "high",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-43",
+"kind": "should",
+"text": "A good meta description is short (typically one or two sentences), unique to one particular page, and includes the most relevant points of the page.",
+"check": "auto:meta.description_missing",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-44",
+"kind": "should",
+"text": "Add images to your site and make sure people and search engines can find and understand them.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-45",
+"kind": "should",
+"text": "Use high-quality, sharp and clear images and place them near text relevant to the image.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-46",
+"kind": "should",
+"text": "Add short, descriptive alt text (alt attribute of img) that explains the relationship between the image and your content.",
+"check": "auto:img.no_alt",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-47",
+"kind": "should",
+"text": "Create high-quality video content and embed it on a standalone page, near text relevant to the video.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-48",
+"kind": "should",
+"text": "Write descriptive text in the video's title and description fields.",
+"check": "manual",
+"severity": "medium",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-50",
+"kind": "should",
+"text": "For a business, make sure the site URL is listed on business cards, letterhead, posters, and other materials.",
+"check": "manual",
+"severity": "low",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-51",
+"kind": "should_not",
+"text": "Don't overdo promotion: people may get fatigued and search engines may perceive some practices as manipulation of search results.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SEO-STARTER-GUIDE-53",
+"kind": "must_not",
+"text": "Don't keyword stuff: excessively repeating the same words (even in variations) is tiring for users and against Google's spam policies.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/docs/fundamentals/seo-starter-guide"
+},
+{
+"id": "G-SUBMIT-FEEDBACK-06",
+"kind": "should",
+"text": "Fix the issues on all affected pages before requesting a reconsideration review.",
+"check": "manual",
+"severity": "high",
+"page": "search/docs/ranking/submit-feedback"
+},
+{
+"id": "G-REPORT-QUALITY-ISSUES-02",
+"kind": "must_not",
+"text": "Ranking manipulation techniques that attempt to compromise search quality violate spam policies and can negatively impact ranking; Google may use user reports to take manual action.",
+"check": "manual",
+"severity": "blocker",
+"page": "search/help/report-quality-issues"
+}
+]

@@ -1,0 +1,4614 @@
+{
+ "scripted": {
+  "G-AI-OPTIMIZATION-GUIDE-21": [
+   "site.near_duplicate",
+   "site.mixed_url_variants"
+  ],
+  "G-AI-OPTIMIZATION-GUIDE-41": [
+   "schema.none"
+  ],
+  "G-APPEARANCE-VIDEO-08": [
+   "video.no_markup"
+  ],
+  "G-APPEARANCE-VIDEO-26": [
+   "video.no_markup"
+  ],
+  "G-APPEARANCE-VIDEO-76": [
+   "video.no_markup"
+  ],
+  "G-ARTICLE-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-ARTICLE-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-ARTICLE-06": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-BLOCK-INDEXING-02": [
+   "robots.noindex_blocked"
+  ],
+  "G-BLOCK-INDEXING-12": [
+   "robots.noindex_blocked"
+  ],
+  "G-BLOCK-INDEXING-13": [
+   "robots.noindex_blocked"
+  ],
+  "G-BREADCRUMB-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-BREADCRUMB-05": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-BUILD-SITEMAP-05": [
+   "sitemap.limits"
+  ],
+  "G-BUILD-SITEMAP-11": [
+   "sitemap.relative_url"
+  ],
+  "G-BUILD-SITEMAP-14": [
+   "sitemap.xml_invalid"
+  ],
+  "G-BUILD-SITEMAP-17": [
+   "sitemap.lastmod_bad"
+  ],
+  "G-BUILD-SITEMAP-23": [
+   "sitemap.xml_invalid"
+  ],
+  "G-BUILD-SITEMAP-30": [
+   "sitemap.xml_invalid"
+  ],
+  "G-BUILD-SITEMAP-33": [
+   "sitemap.limits"
+  ],
+  "G-BUILD-SITEMAP-40": [
+   "sitemap.cross_host"
+  ],
+  "G-BUILD-SITEMAP-42": [
+   "robots.no_sitemap"
+  ],
+  "G-CAROUSEL-06": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-CAROUSEL-14": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value",
+   "site.broken_link"
+  ],
+  "G-CAROUSEL-31": [
+   "schema.recommended"
+  ],
+  "G-CAROUSELS-BETA-09": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-CAROUSELS-BETA-13": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-COMBINE-SITEMAP-EXTENSIONS-06": [
+   "sitemap.limits"
+  ],
+  "G-CONSOLIDATE-DUPLICATE-URLS-08": [
+   "canonical.fragment"
+  ],
+  "G-CONSOLIDATE-DUPLICATE-URLS-09": [
+   "canonical.missing"
+  ],
+  "G-CONSOLIDATE-DUPLICATE-URLS-13": [
+   "render.content_diff"
+  ],
+  "G-CONSOLIDATE-DUPLICATE-URLS-23": [
+   "canonical.relative"
+  ],
+  "G-CONSOLIDATE-DUPLICATE-URLS-25": [
+   "canonical.multiple",
+   "render.content_diff"
+  ],
+  "G-CORE-WEB-VITALS-02": [
+   "cwv.lcp",
+   "cwv.inp",
+   "cwv.cls"
+  ],
+  "G-CORE-WEB-VITALS-03": [
+   "cwv.lcp"
+  ],
+  "G-CORE-WEB-VITALS-04": [
+   "cwv.inp"
+  ],
+  "G-CORE-WEB-VITALS-05": [
+   "cwv.cls"
+  ],
+  "G-COURSE-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-COURSE-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-COURSE-08": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-CRAWL-BUDGET-19": [
+   "sitemap.page_missing",
+   "sitemap.bad_url"
+  ],
+  "G-CRAWL-BUDGET-20": [
+   "sitemap.no_lastmod"
+  ],
+  "G-CRAWL-BUDGET-21": [
+   "http.redirect_chain",
+   "redirect.chain"
+  ],
+  "G-CRAWLING-INDEX-FAQ-05": [
+   "robots.googlebot_blocked"
+  ],
+  "G-CREATE-ROBOTS-TXT-25": [
+   "robots.unreachable",
+   "robots.5xx"
+  ],
+  "G-DATASET-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-DATASET-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-DATASET-08": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-DATASET-13": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-20": [
+   "links.generic_text",
+   "links.empty_text"
+  ],
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-23": [
+   "links.generic_text",
+   "links.empty_text"
+  ],
+  "G-DISCUSSION-FORUM-11": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-DISCUSSION-FORUM-12": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-DISCUSSION-FORUM-16": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-EDUCATION-QA-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-EDUCATION-QA-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-EDUCATION-QA-10": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-EMPLOYER-RATING-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-EMPLOYER-RATING-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-EMPLOYER-RATING-10": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-ENABLE-WEB-STORIES-13": [
+   "canonical.missing",
+   "canonical.other"
+  ],
+  "G-ENABLE-WEB-STORIES-15": [
+   "meta.noindex",
+   "http.x_robots_noindex",
+   "robots.blocks_page"
+  ],
+  "G-ENHANCE-AMP-02": [
+   "canonical.missing"
+  ],
+  "G-ENHANCE-AMP-06": [
+   "robots.blocks_page"
+  ],
+  "G-ENRICHED-SEARCH-RESULTS-07": [
+   "schema.required"
+  ],
+  "G-ENRICHED-SEARCH-RESULTS-08": [
+   "schema.recommended"
+  ],
+  "G-ENRICHED-SEARCH-RESULTS-10": [
+   "schema.wrong_page"
+  ],
+  "G-EVENT-04": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-EVENT-05": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-EVENT-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-FACTCHECK-04": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-FACTCHECK-05": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-FACTCHECK-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-FAVICON-IN-SEARCH-03": [
+   "html.no_favicon"
+  ],
+  "G-FAVICON-IN-SEARCH-04": [
+   "html.no_favicon"
+  ],
+  "G-FAVICON-IN-SEARCH-12": [
+   "favicon.bad"
+  ],
+  "G-FAVICON-IN-SEARCH-13": [
+   "favicon.bad"
+  ],
+  "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-08": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-11": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-GET-ON-GOOGLE-16": [
+   "http.no_https"
+  ],
+  "G-GET-STARTED-28": [
+   "http.no_https"
+  ],
+  "G-GET-STARTED-49": [
+   "http.no_https"
+  ],
+  "G-GET-STARTED-DEVELOPERS-06": [
+   "site.orphan"
+  ],
+  "G-GET-STARTED-DEVELOPERS-17": [
+   "meta.description_missing"
+  ],
+  "G-GOOGLE-IMAGES-10": [
+   "img.type_mismatch"
+  ],
+  "G-GOOGLE-IMAGES-22": [
+   "schema.required"
+  ],
+  "G-GOOGLE-IMAGES-25": [
+   "img.generic_filename"
+  ],
+  "G-GOOGLE-IMAGES-27": [
+   "img.no_alt"
+  ],
+  "G-IMAGE-LICENSE-METADATA-07": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-IMAGE-LICENSE-METADATA-15": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-IMAGE-LICENSE-METADATA-19": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-IMAGE-SITEMAPS-07": [
+   "robots.blocks_page",
+   "robots.blocks_assets"
+  ],
+  "G-INTRO-09": [
+   "robots.blocks_assets"
+  ],
+  "G-INTRO-STRUCTURED-DATA-09": [
+   "schema.required"
+  ],
+  "G-JAVASCRIPT-SEO-BASICS-09": [
+   "render.client_side"
+  ],
+  "G-JAVASCRIPT-SEO-BASICS-12": [
+   "render.content_diff"
+  ],
+  "G-JAVASCRIPT-SEO-BASICS-13": [
+   "render.content_diff"
+  ],
+  "G-JAVASCRIPT-SEO-BASICS-24": [
+   "render.content_diff"
+  ],
+  "G-JAVASCRIPT-SEO-BASICS-25": [
+   "canonical.multiple",
+   "render.content_diff"
+  ],
+  "G-JOB-POSTING-07": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-JOB-POSTING-12": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-JOB-POSTING-27": [
+   "sitemap.xml_invalid",
+   "sitemap.status",
+   "sitemap.limits",
+   "sitemap.cross_host",
+   "sitemap.bad_url",
+   "sitemap.relative_url"
+  ],
+  "G-JOB-POSTING-29": [
+   "sitemap.no_lastmod",
+   "sitemap.lastmod_bad"
+  ],
+  "G-LARGE-SITEMAPS-01": [
+   "sitemap.limits"
+  ],
+  "G-LARGE-SITEMAPS-04": [
+   "sitemap.cross_host"
+  ],
+  "G-LARGE-SITEMAPS-09": [
+   "sitemap.limits"
+  ],
+  "G-LINKS-CRAWLABLE-04": [
+   "links.not_crawlable",
+   "links.malformed_url"
+  ],
+  "G-LINKS-CRAWLABLE-05": [
+   "links.empty_text"
+  ],
+  "G-LINKS-CRAWLABLE-15": [
+   "site.orphan"
+  ],
+  "G-LOCAL-BUSINESS-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-LOCAL-BUSINESS-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-LOCAL-BUSINESS-08": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-LOCALIZED-VERSIONS-15": [
+   "hreflang.no_xdefault"
+  ],
+  "G-LOCALIZED-VERSIONS-38": [
+   "hreflang.no_xdefault"
+  ],
+  "G-LOCALIZED-VERSIONS-40": [
+   "hreflang.no_xdefault"
+  ],
+  "G-LOYALTY-PROGRAM-06": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-LOYALTY-PROGRAM-07": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-LOYALTY-PROGRAM-11": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-MATH-SOLVERS-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-MATH-SOLVERS-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-MATH-SOLVERS-08": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-MERCHANT-LISTING-04": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-MERCHANT-LISTING-05": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-MERCHANT-LISTING-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-11": [
+   "robots.blocks_assets",
+   "robots.blocks_page"
+  ],
+  "G-MOVIE-04": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-MOVIE-05": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-MOVIE-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-ORGANIZATION-04": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-ORGANIZATION-05": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-ORGANIZATION-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-PAGE-EXPERIENCE-05": [
+   "http.no_https",
+   "http.mixed_content"
+  ],
+  "G-PAUSE-ONLINE-BUSINESS-17": [
+   "robots.5xx"
+  ],
+  "G-PAUSE-ONLINE-BUSINESS-23": [
+   "robots.googlebot_blocked"
+  ],
+  "G-PAUSE-ONLINE-BUSINESS-26": [
+   "robots.5xx"
+  ],
+  "G-PAYWALLED-CONTENT-13": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-PRODUCT-SNIPPET-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-PRODUCT-SNIPPET-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-PRODUCT-SNIPPET-11": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-PRODUCT-VARIANTS-06": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-PRODUCT-VARIANTS-07": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-PRODUCT-VARIANTS-12": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-PROFILE-PAGE-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-PROFILE-PAGE-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-PROFILE-PAGE-11": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-QAPAGE-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-QAPAGE-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-QAPAGE-11": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-QUALIFY-OUTBOUND-LINKS-06": [
+   "links.internal_nofollow"
+  ],
+  "G-QUALIFY-OUTBOUND-LINKS-10": [
+   "robots.noindex_blocked"
+  ],
+  "G-RECIPE-03": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-RECIPE-04": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-RECIPE-09": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-RETURN-POLICY-07": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-RETURN-POLICY-08": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-RETURN-POLICY-13": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-REVIEW-SNIPPET-07": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-REVIEW-SNIPPET-08": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-REVIEW-SNIPPET-13": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-ROBOTS-META-TAG-02": [
+   "robots.noindex_blocked"
+  ],
+  "G-ROBOTS-META-TAG-04": [
+   "meta.in_body"
+  ],
+  "G-ROBOTS-META-TAG-44": [
+   "robots.noindex_blocked"
+  ],
+  "G-SD-POLICIES-07": [
+   "robots.blocks_page"
+  ],
+  "G-SD-POLICIES-19": [
+   "schema.required"
+  ],
+  "G-SD-POLICIES-20": [
+   "schema.recommended"
+  ],
+  "G-SEARCH-CONSOLE-START-12": [
+   "cwv.lcp",
+   "cwv.cls",
+   "cwv.inp"
+  ],
+  "G-SEO-STARTER-GUIDE-20": [
+   "canonical.missing"
+  ],
+  "G-SHIPPING-POLICY-07": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-SHIPPING-POLICY-08": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-SHIPPING-POLICY-13": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-SITE-MOVE-WITH-URL-CHANGES-12": [
+   "http.no_https",
+   "http.error"
+  ],
+  "G-SITE-NAMES-13": [
+   "robots.googlebot_blocked"
+  ],
+  "G-SITE-NAMES-19": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-SITE-NAMES-20": [
+   "meta.noindex",
+   "http.x_robots_noindex",
+   "robots.googlebot_blocked",
+   "http.status"
+  ],
+  "G-SNIPPET-09": [
+   "meta.description_missing"
+  ],
+  "G-SOFTWARE-APP-05": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-SOFTWARE-APP-06": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-SOFTWARE-APP-11": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-SPECIAL-TAGS-02": [
+   "meta.description_missing"
+  ],
+  "G-SPECIAL-TAGS-13": [
+   "redirect.meta_refresh"
+  ],
+  "G-TITLE-LINK-02": [
+   "title.missing"
+  ],
+  "G-TITLE-LINK-07": [
+   "title.stuffed"
+  ],
+  "G-TITLE-LINK-14": [
+   "robots.blocks_page",
+   "robots.googlebot_blocked"
+  ],
+  "G-TITLE-LINK-23": [
+   "title.generic"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-07": [
+   "sitemap.page_missing"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-08": [
+   "robots.googlebot_blocked",
+   "robots.blocks_page"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-15": [
+   "sitemap.no_lastmod"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-22": [
+   "sitemap.bad_url"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-24": [
+   "robots.blocks_assets"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-26": [
+   "http.redirect_chain",
+   "redirect.chain"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-46": [
+   "sitemap.bad_url"
+  ],
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-50": [
+   "site.soft_404",
+   "site.no_404"
+  ],
+  "G-URL-STRUCTURE-15": [
+   "url.quality"
+  ],
+  "G-VACATION-RENTAL-06": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-VACATION-RENTAL-07": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-VACATION-RENTAL-12": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-VALID-PAGE-METADATA-04": [
+   "head.invalid_element"
+  ],
+  "G-VALIDATE-AMP-08": [
+   "canonical.missing"
+  ],
+  "G-VIDEO-12": [
+   "schema.jsonld_invalid",
+   "schema.required",
+   "schema.value"
+  ],
+  "G-VIDEO-13": [
+   "schema.recommended",
+   "schema.value"
+  ],
+  "G-VIDEO-18": [
+   "robots.no_sitemap",
+   "sitemap.page_missing"
+  ],
+  "G-VIDEO-SITEMAPS-15": [
+   "sitemap.xml_invalid"
+  ],
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-18": [
+   "title.long"
+  ],
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-19": [
+   "meta.noindex",
+   "http.x_robots_noindex",
+   "robots.blocks_page"
+  ],
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-22": [
+   "canonical.missing",
+   "canonical.other"
+  ],
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-25": [
+   "schema.none"
+  ]
+ },
+ "props": {
+  "G-ARTICLE-02": [
+   "Article.author",
+   "Article.image"
+  ],
+  "G-ARTICLE-11": [
+   "Article.author"
+  ],
+  "G-ARTICLE-12": [
+   "Article.author.name",
+   "Article.author.url|author.sameAs"
+  ],
+  "G-ARTICLE-14": [
+   "Article.datePublished",
+   "Article.dateModified"
+  ],
+  "G-ARTICLE-15": [
+   "Article.dateModified",
+   "Article.datePublished"
+  ],
+  "G-ARTICLE-16": [
+   "Article.datePublished",
+   "Article.dateModified"
+  ],
+  "G-ARTICLE-17": [
+   "Article.headline"
+  ],
+  "G-ARTICLE-25": [
+   "Article.author.url|author.sameAs"
+  ],
+  "G-BOOK-59": [
+   "Book.author.sameAs"
+  ],
+  "G-BREADCRUMB-02": [
+   "BreadcrumbList.itemListElement"
+  ],
+  "G-BREADCRUMB-12": [
+   "BreadcrumbList.itemListElement"
+  ],
+  "G-BREADCRUMB-14": [
+   "BreadcrumbList.itemListElement.name|itemListElement.item.name"
+  ],
+  "G-BREADCRUMB-15": [
+   "BreadcrumbList.itemListElement.position"
+  ],
+  "G-CAROUSEL-04": [
+   "ItemList.itemListElement"
+  ],
+  "G-CAROUSEL-16": [
+   "ItemList.itemListElement"
+  ],
+  "G-CAROUSELS-BETA-37": [
+   "AggregateRating.ratingValue",
+   "AggregateRating.bestRating",
+   "AggregateRating.ratingCount|reviewCount",
+   "AggregateRating.ratingCount"
+  ],
+  "G-CAROUSELS-BETA-39": [
+   "AggregateRating.ratingValue"
+  ],
+  "G-CAROUSELS-BETA-40": [
+   "LodgingBusiness.amenityFeature"
+  ],
+  "G-CAROUSELS-BETA-43": [
+   "Restaurant.servesCuisine"
+  ],
+  "G-CAROUSELS-BETA-44": [
+   "Product.offers"
+  ],
+  "G-CAROUSELS-BETA-47": [
+   "Event.offers"
+  ],
+  "G-COURSE-02": [
+   "Course.name",
+   "Course.description"
+  ],
+  "G-COURSE-17": [
+   "Course.name",
+   "Course.provider"
+  ],
+  "G-COURSE-22": [
+   "Course.description"
+  ],
+  "G-COURSE-23": [
+   "Course.name"
+  ],
+  "G-COURSE-24": [
+   "Course.provider"
+  ],
+  "G-DATASET-02": [
+   "Dataset.name",
+   "Dataset.description"
+  ],
+  "G-DATASET-21": [
+   "Dataset.name",
+   "Dataset.description",
+   "Dataset.alternateName",
+   "Dataset.keywords"
+  ],
+  "G-DATASET-27": [
+   "Dataset.description"
+  ],
+  "G-DATASET-28": [
+   "Dataset.description"
+  ],
+  "G-DATASET-32": [
+   "Dataset.name"
+  ],
+  "G-DATASET-34": [
+   "Dataset.alternateName"
+  ],
+  "G-DATASET-35": [
+   "Dataset.creator"
+  ],
+  "G-DATASET-37": [
+   "Dataset.citation"
+  ],
+  "G-DATASET-40": [
+   "Dataset.funder"
+  ],
+  "G-DATASET-41": [
+   "Dataset.hasPart|isPartOf"
+  ],
+  "G-DATASET-42": [
+   "Dataset.name",
+   "Dataset.description"
+  ],
+  "G-DATASET-43": [
+   "Dataset.identifier"
+  ],
+  "G-DATASET-44": [
+   "Dataset.isAccessibleForFree"
+  ],
+  "G-DATASET-45": [
+   "Dataset.keywords"
+  ],
+  "G-DATASET-46": [
+   "Dataset.license"
+  ],
+  "G-DATASET-48": [
+   "Dataset.measurementTechnique"
+  ],
+  "G-DATASET-49": [
+   "Dataset.sameAs"
+  ],
+  "G-DATASET-50": [
+   "Dataset.spatialCoverage"
+  ],
+  "G-DATASET-53": [
+   "Dataset.temporalCoverage"
+  ],
+  "G-DATASET-55": [
+   "Dataset.variableMeasured"
+  ],
+  "G-DATASET-56": [
+   "Dataset.version"
+  ],
+  "G-DATASET-57": [
+   "Dataset.url"
+  ],
+  "G-DATASET-58": [
+   "Dataset.includedInDataCatalog"
+  ],
+  "G-DATASET-60": [
+   "Dataset.distribution"
+  ],
+  "G-DATASET-61": [
+   "DataDownload.encodingFormat"
+  ],
+  "G-DISCUSSION-FORUM-10": [
+   "DiscussionForumPosting.author"
+  ],
+  "G-DISCUSSION-FORUM-25": [
+   "DiscussionForumPosting.author"
+  ],
+  "G-DISCUSSION-FORUM-27": [
+   "DiscussionForumPosting.author.name"
+  ],
+  "G-DISCUSSION-FORUM-28": [
+   "DiscussionForumPosting.datePublished"
+  ],
+  "G-DISCUSSION-FORUM-31": [
+   "DiscussionForumPosting.comment"
+  ],
+  "G-DISCUSSION-FORUM-33": [
+   "DiscussionForumPosting.commentCount"
+  ],
+  "G-DISCUSSION-FORUM-35": [
+   "DiscussionForumPosting.dateModified"
+  ],
+  "G-DISCUSSION-FORUM-38": [
+   "DiscussionForumPosting.headline"
+  ],
+  "G-DISCUSSION-FORUM-41": [
+   "DiscussionForumPosting.image"
+  ],
+  "G-DISCUSSION-FORUM-44": [
+   "DiscussionForumPosting.interactionStatistic",
+   "InteractionCounter.interactionType"
+  ],
+  "G-DISCUSSION-FORUM-45": [
+   "DiscussionForumPosting.isPartOf"
+  ],
+  "G-DISCUSSION-FORUM-46": [
+   "DiscussionForumPosting.sharedContent"
+  ],
+  "G-DISCUSSION-FORUM-47": [
+   "DiscussionForumPosting.text"
+  ],
+  "G-DISCUSSION-FORUM-49": [
+   "DiscussionForumPosting.video"
+  ],
+  "G-DISCUSSION-FORUM-50": [
+   "DiscussionForumPosting.comment.author"
+  ],
+  "G-DISCUSSION-FORUM-51": [
+   "DiscussionForumPosting.comment.datePublished"
+  ],
+  "G-DISCUSSION-FORUM-55": [
+   "DiscussionForumPosting.comment.commentCount"
+  ],
+  "G-DISCUSSION-FORUM-57": [
+   "DiscussionForumPosting.comment.dateModified"
+  ],
+  "G-DISCUSSION-FORUM-59": [
+   "DiscussionForumPosting.comment.image"
+  ],
+  "G-DISCUSSION-FORUM-61": [
+   "DiscussionForumPosting.comment.interactionStatistic",
+   "InteractionCounter.interactionType"
+  ],
+  "G-DISCUSSION-FORUM-62": [
+   "DiscussionForumPosting.comment.sharedContent"
+  ],
+  "G-DISCUSSION-FORUM-63": [
+   "DiscussionForumPosting.comment.url"
+  ],
+  "G-DISCUSSION-FORUM-65": [
+   "DiscussionForumPosting.comment.video"
+  ],
+  "G-DISCUSSION-FORUM-66": [
+   "InteractionCounter.userInteractionCount"
+  ],
+  "G-DISCUSSION-FORUM-67": [
+   "InteractionCounter.interactionType"
+  ],
+  "G-EDUCATION-QA-04": [
+   "Quiz.hasPart"
+  ],
+  "G-EDUCATION-QA-23": [
+   "Quiz.hasPart"
+  ],
+  "G-EDUCATION-QA-24": [
+   "Quiz.about"
+  ],
+  "G-EDUCATION-QA-25": [
+   "Quiz.about.name"
+  ],
+  "G-EDUCATION-QA-26": [
+   "Quiz.educationalAlignment"
+  ],
+  "G-EDUCATION-QA-28": [
+   "Quiz.educationalAlignment.targetName"
+  ],
+  "G-EDUCATION-QA-29": [
+   "Quiz.hasPart.acceptedAnswer"
+  ],
+  "G-EDUCATION-QA-31": [
+   "Quiz.hasPart.eduQuestionType"
+  ],
+  "G-EDUCATION-QA-32": [
+   "Quiz.hasPart.text"
+  ],
+  "G-EMPLOYER-RATING-04": [
+   "EmployerAggregateRating.itemReviewed",
+   "EmployerAggregateRating.ratingValue"
+  ],
+  "G-EMPLOYER-RATING-18": [
+   "EmployerAggregateRating.itemReviewed"
+  ],
+  "G-EMPLOYER-RATING-19": [
+   "EmployerAggregateRating.ratingCount|reviewCount"
+  ],
+  "G-EMPLOYER-RATING-20": [
+   "EmployerAggregateRating.ratingValue"
+  ],
+  "G-EMPLOYER-RATING-22": [
+   "EmployerAggregateRating.bestRating"
+  ],
+  "G-EMPLOYER-RATING-23": [
+   "EmployerAggregateRating.worstRating"
+  ],
+  "G-EVENT-03": [
+   "Event.name",
+   "Event.startDate",
+   "Event.location",
+   "Event.location.address"
+  ],
+  "G-EVENT-33": [
+   "Event.location",
+   "Event.location.address"
+  ],
+  "G-EVENT-34": [
+   "Event.location.address"
+  ],
+  "G-EVENT-38": [
+   "Event.name"
+  ],
+  "G-EVENT-44": [
+   "Event.startDate"
+  ],
+  "G-EVENT-46": [
+   "Event.description"
+  ],
+  "G-EVENT-50": [
+   "Event.endDate"
+  ],
+  "G-EVENT-51": [
+   "Event.eventStatus"
+  ],
+  "G-EVENT-57": [
+   "Event.image"
+  ],
+  "G-EVENT-63": [
+   "Event.location.name"
+  ],
+  "G-EVENT-68": [
+   "Event.offers.availability"
+  ],
+  "G-EVENT-72": [
+   "Event.offers.priceCurrency"
+  ],
+  "G-EVENT-73": [
+   "Event.offers.validFrom"
+  ],
+  "G-EVENT-74": [
+   "Event.offers.url"
+  ],
+  "G-EVENT-78": [
+   "Event.organizer"
+  ],
+  "G-EVENT-79": [
+   "Event.organizer.name",
+   "Event.organizer.url"
+  ],
+  "G-EVENT-80": [
+   "Event.performer"
+  ],
+  "G-EVENT-81": [
+   "Event.performer.name"
+  ],
+  "G-FACTCHECK-03": [
+   "ClaimReview.claimReviewed",
+   "ClaimReview.reviewRating",
+   "ClaimReview.reviewRating.alternateName",
+   "ClaimReview.url"
+  ],
+  "G-FACTCHECK-24": [
+   "ClaimReview.reviewRating"
+  ],
+  "G-FACTCHECK-25": [
+   "ClaimReview.claimReviewed"
+  ],
+  "G-FACTCHECK-26": [
+   "ClaimReview.claimReviewed"
+  ],
+  "G-FACTCHECK-28": [
+   "ClaimReview.reviewRating"
+  ],
+  "G-FACTCHECK-31": [
+   "ClaimReview.url"
+  ],
+  "G-FACTCHECK-33": [
+   "ClaimReview.author"
+  ],
+  "G-FACTCHECK-36": [
+   "ClaimReview.itemReviewed"
+  ],
+  "G-FACTCHECK-43": [
+   "ClaimReview.itemReviewed.datePublished"
+  ],
+  "G-FACTCHECK-45": [
+   "ClaimReview.reviewRating.alternateName"
+  ],
+  "G-IMAGE-LICENSE-METADATA-24": [
+   "ImageObject.acquireLicensePage"
+  ],
+  "G-IMAGE-LICENSE-METADATA-25": [
+   "ImageObject.creator"
+  ],
+  "G-IMAGE-LICENSE-METADATA-26": [
+   "ImageObject.creator.name"
+  ],
+  "G-IMAGE-LICENSE-METADATA-27": [
+   "ImageObject.creditText"
+  ],
+  "G-IMAGE-LICENSE-METADATA-28": [
+   "ImageObject.copyrightNotice"
+  ],
+  "G-IMAGE-LICENSE-METADATA-29": [
+   "ImageObject.license"
+  ],
+  "G-JOB-POSTING-05": [
+   "JobPosting.datePosted",
+   "JobPosting.description",
+   "JobPosting.hiringOrganization",
+   "JobPosting.title",
+   "JobPosting.jobLocation|jobLocationType"
+  ],
+  "G-JOB-POSTING-110": [
+   "JobPosting.jobLocation.address.addressLocality|jobLocation.address.addressRegion"
+  ],
+  "G-JOB-POSTING-117": [
+   "JobPosting.baseSalary",
+   "JobPosting.directApply",
+   "JobPosting.employmentType",
+   "JobPosting.identifier",
+   "JobPosting.educationRequirements",
+   "JobPosting.experienceRequirements"
+  ],
+  "G-JOB-POSTING-128": [
+   "JobPosting.employmentType"
+  ],
+  "G-JOB-POSTING-129": [
+   "JobPosting.educationRequirements.credentialCategory"
+  ],
+  "G-JOB-POSTING-53": [
+   "JobPosting.datePosted",
+   "JobPosting.validThrough"
+  ],
+  "G-JOB-POSTING-54": [
+   "JobPosting.description"
+  ],
+  "G-JOB-POSTING-59": [
+   "JobPosting.hiringOrganization"
+  ],
+  "G-JOB-POSTING-64": [
+   "JobPosting.jobLocation|jobLocationType"
+  ],
+  "G-JOB-POSTING-65": [
+   "JobPosting.jobLocation.address.streetAddress",
+   "JobPosting.jobLocation.address.addressLocality",
+   "JobPosting.jobLocation.address.addressRegion",
+   "JobPosting.jobLocation.address.postalCode",
+   "JobPosting.jobLocation.address.addressCountry"
+  ],
+  "G-JOB-POSTING-77": [
+   "JobPosting.baseSalary"
+  ],
+  "G-JOB-POSTING-79": [
+   "JobPosting.baseSalary.value.unitText"
+  ],
+  "G-JOB-POSTING-81": [
+   "JobPosting.directApply"
+  ],
+  "G-JOB-POSTING-83": [
+   "JobPosting.employmentType"
+  ],
+  "G-JOB-POSTING-84": [
+   "JobPosting.identifier"
+  ],
+  "G-JOB-POSTING-94": [
+   "JobPosting.educationRequirements"
+  ],
+  "G-JOB-POSTING-96": [
+   "JobPosting.educationRequirements.credentialCategory"
+  ],
+  "G-JOB-POSTING-98": [
+   "JobPosting.experienceRequirements"
+  ],
+  "G-LOCAL-BUSINESS-02": [
+   "LocalBusiness.name",
+   "LocalBusiness.address"
+  ],
+  "G-LOCAL-BUSINESS-22": [
+   "LocalBusiness.address"
+  ],
+  "G-LOCAL-BUSINESS-23": [
+   "LocalBusiness.address.streetAddress",
+   "LocalBusiness.address.addressLocality",
+   "LocalBusiness.address.addressRegion",
+   "LocalBusiness.address.postalCode",
+   "LocalBusiness.address.addressCountry"
+  ],
+  "G-LOCAL-BUSINESS-24": [
+   "LocalBusiness.name"
+  ],
+  "G-LOCAL-BUSINESS-26": [
+   "LocalBusiness.department"
+  ],
+  "G-LOCAL-BUSINESS-29": [
+   "LocalBusiness.geo"
+  ],
+  "G-LOCAL-BUSINESS-30": [
+   "LocalBusiness.geo.latitude",
+   "LocalBusiness.geo.longitude"
+  ],
+  "G-LOCAL-BUSINESS-31": [
+   "LocalBusiness.geo.latitude",
+   "LocalBusiness.geo.longitude"
+  ],
+  "G-LOCAL-BUSINESS-32": [
+   "Restaurant.menu"
+  ],
+  "G-LOCAL-BUSINESS-33": [
+   "LocalBusiness.openingHoursSpecification"
+  ],
+  "G-LOCAL-BUSINESS-34": [
+   "LocalBusiness.openingHoursSpecification.opens",
+   "LocalBusiness.openingHoursSpecification.closes"
+  ],
+  "G-LOCAL-BUSINESS-35": [
+   "LocalBusiness.openingHoursSpecification.dayOfWeek"
+  ],
+  "G-LOCAL-BUSINESS-36": [
+   "LocalBusiness.openingHoursSpecification.validFrom",
+   "LocalBusiness.openingHoursSpecification.validThrough"
+  ],
+  "G-LOCAL-BUSINESS-37": [
+   "LocalBusiness.priceRange"
+  ],
+  "G-LOCAL-BUSINESS-38": [
+   "LocalBusiness.priceRange"
+  ],
+  "G-LOCAL-BUSINESS-40": [
+   "Restaurant.servesCuisine"
+  ],
+  "G-LOCAL-BUSINESS-41": [
+   "LocalBusiness.telephone"
+  ],
+  "G-LOCAL-BUSINESS-42": [
+   "LocalBusiness.telephone"
+  ],
+  "G-LOCAL-BUSINESS-43": [
+   "LocalBusiness.url"
+  ],
+  "G-LOCAL-BUSINESS-52": [
+   "LocalBusiness.address.streetAddress",
+   "LocalBusiness.address.addressLocality",
+   "LocalBusiness.address.addressRegion",
+   "LocalBusiness.address.postalCode",
+   "LocalBusiness.address.addressCountry"
+  ],
+  "G-LOCAL-BUSINESS-53": [
+   "Restaurant.servesCuisine"
+  ],
+  "G-LOYALTY-PROGRAM-05": [
+   "MemberProgram.description",
+   "MemberProgram.hasTiers",
+   "MemberProgram.name",
+   "MemberProgramTier.hasTierBenefit",
+   "MemberProgramTier.name"
+  ],
+  "G-LOYALTY-PROGRAM-15": [
+   "MemberProgram.description"
+  ],
+  "G-LOYALTY-PROGRAM-16": [
+   "MemberProgram.hasTiers"
+  ],
+  "G-LOYALTY-PROGRAM-17": [
+   "MemberProgram.name"
+  ],
+  "G-LOYALTY-PROGRAM-18": [
+   "MemberProgram.url"
+  ],
+  "G-LOYALTY-PROGRAM-21": [
+   "MemberProgramTier.hasTierBenefit"
+  ],
+  "G-LOYALTY-PROGRAM-23": [
+   "MemberProgramTier.name"
+  ],
+  "G-LOYALTY-PROGRAM-24": [
+   "MemberProgramTier.hasTierRequirement"
+  ],
+  "G-LOYALTY-PROGRAM-27": [
+   "MemberProgramTier.membershipPointsEarned"
+  ],
+  "G-LOYALTY-PROGRAM-28": [
+   "MemberProgramTier.url"
+  ],
+  "G-MATH-SOLVERS-02": [
+   "MathSolver.potentialAction"
+  ],
+  "G-MATH-SOLVERS-20": [
+   "MathSolver.potentialAction"
+  ],
+  "G-MATH-SOLVERS-21": [
+   "MathSolver.potentialAction.mathExpression-input"
+  ],
+  "G-MATH-SOLVERS-23": [
+   "MathSolver.url"
+  ],
+  "G-MATH-SOLVERS-24": [
+   "MathSolver.usageInfo"
+  ],
+  "G-MATH-SOLVERS-25": [
+   "MathSolver.potentialAction.target"
+  ],
+  "G-MATH-SOLVERS-26": [
+   "MathSolver.inLanguage"
+  ],
+  "G-MATH-SOLVERS-28": [
+   "MathSolver.potentialAction.eduQuestionType"
+  ],
+  "G-MATH-SOLVERS-30": [
+   "MathSolver.learningResourceType"
+  ],
+  "G-MATH-SOLVERS-34": [
+   "MathSolver.potentialAction"
+  ],
+  "G-MERCHANT-LISTING-03": [
+   "Product.name"
+  ],
+  "G-MERCHANT-LISTING-100": [
+   "UnitPriceSpecification.priceCurrency"
+  ],
+  "G-MERCHANT-LISTING-103": [
+   "UnitPriceSpecification.priceType"
+  ],
+  "G-MERCHANT-LISTING-105": [
+   "UnitPriceSpecification.referenceQuantity"
+  ],
+  "G-MERCHANT-LISTING-110": [
+   "UnitPriceSpecification.validFrom",
+   "UnitPriceSpecification.validThrough"
+  ],
+  "G-MERCHANT-LISTING-112": [
+   "UnitPriceSpecification.referenceQuantity.unitCode"
+  ],
+  "G-MERCHANT-LISTING-113": [
+   "UnitPriceSpecification.referenceQuantity.value"
+  ],
+  "G-MERCHANT-LISTING-114": [
+   "UnitPriceSpecification.referenceQuantity.valueReference"
+  ],
+  "G-MERCHANT-LISTING-115": [
+   "SizeSpecification.name"
+  ],
+  "G-MERCHANT-LISTING-116": [
+   "SizeSpecification.sizeGroup"
+  ],
+  "G-MERCHANT-LISTING-118": [
+   "SizeSpecification.sizeSystem"
+  ],
+  "G-MERCHANT-LISTING-120": [
+   "PeopleAudience.suggestedGender"
+  ],
+  "G-MERCHANT-LISTING-121": [
+   "PeopleAudience.suggestedGender"
+  ],
+  "G-MERCHANT-LISTING-122": [
+   "PeopleAudience.suggestedMaxAge|suggestedAge.maxValue"
+  ],
+  "G-MERCHANT-LISTING-123": [
+   "PeopleAudience.suggestedMinAge|suggestedAge.minValue"
+  ],
+  "G-MERCHANT-LISTING-124": [
+   "Certification.issuedBy",
+   "Certification.issuedBy.name"
+  ],
+  "G-MERCHANT-LISTING-125": [
+   "Certification.name"
+  ],
+  "G-MERCHANT-LISTING-126": [
+   "Certification.certificationIdentification"
+  ],
+  "G-MERCHANT-LISTING-128": [
+   "Certification.certificationRating"
+  ],
+  "G-MERCHANT-LISTING-133": [
+   "OfferShippingDetails.deliveryTime"
+  ],
+  "G-MERCHANT-LISTING-135": [
+   "OfferShippingDetails.shippingDestination",
+   "OfferShippingDetails.shippingDestination.addressCountry"
+  ],
+  "G-MERCHANT-LISTING-136": [
+   "OfferShippingDetails.shippingRate",
+   "OfferShippingDetails.shippingRate.currency",
+   "OfferShippingDetails.shippingRate.value|shippingRate.maxValue"
+  ],
+  "G-MERCHANT-LISTING-139": [
+   "OfferShippingDetails.shippingRate.value",
+   "OfferShippingDetails.shippingRate.maxValue"
+  ],
+  "G-MERCHANT-LISTING-142": [
+   "DefinedRegion.addressCountry"
+  ],
+  "G-MERCHANT-LISTING-143": [
+   "DefinedRegion.addressRegion|postalCode"
+  ],
+  "G-MERCHANT-LISTING-147": [
+   "ShippingDeliveryTime.handlingTime"
+  ],
+  "G-MERCHANT-LISTING-148": [
+   "ShippingDeliveryTime.transitTime"
+  ],
+  "G-MERCHANT-LISTING-149": [
+   "ShippingDeliveryTime.handlingTime.minValue",
+   "ShippingDeliveryTime.handlingTime.maxValue",
+   "ShippingDeliveryTime.transitTime.minValue",
+   "ShippingDeliveryTime.transitTime.maxValue"
+  ],
+  "G-MERCHANT-LISTING-150": [
+   "ShippingDeliveryTime.handlingTime.unitCode",
+   "ShippingDeliveryTime.transitTime.unitCode"
+  ],
+  "G-MERCHANT-LISTING-152": [
+   "MerchantReturnPolicy.applicableCountry|merchantReturnLink",
+   "MerchantReturnPolicy.applicableCountry"
+  ],
+  "G-MERCHANT-LISTING-153": [
+   "MerchantReturnPolicy.returnPolicyCategory"
+  ],
+  "G-MERCHANT-LISTING-155": [
+   "MerchantReturnPolicy.merchantReturnDays"
+  ],
+  "G-MERCHANT-LISTING-156": [
+   "MerchantReturnPolicy.returnFees"
+  ],
+  "G-MERCHANT-LISTING-159": [
+   "MerchantReturnPolicy.returnMethod"
+  ],
+  "G-MERCHANT-LISTING-160": [
+   "MerchantReturnPolicy.returnShippingFeesAmount"
+  ],
+  "G-MERCHANT-LISTING-172": [
+   "PeopleAudience.suggestedGender"
+  ],
+  "G-MERCHANT-LISTING-181": [
+   "Product.audience"
+  ],
+  "G-MERCHANT-LISTING-39": [
+   "Product.name"
+  ],
+  "G-MERCHANT-LISTING-47": [
+   "Product.aggregateRating"
+  ],
+  "G-MERCHANT-LISTING-48": [
+   "Product.audience"
+  ],
+  "G-MERCHANT-LISTING-49": [
+   "Product.brand.name"
+  ],
+  "G-MERCHANT-LISTING-51": [
+   "Product.category"
+  ],
+  "G-MERCHANT-LISTING-52": [
+   "Product.category"
+  ],
+  "G-MERCHANT-LISTING-55": [
+   "Product.color"
+  ],
+  "G-MERCHANT-LISTING-56": [
+   "Product.description"
+  ],
+  "G-MERCHANT-LISTING-57": [
+   "Product.gtin|gtin8|gtin12|gtin13|gtin14|isbn"
+  ],
+  "G-MERCHANT-LISTING-59": [
+   "Product.gtin",
+   "Product.gtin8",
+   "Product.gtin12",
+   "Product.gtin13",
+   "Product.gtin14"
+  ],
+  "G-MERCHANT-LISTING-63": [
+   "Product.hasCertification"
+  ],
+  "G-MERCHANT-LISTING-65": [
+   "Product.inProductGroupWithID"
+  ],
+  "G-MERCHANT-LISTING-66": [
+   "Product.isVariantOf"
+  ],
+  "G-MERCHANT-LISTING-67": [
+   "Product.material"
+  ],
+  "G-MERCHANT-LISTING-68": [
+   "Product.mpn"
+  ],
+  "G-MERCHANT-LISTING-69": [
+   "Product.pattern"
+  ],
+  "G-MERCHANT-LISTING-70": [
+   "Product.review"
+  ],
+  "G-MERCHANT-LISTING-72": [
+   "Product.size"
+  ],
+  "G-MERCHANT-LISTING-73": [
+   "Product.sku"
+  ],
+  "G-MERCHANT-LISTING-74": [
+   "Product.sku"
+  ],
+  "G-MERCHANT-LISTING-75": [
+   "Product.sku"
+  ],
+  "G-MERCHANT-LISTING-76": [
+   "Product.sku"
+  ],
+  "G-MERCHANT-LISTING-77": [
+   "Product.subjectOf"
+  ],
+  "G-MERCHANT-LISTING-78": [
+   "3DModel.encoding"
+  ],
+  "G-MERCHANT-LISTING-79": [
+   "3DModel.encoding.contentUrl"
+  ],
+  "G-MERCHANT-LISTING-80": [
+   "Offer.price|priceSpecification.price"
+  ],
+  "G-MERCHANT-LISTING-84": [
+   "Offer.availability"
+  ],
+  "G-MERCHANT-LISTING-89": [
+   "Offer.itemCondition"
+  ],
+  "G-MERCHANT-LISTING-91": [
+   "Offer.priceValidUntil"
+  ],
+  "G-MERCHANT-LISTING-96": [
+   "Offer.url"
+  ],
+  "G-MERCHANT-LISTING-98": [
+   "Offer.validFrom",
+   "Offer.validThrough"
+  ],
+  "G-MERCHANT-LISTING-99": [
+   "UnitPriceSpecification.price"
+  ],
+  "G-MOVIE-03": [
+   "Movie.name",
+   "Movie.image"
+  ],
+  "G-MOVIE-13": [
+   "Movie.image"
+  ],
+  "G-MOVIE-18": [
+   "Movie.name"
+  ],
+  "G-MOVIE-19": [
+   "Movie.aggregateRating"
+  ],
+  "G-MOVIE-20": [
+   "Movie.dateCreated"
+  ],
+  "G-MOVIE-21": [
+   "Movie.director"
+  ],
+  "G-MOVIE-22": [
+   "Movie.review"
+  ],
+  "G-ORGANIZATION-03": [
+   "Organization.address",
+   "Organization.address.addressCountry",
+   "Organization.address.addressLocality",
+   "Organization.address.addressRegion",
+   "Organization.address.postalCode",
+   "Organization.address.streetAddress",
+   "Organization.alternateName",
+   "Organization.contactPoint.email",
+   "Organization.contactPoint.telephone",
+   "Organization.description",
+   "Organization.duns",
+   "Organization.email",
+   "Organization.foundingDate",
+   "Organization.globalLocationNumber",
+   "Organization.hasMerchantReturnPolicy",
+   "Organization.hasMemberProgram",
+   "Organization.hasShippingService",
+   "Organization.iso6523Code",
+   "Organization.legalName",
+   "Organization.leiCode",
+   "Organization.logo",
+   "Organization.naics",
+   "Organization.name",
+   "Organization.numberOfEmployees",
+   "Organization.sameAs",
+   "Organization.taxID",
+   "Organization.telephone",
+   "Organization.url",
+   "Organization.vatID"
+  ],
+  "G-ORGANIZATION-15": [
+   "Organization.address"
+  ],
+  "G-ORGANIZATION-16": [
+   "Organization.address.addressCountry"
+  ],
+  "G-ORGANIZATION-17": [
+   "Organization.address.addressLocality",
+   "Organization.address.addressRegion",
+   "Organization.address.postalCode",
+   "Organization.address.streetAddress"
+  ],
+  "G-ORGANIZATION-18": [
+   "Organization.alternateName"
+  ],
+  "G-ORGANIZATION-20": [
+   "Organization.contactPoint.email"
+  ],
+  "G-ORGANIZATION-21": [
+   "Organization.contactPoint.telephone"
+  ],
+  "G-ORGANIZATION-22": [
+   "Organization.contactPoint.telephone"
+  ],
+  "G-ORGANIZATION-24": [
+   "Organization.description"
+  ],
+  "G-ORGANIZATION-25": [
+   "Organization.duns"
+  ],
+  "G-ORGANIZATION-26": [
+   "Organization.email"
+  ],
+  "G-ORGANIZATION-27": [
+   "Organization.foundingDate"
+  ],
+  "G-ORGANIZATION-28": [
+   "Organization.globalLocationNumber"
+  ],
+  "G-ORGANIZATION-29": [
+   "Organization.hasMerchantReturnPolicy"
+  ],
+  "G-ORGANIZATION-31": [
+   "Organization.hasMemberProgram"
+  ],
+  "G-ORGANIZATION-32": [
+   "Organization.hasShippingService"
+  ],
+  "G-ORGANIZATION-34": [
+   "Organization.iso6523Code"
+  ],
+  "G-ORGANIZATION-35": [
+   "Organization.iso6523Code"
+  ],
+  "G-ORGANIZATION-36": [
+   "Organization.legalName"
+  ],
+  "G-ORGANIZATION-37": [
+   "Organization.leiCode"
+  ],
+  "G-ORGANIZATION-38": [
+   "Organization.logo"
+  ],
+  "G-ORGANIZATION-44": [
+   "Organization.naics"
+  ],
+  "G-ORGANIZATION-45": [
+   "Organization.name"
+  ],
+  "G-ORGANIZATION-47": [
+   "Organization.numberOfEmployees"
+  ],
+  "G-ORGANIZATION-48": [
+   "Organization.sameAs"
+  ],
+  "G-ORGANIZATION-49": [
+   "Organization.taxID"
+  ],
+  "G-ORGANIZATION-51": [
+   "Organization.telephone"
+  ],
+  "G-ORGANIZATION-52": [
+   "Organization.telephone"
+  ],
+  "G-ORGANIZATION-53": [
+   "Organization.url"
+  ],
+  "G-ORGANIZATION-54": [
+   "Organization.vatID"
+  ],
+  "G-PAYWALLED-CONTENT-07": [
+   "WebPageElement.cssSelector"
+  ],
+  "G-PAYWALLED-CONTENT-17": [
+   "WebPageElement.cssSelector",
+   "WebPageElement.isAccessibleForFree"
+  ],
+  "G-PRODUCT-SNIPPET-03": [
+   "Product.name"
+  ],
+  "G-PRODUCT-SNIPPET-23": [
+   "Product.name"
+  ],
+  "G-PRODUCT-SNIPPET-25": [
+   "Product.name"
+  ],
+  "G-PRODUCT-SNIPPET-26": [
+   "Product.review|aggregateRating|offers"
+  ],
+  "G-PRODUCT-SNIPPET-28": [
+   "Product.aggregateRating"
+  ],
+  "G-PRODUCT-SNIPPET-29": [
+   "Product.offers"
+  ],
+  "G-PRODUCT-SNIPPET-31": [
+   "Product.review"
+  ],
+  "G-PRODUCT-SNIPPET-39": [
+   "Offer.price|priceSpecification.price",
+   "Offer.price"
+  ],
+  "G-PRODUCT-SNIPPET-41": [
+   "Offer.availability"
+  ],
+  "G-PRODUCT-SNIPPET-42": [
+   "Offer.priceCurrency",
+   "Offer.priceSpecification.priceCurrency"
+  ],
+  "G-PRODUCT-SNIPPET-43": [
+   "Offer.priceValidUntil"
+  ],
+  "G-PRODUCT-SNIPPET-45": [
+   "UnitPriceSpecification.price"
+  ],
+  "G-PRODUCT-SNIPPET-46": [
+   "UnitPriceSpecification.priceCurrency"
+  ],
+  "G-PRODUCT-SNIPPET-48": [
+   "AggregateOffer.lowPrice",
+   "AggregateOffer.priceCurrency"
+  ],
+  "G-PRODUCT-SNIPPET-49": [
+   "AggregateOffer.highPrice",
+   "AggregateOffer.offerCount"
+  ],
+  "G-PRODUCT-VARIANTS-04": [
+   "ProductGroup.name"
+  ],
+  "G-PRODUCT-VARIANTS-28": [
+   "ProductGroup.name"
+  ],
+  "G-PRODUCT-VARIANTS-30": [
+   "ProductGroup.name"
+  ],
+  "G-PRODUCT-VARIANTS-31": [
+   "ProductGroup.aggregateRating"
+  ],
+  "G-PRODUCT-VARIANTS-32": [
+   "ProductGroup.brand",
+   "ProductGroup.brand.name"
+  ],
+  "G-PRODUCT-VARIANTS-39": [
+   "ProductGroup.review"
+  ],
+  "G-PRODUCT-VARIANTS-42": [
+   "ProductGroup.variesBy"
+  ],
+  "G-PRODUCT-VARIANTS-50": [
+   "ProductGroup.variesBy"
+  ],
+  "G-PROFILE-PAGE-03": [
+   "ProfilePage.mainEntity",
+   "ProfilePage.mainEntity.name|mainEntity.alternateName"
+  ],
+  "G-PROFILE-PAGE-15": [
+   "ProfilePage.mainEntity",
+   "ProfilePage.mainEntity.name|mainEntity.alternateName"
+  ],
+  "G-PROFILE-PAGE-17": [
+   "ProfilePage.mainEntity"
+  ],
+  "G-PROFILE-PAGE-19": [
+   "ProfilePage.dateCreated"
+  ],
+  "G-PROFILE-PAGE-21": [
+   "ProfilePage.mainEntity.name|mainEntity.alternateName"
+  ],
+  "G-PROFILE-PAGE-23": [
+   "ProfilePage.mainEntity.agentInteractionStatistic",
+   "ProfilePage.mainEntity.agentInteractionStatistic.interactionType"
+  ],
+  "G-PROFILE-PAGE-24": [
+   "ProfilePage.mainEntity.alternateName"
+  ],
+  "G-PROFILE-PAGE-25": [
+   "ProfilePage.mainEntity.description"
+  ],
+  "G-PROFILE-PAGE-26": [
+   "ProfilePage.mainEntity.identifier"
+  ],
+  "G-PROFILE-PAGE-27": [
+   "ProfilePage.mainEntity.image"
+  ],
+  "G-PROFILE-PAGE-33": [
+   "ProfilePage.mainEntity.interactionStatistic",
+   "ProfilePage.mainEntity.interactionStatistic.interactionType"
+  ],
+  "G-PROFILE-PAGE-35": [
+   "ProfilePage.mainEntity.sameAs"
+  ],
+  "G-QAPAGE-03": [
+   "QAPage.mainEntity"
+  ],
+  "G-QAPAGE-22": [
+   "QAPage.mainEntity"
+  ],
+  "G-QAPAGE-27": [
+   "QAPage.mainEntity"
+  ],
+  "G-QAPAGE-30": [
+   "QAPage.mainEntity.answerCount"
+  ],
+  "G-QAPAGE-32": [
+   "QAPage.mainEntity.acceptedAnswer|mainEntity.suggestedAnswer"
+  ],
+  "G-QAPAGE-37": [
+   "QAPage.mainEntity.name"
+  ],
+  "G-QAPAGE-38": [
+   "QAPage.mainEntity.author"
+  ],
+  "G-QAPAGE-39": [
+   "QAPage.mainEntity.author.url"
+  ],
+  "G-QAPAGE-40": [
+   "QAPage.mainEntity.comment",
+   "QAPage.mainEntity.commentCount"
+  ],
+  "G-QAPAGE-41": [
+   "QAPage.mainEntity.dateModified",
+   "QAPage.mainEntity.datePublished"
+  ],
+  "G-QAPAGE-44": [
+   "QAPage.mainEntity.image"
+  ],
+  "G-QAPAGE-46": [
+   "QAPage.mainEntity.text"
+  ],
+  "G-QAPAGE-48": [
+   "QAPage.mainEntity.video"
+  ],
+  "G-QAPAGE-51": [
+   "QAPage.mainEntity.acceptedAnswer.text",
+   "QAPage.mainEntity.suggestedAnswer.text"
+  ],
+  "G-QAPAGE-52": [
+   "QAPage.mainEntity.acceptedAnswer.author",
+   "QAPage.mainEntity.suggestedAnswer.author"
+  ],
+  "G-QAPAGE-53": [
+   "QAPage.mainEntity.acceptedAnswer.author.url",
+   "QAPage.mainEntity.suggestedAnswer.author.url"
+  ],
+  "G-QAPAGE-54": [
+   "QAPage.mainEntity.acceptedAnswer.comment",
+   "QAPage.mainEntity.acceptedAnswer.commentCount",
+   "QAPage.mainEntity.acceptedAnswer.dateModified",
+   "QAPage.mainEntity.acceptedAnswer.datePublished",
+   "QAPage.mainEntity.suggestedAnswer.comment",
+   "QAPage.mainEntity.suggestedAnswer.commentCount",
+   "QAPage.mainEntity.suggestedAnswer.dateModified",
+   "QAPage.mainEntity.suggestedAnswer.datePublished"
+  ],
+  "G-QAPAGE-57": [
+   "QAPage.mainEntity.acceptedAnswer.image",
+   "QAPage.mainEntity.suggestedAnswer.image"
+  ],
+  "G-QAPAGE-60": [
+   "QAPage.mainEntity.acceptedAnswer.url",
+   "QAPage.mainEntity.suggestedAnswer.url"
+  ],
+  "G-QAPAGE-61": [
+   "QAPage.mainEntity.acceptedAnswer.video",
+   "QAPage.mainEntity.suggestedAnswer.video"
+  ],
+  "G-QAPAGE-63": [
+   "QAPage.mainEntity.comment.text",
+   "QAPage.mainEntity.acceptedAnswer.comment.text",
+   "QAPage.mainEntity.suggestedAnswer.comment.text"
+  ],
+  "G-QAPAGE-64": [
+   "QAPage.mainEntity.comment.author",
+   "QAPage.mainEntity.acceptedAnswer.comment.author",
+   "QAPage.mainEntity.suggestedAnswer.comment.author"
+  ],
+  "G-QAPAGE-65": [
+   "QAPage.mainEntity.comment.author.url",
+   "QAPage.mainEntity.acceptedAnswer.comment.author.url",
+   "QAPage.mainEntity.suggestedAnswer.comment.author.url"
+  ],
+  "G-QAPAGE-66": [
+   "QAPage.mainEntity.comment.comment",
+   "QAPage.mainEntity.comment.commentCount",
+   "QAPage.mainEntity.comment.dateModified",
+   "QAPage.mainEntity.comment.datePublished",
+   "QAPage.mainEntity.comment.video",
+   "QAPage.mainEntity.acceptedAnswer.comment.comment",
+   "QAPage.mainEntity.acceptedAnswer.comment.commentCount",
+   "QAPage.mainEntity.acceptedAnswer.comment.dateModified",
+   "QAPage.mainEntity.acceptedAnswer.comment.datePublished",
+   "QAPage.mainEntity.acceptedAnswer.comment.video",
+   "QAPage.mainEntity.suggestedAnswer.comment.comment",
+   "QAPage.mainEntity.suggestedAnswer.comment.commentCount",
+   "QAPage.mainEntity.suggestedAnswer.comment.dateModified",
+   "QAPage.mainEntity.suggestedAnswer.comment.datePublished",
+   "QAPage.mainEntity.suggestedAnswer.comment.video"
+  ],
+  "G-QAPAGE-69": [
+   "QAPage.mainEntity.comment.image",
+   "QAPage.mainEntity.acceptedAnswer.comment.image",
+   "QAPage.mainEntity.suggestedAnswer.comment.image"
+  ],
+  "G-RECIPE-01": [
+   "Recipe.image",
+   "Recipe.name"
+  ],
+  "G-RECIPE-16": [
+   "Recipe.image",
+   "Recipe.name"
+  ],
+  "G-RECIPE-18": [
+   "Recipe.image"
+  ],
+  "G-RECIPE-25": [
+   "Recipe.aggregateRating"
+  ],
+  "G-RECIPE-27": [
+   "Recipe.author"
+  ],
+  "G-RECIPE-28": [
+   "Recipe.cookTime",
+   "Recipe.totalTime"
+  ],
+  "G-RECIPE-29": [
+   "Recipe.datePublished"
+  ],
+  "G-RECIPE-30": [
+   "Recipe.description"
+  ],
+  "G-RECIPE-31": [
+   "Recipe.keywords"
+  ],
+  "G-RECIPE-34": [
+   "Recipe.nutrition.calories"
+  ],
+  "G-RECIPE-36": [
+   "Recipe.prepTime",
+   "Recipe.totalTime"
+  ],
+  "G-RECIPE-37": [
+   "Recipe.recipeCategory"
+  ],
+  "G-RECIPE-38": [
+   "Recipe.recipeCuisine"
+  ],
+  "G-RECIPE-39": [
+   "Recipe.recipeIngredient"
+  ],
+  "G-RECIPE-46": [
+   "Recipe.recipeYield"
+  ],
+  "G-RECIPE-49": [
+   "Recipe.video"
+  ],
+  "G-RECIPE-53": [
+   "HowToSection.itemListElement",
+   "HowToSection.name"
+  ],
+  "G-RECIPE-55": [
+   "HowToStep.text|itemListElement"
+  ],
+  "G-RECIPE-59": [
+   "HowToStep.name"
+  ],
+  "G-RECIPE-61": [
+   "HowToStep.url",
+   "HowToStep.video"
+  ],
+  "G-RECIPE-63": [
+   "HowToDirection.text",
+   "HowToTip.text"
+  ],
+  "G-RECIPE-64": [
+   "ItemList.itemListElement"
+  ],
+  "G-RETURN-POLICY-05": [
+   "MerchantReturnPolicy.applicableCountry|merchantReturnLink"
+  ],
+  "G-RETURN-POLICY-17": [
+   "MerchantReturnPolicy.applicableCountry|merchantReturnLink",
+   "MerchantReturnPolicy.applicableCountry",
+   "MerchantReturnPolicy.returnPolicyCategory"
+  ],
+  "G-RETURN-POLICY-21": [
+   "MerchantReturnPolicy.applicableCountry|merchantReturnLink",
+   "MerchantReturnPolicy.merchantReturnLink"
+  ],
+  "G-RETURN-POLICY-23": [
+   "MerchantReturnPolicy.returnFees"
+  ],
+  "G-RETURN-POLICY-26": [
+   "MerchantReturnPolicy.returnMethod"
+  ],
+  "G-RETURN-POLICY-28": [
+   "MerchantReturnPolicy.customerRemorseReturnFees"
+  ],
+  "G-RETURN-POLICY-29": [
+   "MerchantReturnPolicy.customerRemorseReturnLabelSource"
+  ],
+  "G-RETURN-POLICY-31": [
+   "MerchantReturnPolicy.itemCondition"
+  ],
+  "G-RETURN-POLICY-32": [
+   "MerchantReturnPolicy.itemDefectReturnFees"
+  ],
+  "G-RETURN-POLICY-33": [
+   "MerchantReturnPolicy.itemDefectReturnLabelSource"
+  ],
+  "G-RETURN-POLICY-35": [
+   "MerchantReturnPolicy.refundType"
+  ],
+  "G-RETURN-POLICY-36": [
+   "MerchantReturnPolicy.restockingFee"
+  ],
+  "G-RETURN-POLICY-37": [
+   "MerchantReturnPolicy.returnLabelSource"
+  ],
+  "G-RETURN-POLICY-38": [
+   "MerchantReturnPolicy.returnPolicyCountry"
+  ],
+  "G-RETURN-POLICY-41": [
+   "MerchantReturnPolicySeasonalOverride.startDate",
+   "MerchantReturnPolicySeasonalOverride.endDate"
+  ],
+  "G-REVIEW-SNIPPET-05": [
+   "AggregateRating.ratingValue",
+   "AggregateRating.ratingCount|reviewCount",
+   "Review.author",
+   "Review.reviewRating",
+   "Review.reviewRating.ratingValue"
+  ],
+  "G-REVIEW-SNIPPET-29": [
+   "AggregateRating.ratingValue",
+   "AggregateRating.ratingCount|reviewCount",
+   "Review.author",
+   "Review.reviewRating",
+   "Review.reviewRating.ratingValue"
+  ],
+  "G-REVIEW-SNIPPET-32": [
+   "Review.author.name"
+  ],
+  "G-REVIEW-SNIPPET-37": [
+   "Review.reviewRating"
+  ],
+  "G-REVIEW-SNIPPET-38": [
+   "Review.reviewRating.ratingValue"
+  ],
+  "G-REVIEW-SNIPPET-40": [
+   "Review.reviewRating.ratingValue"
+  ],
+  "G-REVIEW-SNIPPET-41": [
+   "Review.datePublished"
+  ],
+  "G-REVIEW-SNIPPET-42": [
+   "Review.reviewRating.bestRating"
+  ],
+  "G-REVIEW-SNIPPET-43": [
+   "Review.reviewRating.worstRating"
+  ],
+  "G-REVIEW-SNIPPET-46": [
+   "AggregateRating.ratingCount|reviewCount"
+  ],
+  "G-REVIEW-SNIPPET-47": [
+   "AggregateRating.ratingValue"
+  ],
+  "G-REVIEW-SNIPPET-49": [
+   "AggregateRating.ratingValue"
+  ],
+  "G-REVIEW-SNIPPET-50": [
+   "AggregateRating.bestRating"
+  ],
+  "G-REVIEW-SNIPPET-51": [
+   "AggregateRating.worstRating"
+  ],
+  "G-SHIPPING-POLICY-05": [
+   "ShippingService.shippingConditions"
+  ],
+  "G-SHIPPING-POLICY-17": [
+   "ShippingService.shippingConditions"
+  ],
+  "G-SHIPPING-POLICY-19": [
+   "ShippingService.shippingConditions"
+  ],
+  "G-SHIPPING-POLICY-21": [
+   "ShippingService.name",
+   "ShippingService.description"
+  ],
+  "G-SHIPPING-POLICY-22": [
+   "ShippingService.fulfillmentType"
+  ],
+  "G-SHIPPING-POLICY-23": [
+   "ShippingService.handlingTime"
+  ],
+  "G-SHIPPING-POLICY-24": [
+   "ShippingService.validForMemberTier"
+  ],
+  "G-SHIPPING-POLICY-27": [
+   "ServicePeriod.businessDays",
+   "ServicePeriod.duration",
+   "ServicePeriod.cutoffTime"
+  ],
+  "G-SHIPPING-POLICY-30": [
+   "ServicePeriod.duration.unitCode",
+   "ServicePeriod.duration.value|duration.maxValue"
+  ],
+  "G-SHIPPING-POLICY-31": [
+   "ServicePeriod.duration.value",
+   "ServicePeriod.duration.minValue",
+   "ServicePeriod.duration.maxValue"
+  ],
+  "G-SHIPPING-POLICY-32": [
+   "ServicePeriod.duration.unitCode"
+  ],
+  "G-SHIPPING-POLICY-35": [
+   "ShippingConditions.doesNotShip"
+  ],
+  "G-SHIPPING-POLICY-36": [
+   "ShippingConditions.numItems",
+   "ShippingConditions.orderValue",
+   "ShippingConditions.weight"
+  ],
+  "G-SHIPPING-POLICY-37": [
+   "ShippingConditions.shippingDestination",
+   "ShippingConditions.shippingOrigin"
+  ],
+  "G-SHIPPING-POLICY-38": [
+   "ShippingConditions.seasonalOverride"
+  ],
+  "G-SHIPPING-POLICY-39": [
+   "ShippingConditions.shippingRate"
+  ],
+  "G-SHIPPING-POLICY-41": [
+   "ShippingConditions.transitTime"
+  ],
+  "G-SHIPPING-POLICY-43": [
+   "DefinedRegion.addressCountry"
+  ],
+  "G-SHIPPING-POLICY-44": [
+   "DefinedRegion.addressRegion|postalCode",
+   "DefinedRegion.addressRegion"
+  ],
+  "G-SHIPPING-POLICY-47": [
+   "ServicePeriod.businessDays",
+   "ServicePeriod.duration"
+  ],
+  "G-SHIPPING-POLICY-48": [
+   "ServicePeriod.duration.unitCode",
+   "ServicePeriod.duration.value|duration.maxValue"
+  ],
+  "G-SHIPPING-POLICY-49": [
+   "ServicePeriod.duration.value",
+   "ServicePeriod.duration.minValue",
+   "ServicePeriod.duration.maxValue",
+   "ServicePeriod.duration.unitCode"
+  ],
+  "G-SHIPPING-POLICY-51": [
+   "ShippingConditions.weight.minValue|weight.maxValue",
+   "ShippingConditions.numItems.minValue|numItems.maxValue"
+  ],
+  "G-SHIPPING-POLICY-53": [
+   "ShippingConditions.weight.unitCode",
+   "ShippingConditions.numItems.unitCode"
+  ],
+  "G-SHIPPING-POLICY-54": [
+   "ShippingConditions.orderValue.currency",
+   "ShippingConditions.orderValue.minValue|orderValue.maxValue",
+   "ShippingConditions.shippingRate.currency"
+  ],
+  "G-SHIPPING-POLICY-59": [
+   "ShippingConditions.shippingRate.orderPercentage",
+   "ShippingConditions.shippingRate.weightPercentage"
+  ],
+  "G-SHIPPING-POLICY-60": [
+   "ShippingConditions.seasonalOverride.validFrom|seasonalOverride.validThrough"
+  ],
+  "G-SHIPPING-POLICY-70": [
+   "DefinedRegion.addressRegion"
+  ],
+  "G-SOFTWARE-APP-03": [
+   "SoftwareApplication.name",
+   "SoftwareApplication.offers.price",
+   "SoftwareApplication.aggregateRating|review"
+  ],
+  "G-SOFTWARE-APP-14": [
+   "SoftwareApplication.name",
+   "SoftwareApplication.offers.price",
+   "SoftwareApplication.aggregateRating|review"
+  ],
+  "G-SOFTWARE-APP-16": [
+   "SoftwareApplication.name"
+  ],
+  "G-SOFTWARE-APP-17": [
+   "SoftwareApplication.offers.price"
+  ],
+  "G-SOFTWARE-APP-19": [
+   "SoftwareApplication.aggregateRating|review"
+  ],
+  "G-SOFTWARE-APP-20": [
+   "SoftwareApplication.applicationCategory"
+  ],
+  "G-SOFTWARE-APP-21": [
+   "SoftwareApplication.operatingSystem"
+  ],
+  "G-SOFTWARE-APP-31": [
+   "SoftwareApplication.applicationCategory"
+  ],
+  "G-SPEAKABLE-13": [
+   "SpeakableSpecification.cssSelector|xPath"
+  ],
+  "G-SPEAKABLE-14": [
+   "SpeakableSpecification.cssSelector|xPath"
+  ],
+  "G-VACATION-RENTAL-04": [
+   "VacationRental.containsPlace",
+   "VacationRental.containsPlace.occupancy",
+   "VacationRental.containsPlace.occupancy.value",
+   "VacationRental.identifier",
+   "VacationRental.image",
+   "VacationRental.name",
+   "VacationRental.latitude|geo.latitude",
+   "VacationRental.longitude|geo.longitude"
+  ],
+  "G-VACATION-RENTAL-15": [
+   "VacationRental.containsPlace",
+   "VacationRental.containsPlace.occupancy",
+   "VacationRental.containsPlace.occupancy.value",
+   "VacationRental.identifier",
+   "VacationRental.image",
+   "VacationRental.name",
+   "VacationRental.latitude|geo.latitude",
+   "VacationRental.longitude|geo.longitude"
+  ],
+  "G-VACATION-RENTAL-17": [
+   "VacationRental.containsPlace"
+  ],
+  "G-VACATION-RENTAL-18": [
+   "VacationRental.containsPlace.occupancy",
+   "VacationRental.containsPlace.occupancy.value"
+  ],
+  "G-VACATION-RENTAL-19": [
+   "VacationRental.identifier"
+  ],
+  "G-VACATION-RENTAL-24": [
+   "VacationRental.latitude|geo.latitude",
+   "VacationRental.longitude|geo.longitude",
+   "VacationRental.latitude",
+   "VacationRental.geo.latitude",
+   "VacationRental.longitude",
+   "VacationRental.geo.longitude"
+  ],
+  "G-VACATION-RENTAL-25": [
+   "VacationRental.name"
+  ],
+  "G-VACATION-RENTAL-26": [
+   "VacationRental.additionalType"
+  ],
+  "G-VACATION-RENTAL-27": [
+   "VacationRental.address"
+  ],
+  "G-VACATION-RENTAL-29": [
+   "VacationRental.address.addressCountry",
+   "VacationRental.address.addressLocality",
+   "VacationRental.address.addressRegion",
+   "VacationRental.address.postalCode",
+   "VacationRental.address.streetAddress"
+  ],
+  "G-VACATION-RENTAL-30": [
+   "VacationRental.aggregateRating"
+  ],
+  "G-VACATION-RENTAL-31": [
+   "VacationRental.brand"
+  ],
+  "G-VACATION-RENTAL-32": [
+   "VacationRental.checkinTime",
+   "VacationRental.checkoutTime"
+  ],
+  "G-VACATION-RENTAL-33": [
+   "VacationRental.containsPlace.additionalType"
+  ],
+  "G-VACATION-RENTAL-34": [
+   "VacationRental.containsPlace.amenityFeature"
+  ],
+  "G-VACATION-RENTAL-39": [
+   "VacationRental.containsPlace.bed",
+   "VacationRental.containsPlace.bed.numberOfBeds",
+   "VacationRental.containsPlace.bed.typeOfBed"
+  ],
+  "G-VACATION-RENTAL-40": [
+   "VacationRental.containsPlace.floorSize",
+   "VacationRental.containsPlace.floorSize.unitCode"
+  ],
+  "G-VACATION-RENTAL-42": [
+   "VacationRental.containsPlace.numberOfBedrooms",
+   "VacationRental.containsPlace.numberOfRooms"
+  ],
+  "G-VACATION-RENTAL-43": [
+   "VacationRental.description"
+  ],
+  "G-VACATION-RENTAL-44": [
+   "VacationRental.knowsLanguage"
+  ],
+  "G-VACATION-RENTAL-45": [
+   "VacationRental.review"
+  ],
+  "G-VACATION-RENTAL-59": [
+   "VacationRental.containsPlace.floorSize.unitCode"
+  ],
+  "G-VACATION-RENTAL-61": [
+   "VacationRental.containsPlace.additionalType"
+  ],
+  "G-VIDEO-10": [
+   "VideoObject.name",
+   "VideoObject.thumbnailUrl",
+   "VideoObject.uploadDate"
+  ],
+  "G-VIDEO-37": [
+   "VideoObject.name",
+   "VideoObject.thumbnailUrl",
+   "VideoObject.uploadDate"
+  ],
+  "G-VIDEO-39": [
+   "VideoObject.name",
+   "VideoObject.thumbnailUrl",
+   "VideoObject.uploadDate"
+  ],
+  "G-VIDEO-40": [
+   "VideoObject.name"
+  ],
+  "G-VIDEO-42": [
+   "VideoObject.thumbnailUrl"
+  ],
+  "G-VIDEO-43": [
+   "VideoObject.uploadDate"
+  ],
+  "G-VIDEO-44": [
+   "VideoObject.uploadDate"
+  ],
+  "G-VIDEO-45": [
+   "VideoObject.contentUrl|embedUrl"
+  ],
+  "G-VIDEO-49": [
+   "VideoObject.creator|author"
+  ],
+  "G-VIDEO-52": [
+   "VideoObject.description"
+  ],
+  "G-VIDEO-54": [
+   "VideoObject.duration"
+  ],
+  "G-VIDEO-55": [
+   "VideoObject.embedUrl"
+  ],
+  "G-VIDEO-57": [
+   "VideoObject.expires"
+  ],
+  "G-VIDEO-62": [
+   "VideoObject.interactionStatistic"
+  ],
+  "G-VIDEO-68": [
+   "BroadcastEvent.isLiveBroadcast"
+  ],
+  "G-VIDEO-69": [
+   "BroadcastEvent.startDate",
+   "BroadcastEvent.endDate"
+  ],
+  "G-VIDEO-70": [
+   "Clip.name",
+   "Clip.startOffset",
+   "Clip.url"
+  ],
+  "G-VIDEO-72": [
+   "Clip.endOffset"
+  ],
+  "G-VIDEO-73": [
+   "SeekToAction.startOffset-input",
+   "SeekToAction.target"
+  ],
+  "G-VIDEO-75": [
+   "SeekToAction.startOffset-input"
+  ],
+  "G-VIDEO-76": [
+   "SeekToAction.target"
+  ]
+ },
+ "questions": {
+  "G-301-REDIRECTS-01": "Q-DUPLICATES-01",
+  "G-301-REDIRECTS-04": "Q-REDIRECTS-01",
+  "G-301-REDIRECTS-05": "Q-REDIRECTS-02",
+  "G-301-REDIRECTS-06": "Q-REDIRECTS-02",
+  "G-301-REDIRECTS-08": "Q-REDIRECTS-01",
+  "G-301-REDIRECTS-09": "Q-REDIRECTS-01",
+  "G-301-REDIRECTS-10": "Q-REDIRECTS-03",
+  "G-301-REDIRECTS-13": "Q-REDIRECTS-02",
+  "G-301-REDIRECTS-15": "Q-REDIRECTS-02",
+  "G-301-REDIRECTS-16": "Q-REDIRECTS-02",
+  "G-301-REDIRECTS-20": "Q-MOVE-01",
+  "G-301-REDIRECTS-22": "Q-REDIRECTS-01",
+  "G-AD-NETWORK-AND-TRANSLATION-01": "Q-ADNET-01",
+  "G-AD-NETWORK-AND-TRANSLATION-03": "Q-ADNET-01",
+  "G-AD-NETWORK-AND-TRANSLATION-04": "Q-ADNET-02",
+  "G-AD-NETWORK-AND-TRANSLATION-05": "Q-ADNET-02",
+  "G-AD-NETWORK-AND-TRANSLATION-06": "Q-ADNET-02",
+  "G-AD-NETWORK-AND-TRANSLATION-07": "Q-ADNET-02",
+  "G-AGGREGATOR-FEATURE-04": "Q-GSC-01",
+  "G-AGGREGATOR-FEATURE-05": "Q-FEATURE-02",
+  "G-AGGREGATOR-FEATURE-08": "Q-FEATURE-03",
+  "G-AGGREGATOR-FEATURE-09": "Q-FEATURE-02",
+  "G-AGGREGATOR-FEATURE-10": "Q-FEATURE-03",
+  "G-AGGREGATOR-FEATURE-11": "Q-FEATURE-04",
+  "G-AGGREGATOR-FEATURE-12": "Q-FEATURE-04",
+  "G-AGGREGATOR-FEATURE-13": "Q-FEATURE-04",
+  "G-AGGREGATOR-FEATURE-14": "Q-FEATURE-04",
+  "G-AGGREGATOR-FEATURE-15": "Q-FEATURE-03",
+  "G-AI-OPTIMIZATION-GUIDE-04": "Q-CONTENT-01",
+  "G-AI-OPTIMIZATION-GUIDE-05": "Q-CONTENT-01",
+  "G-AI-OPTIMIZATION-GUIDE-06": "Q-CONTENT-04",
+  "G-AI-OPTIMIZATION-GUIDE-07": "Q-CONTENT-02",
+  "G-AI-OPTIMIZATION-GUIDE-08": "Q-CONTENT-05",
+  "G-AI-OPTIMIZATION-GUIDE-09": "Q-SPAM-10",
+  "G-AI-OPTIMIZATION-GUIDE-10": "Q-AI-01",
+  "G-AI-OPTIMIZATION-GUIDE-11": "Q-CONTENT-07",
+  "G-AI-OPTIMIZATION-GUIDE-13": "Q-INDEX-01",
+  "G-AI-OPTIMIZATION-GUIDE-16": "Q-INDEX-01",
+  "G-AI-OPTIMIZATION-GUIDE-18": "Q-TECH-01",
+  "G-AI-OPTIMIZATION-GUIDE-19": "Q-JS-01",
+  "G-AI-OPTIMIZATION-GUIDE-20": "Q-UX-01",
+  "G-AI-OPTIMIZATION-GUIDE-28": "Q-LINKS-02",
+  "G-AI-OPTIMIZATION-GUIDE-35": "Q-TECH-01",
+  "G-AI-OPTIMIZATION-GUIDE-37": "Q-SPAM-06",
+  "G-AI-OPTIMIZATION-GUIDE-42": "Q-CONTENT-07",
+  "G-ALLOW-GOOGLE-AGENT-01": "Q-CRAWLERS-03",
+  "G-ALLOW-GOOGLE-AGENT-05": "Q-CRAWLERS-04",
+  "G-ALLOW-GOOGLE-AGENT-06": "Q-CRAWLERS-04",
+  "G-ALLOW-GOOGLE-AGENT-07": "Q-CRAWLERS-03",
+  "G-ALLOW-GOOGLE-AGENT-08": "Q-CRAWLERS-03",
+  "G-ALLOW-GOOGLE-AGENT-09": "Q-CRAWLERS-03",
+  "G-ALLOW-GOOGLE-AGENT-10": "Q-CRAWLERS-03",
+  "G-ALLOW-GOOGLE-AGENT-11": "Q-CRAWLERS-03",
+  "G-ALLOW-GOOGLE-AGENT-12": "Q-CRAWLERS-04",
+  "G-ALLOW-GOOGLE-AGENT-13": "Q-CRAWLERS-04",
+  "G-AMP-04": "Q-AMP-01",
+  "G-AMP-05": "Q-AMP-01",
+  "G-AMP-06": "Q-AMP-02",
+  "G-AMP-07": "Q-AMP-03",
+  "G-AMP-08": "Q-AMP-01",
+  "G-AMP-09": "Q-AMP-06",
+  "G-AMP-10": "Q-AMP-04",
+  "G-AMP-11": "Q-AMP-04",
+  "G-APIS-USER-AGENT-04": "Q-CRAWLERS-01",
+  "G-APIS-USER-AGENT-05": "Q-CRAWLERS-01",
+  "G-APPEARANCE-VIDEO-02": "Q-VIDEO-04",
+  "G-APPEARANCE-VIDEO-03": "Q-VIDEO-03",
+  "G-APPEARANCE-VIDEO-04": "Q-VIDEO-03",
+  "G-APPEARANCE-VIDEO-05": "Q-VIDEO-03",
+  "G-APPEARANCE-VIDEO-06": "Q-VIDEO-03",
+  "G-APPEARANCE-VIDEO-07": "Q-VIDEO-03",
+  "G-APPEARANCE-VIDEO-09": "Q-VIDEO-04",
+  "G-APPEARANCE-VIDEO-11": "Q-VIDEO-04",
+  "G-APPEARANCE-VIDEO-12": "Q-VIDEO-03",
+  "G-APPEARANCE-VIDEO-13": "Q-PAYWALL-02",
+  "G-APPEARANCE-VIDEO-14": "Q-VIDEO-06",
+  "G-APPEARANCE-VIDEO-15": "Q-VIDEO-02",
+  "G-APPEARANCE-VIDEO-16": "Q-VIDEO-05",
+  "G-APPEARANCE-VIDEO-17": "Q-VIDEO-06",
+  "G-APPEARANCE-VIDEO-18": "Q-VIDEO-02",
+  "G-APPEARANCE-VIDEO-20": "Q-VIDEO-04",
+  "G-APPEARANCE-VIDEO-23": "Q-VIDEO-04",
+  "G-APPEARANCE-VIDEO-28": "Q-VIDEO-08",
+  "G-APPEARANCE-VIDEO-30": "Q-VIDEO-07",
+  "G-APPEARANCE-VIDEO-31": "Q-VIDEO-07",
+  "G-APPEARANCE-VIDEO-32": "Q-VIDEO-06",
+  "G-APPEARANCE-VIDEO-35": "Q-VIDEO-07",
+  "G-APPEARANCE-VIDEO-36": "Q-VIDEO-06",
+  "G-APPEARANCE-VIDEO-37": "Q-VIDEO-06",
+  "G-APPEARANCE-VIDEO-38": "Q-VIDEO-06",
+  "G-APPEARANCE-VIDEO-39": "Q-VIDEO-06",
+  "G-APPEARANCE-VIDEO-40": "Q-VIDEO-06",
+  "G-APPEARANCE-VIDEO-41": "Q-VIDEO-07",
+  "G-APPEARANCE-VIDEO-42": "Q-VIDEO-07",
+  "G-APPEARANCE-VIDEO-44": "Q-VIDEO-02",
+  "G-APPEARANCE-VIDEO-53": "Q-VIDEO-02",
+  "G-APPEARANCE-VIDEO-55": "Q-VIDEO-02",
+  "G-APPEARANCE-VIDEO-56": "Q-VIDEO-02",
+  "G-APPEARANCE-VIDEO-57": "Q-VIDEO-07",
+  "G-APPEARANCE-VIDEO-58": "Q-VIDEO-08",
+  "G-APPEARANCE-VIDEO-61": "Q-VIDEO-01",
+  "G-APPEARANCE-VIDEO-65": "Q-VIDEO-09",
+  "G-APPEARANCE-VIDEO-66": "Q-VIDEO-09",
+  "G-APPEARANCE-VIDEO-67": "Q-VIDEO-09",
+  "G-APPEARANCE-VIDEO-70": "Q-VSITEMAP-05",
+  "G-APPEARANCE-VIDEO-71": "Q-VSITEMAP-05",
+  "G-APPEARANCE-VIDEO-73": "Q-EXPLICIT-02",
+  "G-ARTICLE-05": "Q-SD-ACCESS-01",
+  "G-ARTICLE-07": "Q-SD-ACCESS-01",
+  "G-ARTICLE-08": "Q-ARTICLE-01",
+  "G-ARTICLE-09": "Q-PAYWALL-02",
+  "G-ARTICLE-10": "Q-ARTICLE-02",
+  "G-ARTICLE-13": "Q-ARTICLE-04",
+  "G-ARTICLE-18": "Q-ARTICLE-05",
+  "G-ARTICLE-19": "Q-ARTICLE-05",
+  "G-ARTICLE-20": "Q-ARTICLE-05",
+  "G-ARTICLE-21": "Q-ARTICLE-05",
+  "G-ARTICLE-22": "Q-ARTICLE-05",
+  "G-ARTICLE-23": "Q-ARTICLE-03",
+  "G-ARTICLE-24": "Q-ARTICLE-03",
+  "G-ARTICLE-26": "Q-ARTICLE-03",
+  "G-ARTICLE-27": "Q-ARTICLE-03",
+  "G-ARTICLE-30": "Q-ARTICLE-06",
+  "G-ARTICLE-32": "Q-SD-ACCESS-01",
+  "G-ASK-GOOGLE-TO-RECRAWL-07": "Q-SITEMAP-03",
+  "G-AVOID-INTRUSIVE-INTERSTITIALS-01": "Q-POPUP-01",
+  "G-AVOID-INTRUSIVE-INTERSTITIALS-02": "Q-POPUP-01",
+  "G-AVOID-INTRUSIVE-INTERSTITIALS-03": "Q-POPUP-01",
+  "G-AVOID-INTRUSIVE-INTERSTITIALS-05": "Q-POPUP-01",
+  "G-AVOID-INTRUSIVE-INTERSTITIALS-06": "Q-POPUP-02",
+  "G-AVOID-INTRUSIVE-INTERSTITIALS-08": "Q-POPUP-02",
+  "G-AVOID-INTRUSIVE-INTERSTITIALS-09": "Q-POPUP-02",
+  "G-AVOID-INTRUSIVE-INTERSTITIALS-10": "Q-POPUP-03",
+  "G-BLOCK-INDEXING-07": "Q-INDEX-02",
+  "G-BOOK-03": "Q-BOOK-01",
+  "G-BOOK-12": "Q-BOOK-02",
+  "G-BOOK-13": "Q-BOOK-02",
+  "G-BOOK-25": "Q-BOOK-02",
+  "G-BREADCRUMB-04": "Q-SD-ACCESS-02",
+  "G-BREADCRUMB-07": "Q-SD-ACCESS-02",
+  "G-BREADCRUMB-08": "Q-BREADCRUMB-01",
+  "G-BREADCRUMB-10": "Q-BREADCRUMB-02",
+  "G-BREADCRUMB-13": "Q-BREADCRUMB-02",
+  "G-BREADCRUMB-20": "Q-BREADCRUMB-03",
+  "G-BUBBLE-CHART-ANALYSIS-07": "Q-PERF-01",
+  "G-BUBBLE-CHART-ANALYSIS-10": "Q-PERF-01",
+  "G-BUBBLE-CHART-ANALYSIS-11": "Q-PERF-01",
+  "G-BUBBLE-CHART-ANALYSIS-12": "Q-PERF-02",
+  "G-BUBBLE-CHART-ANALYSIS-13": "Q-PERF-01",
+  "G-BUBBLE-CHART-ANALYSIS-14": "Q-SNIPPET-01",
+  "G-BUBBLE-CHART-ANALYSIS-15": "Q-TITLE-03",
+  "G-BUBBLE-CHART-ANALYSIS-16": "Q-PERF-01",
+  "G-BUILD-SITEMAP-08": "Q-SITEMAP-02",
+  "G-BUILD-SITEMAP-10": "Q-SITEMAP-02",
+  "G-BUILD-SITEMAP-12": "Q-SITEMAP-01",
+  "G-BUILD-SITEMAP-13": "Q-MOBILE-07",
+  "G-BUILD-SITEMAP-18": "Q-DATES-01",
+  "G-BUILD-SITEMAP-24": "Q-SITEMAP-02",
+  "G-BUILD-SITEMAP-25": "Q-SITEMAP-02",
+  "G-BUILD-SITEMAP-26": "Q-SITEMAP-02",
+  "G-BUILD-SITEMAP-27": "Q-SITEMAP-01",
+  "G-BUILD-SITEMAP-28": "Q-DATES-01",
+  "G-BUILD-SITEMAP-29": "Q-SITEMAP-02",
+  "G-BUILD-SITEMAP-31": "Q-DATES-01",
+  "G-BUILD-SITEMAP-41": "Q-SITEMAP-04",
+  "G-CANONICALIZATION-06": "Q-LOCALE-01",
+  "G-CANONICALIZATION-TROUBLESHOOTING-04": "Q-CANON-01",
+  "G-CANONICALIZATION-TROUBLESHOOTING-05": "Q-CANON-02",
+  "G-CANONICALIZATION-TROUBLESHOOTING-08": "Q-CANON-02",
+  "G-CANONICALIZATION-TROUBLESHOOTING-09": "Q-CANON-01",
+  "G-CANONICALIZATION-TROUBLESHOOTING-11": "Q-CANON-03",
+  "G-CANONICALIZATION-TROUBLESHOOTING-13": "Q-SYNDICATION-01",
+  "G-CAROUSEL-01": "Q-CAROUSEL-02",
+  "G-CAROUSEL-05": "Q-SD-ACCESS-02",
+  "G-CAROUSEL-07": "Q-CAROUSEL-11",
+  "G-CAROUSEL-08": "Q-CAROUSEL-02",
+  "G-CAROUSEL-09": "Q-CAROUSEL-10",
+  "G-CAROUSEL-10": "Q-CAROUSEL-02",
+  "G-CAROUSEL-11": "Q-CAROUSEL-10",
+  "G-CAROUSEL-12": "Q-CAROUSEL-10",
+  "G-CAROUSEL-15": "Q-CAROUSEL-10",
+  "G-CAROUSEL-17": "Q-CAROUSEL-12",
+  "G-CAROUSEL-18": "Q-CAROUSEL-13",
+  "G-CAROUSEL-19": "Q-CAROUSEL-11",
+  "G-CAROUSEL-20": "Q-CAROUSEL-12",
+  "G-CAROUSEL-21": "Q-CAROUSEL-13",
+  "G-CAROUSEL-22": "Q-CAROUSEL-13",
+  "G-CAROUSEL-24": "Q-CAROUSEL-13",
+  "G-CAROUSEL-25": "Q-CAROUSEL-13",
+  "G-CAROUSEL-28": "Q-CAROUSEL-14",
+  "G-CAROUSEL-32": "Q-CAROUSEL-11",
+  "G-CAROUSELS-BETA-01": "Q-CAROUSEL-03",
+  "G-CAROUSELS-BETA-05": "Q-CAROUSEL-03",
+  "G-CAROUSELS-BETA-06": "Q-CAROUSEL-03",
+  "G-CAROUSELS-BETA-07": "Q-CAROUSEL-06",
+  "G-CAROUSELS-BETA-08": "Q-CAROUSEL-08",
+  "G-CAROUSELS-BETA-11": "Q-SD-ACCESS-02",
+  "G-CAROUSELS-BETA-14": "Q-SD-ACCESS-02",
+  "G-CAROUSELS-BETA-17": "Q-CAROUSEL-03",
+  "G-CAROUSELS-BETA-18": "Q-CAROUSEL-03",
+  "G-CAROUSELS-BETA-19": "Q-CAROUSEL-04",
+  "G-CAROUSELS-BETA-20": "Q-CAROUSEL-05",
+  "G-CAROUSELS-BETA-21": "Q-CAROUSEL-05",
+  "G-CAROUSELS-BETA-22": "Q-CAROUSEL-05",
+  "G-CAROUSELS-BETA-24": "Q-CAROUSEL-04",
+  "G-CAROUSELS-BETA-25": "Q-CAROUSEL-03",
+  "G-CAROUSELS-BETA-26": "Q-CAROUSEL-06",
+  "G-CAROUSELS-BETA-27": "Q-CAROUSEL-06",
+  "G-CAROUSELS-BETA-28": "Q-CAROUSEL-06",
+  "G-CAROUSELS-BETA-29": "Q-CAROUSEL-07",
+  "G-CAROUSELS-BETA-30": "Q-CAROUSEL-07",
+  "G-CAROUSELS-BETA-31": "Q-CAROUSEL-07",
+  "G-CAROUSELS-BETA-32": "Q-CAROUSEL-07",
+  "G-CAROUSELS-BETA-33": "Q-CAROUSEL-07",
+  "G-CAROUSELS-BETA-34": "Q-CAROUSEL-06",
+  "G-CAROUSELS-BETA-35": "Q-CAROUSEL-04",
+  "G-CAROUSELS-BETA-36": "Q-CAROUSEL-03",
+  "G-CAROUSELS-BETA-41": "Q-CAROUSEL-09",
+  "G-CAROUSELS-BETA-42": "Q-CAROUSEL-09",
+  "G-CAROUSELS-BETA-45": "Q-CAROUSEL-09",
+  "G-CAROUSELS-BETA-48": "Q-EVENT-01",
+  "G-CAROUSELS-BETA-49": "Q-EVENT-01",
+  "G-CAROUSELS-BETA-50": "Q-CAROUSEL-09",
+  "G-CAROUSELS-BETA-55": "Q-CAROUSEL-08",
+  "G-CAROUSELS-BETA-56": "Q-CAROUSEL-08",
+  "G-CHANGELOG-01": "Q-BOTS-01",
+  "G-CHANGELOG-03": "Q-BOTS-02",
+  "G-CHANGELOG-04": "Q-BOTS-02",
+  "G-CHANGELOG-05": "Q-BOTS-02",
+  "G-CHANGELOG-08": "Q-ROBOTS-03",
+  "G-COMBINE-SITEMAP-EXTENSIONS-01": "Q-SITEMAP-02",
+  "G-COMBINE-SITEMAP-EXTENSIONS-03": "Q-SITEMAP-02",
+  "G-COMBINE-SITEMAP-EXTENSIONS-04": "Q-SITEMAP-02",
+  "G-CONSOLIDATE-DUPLICATE-URLS-05": "Q-ROBOTS-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-07": "Q-CANONICAL-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-10": "Q-INDEX-02",
+  "G-CONSOLIDATE-DUPLICATE-URLS-11": "Q-MULTILINGUAL-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-12": "Q-CANONICAL-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-16": "Q-REDIRECTS-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-17": "Q-AMP-03",
+  "G-CONSOLIDATE-DUPLICATE-URLS-19": "Q-CANONICAL-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-20": "Q-CANONICAL-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-21": "Q-MOBILE-06",
+  "G-CONSOLIDATE-DUPLICATE-URLS-22": "Q-MULTILINGUAL-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-24": "Q-HEAD-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-28": "Q-CANONICAL-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-29": "Q-CANONICAL-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-31": "Q-DUPLICATES-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-32": "Q-DUPLICATES-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-36": "Q-HTTPS-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-37": "Q-SITEMAP-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-38": "Q-HTTPS-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-40": "Q-CANONICAL-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-42": "Q-HTTPS-01",
+  "G-CONSOLIDATE-DUPLICATE-URLS-43": "Q-MULTILINGUAL-01",
+  "G-CONTROL-WHAT-YOU-SHARE-07": "Q-INDEX-02",
+  "G-CORE-UPDATES-09": "Q-DROP-01",
+  "G-CORE-UPDATES-10": "Q-DROP-01",
+  "G-CORE-UPDATES-11": "Q-DROP-01",
+  "G-CORE-UPDATES-12": "Q-DROP-02",
+  "G-CORE-UPDATES-13": "Q-DROP-02",
+  "G-CORE-UPDATES-14": "Q-DROP-01",
+  "G-CORE-UPDATES-20": "Q-DROP-01",
+  "G-CORE-WEB-VITALS-06": "Q-TEST-01",
+  "G-COURSE-06": "Q-SD-ACCESS-02",
+  "G-COURSE-09": "Q-COURSE-02",
+  "G-COURSE-11": "Q-SD-ACCESS-02",
+  "G-COURSE-12": "Q-COURSE-01",
+  "G-COURSE-13": "Q-COURSE-01",
+  "G-COURSE-14": "Q-COURSE-01",
+  "G-COURSE-15": "Q-COURSE-02",
+  "G-COURSE-16": "Q-COURSE-02",
+  "G-COURSE-18": "Q-COURSE-03",
+  "G-COURSE-19": "Q-COURSE-03",
+  "G-COURSE-20": "Q-COURSE-03",
+  "G-COURSE-21": "Q-COURSE-03",
+  "G-COURSE-25": "Q-COURSE-04",
+  "G-COURSE-26": "Q-COURSE-04",
+  "G-COURSE-27": "Q-COURSE-04",
+  "G-CRAWL-BUDGET-12": "Q-CRAWL-02",
+  "G-CRAWL-BUDGET-13": "Q-CRAWL-02",
+  "G-CRAWL-BUDGET-14": "Q-CRAWL-02",
+  "G-CRAWL-BUDGET-15": "Q-CRAWL-03",
+  "G-CRAWL-BUDGET-16": "Q-CRAWL-03",
+  "G-CRAWL-BUDGET-17": "Q-STATUS-02",
+  "G-CRAWL-BUDGET-18": "Q-STATUS-03",
+  "G-CRAWL-BUDGET-22": "Q-SPEED-01",
+  "G-CRAWL-BUDGET-23": "Q-SPEED-01",
+  "G-CRAWL-BUDGET-24": "Q-CRAWL-04",
+  "G-CRAWL-BUDGET-25": "Q-CRAWL-07",
+  "G-CRAWLING-INDEX-FAQ-06": "Q-DOMAINS-03",
+  "G-CRAWLING-INDEX-FAQ-10": "Q-DOMAINS-01",
+  "G-CRAWLING-INDEX-FAQ-15": "Q-DOMAINS-02",
+  "G-CRAWLING-INDEX-FAQ-16": "Q-DOMAINS-04",
+  "G-CRAWLING-INDEX-FAQ-17": "Q-DOMAINS-01",
+  "G-CRAWLING-INDEXING-01": "Q-URLS-01",
+  "G-CRAWLING-INDEXING-03": "Q-JS-01",
+  "G-CRAWLING-INDEXING-04": "Q-DUPLICATES-01",
+  "G-CRAWLING-INDEXING-06": "Q-SITEMAP-01",
+  "G-CREATE-ROBOTS-TXT-03": "Q-ROBOTS-02",
+  "G-CREATE-ROBOTS-TXT-04": "Q-ROBOTS-02",
+  "G-CREATE-ROBOTS-TXT-05": "Q-ROBOTS-02",
+  "G-CREATE-ROBOTS-TXT-06": "Q-ROBOTS-02",
+  "G-CREATE-ROBOTS-TXT-07": "Q-ROBOTS-02",
+  "G-CREATE-ROBOTS-TXT-11": "Q-ROBOTS-02",
+  "G-CREATE-ROBOTS-TXT-12": "Q-ROBOTS-03",
+  "G-CREATE-ROBOTS-TXT-16": "Q-ROBOTS-03",
+  "G-CREATE-ROBOTS-TXT-17": "Q-ROBOTS-04",
+  "G-CREATE-ROBOTS-TXT-18": "Q-ROBOTS-03",
+  "G-CREATE-ROBOTS-TXT-19": "Q-ROBOTS-03",
+  "G-CREATE-ROBOTS-TXT-22": "Q-ROBOTS-05",
+  "G-CREATING-HELPFUL-CONTENT-02": "Q-TRUST-02",
+  "G-CREATING-HELPFUL-CONTENT-03": "Q-CONTENT-01",
+  "G-CREATING-HELPFUL-CONTENT-04": "Q-CONTENT-08",
+  "G-CREATING-HELPFUL-CONTENT-05": "Q-CONTENT-01",
+  "G-CREATING-HELPFUL-CONTENT-06": "Q-CONTENT-01",
+  "G-CREATING-HELPFUL-CONTENT-07": "Q-CONTENT-03",
+  "G-CREATING-HELPFUL-CONTENT-08": "Q-CONTENT-03",
+  "G-CREATING-HELPFUL-CONTENT-09": "Q-CONTENT-08",
+  "G-CREATING-HELPFUL-CONTENT-10": "Q-CONTENT-08",
+  "G-CREATING-HELPFUL-CONTENT-11": "Q-CONTENT-02",
+  "G-CREATING-HELPFUL-CONTENT-12": "Q-CONTENT-02",
+  "G-CREATING-HELPFUL-CONTENT-13": "Q-SPAM-10",
+  "G-CREATING-HELPFUL-CONTENT-14": "Q-TRUST-01",
+  "G-CREATING-HELPFUL-CONTENT-15": "Q-TRUST-01",
+  "G-CREATING-HELPFUL-CONTENT-16": "Q-TRUST-01",
+  "G-CREATING-HELPFUL-CONTENT-17": "Q-CONTENT-04",
+  "G-CREATING-HELPFUL-CONTENT-18": "Q-UX-01",
+  "G-CREATING-HELPFUL-CONTENT-19": "Q-CONTENT-07",
+  "G-CREATING-HELPFUL-CONTENT-20": "Q-CONTENT-01",
+  "G-CREATING-HELPFUL-CONTENT-21": "Q-CONTENT-07",
+  "G-CREATING-HELPFUL-CONTENT-22": "Q-CONTENT-08",
+  "G-CREATING-HELPFUL-CONTENT-23": "Q-CONTENT-07",
+  "G-CREATING-HELPFUL-CONTENT-24": "Q-SPAM-10",
+  "G-CREATING-HELPFUL-CONTENT-25": "Q-SPAM-10",
+  "G-CREATING-HELPFUL-CONTENT-26": "Q-CONTENT-01",
+  "G-CREATING-HELPFUL-CONTENT-27": "Q-CONTENT-07",
+  "G-CREATING-HELPFUL-CONTENT-28": "Q-CONTENT-08",
+  "G-CREATING-HELPFUL-CONTENT-29": "Q-CONTENT-08",
+  "G-CREATING-HELPFUL-CONTENT-30": "Q-CONTENT-07",
+  "G-CREATING-HELPFUL-CONTENT-31": "Q-CONTENT-03",
+  "G-CREATING-HELPFUL-CONTENT-32": "Q-DATES-01",
+  "G-CREATING-HELPFUL-CONTENT-33": "Q-DATES-01",
+  "G-CREATING-HELPFUL-CONTENT-42": "Q-CONTENT-04",
+  "G-CREATING-HELPFUL-CONTENT-43": "Q-TRUST-02",
+  "G-CREATING-HELPFUL-CONTENT-44": "Q-TRUST-01",
+  "G-CREATING-HELPFUL-CONTENT-45": "Q-TRUST-01",
+  "G-CREATING-HELPFUL-CONTENT-46": "Q-REVIEWS-01",
+  "G-CREATING-HELPFUL-CONTENT-47": "Q-AI-03",
+  "G-CREATING-HELPFUL-CONTENT-48": "Q-CONTENT-07",
+  "G-CREATING-HELPFUL-CONTENT-49": "Q-SPAM-10",
+  "G-CREATING-HELPFUL-CONTENT-50": "Q-CONTENT-04",
+  "G-DATASET-06": "Q-SD-ACCESS-03",
+  "G-DATASET-09": "Q-DATASET-01",
+  "G-DATASET-12": "Q-SD-ACCESS-03",
+  "G-DATASET-14": "Q-DATASET-02",
+  "G-DATASET-15": "Q-DATASET-02",
+  "G-DATASET-16": "Q-DATASET-02",
+  "G-DATASET-17": "Q-DATASET-03",
+  "G-DATASET-18": "Q-DATASET-03",
+  "G-DATASET-19": "Q-DATASET-03",
+  "G-DATASET-20": "Q-DATASET-04",
+  "G-DATASET-26": "Q-DATASET-04",
+  "G-DATASET-30": "Q-DATASET-05",
+  "G-DATASET-31": "Q-DATASET-05",
+  "G-DATASET-33": "Q-DATASET-03",
+  "G-DATASET-36": "Q-DATASET-06",
+  "G-DATASET-38": "Q-DATASET-06",
+  "G-DATASET-39": "Q-DATASET-06",
+  "G-DATASET-47": "Q-DATASET-07",
+  "G-DATASET-51": "Q-DATASET-08",
+  "G-DATASET-52": "Q-DATASET-08",
+  "G-DATASET-54": "Q-DATASET-08",
+  "G-DATASET-59": "Q-DATASET-09",
+  "G-DATASET-71": "Q-DATASET-10",
+  "G-DATASET-73": "Q-DATASET-02",
+  "G-DEBUG-08": "Q-TROUBLESHOOTING-01",
+  "G-DEBUG-09": "Q-TROUBLESHOOTING-01",
+  "G-DEBUGGING-SEARCH-TRAFFIC-DROPS-06": "Q-TRAFFIC-01",
+  "G-DEBUGGING-SEARCH-TRAFFIC-DROPS-14": "Q-TRAFFIC-02",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-05": "Q-SHOPURL-01",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-06": "Q-SHOPURL-01",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-07": "Q-PAGINATION-01",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-08": "Q-SHOPURL-01",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-09": "Q-SHOPURL-01",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-10": "Q-SHOPURL-01",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-11": "Q-SHOPURL-02",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-12": "Q-VARIANTS-02",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-13": "Q-VARIANTS-02",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-14": "Q-VARIANTS-02",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-15": "Q-SHOPURL-02",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-16": "Q-SHOPURL-03",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-17": "Q-SHOPURL-03",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-18": "Q-VARIANTS-02",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-19": "Q-SHOPNAV-01",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-21": "Q-SHOP-05",
+  "G-DESIGNING-A-URL-STRUCTURE-FOR-ECOMMERC-22": "Q-SHOP-05",
+  "G-DISCUSSION-FORUM-02": "Q-FORUM-02",
+  "G-DISCUSSION-FORUM-03": "Q-FORUM-03",
+  "G-DISCUSSION-FORUM-04": "Q-FORUM-03",
+  "G-DISCUSSION-FORUM-05": "Q-FORUM-03",
+  "G-DISCUSSION-FORUM-06": "Q-FORUM-04",
+  "G-DISCUSSION-FORUM-08": "Q-FORUM-04",
+  "G-DISCUSSION-FORUM-14": "Q-SD-ACCESS-01",
+  "G-DISCUSSION-FORUM-17": "Q-SD-ACCESS-01",
+  "G-DISCUSSION-FORUM-18": "Q-FORUM-01",
+  "G-DISCUSSION-FORUM-20": "Q-FORUM-01",
+  "G-DISCUSSION-FORUM-21": "Q-FORUM-01",
+  "G-DISCUSSION-FORUM-22": "Q-FORUM-02",
+  "G-DISCUSSION-FORUM-23": "Q-FORUM-05",
+  "G-DISCUSSION-FORUM-24": "Q-FORUM-05",
+  "G-DISCUSSION-FORUM-26": "Q-FORUM-09",
+  "G-DISCUSSION-FORUM-29": "Q-FORUM-06",
+  "G-DISCUSSION-FORUM-30": "Q-FORUM-09",
+  "G-DISCUSSION-FORUM-32": "Q-FORUM-03",
+  "G-DISCUSSION-FORUM-34": "Q-FORUM-08",
+  "G-DISCUSSION-FORUM-36": "Q-FORUM-08",
+  "G-DISCUSSION-FORUM-39": "Q-FORUM-07",
+  "G-DISCUSSION-FORUM-40": "Q-FORUM-07",
+  "G-DISCUSSION-FORUM-42": "Q-FORUM-07",
+  "G-DISCUSSION-FORUM-43": "Q-FORUM-07",
+  "G-DISCUSSION-FORUM-48": "Q-FORUM-08",
+  "G-DISCUSSION-FORUM-52": "Q-FORUM-06",
+  "G-DISCUSSION-FORUM-53": "Q-FORUM-09",
+  "G-DISCUSSION-FORUM-54": "Q-FORUM-03",
+  "G-DISCUSSION-FORUM-56": "Q-FORUM-08",
+  "G-DISCUSSION-FORUM-58": "Q-FORUM-08",
+  "G-DISCUSSION-FORUM-60": "Q-FORUM-07",
+  "G-DISCUSSION-FORUM-64": "Q-FORUM-08",
+  "G-DISCUSSION-FORUM-82": "Q-FORUM-01",
+  "G-DNS-NETWORK-ERRORS-04": "Q-DNS-01",
+  "G-DNS-NETWORK-ERRORS-05": "Q-DNS-01",
+  "G-DNS-NETWORK-ERRORS-07": "Q-DNS-01",
+  "G-DNS-NETWORK-ERRORS-08": "Q-DNS-01",
+  "G-DNS-NETWORK-ERRORS-09": "Q-DNS-01",
+  "G-DNS-NETWORK-ERRORS-10": "Q-DNS-01",
+  "G-DNS-NETWORK-ERRORS-12": "Q-DNS-01",
+  "G-DO-I-NEED-SEO-15": "Q-LINKS-02",
+  "G-DO-I-NEED-SEO-20": "Q-AGENCY-01",
+  "G-DO-I-NEED-SEO-21": "Q-AGENCY-01",
+  "G-DYNAMIC-RENDERING-01": "Q-JAVASCRIPT-01",
+  "G-DYNAMIC-RENDERING-02": "Q-JAVASCRIPT-01",
+  "G-DYNAMIC-RENDERING-06": "Q-JAVASCRIPT-01",
+  "G-DYNAMIC-RENDERING-08": "Q-JAVASCRIPT-01",
+  "G-ECOSYSTEM-CAROUSEL-03": "Q-GSC-01",
+  "G-ECOSYSTEM-CAROUSEL-04": "Q-FEATURE-06",
+  "G-ECOSYSTEM-CAROUSEL-05": "Q-FEATURE-06",
+  "G-ECOSYSTEM-CAROUSEL-06": "Q-FEATURE-06",
+  "G-ECOSYSTEM-CAROUSEL-09": "Q-FEATURE-06",
+  "G-EDUCATION-QA-02": "Q-QUIZ-01",
+  "G-EDUCATION-QA-08": "Q-SD-ACCESS-02",
+  "G-EDUCATION-QA-11": "Q-SD-ACCESS-02",
+  "G-EDUCATION-QA-12": "Q-QUIZ-02",
+  "G-EDUCATION-QA-13": "Q-QUIZ-02",
+  "G-EDUCATION-QA-14": "Q-QUIZ-03",
+  "G-EDUCATION-QA-15": "Q-SD-ACCESS-02",
+  "G-EDUCATION-QA-16": "Q-QUIZ-03",
+  "G-EDUCATION-QA-17": "Q-QUIZ-01",
+  "G-EDUCATION-QA-19": "Q-SD-ACCESS-02",
+  "G-EDUCATION-QA-20": "Q-QUIZ-03",
+  "G-EDUCATION-QA-21": "Q-QUIZ-04",
+  "G-EDUCATION-QA-27": "Q-QUIZ-06",
+  "G-EDUCATION-QA-30": "Q-QUIZ-05",
+  "G-EMPLOYER-RATING-01": "Q-EMPLOYER-01",
+  "G-EMPLOYER-RATING-02": "Q-EMPLOYER-01",
+  "G-EMPLOYER-RATING-03": "Q-JOBS-01",
+  "G-EMPLOYER-RATING-08": "Q-SD-ACCESS-03",
+  "G-EMPLOYER-RATING-11": "Q-SD-ACCESS-03",
+  "G-EMPLOYER-RATING-12": "Q-EMPRATING-01",
+  "G-EMPLOYER-RATING-13": "Q-EMPRATING-01",
+  "G-EMPLOYER-RATING-15": "Q-EMPRATING-02",
+  "G-EMPLOYER-RATING-16": "Q-EMPRATING-03",
+  "G-EMPLOYER-RATING-17": "Q-EMPRATING-03",
+  "G-ENABLE-WEB-STORIES-04": "Q-STORY-06",
+  "G-ENABLE-WEB-STORIES-05": "Q-STORY-05",
+  "G-ENABLE-WEB-STORIES-07": "Q-STORY-01",
+  "G-ENABLE-WEB-STORIES-08": "Q-STORY-02",
+  "G-ENABLE-WEB-STORIES-10": "Q-STORY-02",
+  "G-ENABLE-WEB-STORIES-12": "Q-STORY-04",
+  "G-ENABLE-WEB-STORIES-14": "Q-STORY-04",
+  "G-ENABLE-WEB-STORIES-17": "Q-STORY-06",
+  "G-ENHANCE-AMP-01": "Q-AMP-03",
+  "G-ENHANCE-AMP-03": "Q-AMP-02",
+  "G-ENHANCE-AMP-04": "Q-AMP-01",
+  "G-ENHANCE-AMP-05": "Q-AMP-06",
+  "G-ENHANCE-AMP-08": "Q-AMP-03",
+  "G-ENHANCE-AMP-09": "Q-AMP-01",
+  "G-ENHANCE-AMP-10": "Q-AMP-03",
+  "G-ENHANCE-AMP-11": "Q-AMP-06",
+  "G-ENHANCE-AMP-13": "Q-AMP-06",
+  "G-ENHANCE-AMP-14": "Q-AMP-01",
+  "G-ENHANCE-AMP-16": "Q-AMP-01",
+  "G-ENRICHED-SEARCH-RESULTS-03": "Q-SD-01",
+  "G-ENRICHED-SEARCH-RESULTS-06": "Q-SD-01",
+  "G-ENRICHED-SEARCH-RESULTS-09": "Q-SD-01",
+  "G-ENRICHED-SEARCH-RESULTS-11": "Q-SD-01",
+  "G-ESSENTIALS-03": "Q-INDEX-01",
+  "G-ESSENTIALS-04": "Q-SPAM-06",
+  "G-ESSENTIALS-05": "Q-CONTENT-01",
+  "G-ESSENTIALS-06": "Q-WORDS-01",
+  "G-ESSENTIALS-07": "Q-LINK-01",
+  "G-ESSENTIALS-09": "Q-FEATURE-01",
+  "G-ESSENTIALS-10": "Q-FEATURE-01",
+  "G-ESSENTIALS-11": "Q-INDEX-02",
+  "G-ESTABLISH-BUSINESS-DETAILS-01": "Q-LOCAL-01",
+  "G-ESTABLISH-BUSINESS-DETAILS-02": "Q-GSC-01",
+  "G-ESTABLISH-BUSINESS-DETAILS-10": "Q-FEATURE-07",
+  "G-EVENT-07": "Q-SD-ACCESS-02",
+  "G-EVENT-100": "Q-EVENT-17",
+  "G-EVENT-105": "Q-EVENT-02",
+  "G-EVENT-106": "Q-EVENT-14",
+  "G-EVENT-107": "Q-EVENT-01",
+  "G-EVENT-108": "Q-EVENT-11",
+  "G-EVENT-109": "Q-EVENT-10",
+  "G-EVENT-11": "Q-SD-POLICY-01",
+  "G-EVENT-110": "Q-EVENT-10",
+  "G-EVENT-12": "Q-EVENT-02",
+  "G-EVENT-13": "Q-EVENT-02",
+  "G-EVENT-14": "Q-EVENT-02",
+  "G-EVENT-15": "Q-EVENT-05",
+  "G-EVENT-16": "Q-EVENT-02",
+  "G-EVENT-17": "Q-EVENT-04",
+  "G-EVENT-18": "Q-EVENT-03",
+  "G-EVENT-19": "Q-EVENT-03",
+  "G-EVENT-20": "Q-EVENT-03",
+  "G-EVENT-21": "Q-EVENT-03",
+  "G-EVENT-22": "Q-EVENT-03",
+  "G-EVENT-23": "Q-EVENT-03",
+  "G-EVENT-24": "Q-EVENT-03",
+  "G-EVENT-25": "Q-EVENT-06",
+  "G-EVENT-27": "Q-EVENT-05",
+  "G-EVENT-28": "Q-EVENT-07",
+  "G-EVENT-29": "Q-EVENT-06",
+  "G-EVENT-30": "Q-EVENT-07",
+  "G-EVENT-31": "Q-EVENT-07",
+  "G-EVENT-35": "Q-EVENT-11",
+  "G-EVENT-36": "Q-EVENT-11",
+  "G-EVENT-37": "Q-EVENT-02",
+  "G-EVENT-39": "Q-EVENT-08",
+  "G-EVENT-40": "Q-EVENT-08",
+  "G-EVENT-41": "Q-EVENT-08",
+  "G-EVENT-42": "Q-EVENT-08",
+  "G-EVENT-43": "Q-EVENT-08",
+  "G-EVENT-45": "Q-EVENT-06",
+  "G-EVENT-47": "Q-EVENT-09",
+  "G-EVENT-48": "Q-EVENT-09",
+  "G-EVENT-53": "Q-EVENT-12",
+  "G-EVENT-54": "Q-EVENT-12",
+  "G-EVENT-55": "Q-EVENT-12",
+  "G-EVENT-56": "Q-EVENT-13",
+  "G-EVENT-58": "Q-EVENT-14",
+  "G-EVENT-59": "Q-EVENT-14",
+  "G-EVENT-60": "Q-EVENT-14",
+  "G-EVENT-61": "Q-EVENT-14",
+  "G-EVENT-62": "Q-EVENT-15",
+  "G-EVENT-64": "Q-EVENT-10",
+  "G-EVENT-65": "Q-EVENT-10",
+  "G-EVENT-66": "Q-EVENT-10",
+  "G-EVENT-67": "Q-EVENT-01",
+  "G-EVENT-70": "Q-EVENT-01",
+  "G-EVENT-71": "Q-EVENT-01",
+  "G-EVENT-75": "Q-EVENT-16",
+  "G-EVENT-76": "Q-EVENT-16",
+  "G-EVENT-77": "Q-EVENT-16",
+  "G-EVENT-82": "Q-EVENT-13",
+  "G-EVENT-83": "Q-EVENT-13",
+  "G-EVENT-84": "Q-EVENT-13",
+  "G-EVENT-93": "Q-EVENT-11",
+  "G-EVENT-94": "Q-EVENT-16",
+  "G-EVENT-95": "Q-EVENT-06",
+  "G-EVENT-96": "Q-EVENT-07",
+  "G-FACETED-NAVIGATION-02": "Q-FACET-01",
+  "G-FACETED-NAVIGATION-03": "Q-FACET-01",
+  "G-FACETED-NAVIGATION-09": "Q-FACET-01",
+  "G-FACETED-NAVIGATION-10": "Q-FACET-01",
+  "G-FACETED-NAVIGATION-11": "Q-FACET-02",
+  "G-FACETED-NAVIGATION-12": "Q-FACET-02",
+  "G-FACETED-NAVIGATION-13": "Q-FACET-03",
+  "G-FACTCHECK-07": "Q-SD-ACCESS-01",
+  "G-FACTCHECK-11": "Q-FACTCHECK-01",
+  "G-FACTCHECK-12": "Q-FACTCHECK-03",
+  "G-FACTCHECK-13": "Q-FACTCHECK-03",
+  "G-FACTCHECK-14": "Q-FACTCHECK-01",
+  "G-FACTCHECK-15": "Q-FACTCHECK-01",
+  "G-FACTCHECK-16": "Q-FACTCHECK-01",
+  "G-FACTCHECK-17": "Q-FACTCHECK-03",
+  "G-FACTCHECK-18": "Q-FACTCHECK-04",
+  "G-FACTCHECK-19": "Q-FACTCHECK-04",
+  "G-FACTCHECK-20": "Q-FACTCHECK-05",
+  "G-FACTCHECK-21": "Q-FACTCHECK-03",
+  "G-FACTCHECK-22": "Q-FACTCHECK-02",
+  "G-FACTCHECK-23": "Q-FACTCHECK-02",
+  "G-FACTCHECK-27": "Q-FACTCHECK-06",
+  "G-FACTCHECK-30": "Q-FACTCHECK-07",
+  "G-FACTCHECK-32": "Q-FACTCHECK-06",
+  "G-FACTCHECK-34": "Q-FACTCHECK-10",
+  "G-FACTCHECK-35": "Q-FACTCHECK-10",
+  "G-FACTCHECK-37": "Q-FACTCHECK-11",
+  "G-FACTCHECK-38": "Q-FACTCHECK-11",
+  "G-FACTCHECK-39": "Q-FACTCHECK-12",
+  "G-FACTCHECK-40": "Q-FACTCHECK-12",
+  "G-FACTCHECK-41": "Q-FACTCHECK-12",
+  "G-FACTCHECK-42": "Q-FACTCHECK-12",
+  "G-FACTCHECK-44": "Q-FACTCHECK-11",
+  "G-FACTCHECK-46": "Q-FACTCHECK-09",
+  "G-FACTCHECK-47": "Q-FACTCHECK-08",
+  "G-FACTCHECK-48": "Q-FACTCHECK-09",
+  "G-FACTCHECK-49": "Q-FACTCHECK-08",
+  "G-FACTCHECK-50": "Q-FACTCHECK-08",
+  "G-FACTCHECK-64": "Q-FACTCHECK-08",
+  "G-FACTCHECK-65": "Q-FACTCHECK-08",
+  "G-FACTCHECK-66": "Q-FACTCHECK-08",
+  "G-FAVICON-IN-SEARCH-02": "Q-FAVICON-01",
+  "G-FAVICON-IN-SEARCH-07": "Q-FAVICON-01",
+  "G-FAVICON-IN-SEARCH-10": "Q-FAVICON-01",
+  "G-FAVICON-IN-SEARCH-11": "Q-FAVICON-01",
+  "G-FAVICON-IN-SEARCH-14": "Q-FAVICON-01",
+  "G-FAVICON-IN-SEARCH-15": "Q-FAVICON-01",
+  "G-FAVICON-IN-SEARCH-16": "Q-FAVICON-01",
+  "G-FAVORITES-03": "Q-GSC-01",
+  "G-FAVORITES-04": "Q-FAVORITES-01",
+  "G-FAVORITES-05": "Q-FAVORITES-01",
+  "G-FAVORITES-07": "Q-FAVORITES-02",
+  "G-FAVORITES-14": "Q-FAVORITES-02",
+  "G-FAVORITES-17": "Q-FAVORITES-01",
+  "G-FEATURED-SNIPPETS-11": "Q-REMOVE-02",
+  "G-FIX-SEARCH-JAVASCRIPT-04": "Q-JAVASCRIPT-06",
+  "G-FIX-SEARCH-JAVASCRIPT-05": "Q-STATUS-01",
+  "G-FIX-SEARCH-JAVASCRIPT-07": "Q-JAVASCRIPT-02",
+  "G-FIX-SEARCH-JAVASCRIPT-08": "Q-JS-02",
+  "G-FIX-SEARCH-JAVASCRIPT-09": "Q-JS-02",
+  "G-FIX-SEARCH-JAVASCRIPT-10": "Q-JAVASCRIPT-02",
+  "G-FIX-SEARCH-JAVASCRIPT-11": "Q-JAVASCRIPT-04",
+  "G-FIX-SEARCH-JAVASCRIPT-12": "Q-JAVASCRIPT-03",
+  "G-FIX-SEARCH-JAVASCRIPT-13": "Q-JAVASCRIPT-03",
+  "G-FIX-SEARCH-JAVASCRIPT-14": "Q-JAVASCRIPT-05",
+  "G-FIX-SEARCH-JAVASCRIPT-15": "Q-JAVASCRIPT-05",
+  "G-FIX-SEARCH-JAVASCRIPT-16": "Q-PAYWALL-01",
+  "G-FIX-SEARCH-JAVASCRIPT-19": "Q-JAVASCRIPT-06",
+  "G-FLEXIBLE-SAMPLING-02": "Q-PAYWALL-03",
+  "G-FLEXIBLE-SAMPLING-03": "Q-PAYWALL-03",
+  "G-FLEXIBLE-SAMPLING-04": "Q-PAYWALL-03",
+  "G-FLEXIBLE-SAMPLING-06": "Q-PAYWALL-03",
+  "G-FLEXIBLE-SAMPLING-07": "Q-PAYWALL-03",
+  "G-FLEXIBLE-SAMPLING-08": "Q-PAYWALL-01",
+  "G-FLEXIBLE-SAMPLING-09": "Q-PAYWALL-03",
+  "G-FLEXIBLE-SAMPLING-11": "Q-PAYWALL-01",
+  "G-FLEXIBLE-SAMPLING-12": "Q-PAYWALL-01",
+  "G-GEN-AI-ATTRIBUTION-FACTUALITY-11": "Q-INDEX-01",
+  "G-GEN-AI-ATTRIBUTION-FACTUALITY-12": "Q-GSC-01",
+  "G-GEN-AI-ATTRIBUTION-FACTUALITY-13": "Q-CONTENT-07",
+  "G-GEN-AI-ATTRIBUTION-FACTUALITY-14": "Q-CONTENT-06",
+  "G-GEN-AI-ATTRIBUTION-FACTUALITY-15": "Q-TRUST-01",
+  "G-GEN-AI-ATTRIBUTION-FACTUALITY-16": "Q-CONTENT-04",
+  "G-GEN-AI-ATTRIBUTION-FACTUALITY-17": "Q-DATES-01",
+  "G-GEN-AI-ATTRIBUTION-FACTUALITY-21": "Q-AI-05",
+  "G-GEN-AI-ATTRIBUTION-FACTUALITY-23": "Q-SYNDICATION-01",
+  "G-GEN-AI-CONTROLS-13": "Q-GSC-01",
+  "G-GEN-AI-CONTROLS-18": "Q-REMOVE-01",
+  "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-02": "Q-PRODUCT-01",
+  "G-GENERATE-STRUCTURED-DATA-WITH-JAVASCRI-04": "Q-JAVASCRIPT-STRUCTURED-DATA-01",
+  "G-GET-ON-GOOGLE-03": "Q-PROMO-01",
+  "G-GET-ON-GOOGLE-04": "Q-LINKS-02",
+  "G-GET-ON-GOOGLE-07": "Q-CONTENT-06",
+  "G-GET-ON-GOOGLE-09": "Q-INDEX-01",
+  "G-GET-ON-GOOGLE-11": "Q-SPAM-06",
+  "G-GET-ON-GOOGLE-12": "Q-CONTENT-01",
+  "G-GET-ON-GOOGLE-13": "Q-LOCAL-01",
+  "G-GET-ON-GOOGLE-14": "Q-MOBILE-01",
+  "G-GET-ON-GOOGLE-19": "Q-PROMO-01",
+  "G-GET-STARTED-02": "Q-DUPLICATES-01",
+  "G-GET-STARTED-03": "Q-INDEX-03",
+  "G-GET-STARTED-06": "Q-INDEX-02",
+  "G-GET-STARTED-07": "Q-CRAWL-02",
+  "G-GET-STARTED-08": "Q-INDEX-02",
+  "G-GET-STARTED-09": "Q-SITEMAP-01",
+  "G-GET-STARTED-11": "Q-HREFLANG-01",
+  "G-GET-STARTED-12": "Q-HREFLANG-01",
+  "G-GET-STARTED-13": "Q-LOCALE-03",
+  "G-GET-STARTED-14": "Q-REDIRECTS-01",
+  "G-GET-STARTED-15": "Q-REDIRECTS-01",
+  "G-GET-STARTED-17": "Q-STATUS-01",
+  "G-GET-STARTED-18": "Q-MOVE-02",
+  "G-GET-STARTED-19": "Q-LINK-01",
+  "G-GET-STARTED-20": "Q-LINKS-01",
+  "G-GET-STARTED-21": "Q-INDEX-04",
+  "G-GET-STARTED-22": "Q-JS-01",
+  "G-GET-STARTED-23": "Q-PAGINATION-01",
+  "G-GET-STARTED-24": "Q-PAGINATION-01",
+  "G-GET-STARTED-25": "Q-INDEX-03",
+  "G-GET-STARTED-26": "Q-CONTENT-06",
+  "G-GET-STARTED-29": "Q-CONTENT-06",
+  "G-GET-STARTED-30": "Q-FEATURE-01",
+  "G-GET-STARTED-32": "Q-SPAM-06",
+  "G-GET-STARTED-33": "Q-VIDEO-04",
+  "G-GET-STARTED-34": "Q-IMAGES-01",
+  "G-GET-STARTED-37": "Q-KIDS-01",
+  "G-GET-STARTED-38": "Q-EXPLICIT-02",
+  "G-GET-STARTED-40": "Q-NEWS-01",
+  "G-GET-STARTED-41": "Q-NEWS-03",
+  "G-GET-STARTED-43": "Q-PAYWALL-02",
+  "G-GET-STARTED-45": "Q-FEATURE-05",
+  "G-GET-STARTED-47": "Q-FEATURE-01",
+  "G-GET-STARTED-48": "Q-UX-01",
+  "G-GET-STARTED-51": "Q-MOBILE-01",
+  "G-GET-STARTED-52": "Q-FEATURE-01",
+  "G-GET-STARTED-55": "Q-TITLE-02",
+  "G-GET-STARTED-58": "Q-FEATURE-05",
+  "G-GET-STARTED-DEVELOPERS-01": "Q-UX-01",
+  "G-GET-STARTED-DEVELOPERS-05": "Q-LINK-01",
+  "G-GET-STARTED-DEVELOPERS-07": "Q-LINKS-04",
+  "G-GET-STARTED-DEVELOPERS-08": "Q-SITEMAP-01",
+  "G-GET-STARTED-DEVELOPERS-09": "Q-JS-02",
+  "G-GET-STARTED-DEVELOPERS-10": "Q-JS-01",
+  "G-GET-STARTED-DEVELOPERS-11": "Q-SITEMAP-01",
+  "G-GET-STARTED-DEVELOPERS-13": "Q-TROUBLESHOOTING-01",
+  "G-GET-STARTED-DEVELOPERS-15": "Q-CONTENT-06",
+  "G-GET-STARTED-DEVELOPERS-16": "Q-TITLE-02",
+  "G-GET-STARTED-DEVELOPERS-18": "Q-TITLE-02",
+  "G-GET-STARTED-DEVELOPERS-20": "Q-CONTENT-06",
+  "G-GET-STARTED-DEVELOPERS-21": "Q-CONTENT-06",
+  "G-GET-STARTED-DEVELOPERS-29": "Q-INDEX-02",
+  "G-GET-STARTED-DEVELOPERS-31": "Q-INDEX-02",
+  "G-GET-STARTED-DEVELOPERS-32": "Q-INDEX-01",
+  "G-GET-STARTED-DEVELOPERS-33": "Q-INDEX-01",
+  "G-GOOGLE-ANALYTICS-SEARCH-CONSOLE-15": "Q-ANALYTICS-01",
+  "G-GOOGLE-COMMON-CRAWLERS-04": "Q-CRAWLERS-02",
+  "G-GOOGLE-COMMON-CRAWLERS-16": "Q-CRAWLERS-02",
+  "G-GOOGLE-DISCOVER-01": "Q-DISCOVER-01",
+  "G-GOOGLE-DISCOVER-05": "Q-DISCOVER-01",
+  "G-GOOGLE-DISCOVER-06": "Q-CONTENT-03",
+  "G-GOOGLE-DISCOVER-07": "Q-CONTENT-03",
+  "G-GOOGLE-DISCOVER-08": "Q-CONTENT-03",
+  "G-GOOGLE-DISCOVER-09": "Q-DISCOVER-01",
+  "G-GOOGLE-DISCOVER-10": "Q-DISCOVER-02",
+  "G-GOOGLE-DISCOVER-11": "Q-DISCOVER-02",
+  "G-GOOGLE-DISCOVER-12": "Q-DISCOVER-02",
+  "G-GOOGLE-DISCOVER-13": "Q-DISCOVER-02",
+  "G-GOOGLE-DISCOVER-14": "Q-DISCOVER-02",
+  "G-GOOGLE-DISCOVER-15": "Q-DISCOVER-04",
+  "G-GOOGLE-DISCOVER-16": "Q-DISCOVER-03",
+  "G-GOOGLE-DISCOVER-17": "Q-DISCOVER-03",
+  "G-GOOGLE-DISCOVER-18": "Q-DISCOVER-03",
+  "G-GOOGLE-DISCOVER-19": "Q-UX-01",
+  "G-GOOGLE-DISCOVER-26": "Q-DISCOVER-02",
+  "G-GOOGLE-EXTENDED-06": "Q-CRAWL-01",
+  "G-GOOGLE-IMAGES-01": "Q-IMG-01",
+  "G-GOOGLE-IMAGES-02": "Q-IMG-01",
+  "G-GOOGLE-IMAGES-07": "Q-IMG-01",
+  "G-GOOGLE-IMAGES-08": "Q-IMG-01",
+  "G-GOOGLE-IMAGES-12": "Q-IMAGES-01",
+  "G-GOOGLE-IMAGES-13": "Q-IMG-02",
+  "G-GOOGLE-IMAGES-14": "Q-TEST-01",
+  "G-GOOGLE-IMAGES-16": "Q-IMG-03",
+  "G-GOOGLE-IMAGES-17": "Q-IMG-03",
+  "G-GOOGLE-IMAGES-18": "Q-IMG-03",
+  "G-GOOGLE-IMAGES-19": "Q-IMG-03",
+  "G-GOOGLE-IMAGES-20": "Q-TITLE-01",
+  "G-GOOGLE-IMAGES-21": "Q-SD-01",
+  "G-GOOGLE-IMAGES-23": "Q-IMAGES-01",
+  "G-GOOGLE-IMAGES-24": "Q-IMG-04",
+  "G-GOOGLE-IMAGES-26": "Q-IMG-04",
+  "G-GOOGLE-IMAGES-28": "Q-IMAGES-01",
+  "G-GOOGLE-IMAGES-29": "Q-IMAGES-01",
+  "G-GOOGLE-IMAGES-30": "Q-IMAGES-01",
+  "G-GOOGLE-IMAGES-31": "Q-TEST-01",
+  "G-GOOGLE-IMAGES-32": "Q-IMAGES-02",
+  "G-GOOGLE-IMAGES-35": "Q-EXPLICIT-02",
+  "G-GOOGLE-SPECIAL-CASE-CRAWLERS-03": "Q-CRAWLERS-02",
+  "G-GOOGLE-USER-TRIGGERED-FETCHERS-03": "Q-CRAWLERS-02",
+  "G-GOOGLEBOT-17": "Q-BOTS-01",
+  "G-GUIDELINES-12": "Q-EXPLICIT-03",
+  "G-GUIDELINES-13": "Q-EXPLICIT-03",
+  "G-GUIDELINES-14": "Q-EXPLICIT-01",
+  "G-GUIDELINES-20": "Q-EXPLICIT-01",
+  "G-GUIDELINES-23": "Q-EXPLICIT-02",
+  "G-GUIDELINES-27": "Q-EXPLICIT-02",
+  "G-GUIDELINES-29": "Q-EXPLICIT-02",
+  "G-GUIDELINES-30": "Q-EXPLICIT-02",
+  "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--02": "Q-SHOPNAV-01",
+  "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--03": "Q-SHOPNAV-01",
+  "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--04": "Q-SHOP-01",
+  "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--06": "Q-SHOPNAV-01",
+  "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--07": "Q-SHOPNAV-01",
+  "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--08": "Q-SHOPNAV-01",
+  "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--10": "Q-SHOPNAV-02",
+  "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--11": "Q-SHOP-02",
+  "G-HELP-GOOGLE-UNDERSTAND-YOUR-ECOMMERCE--12": "Q-SHOPNAV-01",
+  "G-HOW-TO-LAUNCH-AN-ECOMMERCE-WEBSITE-04": "Q-LAUNCH-01",
+  "G-HOW-TO-LAUNCH-AN-ECOMMERCE-WEBSITE-16": "Q-LAUNCH-01",
+  "G-HOW-TO-LAUNCH-AN-ECOMMERCE-WEBSITE-17": "Q-LAUNCH-01",
+  "G-HOW-TO-LAUNCH-AN-ECOMMERCE-WEBSITE-19": "Q-LAUNCH-01",
+  "G-HTTP-STATUS-CODES-13": "Q-REDIRECTS-01",
+  "G-HTTP-STATUS-CODES-16": "Q-CRAWL-06",
+  "G-IDENTIFY-GOOGLE-SEARCH-TRAFFIC-06": "Q-ANALYTICS-02",
+  "G-IDENTIFY-GOOGLE-SEARCH-TRAFFIC-11": "Q-ANALYTICS-02",
+  "G-IDENTIFY-GOOGLE-SEARCH-TRAFFIC-12": "Q-ANALYTICS-02",
+  "G-IMAGE-LICENSE-METADATA-03": "Q-IMGLIC-01",
+  "G-IMAGE-LICENSE-METADATA-04": "Q-IMGLIC-01",
+  "G-IMAGE-LICENSE-METADATA-05": "Q-IMGLIC-02",
+  "G-IMAGE-LICENSE-METADATA-06": "Q-IMGLIC-02",
+  "G-IMAGE-LICENSE-METADATA-08": "Q-IMGLIC-03",
+  "G-IMAGE-LICENSE-METADATA-10": "Q-IMGLIC-03",
+  "G-IMAGE-LICENSE-METADATA-12": "Q-IMGLIC-03",
+  "G-IMAGE-LICENSE-METADATA-13": "Q-IMGLIC-04",
+  "G-IMAGE-LICENSE-METADATA-14": "Q-IMGLIC-02",
+  "G-IMAGE-LICENSE-METADATA-17": "Q-IMGLIC-01",
+  "G-IMAGE-LICENSE-METADATA-20": "Q-IMGLIC-04",
+  "G-IMAGE-LICENSE-METADATA-21": "Q-IMGLIC-04",
+  "G-IMAGE-LICENSE-METADATA-22": "Q-IMGLIC-04",
+  "G-IMAGE-LICENSE-METADATA-30": "Q-IMGLIC-05",
+  "G-IMAGE-LICENSE-METADATA-31": "Q-IMGLIC-05",
+  "G-IMAGE-LICENSE-METADATA-33": "Q-IMGLIC-06",
+  "G-IMAGE-LICENSE-METADATA-34": "Q-IMGLIC-06",
+  "G-IMAGE-LICENSE-METADATA-35": "Q-IMGLIC-06",
+  "G-IMAGE-LICENSE-METADATA-36": "Q-IMGLIC-05",
+  "G-IMAGE-LICENSE-METADATA-37": "Q-IMGLIC-06",
+  "G-IMAGE-LICENSE-METADATA-38": "Q-IMGLIC-05",
+  "G-IMAGE-LICENSE-METADATA-39": "Q-IMGLIC-05",
+  "G-IMAGE-LICENSE-METADATA-40": "Q-IMGLIC-07",
+  "G-IMAGE-LICENSE-METADATA-46": "Q-IMGLIC-06",
+  "G-IMAGE-LICENSE-METADATA-48": "Q-IMGLIC-02",
+  "G-IMAGE-SITEMAPS-02": "Q-IMG-05",
+  "G-IMAGE-SITEMAPS-03": "Q-IMG-05",
+  "G-IMAGE-SITEMAPS-04": "Q-IMG-05",
+  "G-IMAGE-SITEMAPS-05": "Q-IMG-05",
+  "G-INCLUDE-STRUCTURED-DATA-RELEVANT-TO-EC-05": "Q-ECOMMERCE-01",
+  "G-INCLUDE-STRUCTURED-DATA-RELEVANT-TO-EC-11": "Q-SHOP-01",
+  "G-INTERNATIONAL-01": "Q-HREFLANG-01",
+  "G-INTRO-02": "Q-REMOVE-01",
+  "G-INTRO-04": "Q-ROBOTS-01",
+  "G-INTRO-11": "Q-REMOVE-01",
+  "G-INTRO-12": "Q-ROBOTS-03",
+  "G-INTRO-14": "Q-REMOVE-01",
+  "G-INTRO-16": "Q-ROBOTS-01",
+  "G-INTRO-STRUCTURED-DATA-04": "Q-INTRO-STRUCTURED-DATA-01",
+  "G-INTRO-STRUCTURED-DATA-05": "Q-SD-03",
+  "G-INTRO-STRUCTURED-DATA-08": "Q-INTRO-STRUCTURED-DATA-03",
+  "G-INTRO-STRUCTURED-DATA-10": "Q-INTRO-STRUCTURED-DATA-02",
+  "G-INTRO-STRUCTURED-DATA-13": "Q-SD-POLICIES-08",
+  "G-INTRO-STRUCTURED-DATA-15": "Q-SD-03",
+  "G-JAVASCRIPT-SEO-BASICS-10": "Q-TITLE-02",
+  "G-JAVASCRIPT-SEO-BASICS-15": "Q-JAVASCRIPT-03",
+  "G-JAVASCRIPT-SEO-BASICS-16": "Q-JAVASCRIPT-03",
+  "G-JAVASCRIPT-SEO-BASICS-17": "Q-JAVASCRIPT-03",
+  "G-JAVASCRIPT-SEO-BASICS-18": "Q-STATUS-01",
+  "G-JAVASCRIPT-SEO-BASICS-20": "Q-STATUS-01",
+  "G-JAVASCRIPT-SEO-BASICS-22": "Q-JS-02",
+  "G-JAVASCRIPT-SEO-BASICS-23": "Q-JS-02",
+  "G-JAVASCRIPT-SEO-BASICS-28": "Q-INDEX-02",
+  "G-JAVASCRIPT-SEO-BASICS-29": "Q-JAVASCRIPT-04",
+  "G-JAVASCRIPT-SEO-BASICS-31": "Q-JAVASCRIPT-08",
+  "G-JAVASCRIPT-SEO-BASICS-33": "Q-JAVASCRIPT-05",
+  "G-JAVASCRIPT-SEO-BASICS-34": "Q-LAZY-01",
+  "G-JOB-POSTING-02": "Q-EMPLOYER-01",
+  "G-JOB-POSTING-03": "Q-JOB-POSTING-01",
+  "G-JOB-POSTING-04": "Q-JOB-POSTING-23",
+  "G-JOB-POSTING-06": "Q-JOB-POSTING-22",
+  "G-JOB-POSTING-09": "Q-JOB-POSTING-01",
+  "G-JOB-POSTING-100": "Q-JOB-POSTING-21",
+  "G-JOB-POSTING-104": "Q-JOB-POSTING-02",
+  "G-JOB-POSTING-105": "Q-JOB-POSTING-12",
+  "G-JOB-POSTING-107": "Q-JOB-POSTING-04",
+  "G-JOB-POSTING-108": "Q-JOB-POSTING-20",
+  "G-JOB-POSTING-109": "Q-JOB-POSTING-14",
+  "G-JOB-POSTING-118": "Q-JOB-POSTING-16",
+  "G-JOB-POSTING-122": "Q-JOB-POSTING-18",
+  "G-JOB-POSTING-13": "Q-JOB-POSTING-04",
+  "G-JOB-POSTING-130": "Q-JOB-POSTING-21",
+  "G-JOB-POSTING-14": "Q-JOB-POSTING-04",
+  "G-JOB-POSTING-16": "Q-JOBS-01",
+  "G-JOB-POSTING-18": "Q-JOB-POSTING-17",
+  "G-JOB-POSTING-20": "Q-JOB-POSTING-15",
+  "G-JOB-POSTING-23": "Q-JOB-POSTING-02",
+  "G-JOB-POSTING-24": "Q-JOB-POSTING-02",
+  "G-JOB-POSTING-25": "Q-JOBS-01",
+  "G-JOB-POSTING-26": "Q-JOB-POSTING-12",
+  "G-JOB-POSTING-28": "Q-JOB-POSTING-01",
+  "G-JOB-POSTING-30": "Q-JOB-POSTING-03",
+  "G-JOB-POSTING-31": "Q-JOB-POSTING-03",
+  "G-JOB-POSTING-33": "Q-JOB-POSTING-02",
+  "G-JOB-POSTING-34": "Q-JOB-POSTING-09",
+  "G-JOB-POSTING-35": "Q-JOB-POSTING-07",
+  "G-JOB-POSTING-36": "Q-JOB-POSTING-07",
+  "G-JOB-POSTING-37": "Q-JOB-POSTING-06",
+  "G-JOB-POSTING-38": "Q-JOB-POSTING-08",
+  "G-JOB-POSTING-39": "Q-JOB-POSTING-07",
+  "G-JOB-POSTING-40": "Q-JOB-POSTING-07",
+  "G-JOB-POSTING-41": "Q-JOB-POSTING-08",
+  "G-JOB-POSTING-42": "Q-JOB-POSTING-08",
+  "G-JOB-POSTING-44": "Q-JOB-POSTING-04",
+  "G-JOB-POSTING-45": "Q-JOB-POSTING-06",
+  "G-JOB-POSTING-46": "Q-JOB-POSTING-01",
+  "G-JOB-POSTING-47": "Q-JOB-POSTING-06",
+  "G-JOB-POSTING-48": "Q-JOB-POSTING-06",
+  "G-JOB-POSTING-49": "Q-JOB-POSTING-06",
+  "G-JOB-POSTING-50": "Q-JOB-POSTING-06",
+  "G-JOB-POSTING-51": "Q-JOB-POSTING-08",
+  "G-JOB-POSTING-52": "Q-JOB-POSTING-08",
+  "G-JOB-POSTING-55": "Q-JOB-POSTING-09",
+  "G-JOB-POSTING-56": "Q-JOB-POSTING-09",
+  "G-JOB-POSTING-57": "Q-JOB-POSTING-09",
+  "G-JOB-POSTING-60": "Q-JOB-POSTING-13",
+  "G-JOB-POSTING-61": "Q-JOB-POSTING-13",
+  "G-JOB-POSTING-63": "Q-JOB-POSTING-14",
+  "G-JOB-POSTING-66": "Q-JOB-POSTING-15",
+  "G-JOB-POSTING-67": "Q-JOB-POSTING-16",
+  "G-JOB-POSTING-68": "Q-JOB-POSTING-10",
+  "G-JOB-POSTING-69": "Q-JOB-POSTING-10",
+  "G-JOB-POSTING-70": "Q-JOB-POSTING-10",
+  "G-JOB-POSTING-71": "Q-JOB-POSTING-08",
+  "G-JOB-POSTING-72": "Q-JOB-POSTING-10",
+  "G-JOB-POSTING-73": "Q-JOB-POSTING-11",
+  "G-JOB-POSTING-74": "Q-JOB-POSTING-17",
+  "G-JOB-POSTING-75": "Q-JOB-POSTING-17",
+  "G-JOB-POSTING-76": "Q-JOB-POSTING-17",
+  "G-JOB-POSTING-78": "Q-JOB-POSTING-19",
+  "G-JOB-POSTING-80": "Q-JOB-POSTING-19",
+  "G-JOB-POSTING-82": "Q-JOB-POSTING-20",
+  "G-JOB-POSTING-85": "Q-JOB-POSTING-16",
+  "G-JOB-POSTING-86": "Q-JOB-POSTING-16",
+  "G-JOB-POSTING-87": "Q-JOB-POSTING-16",
+  "G-JOB-POSTING-88": "Q-JOB-POSTING-17",
+  "G-JOB-POSTING-90": "Q-JOB-POSTING-05",
+  "G-JOB-POSTING-91": "Q-JOB-POSTING-05",
+  "G-JOB-POSTING-92": "Q-JOB-POSTING-04",
+  "G-JOB-POSTING-95": "Q-JOB-POSTING-21",
+  "G-JOB-POSTING-97": "Q-JOB-POSTING-21",
+  "G-JOB-POSTING-99": "Q-JOB-POSTING-21",
+  "G-KEEP-REDACTED-INFORMATION-OUT-04": "Q-REDACT-02",
+  "G-KEEP-REDACTED-INFORMATION-OUT-05": "Q-REDACT-01",
+  "G-KEEP-REDACTED-INFORMATION-OUT-06": "Q-REDACT-01",
+  "G-KEEP-REDACTED-INFORMATION-OUT-07": "Q-REDACT-01",
+  "G-KEEP-REDACTED-INFORMATION-OUT-08": "Q-REDACT-01",
+  "G-KEEP-REDACTED-INFORMATION-OUT-09": "Q-REDACT-01",
+  "G-KEEP-REDACTED-INFORMATION-OUT-10": "Q-REDACT-02",
+  "G-KEEP-REDACTED-INFORMATION-OUT-11": "Q-REDACT-02",
+  "G-KEEP-REDACTED-INFORMATION-OUT-12": "Q-REDACT-02",
+  "G-KEEP-REDACTED-INFORMATION-OUT-13": "Q-REDACT-02",
+  "G-KEEP-REDACTED-INFORMATION-OUT-14": "Q-REDACT-03",
+  "G-KEEP-REDACTED-INFORMATION-OUT-15": "Q-REDACT-03",
+  "G-KEEP-REDACTED-INFORMATION-OUT-17": "Q-REDACT-04",
+  "G-KEEP-REDACTED-INFORMATION-OUT-19": "Q-REDACT-04",
+  "G-LARGE-SITEMAPS-03": "Q-SITEMAP-05",
+  "G-LARGE-SITEMAPS-05": "Q-SITEMAP-05",
+  "G-LARGE-SITEMAPS-07": "Q-SITEMAP-05",
+  "G-LARGE-SITEMAPS-08": "Q-SITEMAP-05",
+  "G-LARGE-SITEMAPS-11": "Q-SITEMAP-06",
+  "G-LAZY-LOADING-02": "Q-LAZY-01",
+  "G-LAZY-LOADING-03": "Q-LAZY-01",
+  "G-LAZY-LOADING-04": "Q-LAZY-01",
+  "G-LAZY-LOADING-05": "Q-LAZY-01",
+  "G-LAZY-LOADING-06": "Q-PAGINATION-01",
+  "G-LAZY-LOADING-07": "Q-PAGINATION-01",
+  "G-LAZY-LOADING-08": "Q-PAGINATION-01",
+  "G-LAZY-LOADING-09": "Q-PAGINATION-01",
+  "G-LAZY-LOADING-10": "Q-PAGINATION-01",
+  "G-LAZY-LOADING-11": "Q-LAZY-01",
+  "G-LINKS-CRAWLABLE-02": "Q-LINK-03",
+  "G-LINKS-CRAWLABLE-07": "Q-LINKS-04",
+  "G-LINKS-CRAWLABLE-08": "Q-LINK-03",
+  "G-LINKS-CRAWLABLE-09": "Q-LINKS-04",
+  "G-LINKS-CRAWLABLE-10": "Q-LINKS-04",
+  "G-LINKS-CRAWLABLE-11": "Q-LINKS-04",
+  "G-LINKS-CRAWLABLE-12": "Q-LINKS-04",
+  "G-LINKS-CRAWLABLE-13": "Q-LINKS-04",
+  "G-LINKS-CRAWLABLE-14": "Q-LINKS-04",
+  "G-LINKS-CRAWLABLE-16": "Q-LINKS-03",
+  "G-LINKS-CRAWLABLE-18": "Q-LINK-02",
+  "G-LINKS-CRAWLABLE-19": "Q-LINKS-01",
+  "G-LINKS-CRAWLABLE-20": "Q-LINKS-01",
+  "G-LINKS-CRAWLABLE-21": "Q-UGC-01",
+  "G-LINKS-CRAWLABLE-22": "Q-LINKS-04",
+  "G-LOCAL-BUSINESS-06": "Q-SD-ACCESS-03",
+  "G-LOCAL-BUSINESS-12": "Q-LOCAL-03",
+  "G-LOCAL-BUSINESS-13": "Q-LOCAL-03",
+  "G-LOCAL-BUSINESS-14": "Q-LOCAL-03",
+  "G-LOCAL-BUSINESS-15": "Q-LOCAL-04",
+  "G-LOCAL-BUSINESS-16": "Q-SD-ACCESS-03",
+  "G-LOCAL-BUSINESS-18": "Q-LOCAL-02",
+  "G-LOCAL-BUSINESS-19": "Q-LOCAL-02",
+  "G-LOCAL-BUSINESS-20": "Q-LOCAL-02",
+  "G-LOCAL-BUSINESS-21": "Q-LOCAL-02",
+  "G-LOCAL-BUSINESS-25": "Q-LOCAL-05",
+  "G-LOCAL-BUSINESS-27": "Q-LOCAL-04",
+  "G-LOCAL-BUSINESS-28": "Q-LOCAL-04",
+  "G-LOCAL-BUSINESS-39": "Q-LOCAL-05",
+  "G-LOCAL-BUSINESS-44": "Q-LOCAL-06",
+  "G-LOCAL-BUSINESS-45": "Q-LOCAL-07",
+  "G-LOCAL-BUSINESS-46": "Q-LOCAL-07",
+  "G-LOCAL-BUSINESS-47": "Q-LOCAL-08",
+  "G-LOCAL-BUSINESS-48": "Q-LOCAL-08",
+  "G-LOCAL-BUSINESS-49": "Q-LOCAL-08",
+  "G-LOCAL-BUSINESS-50": "Q-LOCAL-08",
+  "G-LOCAL-BUSINESS-51": "Q-LOCAL-07",
+  "G-LOCALE-ADAPTIVE-PAGES-03": "Q-LOCALE-03",
+  "G-LOCALE-ADAPTIVE-PAGES-05": "Q-LOCALE-03",
+  "G-LOCALE-ADAPTIVE-PAGES-08": "Q-LOCALE-03",
+  "G-LOCALIZED-VERSIONS-01": "Q-HREFLANG-01",
+  "G-LOCALIZED-VERSIONS-03": "Q-HREFLANG-01",
+  "G-LOCALIZED-VERSIONS-08": "Q-HREFLANG-02",
+  "G-LOCALIZED-VERSIONS-09": "Q-HREFLANG-02",
+  "G-LOCALIZED-VERSIONS-11": "Q-HREFLANG-03",
+  "G-LOCALIZED-VERSIONS-12": "Q-HREFLANG-02",
+  "G-LOCALIZED-VERSIONS-14": "Q-HREFLANG-02",
+  "G-LOCALIZED-VERSIONS-17": "Q-HREFLANG-02",
+  "G-LOCALIZED-VERSIONS-18": "Q-HREFLANG-04",
+  "G-LOCALIZED-VERSIONS-19": "Q-HREFLANG-04",
+  "G-LOCALIZED-VERSIONS-20": "Q-HREFLANG-03",
+  "G-LOCALIZED-VERSIONS-22": "Q-HREFLANG-04",
+  "G-LOCALIZED-VERSIONS-23": "Q-HREFLANG-04",
+  "G-LOCALIZED-VERSIONS-25": "Q-HREFLANG-05",
+  "G-LOCALIZED-VERSIONS-26": "Q-HREFLANG-05",
+  "G-LOCALIZED-VERSIONS-27": "Q-HREFLANG-05",
+  "G-LOCALIZED-VERSIONS-28": "Q-HREFLANG-05",
+  "G-LOCALIZED-VERSIONS-30": "Q-HREFLANG-05",
+  "G-LOCALIZED-VERSIONS-31": "Q-HREFLANG-05",
+  "G-LOCALIZED-VERSIONS-32": "Q-HREFLANG-03",
+  "G-LOCALIZED-VERSIONS-33": "Q-HREFLANG-03",
+  "G-LOCALIZED-VERSIONS-35": "Q-HREFLANG-03",
+  "G-LOCALIZED-VERSIONS-41": "Q-HREFLANG-02",
+  "G-LOCALIZED-VERSIONS-42": "Q-HREFLANG-03",
+  "G-LOCALIZED-VERSIONS-43": "Q-HREFLANG-03",
+  "G-LOCALIZED-VERSIONS-45": "Q-HREFLANG-01",
+  "G-LOYALTY-PROGRAM-03": "Q-LOYALTY-PROGRAM-02",
+  "G-LOYALTY-PROGRAM-09": "Q-SD-ACCESS-04",
+  "G-LOYALTY-PROGRAM-12": "Q-SD-POLICY-03",
+  "G-LOYALTY-PROGRAM-13": "Q-LOYALTY-PROGRAM-01",
+  "G-LOYALTY-PROGRAM-19": "Q-LOYALTY-PROGRAM-03",
+  "G-LOYALTY-PROGRAM-22": "Q-LOYALTY-PROGRAM-03",
+  "G-LOYALTY-PROGRAM-26": "Q-LOYALTY-PROGRAM-03",
+  "G-LOYALTY-PROGRAM-29": "Q-LOYALTY-PROGRAM-03",
+  "G-MALWARE-05": "Q-SECURITY-02",
+  "G-MALWARE-06": "Q-SOFTWARE-07",
+  "G-MALWARE-07": "Q-SOFTWARE-01",
+  "G-MALWARE-08": "Q-SOFTWARE-01",
+  "G-MALWARE-09": "Q-SOFTWARE-01",
+  "G-MALWARE-10": "Q-SOFTWARE-01",
+  "G-MALWARE-11": "Q-SOFTWARE-03",
+  "G-MALWARE-12": "Q-SOFTWARE-02",
+  "G-MALWARE-13": "Q-SOFTWARE-01",
+  "G-MALWARE-14": "Q-SOFTWARE-01",
+  "G-MALWARE-15": "Q-SOFTWARE-04",
+  "G-MALWARE-16": "Q-SOFTWARE-04",
+  "G-MALWARE-17": "Q-SOFTWARE-08",
+  "G-MALWARE-18": "Q-SOFTWARE-06",
+  "G-MALWARE-19": "Q-SOFTWARE-06",
+  "G-MALWARE-20": "Q-SOFTWARE-03",
+  "G-MALWARE-21": "Q-SOFTWARE-04",
+  "G-MALWARE-22": "Q-SOFTWARE-04",
+  "G-MALWARE-23": "Q-SOFTWARE-04",
+  "G-MALWARE-24": "Q-SOFTWARE-01",
+  "G-MALWARE-25": "Q-SOFTWARE-05",
+  "G-MALWARE-26": "Q-SOFTWARE-05",
+  "G-MALWARE-27": "Q-SOFTWARE-03",
+  "G-MALWARE-28": "Q-SOFTWARE-04",
+  "G-MALWARE-29": "Q-SOFTWARE-04",
+  "G-MALWARE-30": "Q-SOFTWARE-04",
+  "G-MALWARE-31": "Q-SOFTWARE-05",
+  "G-MALWARE-32": "Q-SOFTWARE-04",
+  "G-MALWARE-34": "Q-SOFTWARE-06",
+  "G-MALWARE-35": "Q-SOFTWARE-06",
+  "G-MALWARE-36": "Q-SOFTWARE-06",
+  "G-MALWARE-37": "Q-SOFTWARE-06",
+  "G-MALWARE-38": "Q-SOFTWARE-02",
+  "G-MALWARE-39": "Q-SOFTWARE-07",
+  "G-MALWARE-40": "Q-SOFTWARE-03",
+  "G-MALWARE-41": "Q-SOFTWARE-03",
+  "G-MALWARE-42": "Q-SOFTWARE-05",
+  "G-MALWARE-43": "Q-SOFTWARE-03",
+  "G-MALWARE-44": "Q-SOFTWARE-07",
+  "G-MALWARE-46": "Q-SOFTWARE-03",
+  "G-MALWARE-47": "Q-SOFTWARE-03",
+  "G-MALWARE-48": "Q-SOFTWARE-04",
+  "G-MANAGING-MULTI-REGIONAL-SITES-02": "Q-HREFLANG-01",
+  "G-MANAGING-MULTI-REGIONAL-SITES-03": "Q-HREFLANG-01",
+  "G-MANAGING-MULTI-REGIONAL-SITES-05": "Q-HREFLANG-01",
+  "G-MANAGING-MULTI-REGIONAL-SITES-07": "Q-LOCALE-04",
+  "G-MANAGING-MULTI-REGIONAL-SITES-08": "Q-LOCALE-04",
+  "G-MANAGING-MULTI-REGIONAL-SITES-09": "Q-LOCALE-04",
+  "G-MANAGING-MULTI-REGIONAL-SITES-11": "Q-LOCALE-05",
+  "G-MANAGING-MULTI-REGIONAL-SITES-12": "Q-LOCALE-05",
+  "G-MANAGING-MULTI-REGIONAL-SITES-14": "Q-LOCALE-02",
+  "G-MANAGING-MULTI-REGIONAL-SITES-16": "Q-LOCALE-02",
+  "G-MANAGING-MULTI-REGIONAL-SITES-17": "Q-LOCALE-05",
+  "G-MANAGING-MULTI-REGIONAL-SITES-18": "Q-LOCALE-03",
+  "G-MANAGING-MULTI-REGIONAL-SITES-19": "Q-HREFLANG-01",
+  "G-MANAGING-MULTI-REGIONAL-SITES-20": "Q-LOCALE-02",
+  "G-MANAGING-MULTI-REGIONAL-SITES-22": "Q-LOCALE-02",
+  "G-MANAGING-MULTI-REGIONAL-SITES-27": "Q-HREFLANG-01",
+  "G-MANAGING-MULTI-REGIONAL-SITES-29": "Q-LOCALE-01",
+  "G-MANAGING-MULTI-REGIONAL-SITES-30": "Q-LOCALE-02",
+  "G-MATH-SOLVERS-06": "Q-SD-ACCESS-03",
+  "G-MATH-SOLVERS-10": "Q-SD-ACCESS-03",
+  "G-MATH-SOLVERS-11": "Q-MATH-01",
+  "G-MATH-SOLVERS-12": "Q-SD-ACCESS-03",
+  "G-MATH-SOLVERS-13": "Q-MATH-02",
+  "G-MATH-SOLVERS-14": "Q-MATH-03",
+  "G-MATH-SOLVERS-15": "Q-MATH-03",
+  "G-MATH-SOLVERS-17": "Q-MATH-04",
+  "G-MATH-SOLVERS-18": "Q-MATH-05",
+  "G-MATH-SOLVERS-19": "Q-MATH-01",
+  "G-MATH-SOLVERS-22": "Q-MATH-06",
+  "G-MATH-SOLVERS-27": "Q-MATH-07",
+  "G-MATH-SOLVERS-29": "Q-MATH-01",
+  "G-MATH-SOLVERS-31": "Q-MATH-07",
+  "G-MERCHANT-LISTING-02": "Q-PRODUCT-11",
+  "G-MERCHANT-LISTING-07": "Q-SD-ACCESS-04",
+  "G-MERCHANT-LISTING-101": "Q-PRODUCT-15",
+  "G-MERCHANT-LISTING-102": "Q-PRODUCT-15",
+  "G-MERCHANT-LISTING-104": "Q-PRODUCT-15",
+  "G-MERCHANT-LISTING-107": "Q-PRODUCT-15",
+  "G-MERCHANT-LISTING-108": "Q-PRODUCT-28",
+  "G-MERCHANT-LISTING-11": "Q-PRODUCT-14",
+  "G-MERCHANT-LISTING-117": "Q-PRODUCT-23",
+  "G-MERCHANT-LISTING-119": "Q-PRODUCT-23",
+  "G-MERCHANT-LISTING-12": "Q-PRODUCT-14",
+  "G-MERCHANT-LISTING-127": "Q-PRODUCT-24",
+  "G-MERCHANT-LISTING-13": "Q-PRODUCT-15",
+  "G-MERCHANT-LISTING-130": "Q-PRODUCT-24",
+  "G-MERCHANT-LISTING-132": "Q-PRODUCT-25",
+  "G-MERCHANT-LISTING-134": "Q-PRODUCT-26",
+  "G-MERCHANT-LISTING-137": "Q-PRODUCT-26",
+  "G-MERCHANT-LISTING-138": "Q-PRODUCT-26",
+  "G-MERCHANT-LISTING-14": "Q-PRODUCT-15",
+  "G-MERCHANT-LISTING-140": "Q-PRODUCT-26",
+  "G-MERCHANT-LISTING-144": "Q-PRODUCT-26",
+  "G-MERCHANT-LISTING-145": "Q-PRODUCT-26",
+  "G-MERCHANT-LISTING-154": "Q-PRODUCT-27",
+  "G-MERCHANT-LISTING-157": "Q-PRODUCT-27",
+  "G-MERCHANT-LISTING-158": "Q-PRODUCT-27",
+  "G-MERCHANT-LISTING-17": "Q-PRODUCT-14",
+  "G-MERCHANT-LISTING-171": "Q-PRODUCT-13",
+  "G-MERCHANT-LISTING-174": "Q-PRODUCT-27",
+  "G-MERCHANT-LISTING-176": "Q-SD-ACCESS-04",
+  "G-MERCHANT-LISTING-18": "Q-PRODUCT-16",
+  "G-MERCHANT-LISTING-182": "Q-PRODUCT-22",
+  "G-MERCHANT-LISTING-183": "Q-PRODUCT-21",
+  "G-MERCHANT-LISTING-184": "Q-PRODUCT-21",
+  "G-MERCHANT-LISTING-185": "Q-PRODUCT-21",
+  "G-MERCHANT-LISTING-186": "Q-PRODUCT-21",
+  "G-MERCHANT-LISTING-187": "Q-PRODUCT-21",
+  "G-MERCHANT-LISTING-188": "Q-PRODUCT-15",
+  "G-MERCHANT-LISTING-19": "Q-PRODUCT-16",
+  "G-MERCHANT-LISTING-20": "Q-PRODUCT-16",
+  "G-MERCHANT-LISTING-21": "Q-PRODUCT-16",
+  "G-MERCHANT-LISTING-23": "Q-PRODUCT-16",
+  "G-MERCHANT-LISTING-24": "Q-PRODUCT-18",
+  "G-MERCHANT-LISTING-25": "Q-POLICY-01",
+  "G-MERCHANT-LISTING-26": "Q-POLICY-01",
+  "G-MERCHANT-LISTING-27": "Q-SD-ACCESS-04",
+  "G-MERCHANT-LISTING-28": "Q-PRODUCT-10",
+  "G-MERCHANT-LISTING-30": "Q-PRODUCT-09",
+  "G-MERCHANT-LISTING-31": "Q-PRODUCT-09",
+  "G-MERCHANT-LISTING-33": "Q-PRODUCT-19",
+  "G-MERCHANT-LISTING-34": "Q-PRODUCT-04",
+  "G-MERCHANT-LISTING-35": "Q-PRODUCT-02",
+  "G-MERCHANT-LISTING-37": "Q-PRODUCT-01",
+  "G-MERCHANT-LISTING-38": "Q-PRODUCT-05",
+  "G-MERCHANT-LISTING-40": "Q-PRODUCT-10",
+  "G-MERCHANT-LISTING-41": "Q-PRODUCT-12",
+  "G-MERCHANT-LISTING-42": "Q-PRODUCT-12",
+  "G-MERCHANT-LISTING-43": "Q-PRODUCT-12",
+  "G-MERCHANT-LISTING-44": "Q-PRODUCT-12",
+  "G-MERCHANT-LISTING-45": "Q-PRODUCT-12",
+  "G-MERCHANT-LISTING-46": "Q-PRODUCT-10",
+  "G-MERCHANT-LISTING-50": "Q-PRODUCT-21",
+  "G-MERCHANT-LISTING-53": "Q-PRODUCT-22",
+  "G-MERCHANT-LISTING-54": "Q-PRODUCT-22",
+  "G-MERCHANT-LISTING-58": "Q-PRODUCT-22",
+  "G-MERCHANT-LISTING-60": "Q-PRODUCT-22",
+  "G-MERCHANT-LISTING-61": "Q-PRODUCT-03",
+  "G-MERCHANT-LISTING-62": "Q-PRODUCT-03",
+  "G-MERCHANT-LISTING-64": "Q-PRODUCT-24",
+  "G-MERCHANT-LISTING-71": "Q-PRODUCT-20",
+  "G-MERCHANT-LISTING-81": "Q-PRODUCT-13",
+  "G-MERCHANT-LISTING-82": "Q-PRODUCT-13",
+  "G-MERCHANT-LISTING-85": "Q-PRODUCT-21",
+  "G-MERCHANT-LISTING-86": "Q-POLICY-01",
+  "G-MERCHANT-LISTING-87": "Q-POLICY-01",
+  "G-MERCHANT-LISTING-88": "Q-POLICY-01",
+  "G-MERCHANT-LISTING-90": "Q-PRODUCT-21",
+  "G-MERCHANT-LISTING-92": "Q-PRODUCT-17",
+  "G-MERCHANT-LISTING-93": "Q-PRODUCT-25",
+  "G-MERCHANT-LISTING-94": "Q-PRODUCT-25",
+  "G-MERCHANT-LISTING-95": "Q-PRODUCT-25",
+  "G-MERCHANT-LISTING-97": "Q-PRODUCT-21",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-02": "Q-MOBILE-01",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-03": "Q-MOBILE-01",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-04": "Q-MOBILE-01",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-08": "Q-MOBILE-01",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-09": "Q-MOBILE-02",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-10": "Q-LAZY-01",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-12": "Q-MOBILE-01",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-15": "Q-MOBILE-03",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-16": "Q-MOBILE-03",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-17": "Q-MOBILE-03",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-18": "Q-MOBILE-03",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-20": "Q-MOBILE-03",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-21": "Q-ADS-01",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-22": "Q-IMAGES-01",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-23": "Q-IMAGES-01",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-24": "Q-IMAGES-02",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-25": "Q-MOBILE-04",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-26": "Q-MOBILE-04",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-27": "Q-MOBILE-04",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-28": "Q-VIDEO-02",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-29": "Q-VIDEO-03",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-30": "Q-MOBILE-04",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-31": "Q-VIDEO-03",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-32": "Q-MOBILE-05",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-33": "Q-MOBILE-05",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-34": "Q-MOBILE-05",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-36": "Q-MOBILE-06",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-37": "Q-MOBILE-08",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-38": "Q-MOBILE-02",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-39": "Q-MOBILE-06",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-40": "Q-MOBILE-06",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-43": "Q-IMAGES-01",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-44": "Q-VIDEO-03",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-45": "Q-MOBILE-01",
+  "G-MOBILE-SITES-MOBILE-FIRST-INDEXING-46": "Q-MOBILE-02",
+  "G-MOVIE-07": "Q-SD-ACCESS-02",
+  "G-MOVIE-11": "Q-SD-ACCESS-02",
+  "G-MOVIE-12": "Q-MOVIE-01",
+  "G-MOVIE-14": "Q-MOVIE-02",
+  "G-MOVIE-15": "Q-MOVIE-02",
+  "G-MOVIE-16": "Q-MOVIE-02",
+  "G-MOVIE-17": "Q-MOVIE-02",
+  "G-MYTHS-ABOUT-CRAWLING-02": "Q-DATES-01",
+  "G-MYTHS-ABOUT-CRAWLING-08": "Q-URL-02",
+  "G-MYTHS-ABOUT-CRAWLING-09": "Q-GSC-01",
+  "G-MYTHS-ABOUT-CRAWLING-16": "Q-UX-02",
+  "G-NEWS-SITEMAP-02": "Q-NEWS-01",
+  "G-NEWS-SITEMAP-03": "Q-NEWS-01",
+  "G-NEWS-SITEMAP-04": "Q-NEWS-01",
+  "G-NEWS-SITEMAP-05": "Q-NEWS-01",
+  "G-NEWS-SITEMAP-07": "Q-NEWS-02",
+  "G-NEWS-SITEMAP-08": "Q-NEWS-02",
+  "G-NEWS-SITEMAP-09": "Q-NEWS-02",
+  "G-NEWS-SITEMAP-10": "Q-NEWS-02",
+  "G-NEWS-SITEMAP-11": "Q-NEWS-02",
+  "G-NEWS-SITEMAP-12": "Q-NEWS-02",
+  "G-NEWS-SITEMAP-13": "Q-NEWS-02",
+  "G-NEWS-SITEMAP-14": "Q-NEWS-01",
+  "G-NEWS-SITEMAP-15": "Q-NEWS-02",
+  "G-NEWS-SITEMAP-16": "Q-NEWS-02",
+  "G-NEWS-SITEMAP-17": "Q-NEWS-01",
+  "G-ORGANIZATION-07": "Q-SD-ACCESS-03",
+  "G-ORGANIZATION-10": "Q-SD-POLICY-02",
+  "G-ORGANIZATION-11": "Q-ORGANIZATION-01",
+  "G-ORGANIZATION-12": "Q-ORGANIZATION-02",
+  "G-ORGANIZATION-13": "Q-ORGANIZATION-02",
+  "G-ORGANIZATION-14": "Q-ORGANIZATION-01",
+  "G-ORGANIZATION-19": "Q-ORGANIZATION-03",
+  "G-ORGANIZATION-23": "Q-ORGANIZATION-02",
+  "G-ORGANIZATION-30": "Q-POLICY-02",
+  "G-ORGANIZATION-33": "Q-POLICY-02",
+  "G-ORGANIZATION-39": "Q-ORGANIZATION-04",
+  "G-ORGANIZATION-40": "Q-ORGANIZATION-04",
+  "G-ORGANIZATION-41": "Q-ORGANIZATION-04",
+  "G-ORGANIZATION-42": "Q-ORGANIZATION-04",
+  "G-ORGANIZATION-43": "Q-ORGANIZATION-04",
+  "G-ORGANIZATION-46": "Q-ORGANIZATION-05",
+  "G-ORGANIZATION-50": "Q-ORGANIZATION-06",
+  "G-OVERVIEW-06": "Q-INDEX-02",
+  "G-OVERVIEW-07": "Q-SITEMAP-01",
+  "G-OVERVIEW-GOOGLE-CRAWLERS-11": "Q-CACHING-01",
+  "G-OVERVIEW-GOOGLE-CRAWLERS-13": "Q-CACHING-01",
+  "G-OVERVIEW-GOOGLE-CRAWLERS-15": "Q-CACHING-01",
+  "G-OVERVIEW-GOOGLE-CRAWLERS-16": "Q-CACHING-01",
+  "G-OVERVIEW-REGIONAL-DIFFERENCES-04": "Q-CAROUSEL-01",
+  "G-PACKAGE-TRACKING-03": "Q-PACKAGE-01",
+  "G-PACKAGE-TRACKING-04": "Q-PACKAGE-01",
+  "G-PACKAGE-TRACKING-05": "Q-PACKAGE-03",
+  "G-PACKAGE-TRACKING-06": "Q-PACKAGE-03",
+  "G-PACKAGE-TRACKING-07": "Q-PACKAGE-02",
+  "G-PACKAGE-TRACKING-08": "Q-PACKAGE-02",
+  "G-PAGE-EXPERIENCE-01": "Q-UX-01",
+  "G-PAGE-EXPERIENCE-02": "Q-UX-02",
+  "G-PAGE-EXPERIENCE-03": "Q-UX-02",
+  "G-PAGE-EXPERIENCE-04": "Q-UX-02",
+  "G-PAGE-EXPERIENCE-06": "Q-MOBILE-01",
+  "G-PAGE-EXPERIENCE-07": "Q-ADS-01",
+  "G-PAGE-EXPERIENCE-08": "Q-POPUP-01",
+  "G-PAGE-EXPERIENCE-09": "Q-UX-01",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-01": "Q-PAGINATION-01",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-03": "Q-PAGINATION-01",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-06": "Q-PAGINATION-01",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-07": "Q-SHOPNAV-01",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-08": "Q-PAGINATION-01",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-09": "Q-PAGINATION-02",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-11": "Q-PAGINATION-01",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-12": "Q-PAGINATION-02",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-13": "Q-PAGINATION-01",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-14": "Q-PAGINATION-02",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-16": "Q-PAGINATION-03",
+  "G-PAGINATION-AND-INCREMENTAL-PAGE-LOADIN-17": "Q-PAGINATION-03",
+  "G-PAUSE-ONLINE-BUSINESS-01": "Q-PAUSE-01",
+  "G-PAUSE-ONLINE-BUSINESS-02": "Q-PAUSE-01",
+  "G-PAUSE-ONLINE-BUSINESS-03": "Q-PAUSE-01",
+  "G-PAUSE-ONLINE-BUSINESS-04": "Q-PAUSE-02",
+  "G-PAUSE-ONLINE-BUSINESS-06": "Q-PAUSE-02",
+  "G-PAUSE-ONLINE-BUSINESS-07": "Q-PAUSE-02",
+  "G-PAUSE-ONLINE-BUSINESS-10": "Q-PAUSE-01",
+  "G-PAUSE-ONLINE-BUSINESS-11": "Q-PAUSE-03",
+  "G-PAUSE-ONLINE-BUSINESS-13": "Q-PAUSE-03",
+  "G-PAUSE-ONLINE-BUSINESS-14": "Q-PAUSE-03",
+  "G-PAUSE-ONLINE-BUSINESS-18": "Q-PAUSE-04",
+  "G-PAUSE-ONLINE-BUSINESS-19": "Q-PAUSE-04",
+  "G-PAUSE-ONLINE-BUSINESS-20": "Q-PAUSE-04",
+  "G-PAUSE-ONLINE-BUSINESS-21": "Q-PAUSE-04",
+  "G-PAUSE-ONLINE-BUSINESS-22": "Q-PAUSE-04",
+  "G-PAUSE-ONLINE-BUSINESS-24": "Q-PAUSE-03",
+  "G-PAUSE-ONLINE-BUSINESS-27": "Q-PAUSE-01",
+  "G-PAUSE-ONLINE-BUSINESS-28": "Q-PAUSE-01",
+  "G-PAUSE-ONLINE-BUSINESS-32": "Q-PAUSE-01",
+  "G-PAUSE-ONLINE-BUSINESS-33": "Q-PAUSE-01",
+  "G-PAYWALLED-CONTENT-03": "Q-PAYWALLED-CONTENT-04",
+  "G-PAYWALLED-CONTENT-06": "Q-PAYWALLED-CONTENT-02",
+  "G-PAYWALLED-CONTENT-08": "Q-PAYWALL-01",
+  "G-PAYWALLED-CONTENT-09": "Q-PAYWALL-01",
+  "G-PAYWALLED-CONTENT-10": "Q-PAYWALL-02",
+  "G-PAYWALLED-CONTENT-11": "Q-PAYWALL-02",
+  "G-PAYWALLED-CONTENT-12": "Q-PAYWALLED-CONTENT-02",
+  "G-PAYWALLED-CONTENT-14": "Q-PAYWALLED-CONTENT-02",
+  "G-PAYWALLED-CONTENT-16": "Q-PAYWALL-02",
+  "G-PAYWALLED-CONTENT-18": "Q-PAYWALLED-CONTENT-01",
+  "G-PAYWALLED-CONTENT-19": "Q-PAYWALLED-CONTENT-01",
+  "G-PAYWALLED-CONTENT-20": "Q-PAYWALLED-CONTENT-01",
+  "G-PAYWALLED-CONTENT-22": "Q-PAYWALLED-CONTENT-03",
+  "G-PAYWALLED-CONTENT-24": "Q-PAYWALLED-CONTENT-05",
+  "G-PAYWALLED-CONTENT-31": "Q-PAYWALLED-CONTENT-04",
+  "G-PREVENT-ABUSE-03": "Q-UGC-02",
+  "G-PREVENT-ABUSE-04": "Q-UGC-02",
+  "G-PREVENT-ABUSE-05": "Q-ABUSE-02",
+  "G-PREVENT-ABUSE-06": "Q-UGC-01",
+  "G-PREVENT-ABUSE-07": "Q-UGC-01",
+  "G-PREVENT-ABUSE-08": "Q-ABUSE-01",
+  "G-PREVENT-ABUSE-09": "Q-ABUSE-01",
+  "G-PREVENT-ABUSE-10": "Q-ABUSE-02",
+  "G-PREVENT-ABUSE-11": "Q-ABUSE-02",
+  "G-PREVENT-ABUSE-12": "Q-UGC-02",
+  "G-PREVENT-ABUSE-15": "Q-ABUSE-02",
+  "G-PREVENT-ABUSE-16": "Q-ABUSE-03",
+  "G-PREVENT-ABUSE-18": "Q-ABUSE-03",
+  "G-PREVENT-ABUSE-19": "Q-ABUSE-02",
+  "G-PREVENT-IMAGES-ON-YOUR-PAGE-02": "Q-REMOVE-03",
+  "G-PREVENT-IMAGES-ON-YOUR-PAGE-04": "Q-REMOVE-03",
+  "G-PREVENT-IMAGES-ON-YOUR-PAGE-06": "Q-REMOVE-03",
+  "G-PREVENT-IMAGES-ON-YOUR-PAGE-10": "Q-REMOVE-03",
+  "G-PREVENT-MALWARE-01": "Q-SECURITY-01",
+  "G-PREVENT-MALWARE-05": "Q-SECURITY-01",
+  "G-PREVENT-MALWARE-08": "Q-SECURITY-01",
+  "G-PREVENT-MALWARE-09": "Q-SECURITY-01",
+  "G-PREVENT-MALWARE-10": "Q-SECURITY-01",
+  "G-PREVENT-MALWARE-12": "Q-SECURITY-01",
+  "G-PREVENT-MALWARE-13": "Q-SECURITY-01",
+  "G-PREVENT-MALWARE-14": "Q-SECURITY-01",
+  "G-PREVENT-MALWARE-15": "Q-SECURITY-01",
+  "G-PREVENT-MALWARE-18": "Q-SECURITY-01",
+  "G-PRODUCT-02": "Q-PRODUCT-06",
+  "G-PRODUCT-03": "Q-PRODUCT-06",
+  "G-PRODUCT-06": "Q-VARIANTS-01",
+  "G-PRODUCT-07": "Q-POLICY-02",
+  "G-PRODUCT-08": "Q-PRODUCT-07",
+  "G-PRODUCT-13": "Q-PRODUCT-08",
+  "G-PRODUCT-14": "Q-PRODUCT-06",
+  "G-PRODUCT-15": "Q-REVIEWS-02",
+  "G-PRODUCT-16": "Q-PRODUCT-07",
+  "G-PRODUCT-17": "Q-PRODUCT-07",
+  "G-PRODUCT-18": "Q-PRODUCT-07",
+  "G-PRODUCT-SNIPPET-02": "Q-PRODUCT-11",
+  "G-PRODUCT-SNIPPET-04": "Q-SD-ACCESS-04",
+  "G-PRODUCT-SNIPPET-08": "Q-SD-ACCESS-04",
+  "G-PRODUCT-SNIPPET-12": "Q-SD-ACCESS-04",
+  "G-PRODUCT-SNIPPET-13": "Q-PRODUCT-09",
+  "G-PRODUCT-SNIPPET-14": "Q-PRODUCT-09",
+  "G-PRODUCT-SNIPPET-16": "Q-PRODUCT-19",
+  "G-PRODUCT-SNIPPET-17": "Q-PRODUCT-04",
+  "G-PRODUCT-SNIPPET-18": "Q-PRODUCT-29",
+  "G-PRODUCT-SNIPPET-19": "Q-PRODUCT-02",
+  "G-PRODUCT-SNIPPET-21": "Q-PRODUCT-01",
+  "G-PRODUCT-SNIPPET-22": "Q-PRODUCT-05",
+  "G-PRODUCT-SNIPPET-30": "Q-PRODUCT-30",
+  "G-PRODUCT-SNIPPET-32": "Q-PRODUCT-20",
+  "G-PRODUCT-SNIPPET-35": "Q-PRODUCT-29",
+  "G-PRODUCT-SNIPPET-36": "Q-PRODUCT-29",
+  "G-PRODUCT-SNIPPET-37": "Q-PRODUCT-29",
+  "G-PRODUCT-SNIPPET-38": "Q-PRODUCT-29",
+  "G-PRODUCT-SNIPPET-47": "Q-PRODUCT-30",
+  "G-PRODUCT-SNIPPET-58": "Q-SD-ACCESS-04",
+  "G-PRODUCT-SNIPPET-62": "Q-PRODUCT-29",
+  "G-PRODUCT-VARIANTS-01": "Q-VARIANTS-01",
+  "G-PRODUCT-VARIANTS-05": "Q-SD-POLICY-03",
+  "G-PRODUCT-VARIANTS-09": "Q-SD-ACCESS-04",
+  "G-PRODUCT-VARIANTS-13": "Q-PRODUCT-VARIANTS-02",
+  "G-PRODUCT-VARIANTS-15": "Q-PRODUCT-VARIANTS-04",
+  "G-PRODUCT-VARIANTS-17": "Q-PRODUCT-VARIANTS-04",
+  "G-PRODUCT-VARIANTS-18": "Q-SD-POLICY-03",
+  "G-PRODUCT-VARIANTS-19": "Q-PRODUCT-VARIANTS-03",
+  "G-PRODUCT-VARIANTS-20": "Q-PRODUCT-VARIANTS-03",
+  "G-PRODUCT-VARIANTS-21": "Q-VARIANTS-01",
+  "G-PRODUCT-VARIANTS-22": "Q-PRODUCT-VARIANTS-05",
+  "G-PRODUCT-VARIANTS-23": "Q-PRODUCT-VARIANTS-04",
+  "G-PRODUCT-VARIANTS-24": "Q-PRODUCT-VARIANTS-01",
+  "G-PRODUCT-VARIANTS-25": "Q-PRODUCT-02",
+  "G-PRODUCT-VARIANTS-27": "Q-PRODUCT-01",
+  "G-PRODUCT-VARIANTS-33": "Q-PRODUCT-VARIANTS-02",
+  "G-PRODUCT-VARIANTS-34": "Q-PRODUCT-03",
+  "G-PRODUCT-VARIANTS-37": "Q-PRODUCT-VARIANTS-02",
+  "G-PRODUCT-VARIANTS-38": "Q-PRODUCT-VARIANTS-03",
+  "G-PRODUCT-VARIANTS-40": "Q-PRODUCT-VARIANTS-05",
+  "G-PRODUCT-VARIANTS-41": "Q-PRODUCT-VARIANTS-04",
+  "G-PRODUCT-VARIANTS-49": "Q-PRODUCT-VARIANTS-02",
+  "G-PROFILE-PAGE-04": "Q-SD-POLICY-01",
+  "G-PROFILE-PAGE-08": "Q-SD-ACCESS-01",
+  "G-PROFILE-PAGE-12": "Q-SD-POLICY-01",
+  "G-PROFILE-PAGE-13": "Q-PROFILE-PAGE-01",
+  "G-PROFILE-PAGE-18": "Q-PROFILE-PAGE-02",
+  "G-PROFILE-PAGE-20": "Q-PROFILE-PAGE-03",
+  "G-PROFILE-PAGE-22": "Q-PROFILE-PAGE-02",
+  "G-PROFILE-PAGE-28": "Q-PROFILE-PAGE-04",
+  "G-PROFILE-PAGE-29": "Q-PROFILE-PAGE-04",
+  "G-PROFILE-PAGE-30": "Q-PROFILE-PAGE-04",
+  "G-PROFILE-PAGE-31": "Q-PROFILE-PAGE-04",
+  "G-PROFILE-PAGE-32": "Q-PROFILE-PAGE-04",
+  "G-PROFILE-PAGE-34": "Q-PROFILE-PAGE-05",
+  "G-PUBLICATION-DATES-02": "Q-DATES-02",
+  "G-PUBLICATION-DATES-03": "Q-DATES-02",
+  "G-PUBLICATION-DATES-04": "Q-DATES-03",
+  "G-PUBLICATION-DATES-05": "Q-DATES-03",
+  "G-PUBLICATION-DATES-07": "Q-DATES-03",
+  "G-PUBLICATION-DATES-08": "Q-DATES-03",
+  "G-PUBLICATION-DATES-09": "Q-DATES-03",
+  "G-PUBLICATION-DATES-10": "Q-DATES-03",
+  "G-PUBLICATION-DATES-11": "Q-DATES-04",
+  "G-PUBLICATION-DATES-13": "Q-DATES-04",
+  "G-PUBLICATION-DATES-14": "Q-DATES-05",
+  "G-QAPAGE-04": "Q-SD-ACCESS-01",
+  "G-QAPAGE-08": "Q-SD-ACCESS-01",
+  "G-QAPAGE-12": "Q-SD-ACCESS-01",
+  "G-QAPAGE-13": "Q-QAPAGE-01",
+  "G-QAPAGE-14": "Q-QAPAGE-01",
+  "G-QAPAGE-15": "Q-QAPAGE-02",
+  "G-QAPAGE-16": "Q-QAPAGE-01",
+  "G-QAPAGE-17": "Q-QAPAGE-01",
+  "G-QAPAGE-18": "Q-QAPAGE-04",
+  "G-QAPAGE-19": "Q-QAPAGE-05",
+  "G-QAPAGE-20": "Q-QAPAGE-06",
+  "G-QAPAGE-26": "Q-QAPAGE-03",
+  "G-QAPAGE-28": "Q-QAPAGE-03",
+  "G-QAPAGE-29": "Q-QAPAGE-10",
+  "G-QAPAGE-31": "Q-QAPAGE-07",
+  "G-QAPAGE-33": "Q-QAPAGE-07",
+  "G-QAPAGE-34": "Q-QAPAGE-08",
+  "G-QAPAGE-35": "Q-QAPAGE-08",
+  "G-QAPAGE-42": "Q-QAPAGE-10",
+  "G-QAPAGE-45": "Q-QAPAGE-09",
+  "G-QAPAGE-47": "Q-QAPAGE-07",
+  "G-QAPAGE-49": "Q-QAPAGE-03",
+  "G-QAPAGE-50": "Q-QAPAGE-10",
+  "G-QAPAGE-55": "Q-QAPAGE-10",
+  "G-QAPAGE-58": "Q-QAPAGE-09",
+  "G-QAPAGE-59": "Q-QAPAGE-07",
+  "G-QAPAGE-67": "Q-QAPAGE-10",
+  "G-QAPAGE-70": "Q-QAPAGE-09",
+  "G-QAPAGE-78": "Q-SD-ACCESS-01",
+  "G-QUALIFY-OUTBOUND-LINKS-01": "Q-LINKS-01",
+  "G-QUALIFY-OUTBOUND-LINKS-02": "Q-LINKS-01",
+  "G-QUALIFY-OUTBOUND-LINKS-03": "Q-UGC-01",
+  "G-QUALIFY-OUTBOUND-LINKS-05": "Q-LINKS-01",
+  "G-READ-ALOUD-USER-AGENT-04": "Q-PAYWALL-02",
+  "G-RECIPE-02": "Q-SD-POLICY-01",
+  "G-RECIPE-06": "Q-SD-ACCESS-01",
+  "G-RECIPE-11": "Q-SD-POLICY-01",
+  "G-RECIPE-13": "Q-RECIPE-01",
+  "G-RECIPE-14": "Q-RECIPE-02",
+  "G-RECIPE-15": "Q-RECIPE-02",
+  "G-RECIPE-19": "Q-RECIPE-03",
+  "G-RECIPE-20": "Q-RECIPE-03",
+  "G-RECIPE-21": "Q-RECIPE-03",
+  "G-RECIPE-22": "Q-RECIPE-03",
+  "G-RECIPE-24": "Q-RECIPE-01",
+  "G-RECIPE-26": "Q-RECIPE-04",
+  "G-RECIPE-32": "Q-RECIPE-05",
+  "G-RECIPE-33": "Q-RECIPE-05",
+  "G-RECIPE-35": "Q-RECIPE-06",
+  "G-RECIPE-40": "Q-RECIPE-08",
+  "G-RECIPE-41": "Q-RECIPE-08",
+  "G-RECIPE-42": "Q-RECIPE-10",
+  "G-RECIPE-44": "Q-RECIPE-09",
+  "G-RECIPE-45": "Q-RECIPE-09",
+  "G-RECIPE-47": "Q-RECIPE-06",
+  "G-RECIPE-48": "Q-RECIPE-07",
+  "G-RECIPE-50": "Q-RECIPE-10",
+  "G-RECIPE-51": "Q-RECIPE-10",
+  "G-RECIPE-52": "Q-RECIPE-10",
+  "G-RECIPE-54": "Q-RECIPE-10",
+  "G-RECIPE-56": "Q-RECIPE-09",
+  "G-RECIPE-57": "Q-RECIPE-11",
+  "G-RECIPE-58": "Q-RECIPE-11",
+  "G-RECIPE-60": "Q-RECIPE-09",
+  "G-RECIPE-65": "Q-RECIPE-02",
+  "G-RECIPE-66": "Q-RECIPE-02",
+  "G-RECIPE-78": "Q-RECIPE-07",
+  "G-RECIPE-79": "Q-RECIPE-11",
+  "G-REDUCE-CRAWL-RATE-06": "Q-CRAWL-06",
+  "G-REMOVE-AMP-03": "Q-AMP-08",
+  "G-REMOVE-AMP-06": "Q-AMP-08",
+  "G-REMOVE-AMP-07": "Q-AMP-08",
+  "G-REMOVE-AMP-08": "Q-AMP-08",
+  "G-REMOVE-AMP-09": "Q-AMP-08",
+  "G-REMOVE-AMP-15": "Q-AMP-08",
+  "G-REMOVE-INFORMATION-02": "Q-REMOVE-01",
+  "G-REMOVE-INFORMATION-04": "Q-REMOVE-01",
+  "G-REMOVE-INFORMATION-07": "Q-ROBOTS-01",
+  "G-REPORT-QUALITY-ISSUES-02": "Q-SPAM-06",
+  "G-RETURN-POLICY-03": "Q-RETURN-POLICY-01",
+  "G-RETURN-POLICY-06": "Q-SD-POLICY-03",
+  "G-RETURN-POLICY-10": "Q-SD-ACCESS-04",
+  "G-RETURN-POLICY-14": "Q-SD-POLICY-03",
+  "G-RETURN-POLICY-15": "Q-POLICY-01",
+  "G-RETURN-POLICY-16": "Q-RETURN-POLICY-01",
+  "G-RETURN-POLICY-19": "Q-RETURN-POLICY-02",
+  "G-RETURN-POLICY-20": "Q-RETURN-POLICY-02",
+  "G-RETURN-POLICY-22": "Q-RETURN-POLICY-02",
+  "G-RETURN-POLICY-24": "Q-RETURN-POLICY-03",
+  "G-RETURN-POLICY-25": "Q-RETURN-POLICY-03",
+  "G-RETURN-POLICY-27": "Q-RETURN-POLICY-03",
+  "G-RETURN-POLICY-30": "Q-RETURN-POLICY-04",
+  "G-RETURN-POLICY-34": "Q-RETURN-POLICY-04",
+  "G-RETURN-POLICY-39": "Q-RETURN-POLICY-06",
+  "G-RETURN-POLICY-40": "Q-RETURN-POLICY-06",
+  "G-RETURN-POLICY-51": "Q-RETURN-POLICY-05",
+  "G-RETURN-POLICY-52": "Q-POLICY-01",
+  "G-RETURN-POLICY-53": "Q-RETURN-POLICY-04",
+  "G-RETURN-POLICY-54": "Q-RETURN-POLICY-04",
+  "G-REVIEW-SNIPPET-04": "Q-EMPLOYER-01",
+  "G-REVIEW-SNIPPET-06": "Q-SD-POLICY-02",
+  "G-REVIEW-SNIPPET-10": "Q-SD-ACCESS-03",
+  "G-REVIEW-SNIPPET-15": "Q-REVIEW-SNIPPET-02",
+  "G-REVIEW-SNIPPET-16": "Q-SD-POLICY-02",
+  "G-REVIEW-SNIPPET-18": "Q-REVIEW-SNIPPET-02",
+  "G-REVIEW-SNIPPET-19": "Q-REVIEW-SNIPPET-03",
+  "G-REVIEW-SNIPPET-20": "Q-REVIEW-SNIPPET-05",
+  "G-REVIEW-SNIPPET-21": "Q-REVIEW-SNIPPET-06",
+  "G-REVIEW-SNIPPET-22": "Q-REVIEW-SNIPPET-03",
+  "G-REVIEW-SNIPPET-23": "Q-REVIEW-SNIPPET-02",
+  "G-REVIEW-SNIPPET-24": "Q-REVIEW-SNIPPET-06",
+  "G-REVIEW-SNIPPET-25": "Q-REVIEW-SNIPPET-06",
+  "G-REVIEW-SNIPPET-26": "Q-REVIEW-SNIPPET-01",
+  "G-REVIEW-SNIPPET-27": "Q-REVIEW-SNIPPET-01",
+  "G-REVIEW-SNIPPET-28": "Q-REVIEW-SNIPPET-01",
+  "G-REVIEW-SNIPPET-31": "Q-REVIEW-SNIPPET-07",
+  "G-REVIEW-SNIPPET-33": "Q-REVIEW-SNIPPET-07",
+  "G-REVIEW-SNIPPET-34": "Q-REVIEW-SNIPPET-03",
+  "G-REVIEW-SNIPPET-35": "Q-REVIEW-SNIPPET-04",
+  "G-REVIEW-SNIPPET-36": "Q-REVIEW-SNIPPET-03",
+  "G-REVIEW-SNIPPET-39": "Q-REVIEW-SNIPPET-08",
+  "G-REVIEW-SNIPPET-44": "Q-REVIEW-SNIPPET-03",
+  "G-REVIEW-SNIPPET-45": "Q-REVIEW-SNIPPET-03",
+  "G-REVIEW-SNIPPET-48": "Q-REVIEW-SNIPPET-08",
+  "G-REVIEW-SNIPPET-59": "Q-SD-POLICY-02",
+  "G-REVIEWS-SYSTEM-01": "Q-REVIEWS-01",
+  "G-REVIEWS-SYSTEM-02": "Q-REVIEWS-01",
+  "G-REVIEWS-SYSTEM-09": "Q-REVIEWS-01",
+  "G-ROBOTS-META-TAG-07": "Q-ROBOTSMETA-01",
+  "G-ROBOTS-META-TAG-09": "Q-ROBOTSMETA-03",
+  "G-ROBOTS-META-TAG-19": "Q-ROBOTSMETA-01",
+  "G-ROBOTS-META-TAG-26": "Q-AMP-09",
+  "G-ROBOTS-META-TAG-36": "Q-ROBOTSMETA-02",
+  "G-ROBOTS-META-TAG-37": "Q-ROBOTSMETA-02",
+  "G-ROBOTS-META-TAG-38": "Q-ROBOTSMETA-02",
+  "G-ROBOTS-META-TAG-39": "Q-ROBOTSMETA-02",
+  "G-ROBOTS-META-TAG-41": "Q-ROBOTSMETA-01",
+  "G-ROBOTS-TXT-SPEC-03": "Q-ROBOTS-02",
+  "G-ROBOTS-TXT-SPEC-18": "Q-CRAWL-06",
+  "G-ROBOTS-TXT-SPEC-27": "Q-ROBOTS-02",
+  "G-ROBOTS-TXT-SPEC-28": "Q-ROBOTS-02",
+  "G-ROBOTS-TXT-SPEC-35": "Q-ROBOTS-03",
+  "G-ROBOTS-TXT-SPEC-39": "Q-ROBOTS-03",
+  "G-ROBOTS-TXT-SPEC-46": "Q-ROBOTS-05",
+  "G-SAFE-BROWSING-REPEAT-OFFENDERS-02": "Q-SECURITY-02",
+  "G-SD-POLICIES-01": "Q-SD-01",
+  "G-SD-POLICIES-02": "Q-SD-01",
+  "G-SD-POLICIES-06": "Q-SD-POLICIES-08",
+  "G-SD-POLICIES-08": "Q-SD-POLICIES-01",
+  "G-SD-POLICIES-10": "Q-SD-01",
+  "G-SD-POLICIES-11": "Q-SD-POLICIES-04",
+  "G-SD-POLICIES-12": "Q-SD-POLICIES-04",
+  "G-SD-POLICIES-13": "Q-SD-03",
+  "G-SD-POLICIES-14": "Q-SD-POLICIES-02",
+  "G-SD-POLICIES-15": "Q-SD-POLICIES-02",
+  "G-SD-POLICIES-16": "Q-SD-POLICIES-02",
+  "G-SD-POLICIES-17": "Q-SD-02",
+  "G-SD-POLICIES-18": "Q-SD-POLICIES-02",
+  "G-SD-POLICIES-21": "Q-SD-POLICIES-03",
+  "G-SD-POLICIES-22": "Q-SD-POLICIES-05",
+  "G-SD-POLICIES-23": "Q-SD-POLICIES-05",
+  "G-SD-POLICIES-24": "Q-SD-POLICIES-06",
+  "G-SD-POLICIES-25": "Q-SD-02",
+  "G-SD-POLICIES-26": "Q-SD-POLICIES-07",
+  "G-SD-POLICIES-27": "Q-SD-POLICIES-07",
+  "G-SD-POLICIES-29": "Q-SD-POLICIES-06",
+  "G-SD-POLICIES-30": "Q-SD-POLICIES-06",
+  "G-SD-POLICIES-31": "Q-SD-03",
+  "G-SD-POLICIES-34": "Q-SD-POLICIES-08",
+  "G-SEARCH-GALLERY-01": "Q-SD-02",
+  "G-SEARCH-GALLERY-04": "Q-CAROUSEL-02",
+  "G-SEARCH-PROFILES-04": "Q-BADGE-01",
+  "G-SEARCH-PROFILES-05": "Q-BADGE-01",
+  "G-SEARCH-PROFILES-06": "Q-BADGE-01",
+  "G-SEARCH-PROFILES-07": "Q-BADGE-01",
+  "G-SEARCH-PROFILES-08": "Q-BADGE-01",
+  "G-SEARCH-PROFILES-09": "Q-BADGE-01",
+  "G-SEARCH-PROFILES-10": "Q-BADGE-01",
+  "G-SEO-STARTER-GUIDE-06": "Q-INDEX-01",
+  "G-SEO-STARTER-GUIDE-10": "Q-INDEX-03",
+  "G-SEO-STARTER-GUIDE-11": "Q-INDEX-03",
+  "G-SEO-STARTER-GUIDE-12": "Q-LOCALE-03",
+  "G-SEO-STARTER-GUIDE-15": "Q-URLS-01",
+  "G-SEO-STARTER-GUIDE-16": "Q-URLS-01",
+  "G-SEO-STARTER-GUIDE-18": "Q-URL-01",
+  "G-SEO-STARTER-GUIDE-21": "Q-DUPLICATES-01",
+  "G-SEO-STARTER-GUIDE-22": "Q-DUPLICATES-01",
+  "G-SEO-STARTER-GUIDE-23": "Q-DUPLICATES-01",
+  "G-SEO-STARTER-GUIDE-24": "Q-CONTENT-02",
+  "G-SEO-STARTER-GUIDE-25": "Q-CONTENT-02",
+  "G-SEO-STARTER-GUIDE-26": "Q-SPAM-04",
+  "G-SEO-STARTER-GUIDE-27": "Q-SPAM-04",
+  "G-SEO-STARTER-GUIDE-28": "Q-CONTENT-04",
+  "G-SEO-STARTER-GUIDE-29": "Q-CONTENT-01",
+  "G-SEO-STARTER-GUIDE-30": "Q-WORDS-01",
+  "G-SEO-STARTER-GUIDE-32": "Q-ADS-01",
+  "G-SEO-STARTER-GUIDE-33": "Q-LINKS-03",
+  "G-SEO-STARTER-GUIDE-34": "Q-LINKS-04",
+  "G-SEO-STARTER-GUIDE-35": "Q-LINKS-01",
+  "G-SEO-STARTER-GUIDE-36": "Q-LINKS-01",
+  "G-SEO-STARTER-GUIDE-37": "Q-UGC-01",
+  "G-SEO-STARTER-GUIDE-40": "Q-TITLE-02",
+  "G-SEO-STARTER-GUIDE-43": "Q-TITLE-02",
+  "G-SEO-STARTER-GUIDE-44": "Q-CONTENT-05",
+  "G-SEO-STARTER-GUIDE-45": "Q-IMAGES-01",
+  "G-SEO-STARTER-GUIDE-46": "Q-IMAGES-01",
+  "G-SEO-STARTER-GUIDE-47": "Q-VIDEO-04",
+  "G-SEO-STARTER-GUIDE-48": "Q-VIDEO-04",
+  "G-SEO-STARTER-GUIDE-50": "Q-PROMO-01",
+  "G-SEO-STARTER-GUIDE-51": "Q-PROMO-01",
+  "G-SEO-STARTER-GUIDE-53": "Q-SPAM-02",
+  "G-SHARE-YOUR-PRODUCT-DATA-WITH-GOOGLE-01": "Q-SHOP-01",
+  "G-SHIPPING-POLICY-03": "Q-SHIPPING-02",
+  "G-SHIPPING-POLICY-06": "Q-SD-ACCESS-04",
+  "G-SHIPPING-POLICY-10": "Q-SD-ACCESS-04",
+  "G-SHIPPING-POLICY-14": "Q-SD-ACCESS-04",
+  "G-SHIPPING-POLICY-15": "Q-SHIPPING-01",
+  "G-SHIPPING-POLICY-16": "Q-SHIPPING-02",
+  "G-SHIPPING-POLICY-25": "Q-SHIPPING-03",
+  "G-SHIPPING-POLICY-33": "Q-SHIPPING-04",
+  "G-SHIPPING-POLICY-40": "Q-SHIPPING-05",
+  "G-SHIPPING-POLICY-42": "Q-SHIPPING-05",
+  "G-SHIPPING-POLICY-45": "Q-SHIPPING-06",
+  "G-SHIPPING-POLICY-46": "Q-SHIPPING-06",
+  "G-SHIPPING-POLICY-50": "Q-SHIPPING-04",
+  "G-SHIPPING-POLICY-52": "Q-SHIPPING-06",
+  "G-SHIPPING-POLICY-55": "Q-SHIPPING-05",
+  "G-SHIPPING-POLICY-56": "Q-SHIPPING-04",
+  "G-SHIPPING-POLICY-58": "Q-SHIPPING-05",
+  "G-SHIPPING-POLICY-66": "Q-SD-ACCESS-04",
+  "G-SHIPPING-POLICY-71": "Q-SHIPPING-01",
+  "G-SITE-MOVE-NO-URL-CHANGES-03": "Q-MOVE-03",
+  "G-SITE-MOVE-NO-URL-CHANGES-04": "Q-MOVE-03",
+  "G-SITE-MOVE-NO-URL-CHANGES-05": "Q-MOVE-03",
+  "G-SITE-MOVE-NO-URL-CHANGES-06": "Q-MOVE-03",
+  "G-SITE-MOVE-NO-URL-CHANGES-07": "Q-MOVE-04",
+  "G-SITE-MOVE-NO-URL-CHANGES-09": "Q-MOVE-05",
+  "G-SITE-MOVE-NO-URL-CHANGES-11": "Q-MOVE-06",
+  "G-SITE-MOVE-NO-URL-CHANGES-12": "Q-MOVE-04",
+  "G-SITE-MOVE-WITH-URL-CHANGES-02": "Q-MOVE-07",
+  "G-SITE-MOVE-WITH-URL-CHANGES-03": "Q-MOVE-07",
+  "G-SITE-MOVE-WITH-URL-CHANGES-04": "Q-MOVE-07",
+  "G-SITE-MOVE-WITH-URL-CHANGES-10": "Q-MOVE-08",
+  "G-SITE-MOVE-WITH-URL-CHANGES-11": "Q-MOVE-08",
+  "G-SITE-MOVE-WITH-URL-CHANGES-13": "Q-MOVE-10",
+  "G-SITE-MOVE-WITH-URL-CHANGES-14": "Q-MOVE-01",
+  "G-SITE-MOVE-WITH-URL-CHANGES-16": "Q-MOVE-06",
+  "G-SITE-MOVE-WITH-URL-CHANGES-23": "Q-MOVE-05",
+  "G-SITE-MOVE-WITH-URL-CHANGES-24": "Q-MOVE-08",
+  "G-SITE-MOVE-WITH-URL-CHANGES-25": "Q-MOVE-08",
+  "G-SITE-MOVE-WITH-URL-CHANGES-26": "Q-MOVE-08",
+  "G-SITE-MOVE-WITH-URL-CHANGES-27": "Q-MOVE-09",
+  "G-SITE-MOVE-WITH-URL-CHANGES-28": "Q-MOVE-09",
+  "G-SITE-MOVE-WITH-URL-CHANGES-29": "Q-MOVE-09",
+  "G-SITE-MOVE-WITH-URL-CHANGES-30": "Q-MOVE-08",
+  "G-SITE-MOVE-WITH-URL-CHANGES-31": "Q-MOVE-01",
+  "G-SITE-MOVE-WITH-URL-CHANGES-32": "Q-MOVE-07",
+  "G-SITE-MOVE-WITH-URL-CHANGES-33": "Q-MOVE-01",
+  "G-SITE-MOVE-WITH-URL-CHANGES-34": "Q-MOVE-01",
+  "G-SITE-MOVE-WITH-URL-CHANGES-35": "Q-MOVE-02",
+  "G-SITE-MOVE-WITH-URL-CHANGES-36": "Q-MOVE-01",
+  "G-SITE-MOVE-WITH-URL-CHANGES-37": "Q-MOVE-09",
+  "G-SITE-MOVE-WITH-URL-CHANGES-38": "Q-MOVE-04",
+  "G-SITE-MOVE-WITH-URL-CHANGES-39": "Q-MOVE-02",
+  "G-SITE-MOVE-WITH-URL-CHANGES-42": "Q-MOVE-02",
+  "G-SITE-MOVE-WITH-URL-CHANGES-43": "Q-MOVE-11",
+  "G-SITE-MOVE-WITH-URL-CHANGES-46": "Q-MOVE-11",
+  "G-SITE-MOVE-WITH-URL-CHANGES-51": "Q-MOVE-04",
+  "G-SITE-MOVE-WITH-URL-CHANGES-52": "Q-MOVE-10",
+  "G-SITE-MOVE-WITH-URL-CHANGES-53": "Q-MOVE-01",
+  "G-SITE-MOVE-WITH-URL-CHANGES-55": "Q-MOVE-05",
+  "G-SITE-MOVE-WITH-URL-CHANGES-56": "Q-MOVE-09",
+  "G-SITE-MOVE-WITH-URL-CHANGES-57": "Q-MOVE-10",
+  "G-SITE-MOVE-WITH-URL-CHANGES-59": "Q-MOVE-08",
+  "G-SITE-NAMES-03": "Q-NAME-02",
+  "G-SITE-NAMES-04": "Q-NAME-01",
+  "G-SITE-NAMES-05": "Q-NAME-01",
+  "G-SITE-NAMES-06": "Q-NAME-01",
+  "G-SITE-NAMES-07": "Q-NAME-01",
+  "G-SITE-NAMES-08": "Q-NAME-02",
+  "G-SITE-NAMES-09": "Q-NAME-01",
+  "G-SITE-NAMES-11": "Q-NAME-02",
+  "G-SITE-NAMES-14": "Q-NAME-01",
+  "G-SITE-NAMES-15": "Q-NAME-02",
+  "G-SITE-NAMES-16": "Q-NAME-02",
+  "G-SITE-NAMES-17": "Q-NAME-02",
+  "G-SITE-NAMES-18": "Q-NAME-02",
+  "G-SITE-NAMES-23": "Q-NAME-01",
+  "G-SITE-NAMES-24": "Q-NAME-01",
+  "G-SITE-NAMES-25": "Q-NAME-02",
+  "G-SITE-NAMES-26": "Q-NAME-02",
+  "G-SITE-NAMES-28": "Q-NAME-02",
+  "G-SITE-NAMES-29": "Q-NAME-02",
+  "G-SITELINKS-02": "Q-TITLE-03",
+  "G-SITELINKS-03": "Q-LINKS-03",
+  "G-SITELINKS-04": "Q-LINKS-04",
+  "G-SITELINKS-05": "Q-SPAM-02",
+  "G-SITELINKS-06": "Q-REMOVE-02",
+  "G-SNIPPET-05": "Q-SNIPPET-01",
+  "G-SNIPPET-07": "Q-SNIPPET-01",
+  "G-SNIPPET-08": "Q-SNIPPET-01",
+  "G-SNIPPET-11": "Q-DESC-01",
+  "G-SNIPPET-12": "Q-SNIPPET-01",
+  "G-SNIPPET-13": "Q-SNIPPET-01",
+  "G-SNIPPET-14": "Q-SNIPPET-01",
+  "G-SNIPPET-15": "Q-DEEP-01",
+  "G-SNIPPET-16": "Q-DEEP-02",
+  "G-SNIPPET-17": "Q-DEEP-02",
+  "G-SOCIAL-ENGINEERING-03": "Q-SPAM-05",
+  "G-SOCIAL-ENGINEERING-04": "Q-SPAM-05",
+  "G-SOCIAL-ENGINEERING-05": "Q-DECEPTION-01",
+  "G-SOCIAL-ENGINEERING-06": "Q-THIRDPARTY-02",
+  "G-SOCIAL-ENGINEERING-08": "Q-SPAM-05",
+  "G-SOCIAL-ENGINEERING-13": "Q-SPAM-05",
+  "G-SOCIAL-ENGINEERING-14": "Q-DECEPTION-01",
+  "G-SOCIAL-ENGINEERING-15": "Q-SECURITY-02",
+  "G-SOCIAL-ENGINEERING-18": "Q-SPAM-05",
+  "G-SOCIAL-ENGINEERING-20": "Q-SPAM-05",
+  "G-SOCIAL-ENGINEERING-23": "Q-THIRDPARTY-02",
+  "G-SOCIAL-ENGINEERING-25": "Q-THIRDPARTY-02",
+  "G-SOCIAL-ENGINEERING-26": "Q-THIRDPARTY-02",
+  "G-SOCIAL-ENGINEERING-27": "Q-THIRDPARTY-02",
+  "G-SOCIAL-ENGINEERING-28": "Q-THIRDPARTY-01",
+  "G-SOFTWARE-APP-04": "Q-SD-POLICY-02",
+  "G-SOFTWARE-APP-08": "Q-SD-ACCESS-03",
+  "G-SOFTWARE-APP-12": "Q-SD-POLICY-02",
+  "G-SOFTWARE-APP-18": "Q-SOFTWARE-APP-01",
+  "G-SOFTWARE-APP-24": "Q-SOFTWARE-APP-02",
+  "G-SOFTWARE-APP-27": "Q-SD-POLICY-02",
+  "G-SPAM-POLICIES-01": "Q-SPAM-06",
+  "G-SPAM-POLICIES-02": "Q-SPAM-06",
+  "G-SPAM-POLICIES-04": "Q-SPAM-01",
+  "G-SPAM-POLICIES-05": "Q-SPAM-01",
+  "G-SPAM-POLICIES-06": "Q-JS-01",
+  "G-SPAM-POLICIES-08": "Q-SPAM-08",
+  "G-SPAM-POLICIES-09": "Q-SPAM-09",
+  "G-SPAM-POLICIES-10": "Q-SPAM-08",
+  "G-SPAM-POLICIES-11": "Q-SPAM-08",
+  "G-SPAM-POLICIES-12": "Q-SPAM-08",
+  "G-SPAM-POLICIES-13": "Q-SPAM-12",
+  "G-SPAM-POLICIES-14": "Q-SPAM-03",
+  "G-SPAM-POLICIES-15": "Q-SPAM-03",
+  "G-SPAM-POLICIES-16": "Q-SPAM-03",
+  "G-SPAM-POLICIES-17": "Q-SPAM-03",
+  "G-SPAM-POLICIES-18": "Q-SPAM-07",
+  "G-SPAM-POLICIES-19": "Q-SPAM-07",
+  "G-SPAM-POLICIES-21": "Q-SPAM-02",
+  "G-SPAM-POLICIES-22": "Q-SPAM-02",
+  "G-SPAM-POLICIES-23": "Q-SPAM-02",
+  "G-SPAM-POLICIES-24": "Q-SPAM-02",
+  "G-SPAM-POLICIES-25": "Q-LINKS-02",
+  "G-SPAM-POLICIES-26": "Q-LINKS-02",
+  "G-SPAM-POLICIES-27": "Q-LINKS-02",
+  "G-SPAM-POLICIES-29": "Q-LINKS-02",
+  "G-SPAM-POLICIES-30": "Q-LINKS-01",
+  "G-SPAM-POLICIES-31": "Q-LINKS-01",
+  "G-SPAM-POLICIES-32": "Q-LINKS-02",
+  "G-SPAM-POLICIES-33": "Q-LINKS-02",
+  "G-SPAM-POLICIES-34": "Q-LINKS-02",
+  "G-SPAM-POLICIES-35": "Q-LINKS-02",
+  "G-SPAM-POLICIES-36": "Q-LINKS-02",
+  "G-SPAM-POLICIES-37": "Q-LINKS-01",
+  "G-SPAM-POLICIES-38": "Q-SPAM-13",
+  "G-SPAM-POLICIES-39": "Q-SPAM-05",
+  "G-SPAM-POLICIES-40": "Q-SPAM-03",
+  "G-SPAM-POLICIES-41": "Q-SPAM-03",
+  "G-SPAM-POLICIES-42": "Q-SPAM-11",
+  "G-SPAM-POLICIES-47": "Q-SPAM-05",
+  "G-SPAM-POLICIES-48": "Q-SPAM-05",
+  "G-SPAM-POLICIES-49": "Q-SPAM-10",
+  "G-SPAM-POLICIES-50": "Q-SPAM-10",
+  "G-SPAM-POLICIES-51": "Q-SPAM-04",
+  "G-SPAM-POLICIES-52": "Q-SPAM-04",
+  "G-SPAM-POLICIES-53": "Q-SPAM-09",
+  "G-SPAM-POLICIES-54": "Q-SPAM-10",
+  "G-SPAM-POLICIES-55": "Q-SPAM-10",
+  "G-SPAM-POLICIES-56": "Q-SPAM-04",
+  "G-SPAM-POLICIES-57": "Q-SPAM-04",
+  "G-SPAM-POLICIES-58": "Q-SPAM-04",
+  "G-SPAM-POLICIES-59": "Q-SPAM-04",
+  "G-SPAM-POLICIES-60": "Q-SPAM-15",
+  "G-SPAM-POLICIES-62": "Q-SPAM-15",
+  "G-SPAM-POLICIES-76": "Q-SPAM-01",
+  "G-SPAM-POLICIES-77": "Q-SPAM-01",
+  "G-SPAM-POLICIES-78": "Q-SPAM-01",
+  "G-SPAM-POLICIES-80": "Q-AFFILIATE-01",
+  "G-SPAM-POLICIES-81": "Q-AFFILIATE-01",
+  "G-SPAM-POLICIES-82": "Q-UGC-02",
+  "G-SPAM-POLICIES-86": "Q-MANUAL-01",
+  "G-SPAM-POLICIES-87": "Q-SPAM-05",
+  "G-SPAM-POLICIES-88": "Q-SPAM-05",
+  "G-SPAM-POLICIES-90": "Q-SPAM-14",
+  "G-SPAM-UPDATES-02": "Q-DROP-02",
+  "G-SPEAKABLE-05": "Q-SPEAKABLE-01",
+  "G-SPEAKABLE-06": "Q-SD-ACCESS-01",
+  "G-SPEAKABLE-07": "Q-SPEAKABLE-02",
+  "G-SPEAKABLE-08": "Q-SPEAKABLE-02",
+  "G-SPEAKABLE-09": "Q-SPEAKABLE-02",
+  "G-SPEAKABLE-10": "Q-SPEAKABLE-02",
+  "G-SPEAKABLE-11": "Q-SPEAKABLE-02",
+  "G-SPEAKABLE-15": "Q-SPEAKABLE-03",
+  "G-SPEAKABLE-18": "Q-SD-ACCESS-01",
+  "G-SPECIAL-TAGS-10": "Q-HEAD-02",
+  "G-SPECIAL-TAGS-11": "Q-HEAD-01",
+  "G-SPECIAL-TAGS-12": "Q-HEAD-01",
+  "G-SPECIAL-TAGS-19": "Q-HEAD-01",
+  "G-SPECIAL-TAGS-22": "Q-JAVASCRIPT-07",
+  "G-SUBMIT-FEEDBACK-06": "Q-MANUAL-01",
+  "G-SUBMIT-UPDATED-ROBOTS-TXT-03": "Q-ROBOTS-02",
+  "G-SUBMIT-UPDATED-ROBOTS-TXT-04": "Q-ROBOTS-02",
+  "G-SUBMIT-UPDATED-ROBOTS-TXT-05": "Q-ROBOTS-02",
+  "G-SUPPLIER-FEATURE-04": "Q-FEATURE-08",
+  "G-SUPPLIER-FEATURE-05": "Q-FEATURE-08",
+  "G-TECHNICAL-02": "Q-INDEX-01",
+  "G-TECHNICAL-03": "Q-INDEX-01",
+  "G-TECHNICAL-04": "Q-CONTENT-06",
+  "G-TECHNICAL-05": "Q-INDEX-01",
+  "G-TECHNICAL-09": "Q-CONTENT-06",
+  "G-TECHNICAL-11": "Q-INDEX-02",
+  "G-TITLE-LINK-03": "Q-TITLE-01",
+  "G-TITLE-LINK-04": "Q-TITLE-01",
+  "G-TITLE-LINK-05": "Q-TITLE-01",
+  "G-TITLE-LINK-08": "Q-TITLE-02",
+  "G-TITLE-LINK-09": "Q-TITLE-02",
+  "G-TITLE-LINK-10": "Q-TITLE-02",
+  "G-TITLE-LINK-11": "Q-TITLE-02",
+  "G-TITLE-LINK-12": "Q-TITLE-03",
+  "G-TITLE-LINK-16": "Q-TITLE-01",
+  "G-TITLE-LINK-18": "Q-TITLE-01",
+  "G-TITLE-LINK-24": "Q-TITLE-01",
+  "G-TITLE-LINK-25": "Q-TITLE-01",
+  "G-TITLE-LINK-26": "Q-TITLE-02",
+  "G-TITLE-LINK-27": "Q-TITLE-03",
+  "G-TITLE-LINK-28": "Q-TITLE-01",
+  "G-TITLE-LINK-30": "Q-TITLE-04",
+  "G-TOP-PLACES-LIST-03": "Q-FEATURE-09",
+  "G-TOP-PLACES-LIST-04": "Q-FEATURE-09",
+  "G-TOP-PLACES-LIST-05": "Q-FEATURE-09",
+  "G-TRANSLATED-RESULTS-05": "Q-ADNET-01",
+  "G-TRENDS-START-01": "Q-TRENDS-01",
+  "G-TRENDS-START-02": "Q-TRENDS-01",
+  "G-TRENDS-START-12": "Q-TRENDS-01",
+  "G-TRENDS-START-14": "Q-TRENDS-02",
+  "G-TRENDS-START-15": "Q-TRENDS-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-03": "Q-CRAWL-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-04": "Q-SPEED-01",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-05": "Q-CRAWL-07",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-09": "Q-CRAWL-08",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-10": "Q-CRAWL-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-11": "Q-CRAWL-07",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-14": "Q-NEWS-01",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-16": "Q-CRAWL-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-17": "Q-SHOPNAV-01",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-18": "Q-CRAWL-05",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-20": "Q-CRAWL-03",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-25": "Q-SPEED-01",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-27": "Q-SPEED-01",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-33": "Q-CRAWL-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-34": "Q-STATUS-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-35": "Q-CRAWL-09",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-36": "Q-CRAWL-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-37": "Q-CRAWL-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-38": "Q-CRAWL-04",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-39": "Q-CRAWL-03",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-40": "Q-CRAWL-03",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-42": "Q-STATUS-03",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-43": "Q-STATUS-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-47": "Q-STATUS-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-48": "Q-STATUS-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-49": "Q-STATUS-04",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-51": "Q-STATUS-02",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-52": "Q-STATUS-03",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-53": "Q-CRAWL-06",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-54": "Q-CRAWL-06",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-61": "Q-STATUS-03",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-62": "Q-STATUS-03",
+  "G-TROUBLESHOOT-CRAWLING-ERRORS-64": "Q-CRAWL-02",
+  "G-TROUBLESHOOTING-07": "Q-EXPLICIT-02",
+  "G-TROUBLESHOOTING-09": "Q-EXPLICIT-02",
+  "G-TROUBLESHOOTING-11": "Q-EXPLICIT-04",
+  "G-TROUBLESHOOTING-12": "Q-EXPLICIT-01",
+  "G-TROUBLESHOOTING-13": "Q-EXPLICIT-01",
+  "G-TROUBLESHOOTING-14": "Q-EXPLICIT-04",
+  "G-TROUBLESHOOTING-19": "Q-EXPLICIT-04",
+  "G-UGC-FRESH-DATA-PROGRAM-05": "Q-UGC-03",
+  "G-UGC-FRESH-DATA-PROGRAM-06": "Q-UGC-03",
+  "G-UGC-FRESH-DATA-PROGRAM-08": "Q-UGC-03",
+  "G-UGC-FRESH-DATA-PROGRAM-09": "Q-UGC-03",
+  "G-UGC-FRESH-DATA-PROGRAM-10": "Q-UGC-03",
+  "G-UGC-FRESH-DATA-PROGRAM-12": "Q-UGC-03",
+  "G-UGC-FRESH-DATA-PROGRAM-13": "Q-UGC-04",
+  "G-UGC-FRESH-DATA-PROGRAM-14": "Q-UGC-04",
+  "G-URL-STRUCTURE-01": "Q-URLS-02",
+  "G-URL-STRUCTURE-02": "Q-URLS-02",
+  "G-URL-STRUCTURE-03": "Q-JS-02",
+  "G-URL-STRUCTURE-04": "Q-URLS-02",
+  "G-URL-STRUCTURE-05": "Q-URLS-01",
+  "G-URL-STRUCTURE-06": "Q-URLS-01",
+  "G-URL-STRUCTURE-07": "Q-URLS-01",
+  "G-URL-STRUCTURE-08": "Q-URLS-02",
+  "G-URL-STRUCTURE-09": "Q-URLS-01",
+  "G-URL-STRUCTURE-10": "Q-URLS-05",
+  "G-URL-STRUCTURE-11": "Q-URLS-01",
+  "G-URL-STRUCTURE-12": "Q-LOCALE-02",
+  "G-URL-STRUCTURE-13": "Q-URLS-05",
+  "G-URL-STRUCTURE-14": "Q-URLS-04",
+  "G-URL-STRUCTURE-16": "Q-URLS-05",
+  "G-URL-STRUCTURE-17": "Q-URLS-03",
+  "G-URL-STRUCTURE-18": "Q-URLS-02",
+  "G-URL-STRUCTURE-19": "Q-URLS-05",
+  "G-URL-STRUCTURE-20": "Q-URLS-04",
+  "G-USEFUL-ROBOTS-TXT-RULES-02": "Q-ROBOTS-04",
+  "G-USEFUL-ROBOTS-TXT-RULES-04": "Q-ROBOTS-03",
+  "G-USEFUL-ROBOTS-TXT-RULES-05": "Q-ROBOTS-01",
+  "G-USING-GEN-AI-CONTENT-01": "Q-SPAM-10",
+  "G-USING-GEN-AI-CONTENT-02": "Q-AI-01",
+  "G-USING-GEN-AI-CONTENT-04": "Q-AI-01",
+  "G-USING-GEN-AI-CONTENT-05": "Q-AI-01",
+  "G-USING-GEN-AI-CONTENT-06": "Q-AI-02",
+  "G-USING-GEN-AI-CONTENT-07": "Q-SD-01",
+  "G-USING-GEN-AI-CONTENT-08": "Q-AI-03",
+  "G-USING-GEN-AI-CONTENT-09": "Q-AI-04",
+  "G-USING-GEN-AI-CONTENT-10": "Q-AI-04",
+  "G-VACATION-RENTAL-05": "Q-SD-POLICY-02",
+  "G-VACATION-RENTAL-09": "Q-SD-ACCESS-03",
+  "G-VACATION-RENTAL-13": "Q-SD-POLICY-02",
+  "G-VACATION-RENTAL-20": "Q-VACATION-RENTAL-01",
+  "G-VACATION-RENTAL-21": "Q-VACATION-RENTAL-01",
+  "G-VACATION-RENTAL-22": "Q-VACATION-RENTAL-02",
+  "G-VACATION-RENTAL-23": "Q-VACATION-RENTAL-02",
+  "G-VACATION-RENTAL-28": "Q-VACATION-RENTAL-03",
+  "G-VACATION-RENTAL-35": "Q-VACATION-RENTAL-04",
+  "G-VACATION-RENTAL-37": "Q-VACATION-RENTAL-04",
+  "G-VACATION-RENTAL-38": "Q-VACATION-RENTAL-05",
+  "G-VACATION-RENTAL-41": "Q-VACATION-RENTAL-07",
+  "G-VACATION-RENTAL-46": "Q-VACATION-RENTAL-06",
+  "G-VACATION-RENTAL-47": "Q-VACATION-RENTAL-06",
+  "G-VACATION-RENTAL-60": "Q-VACATION-RENTAL-05",
+  "G-VALID-PAGE-METADATA-01": "Q-HEAD-01",
+  "G-VALID-PAGE-METADATA-03": "Q-HEAD-01",
+  "G-VALIDATE-AMP-01": "Q-AMP-01",
+  "G-VALIDATE-AMP-02": "Q-AMP-06",
+  "G-VALIDATE-AMP-05": "Q-AMP-03",
+  "G-VALIDATE-AMP-06": "Q-AMP-03",
+  "G-VALIDATE-AMP-07": "Q-AMP-03",
+  "G-VALIDATE-AMP-09": "Q-AMP-01",
+  "G-VALIDATE-AMP-10": "Q-AMP-07",
+  "G-VALIDATE-AMP-11": "Q-AMP-05",
+  "G-VALIDATE-AMP-12": "Q-AMP-06",
+  "G-VIDEO-02": "Q-VIDEO-10",
+  "G-VIDEO-04": "Q-VIDEO-11",
+  "G-VIDEO-11": "Q-SD-POLICY-01",
+  "G-VIDEO-15": "Q-SD-ACCESS-01",
+  "G-VIDEO-19": "Q-SD-POLICY-01",
+  "G-VIDEO-21": "Q-VIDEO-18",
+  "G-VIDEO-22": "Q-VIDEO-12",
+  "G-VIDEO-23": "Q-VIDEO-13",
+  "G-VIDEO-31": "Q-VIDEO-18",
+  "G-VIDEO-32": "Q-VIDEO-10",
+  "G-VIDEO-33": "Q-VIDEO-19",
+  "G-VIDEO-34": "Q-VIDEO-19",
+  "G-VIDEO-35": "Q-VIDEO-19",
+  "G-VIDEO-36": "Q-VIDEO-19",
+  "G-VIDEO-41": "Q-VIDEO-14",
+  "G-VIDEO-46": "Q-VIDEO-15",
+  "G-VIDEO-47": "Q-VIDEO-15",
+  "G-VIDEO-50": "Q-VIDEO-16",
+  "G-VIDEO-51": "Q-VIDEO-16",
+  "G-VIDEO-53": "Q-VIDEO-14",
+  "G-VIDEO-56": "Q-VIDEO-15",
+  "G-VIDEO-58": "Q-VIDEO-17",
+  "G-VIDEO-59": "Q-VIDEO-18",
+  "G-VIDEO-60": "Q-VIDEO-17",
+  "G-VIDEO-61": "Q-VIDEO-17",
+  "G-VIDEO-63": "Q-VIDEO-17",
+  "G-VIDEO-64": "Q-VIDEO-11",
+  "G-VIDEO-65": "Q-VIDEO-11",
+  "G-VIDEO-66": "Q-VIDEO-11",
+  "G-VIDEO-71": "Q-VIDEO-18",
+  "G-VIDEO-74": "Q-VIDEO-18",
+  "G-VIDEO-SITEMAPS-01": "Q-VSITEMAP-01",
+  "G-VIDEO-SITEMAPS-03": "Q-VSITEMAP-01",
+  "G-VIDEO-SITEMAPS-04": "Q-VSITEMAP-02",
+  "G-VIDEO-SITEMAPS-05": "Q-VSITEMAP-03",
+  "G-VIDEO-SITEMAPS-06": "Q-VSITEMAP-03",
+  "G-VIDEO-SITEMAPS-07": "Q-VSITEMAP-03",
+  "G-VIDEO-SITEMAPS-08": "Q-VSITEMAP-03",
+  "G-VIDEO-SITEMAPS-10": "Q-VSITEMAP-04",
+  "G-VIDEO-SITEMAPS-11": "Q-VSITEMAP-04",
+  "G-VIDEO-SITEMAPS-12": "Q-VSITEMAP-04",
+  "G-VIDEO-SITEMAPS-13": "Q-VSITEMAP-04",
+  "G-VIDEO-SITEMAPS-14": "Q-VSITEMAP-04",
+  "G-VIDEO-SITEMAPS-16": "Q-VSITEMAP-02",
+  "G-VIDEO-SITEMAPS-17": "Q-VSITEMAP-05",
+  "G-VIDEO-SITEMAPS-18": "Q-VSITEMAP-02",
+  "G-VIDEO-SITEMAPS-19": "Q-VSITEMAP-04",
+  "G-VIDEO-SITEMAPS-20": "Q-VSITEMAP-04",
+  "G-VIDEO-SITEMAPS-21": "Q-VSITEMAP-03",
+  "G-VIDEO-SITEMAPS-22": "Q-VSITEMAP-04",
+  "G-VIDEO-SITEMAPS-24": "Q-VSITEMAP-05",
+  "G-VIDEO-SITEMAPS-25": "Q-VIDEO-09",
+  "G-VIDEO-SITEMAPS-26": "Q-VIDEO-09",
+  "G-VIDEO-SITEMAPS-27": "Q-VSITEMAP-05",
+  "G-VIDEO-SITEMAPS-32": "Q-VSITEMAP-05",
+  "G-VIDEO-SITEMAPS-34": "Q-VSITEMAP-05",
+  "G-VIDEO-SITEMAPS-36": "Q-VSITEMAP-05",
+  "G-VIDEO-SITEMAPS-37": "Q-VSITEMAP-05",
+  "G-VIDEO-SITEMAPS-39": "Q-VSITEMAP-05",
+  "G-VIDEO-SITEMAPS-42": "Q-VSITEMAP-06",
+  "G-VIDEO-SITEMAPS-43": "Q-VSITEMAP-06",
+  "G-VIDEO-SITEMAPS-44": "Q-VSITEMAP-06",
+  "G-VIDEO-SITEMAPS-45": "Q-VSITEMAP-06",
+  "G-VIDEO-SITEMAPS-46": "Q-VSITEMAP-06",
+  "G-VIDEO-SITEMAPS-47": "Q-VSITEMAP-06",
+  "G-VIDEO-SITEMAPS-48": "Q-VSITEMAP-06",
+  "G-VIDEO-SITEMAPS-49": "Q-VSITEMAP-06",
+  "G-VIDEO-SITEMAPS-52": "Q-VSITEMAP-06",
+  "G-VIDEO-SITEMAPS-53": "Q-VSITEMAP-06",
+  "G-VIDEO-SITEMAPS-55": "Q-VSITEMAP-06",
+  "G-VISUAL-ELEMENTS-GALLERY-06": "Q-IMAGES-01",
+  "G-VISUAL-ELEMENTS-GALLERY-08": "Q-IMAGES-01",
+  "G-VISUAL-ELEMENTS-GALLERY-09": "Q-VIDEO-04",
+  "G-WEB-BOT-AUTH-01": "Q-BOTS-03",
+  "G-WEB-BOT-AUTH-04": "Q-BOTS-03",
+  "G-WEB-BOT-AUTH-06": "Q-BOTS-03",
+  "G-WEB-BOT-AUTH-07": "Q-BOTS-03",
+  "G-WEB-BOT-AUTH-09": "Q-BOTS-03",
+  "G-WEB-BOT-AUTH-10": "Q-BOTS-03",
+  "G-WEB-BOT-AUTH-12": "Q-BOTS-03",
+  "G-WEB-STORIES-CONTENT-POLICY-01": "Q-STORY-06",
+  "G-WEB-STORIES-CONTENT-POLICY-02": "Q-STORY-06",
+  "G-WEB-STORIES-CONTENT-POLICY-04": "Q-STORY-06",
+  "G-WEB-STORIES-CONTENT-POLICY-06": "Q-STORY-08",
+  "G-WEB-STORIES-CONTENT-POLICY-07": "Q-STORY-09",
+  "G-WEB-STORIES-CONTENT-POLICY-08": "Q-STORY-09",
+  "G-WEB-STORIES-CONTENT-POLICY-09": "Q-STORY-07",
+  "G-WEB-STORIES-CONTENT-POLICY-10": "Q-STORY-07",
+  "G-WEB-STORIES-CONTENT-POLICY-11": "Q-STORY-06",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-01": "Q-STORY-09",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-02": "Q-STORY-07",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-03": "Q-STORY-07",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-04": "Q-STORY-08",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-05": "Q-STORY-05",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-06": "Q-STORY-05",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-07": "Q-STORY-09",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-08": "Q-STORY-07",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-09": "Q-STORY-05",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-10": "Q-STORY-09",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-11": "Q-STORY-02",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-12": "Q-STORY-09",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-13": "Q-STORY-09",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-14": "Q-STORY-09",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-16": "Q-STORY-07",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-17": "Q-STORY-03",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-20": "Q-STORY-04",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-23": "Q-STORY-04",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-24": "Q-STORY-02",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-26": "Q-STORY-08",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-27": "Q-STORY-04",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-28": "Q-STORY-04",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-30": "Q-STORY-08",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-31": "Q-STORY-08",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-32": "Q-STORY-08",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-33": "Q-STORY-05",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-34": "Q-STORY-01",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-35": "Q-STORY-02",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-36": "Q-STORY-02",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-37": "Q-STORY-02",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-38": "Q-STORY-03",
+  "G-WEB-STORIES-CREATION-BEST-PRACTICES-40": "Q-STORY-03",
+  "G-WEBSITE-TESTING-02": "Q-TEST-02",
+  "G-WEBSITE-TESTING-05": "Q-TEST-03",
+  "G-WEBSITE-TESTING-06": "Q-TEST-03",
+  "G-WEBSITE-TESTING-08": "Q-TEST-03",
+  "G-WHERE-ECOMMERCE-DATA-CAN-APPEAR-ON-GOO-02": "Q-SHOP-04",
+  "G-WHERE-ECOMMERCE-DATA-CAN-APPEAR-ON-GOO-10": "Q-AFFILIATE-01",
+  "G-WHERE-ECOMMERCE-DATA-CAN-APPEAR-ON-GOO-11": "Q-SHOP-04",
+  "G-WHERE-ECOMMERCE-DATA-CAN-APPEAR-ON-GOO-12": "Q-SHOP-02",
+  "G-WHERE-ECOMMERCE-DATA-CAN-APPEAR-ON-GOO-15": "Q-SHOP-03",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-01": "Q-REVIEW-02",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-02": "Q-REVIEWS-01",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-03": "Q-REVIEWS-01",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-04": "Q-REVIEWS-01",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-05": "Q-REVIEWS-02",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-06": "Q-REVIEWS-02",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-07": "Q-REVIEWS-02",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-08": "Q-REVIEWS-02",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-09": "Q-REVIEWS-02",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-10": "Q-REVIEWS-01",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-11": "Q-REVIEW-02",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-12": "Q-REVIEW-02",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-13": "Q-REVIEW-01",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-14": "Q-REVIEW-01",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-15": "Q-AFFILIATE-01",
+  "G-WRITE-HIGH-QUALITY-REVIEWS-16": "Q-REVIEW-02"
+ },
+ "na": {
+  "G-ENABLE-WEB-STORIES-01": "Only says that a Web Story must be created to have one on Google; no requirement a site can break."
+ }
+}
